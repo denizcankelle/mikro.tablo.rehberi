@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>STOK_HAREKETLERI tablosu: Bütün stok giriş, çıkış ve transfer satırları: irsaliye, fatura, üretim, sayım ve depo fişleri | Mikro ERP</title>
-<meta name="description" content="Mikro ERP STOK_HAREKETLERI tablosu: Bütün stok giriş, çıkış ve transfer satırları: irsaliye, fatura, üretim, sayım ve depo fişleri. 101 alanın Türkçe açıklaması ve tipi: sth_Guid, sth_firmano, sth_subeno, sth_tarih, sth_tip, sth_cins.">
+<meta name="description" content="Mikro ERP STOK_HAREKETLERI tablosu: Bütün stok giriş, çıkış ve transfer satırları: irsaliye, fatura, üretim, sayım ve depo fişleri. 121 alanın Türkçe açıklaması ve tipi: sth_Guid, sth_firmano, sth_subeno, sth_tarih, sth_tip, sth_cins.">
 <link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/STOK_HAREKETLERI.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -117,6 +117,26 @@
 <tr><td><code>sth_RECid_RECno</code></td><td>Kaydın açıldığı veritabanındaki satır numarası (yalnızca v15)</td><td>int</td></tr>
 <tr><td><code>sth_sip_recid_dbcno</code></td><td>Karşıladığı siparişin veritabanı numarası (yalnızca v15)</td><td>smallint</td></tr>
 <tr><td><code>sth_fat_recid_dbcno</code></td><td>Bağlı olduğu faturanın veritabanı numarası (yalnızca v15)</td><td>smallint</td></tr>
+<tr><td><code>sth_special1</code></td><td>Birinci özel alan; entegrasyonlar işaret koymak için kullanır</td><td>nvarchar</td></tr>
+<tr><td><code>sth_special2</code></td><td>İkinci özel alan</td><td>nvarchar</td></tr>
+<tr><td><code>sth_special3</code></td><td>Üçüncü özel alan</td><td>nvarchar</td></tr>
+<tr><td><code>sth_sat_iskmas2</code></td><td>2. iskonto veya masrafın satırda mı evrak altında mı verildiği *</td><td>bit</td></tr>
+<tr><td><code>sth_sat_iskmas3</code></td><td>3. iskonto veya masrafın satırda mı evrak altında mı verildiği *</td><td>bit</td></tr>
+<tr><td><code>sth_sat_iskmas4</code></td><td>4. iskonto veya masrafın satırda mı evrak altında mı verildiği *</td><td>bit</td></tr>
+<tr><td><code>sth_sat_iskmas5</code></td><td>5. iskonto veya masrafın satırda mı evrak altında mı verildiği *</td><td>bit</td></tr>
+<tr><td><code>sth_sat_iskmas6</code></td><td>6. iskonto veya masrafın satırda mı evrak altında mı verildiği *</td><td>bit</td></tr>
+<tr><td><code>sth_sat_iskmas7</code></td><td>7. iskonto veya masrafın satırda mı evrak altında mı verildiği *</td><td>bit</td></tr>
+<tr><td><code>sth_sat_iskmas8</code></td><td>8. iskonto veya masrafın satırda mı evrak altında mı verildiği *</td><td>bit</td></tr>
+<tr><td><code>sth_sat_iskmas9</code></td><td>9. iskonto veya masrafın satırda mı evrak altında mı verildiği *</td><td>bit</td></tr>
+<tr><td><code>sth_sat_iskmas10</code></td><td>10. iskonto veya masrafın satırda mı evrak altında mı verildiği *</td><td>bit</td></tr>
+<tr><td><code>sth_otvvergisiz_fl</code></td><td>ÖTV uygulanmıyorsa 1</td><td>bit</td></tr>
+<tr><td><code>sth_oiv_pntr</code></td><td>Özel iletişim vergisinin sıra numarası</td><td>tinyint</td></tr>
+<tr><td><code>sth_oiv_vergi</code></td><td>Özel iletişim vergisinin KDV&#x27;si</td><td>float</td></tr>
+<tr><td><code>sth_oivvergisiz_fl</code></td><td>Özel iletişim vergisi uygulanmıyorsa 1</td><td>bit</td></tr>
+<tr><td><code>sth_kons_recid_dbcno</code></td><td>Bağlı konsinye hareketinin veritabanı numarası (yalnızca v15)</td><td>smallint</td></tr>
+<tr><td><code>sth_kons_recid_recno</code></td><td>Bağlı konsinye hareketinin numarası (yalnızca v15)</td><td>int</td></tr>
+<tr><td><code>sth_yetkili_recid_dbcno</code></td><td>Carinin yetkili kişisinin veritabanı numarası (yalnızca v15)</td><td>smallint</td></tr>
+<tr><td><code>sth_yetkili_recid_recno</code></td><td>Carinin yetkili kişisinin numarası (yalnızca v15)</td><td>int</td></tr>
 <tr><td><code>sth_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
 <tr><td><code>sth_create_user</code></td><td>Kaydı açan kullanıcının numarası</td><td>smallint</td></tr>
 <tr><td><code>sth_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>

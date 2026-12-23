@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PERSONELLER tablosu: Bordro personeli kartları | Mikro ERP</title>
-<meta name="description" content="Mikro ERP PERSONELLER tablosu: Bordro personeli kartları. 25 alanın Türkçe açıklaması ve tipi: per_Guid, per_kod, per_adi, per_soyadi, per_giris_tar, per_cikis_tar.">
+<meta name="description" content="Mikro ERP PERSONELLER tablosu: Bordro personeli kartları. 49 alanın Türkçe açıklaması ve tipi: per_Guid, per_kod, per_adi, per_soyadi, per_giris_tar, per_cikis_tar.">
 <link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/PERSONELLER.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -39,6 +39,30 @@
 <tr><td><code>per_tel_no2</code></td><td>Cep telefonu</td><td>nvarchar</td></tr>
 <tr><td><code>Per_PersMailAddress</code></td><td>E-posta adresi</td><td>nvarchar</td></tr>
 <tr><td><code>per_ucr_hesapno</code></td><td>Ücretin yattığı hesap numarası</td><td>nvarchar</td></tr>
+<tr><td><code>per_sicil_no</code></td><td>Sicil numarası</td><td>nvarchar</td></tr>
+<tr><td><code>per_tip</code></td><td>Personelin türü</td><td>tinyint</td></tr>
+<tr><td><code>per_kim_gorev_kod</code></td><td>Görev kodu</td><td>-</td></tr>
+<tr><td><code>per_is_grup_kodu</code></td><td>İş grubu kodu</td><td>nvarchar</td></tr>
+<tr><td><code>Per_Muh_Grup_Kodu</code></td><td>Muhasebe grubu kodu</td><td>nvarchar</td></tr>
+<tr><td><code>per_calisma_kodu</code></td><td>Çalışma şekli tanımının kodu</td><td>nvarchar</td></tr>
+<tr><td><code>per_okul_kodu</code></td><td>Mezun olduğu okulun kodu</td><td>nvarchar</td></tr>
+<tr><td><code>per_proje_kodu</code></td><td>Proje kodu</td><td>nvarchar</td></tr>
+<tr><td><code>per_Kidem_Tarih</code></td><td>Kıdeme esas tarih</td><td>datetime</td></tr>
+<tr><td><code>per_adr_cadde</code></td><td>Cadde</td><td>nvarchar</td></tr>
+<tr><td><code>per_adr_sokak</code></td><td>Sokak</td><td>nvarchar</td></tr>
+<tr><td><code>per_adr_mahalle</code></td><td>Mahalle</td><td>nvarchar</td></tr>
+<tr><td><code>per_adr_semt</code></td><td>Semt</td><td>nvarchar</td></tr>
+<tr><td><code>per_adr_ilce</code></td><td>İlçe</td><td>nvarchar</td></tr>
+<tr><td><code>per_KEP_adresi</code></td><td>Kayıtlı elektronik posta (KEP) adresi</td><td>nvarchar</td></tr>
+<tr><td><code>per_tel_cepno</code></td><td>Cep telefonu</td><td>nvarchar</td></tr>
+<tr><td><code>per_nuf_cinsiyet</code></td><td>Cinsiyet</td><td>tinyint</td></tr>
+<tr><td><code>per_nuf_medeni_hal</code></td><td>Medeni hal</td><td>tinyint</td></tr>
+<tr><td><code>per_nuf_dogum_yer</code></td><td>Doğum yeri</td><td>nvarchar</td></tr>
+<tr><td><code>per_nuf_il</code></td><td>Nüfusa kayıtlı olduğu il</td><td>nvarchar</td></tr>
+<tr><td><code>per_nuf_ilce</code></td><td>Nüfusa kayıtlı olduğu ilçe</td><td>nvarchar</td></tr>
+<tr><td><code>per_Ehl_Sinif</code></td><td>Sürücü belgesinin sınıfı</td><td>nvarchar</td></tr>
+<tr><td><code>per_Ehl_Bel_No</code></td><td>Sürücü belgesinin numarası</td><td>nvarchar</td></tr>
+<tr><td><code>per_Ehl_Kart_No</code></td><td>Sürücü kartının numarası</td><td>nvarchar</td></tr>
 <tr><td><code>per_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
 <tr><td><code>per_create_user</code></td><td>Kaydı açan kullanıcının numarası</td><td>smallint</td></tr>
 <tr><td><code>per_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>
@@ -50,7 +74,7 @@
 <tr><td><code>per_dept_kod</code></td><td><a href="DEPARTMANLAR.html"><code>DEPARTMANLAR</code></a></td><td>pdp_kodu = per_dept_kod</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="PERSONEL_IZINLERI.html"><code>PERSONEL_IZINLERI</code></a>, <a href="PERSONEL_IZIN_TALEPLERI.html"><code>PERSONEL_IZIN_TALEPLERI</code></a>, <a href="PERSONEL_TAHAKKUKLARI.html"><code>PERSONEL_TAHAKKUKLARI</code></a></p>
+<p><a href="PERSONEL_IZINLERI.html"><code>PERSONEL_IZINLERI</code></a>, <a href="PERSONEL_IZIN_TALEPLERI.html"><code>PERSONEL_IZIN_TALEPLERI</code></a>, <a href="PERSONEL_TAHAKKUKLARI.html"><code>PERSONEL_TAHAKKUKLARI</code></a>, <a href="PERSONEL_TAHAKKUK_OZETLERI.html"><code>PERSONEL_TAHAKKUK_OZETLERI</code></a></p>
 <p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/13-personel.md#personeller">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>

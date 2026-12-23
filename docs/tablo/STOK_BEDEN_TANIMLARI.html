@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>STOK_BEDEN_TANIMLARI tablosu: Beden seti tanımları; bir tanımda birden çok beden kırılımı bulunur | Mikro ERP</title>
-<meta name="description" content="Mikro ERP STOK_BEDEN_TANIMLARI tablosu: Beden seti tanımları; bir tanımda birden çok beden kırılımı bulunur. 1 alanın Türkçe açıklaması ve tipi: bdn_kodu.">
+<meta name="description" content="Mikro ERP STOK_BEDEN_TANIMLARI tablosu: Beden seti tanımları; bir tanımda birden çok beden kırılımı bulunur. 2 alanın Türkçe açıklaması ve tipi: bdn_kodu, bdn_kirilim_1.">
 <link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/STOK_BEDEN_TANIMLARI.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -15,9 +15,11 @@
 <nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m2">Stok Kartları</a></nav>
 <h1><code>STOK_BEDEN_TANIMLARI</code> tablosu</h1>
 <p>Beden seti tanımları; bir tanımda birden çok beden kırılımı bulunur. Mikro ERP veritabanında, Stok Kartları modülünde yer alır.</p>
+<p class="not">Kırılım alanları numarayla <code>bdn_kirilim_40</code> alanına kadar devam eder. Stok kartındaki <code>sto_beden_kodu</code> hangi satırın kullanılacağını gösterir.</p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>bdn_kodu</code></td><td>Beden tanımının kodu</td><td>nvarchar</td></tr>
+<tr><td><code>bdn_kirilim_1</code></td><td>Birinci bedenin adı</td><td>nvarchar</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="STOKLAR.html"><code>STOKLAR</code></a></p>

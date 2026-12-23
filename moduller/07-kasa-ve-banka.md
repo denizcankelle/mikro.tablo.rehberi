@@ -5,9 +5,9 @@
 | Tablo | Açıklama | Alan |
 |---|---|---|
 | [`KASALAR`](#kasalar) | Kasa kartları; nakit dışında çek, senet ve kart kasaları da burada tutulur | 11 |
-| [`BANKALAR`](#bankalar) | Banka hesap kartları | 25 |
+| [`BANKALAR`](#bankalar) | Banka hesap kartları | 36 |
 | [`KREDI_SOZLESMESI_TANIMLARI`](#kredi_sozlesmesi_tanimlari) | Banka kredisi sözleşmeleri | 4 |
-| [`KREDI_SOZLESMESI_TAKSIT_TANIMLARI`](#kredi_sozlesmesi_taksit_tanimlari) | Kredi sözleşmelerinin taksitleri | 6 |
+| [`KREDI_SOZLESMESI_TAKSIT_TANIMLARI`](#kredi_sozlesmesi_taksit_tanimlari) | Kredi sözleşmelerinin taksitleri | 7 |
 
 ## KASALAR
 
@@ -19,7 +19,7 @@ Kasa kartları; nakit dışında çek, senet ve kart kasaları da burada tutulur
 |---|---|---|---|
 | `kas_kod` | nvarchar |  | Kasa kodu |
 | `kas_isim` | nvarchar |  | Kasa adı |
-| `kas_tip` | tinyint |  | Kasanın türü: 0 nakit, 1 çek, 3 senet, 5 verilen senet kasası gibi |
+| `kas_tip` | tinyint |  | Kasanın türü (nakit, çek, senet gibi) * |
 | `kas_firma_no` | int |  | Bağlı olduğu firma |
 | `kas_muh_kod` | nvarchar |  | Muhasebe hesap kodu |
 | `kas_doviz_cinsi` | tinyint |  | Döviz cinsi |
@@ -67,6 +67,17 @@ Banka hesap kartları
 | `ban_adr_ulke` | nvarchar |  | Ülke |
 | `ban_tel_no1` | nvarchar |  | Birinci telefon numarası |
 | `ban_hesap_tip` | tinyint |  | Hesabın türü |
+| `ban_musteri_no` | nvarchar |  | Bankadaki müşteri numarası |
+| `ban_temsilci` | nvarchar |  | Bankadaki müşteri temsilcisi |
+| `ban_adr_mahalle` | nvarchar |  | Mahalle |
+| `ban_adr_Semt` | nvarchar |  | Semt |
+| `ban_adr_posta_kodu` | nvarchar |  | Posta kodu |
+| `ban_tel_no2` | nvarchar |  | İkinci telefon numarası |
+| `ban_tel_faxno` | nvarchar |  | Faks numarası |
+| `ban_tah_cek_muh_kod` | nvarchar |  | Tahsile verilen çeklerin muhasebe hesabı |
+| `ban_tem_muh_kod` | nvarchar |  | Teminata verilen kıymetlerin muhasebe hesabı |
+| `ban_ufrs_muh_kod` | nvarchar |  | UFRS muhasebe hesabı |
+| `ban_vade_fark_yuzde` | float |  | Vade farkı yüzdesi |
 | `ban_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `ban_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `ban_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
@@ -114,6 +125,7 @@ Kredi sözleşmelerinin taksitleri
 | `krsoztaksit_faiz` | float |  | Faiz tutarı |
 | `krsoztaksit_bsmv` | float |  | BSMV tutarı |
 | `krsoztaksit_kalananapara` | float |  | Kalan anapara |
+| `krsoztaksit_faizorani` | float |  | Faiz oranı |
 
 **İlişkiler**
 

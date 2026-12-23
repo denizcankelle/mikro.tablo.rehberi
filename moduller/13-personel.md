@@ -1,14 +1,15 @@
 # Personel ve Bordro Modülü
 
-[← Ana sayfa](../README.md) · 5 tablo
+[← Ana sayfa](../README.md) · 6 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`PERSONELLER`](#personeller) | Bordro personeli kartları | 25 |
+| [`PERSONELLER`](#personeller) | Bordro personeli kartları | 49 |
 | [`DEPARTMANLAR`](#departmanlar) | Departman tanımları | 2 |
-| [`PERSONEL_IZINLERI`](#personel_izinleri) | Personelin kullandığı izinler | 11 |
-| [`PERSONEL_IZIN_TALEPLERI`](#personel_izin_talepleri) | Personelin izin talepleri | 16 |
+| [`PERSONEL_IZINLERI`](#personel_izinleri) | Personelin kullandığı izinler | 16 |
+| [`PERSONEL_IZIN_TALEPLERI`](#personel_izin_talepleri) | Personelin izin talepleri | 18 |
 | [`PERSONEL_TAHAKKUKLARI`](#personel_tahakkuklari) | Aylık bordro sonuçları | 7 |
+| [`PERSONEL_TAHAKKUK_OZETLERI`](#personel_tahakkuk_ozetleri) | Personelin yıllık bordro özeti ve devreden izin hakları | 10 |
 
 ## PERSONELLER
 
@@ -40,6 +41,30 @@ Bordro personeli kartları
 | `per_tel_no2` | nvarchar |  | Cep telefonu |
 | `Per_PersMailAddress` | nvarchar |  | E-posta adresi |
 | `per_ucr_hesapno` | nvarchar |  | Ücretin yattığı hesap numarası |
+| `per_sicil_no` | nvarchar |  | Sicil numarası |
+| `per_tip` | tinyint |  | Personelin türü |
+| `per_kim_gorev_kod` | - |  | Görev kodu |
+| `per_is_grup_kodu` | nvarchar |  | İş grubu kodu |
+| `Per_Muh_Grup_Kodu` | nvarchar |  | Muhasebe grubu kodu |
+| `per_calisma_kodu` | nvarchar |  | Çalışma şekli tanımının kodu |
+| `per_okul_kodu` | nvarchar |  | Mezun olduğu okulun kodu |
+| `per_proje_kodu` | nvarchar |  | Proje kodu |
+| `per_Kidem_Tarih` | datetime |  | Kıdeme esas tarih |
+| `per_adr_cadde` | nvarchar |  | Cadde |
+| `per_adr_sokak` | nvarchar |  | Sokak |
+| `per_adr_mahalle` | nvarchar |  | Mahalle |
+| `per_adr_semt` | nvarchar |  | Semt |
+| `per_adr_ilce` | nvarchar |  | İlçe |
+| `per_KEP_adresi` | nvarchar |  | Kayıtlı elektronik posta (KEP) adresi |
+| `per_tel_cepno` | nvarchar |  | Cep telefonu |
+| `per_nuf_cinsiyet` | tinyint |  | Cinsiyet |
+| `per_nuf_medeni_hal` | tinyint |  | Medeni hal |
+| `per_nuf_dogum_yer` | nvarchar |  | Doğum yeri |
+| `per_nuf_il` | nvarchar |  | Nüfusa kayıtlı olduğu il |
+| `per_nuf_ilce` | nvarchar |  | Nüfusa kayıtlı olduğu ilçe |
+| `per_Ehl_Sinif` | nvarchar |  | Sürücü belgesinin sınıfı |
+| `per_Ehl_Bel_No` | nvarchar |  | Sürücü belgesinin numarası |
+| `per_Ehl_Kart_No` | nvarchar |  | Sürücü kartının numarası |
 | `per_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `per_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `per_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
@@ -81,6 +106,11 @@ Personelin kullandığı izinler
 | `pz_izin_tipi` | tinyint |  | İzin türü |
 | `pz_gun_sayisi` | float |  | Gün sayısı |
 | `pz_baslangictarih` | datetime |  | Başlangıç tarihi |
+| `pz_bitistarihi` | datetime |  | Bitiş tarihi |
+| `pz_BaslamaSaati` | float |  | Başlama saati |
+| `pz_saat` | float |  | Saatlik izinde süre |
+| `pz_yol_izni` | float |  | Yol izni |
+| `pz_izin_aciklama` | nvarchar |  | Açıklama |
 | `pz_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `pz_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `pz_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
@@ -114,6 +144,8 @@ Personelin izin talepleri
 | `pit_izin_durum` | tinyint |  | Talebin durumu |
 | `pit_onaylayan_kullanici` | int |  | Onaylayan kullanıcı |
 | `pit_amac` | nvarchar |  | Açıklama |
+| `pit_aciklama1` | nvarchar |  | Açıklama |
+| `pit_aciklama2` | nvarchar |  | İkinci açıklama |
 | `pit_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `pit_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `pit_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
@@ -149,3 +181,32 @@ Aylık bordro sonuçları
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `pt_pkod` | [`PERSONELLER`](#personeller) | per_kod = pt_pkod |
+
+## PERSONEL_TAHAKKUK_OZETLERI
+
+Personelin yıllık bordro özeti ve devreden izin hakları
+
+**Birincil anahtar:** `pro_Guid`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `pro_Guid` | uniqueidentifier |  | Kaydın anahtarı (v16 ve sonrası); v15'te yerine `pro_RECno` bulunur |
+| `pro_kodozet` | nvarchar |  | Personel kodu |
+| `pro_ozetyili` | int |  | Yıl |
+| `pro_gecyil_devir_izin` | float |  | Önceki yıldan devreden izin (gün) |
+| `pro_gecyil_devir_saatlikizin` | float |  | Önceki yıldan devreden saatlik izin |
+| `pro_iptal` | bit |  | Kayıt iptal edildiyse 1 |
+| `pro_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
+| `pro_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
+| `pro_lastup_user` | smallint |  | Son değiştiren kullanıcının numarası |
+| `pro_lastup_date` | datetime |  | Son değişiklik tarihi ve saati |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `pro_kodozet` | [`PERSONELLER`](#personeller) | per_kod = pro_kodozet |
+
+> `pro_` öneki burada özet anlamındadır; `PROJELER` ve `PROFORMA_SIPARISLER` tablolarıyla ilgisi yoktur.

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>STOK_HAREKETLERI_OZET tablosu: Stok hareketlerinin döneme göre özetlenmiş toplamları | Mikro ERP</title>
-<meta name="description" content="Mikro ERP STOK_HAREKETLERI_OZET tablosu: Stok hareketlerinin döneme göre özetlenmiş toplamları. 5 alanın Türkçe açıklaması ve tipi: sho_StokKodu, sho_MaliYil, sho_Donem, sho_Depo, sho_HareketCins.">
+<meta name="description" content="Mikro ERP STOK_HAREKETLERI_OZET tablosu: Stok hareketlerinin döneme göre özetlenmiş toplamları. 13 alanın Türkçe açıklaması ve tipi: sho_StokKodu, sho_MaliYil, sho_Donem, sho_Depo, sho_HareketCins, sho_firmano.">
 <link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/STOK_HAREKETLERI_OZET.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -15,6 +15,7 @@
 <nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m3">Stok Hareketleri ve Depo</a></nav>
 <h1><code>STOK_HAREKETLERI_OZET</code> tablosu</h1>
 <p>Stok hareketlerinin döneme göre özetlenmiş toplamları. Mikro ERP veritabanında, Stok Hareketleri ve Depo modülünde yer alır.</p>
+<p class="not">Büyük veritabanlarında dönem toplamı almak için hareket tablosundan daha hızlıdır. Gün bazında bilgi vermez.</p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>sho_StokKodu</code></td><td>Stok kodu</td><td>nvarchar</td></tr>
@@ -22,6 +23,14 @@
 <tr><td><code>sho_Donem</code></td><td>Dönem (ay)</td><td>tinyint</td></tr>
 <tr><td><code>sho_Depo</code></td><td>Depo numarası</td><td>int</td></tr>
 <tr><td><code>sho_HareketCins</code></td><td>Hareketin cinsi</td><td>tinyint</td></tr>
+<tr><td><code>sho_firmano</code></td><td>Firma numarası</td><td>int</td></tr>
+<tr><td><code>sho_subeno</code></td><td>Şube numarası</td><td>int</td></tr>
+<tr><td><code>sho_ProjeKodu</code></td><td>Proje kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sho_SrmMerkezi</code></td><td>Sorumluluk merkezi kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sho_GirisNormal</code></td><td>Normal giriş miktarı</td><td>float</td></tr>
+<tr><td><code>sho_GirisIade</code></td><td>İade giriş miktarı</td><td>float</td></tr>
+<tr><td><code>sho_CikisNormal</code></td><td>Normal çıkış miktarı</td><td>float</td></tr>
+<tr><td><code>sho_CikisIade</code></td><td>İade çıkış miktarı</td><td>float</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

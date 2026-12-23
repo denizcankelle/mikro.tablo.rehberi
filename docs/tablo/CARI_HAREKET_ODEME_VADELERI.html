@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CARI_HAREKET_ODEME_VADELERI tablosu: Bir evrakın ödeme planına göre taksitlere bölünmüş vadeleri | Mikro ERP</title>
+<meta name="description" content="Mikro ERP CARI_HAREKET_ODEME_VADELERI tablosu: Bir evrakın ödeme planına göre taksitlere bölünmüş vadeleri. 5 alanın Türkçe açıklaması ve tipi: cop_evrak_tip, cop_evrakno_seri, cop_evrakno_sira, cop_vade, cop_tutar.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/CARI_HAREKET_ODEME_VADELERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CARI_HAREKET_ODEME_VADELERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/CARI_HAREKET_ODEME_VADELERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m1">Cari Hareketler ve Ödeme</a></nav>
+<h1><code>CARI_HAREKET_ODEME_VADELERI</code> tablosu</h1>
+<p>Bir evrakın ödeme planına göre taksitlere bölünmüş vadeleri. Mikro ERP veritabanında, Cari Hareketler ve Ödeme modülünde yer alır.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>cop_evrak_tip</code></td><td>Evrakın türü; cha_evrak_tip ile aynıdır</td><td>tinyint</td></tr>
+<tr><td><code>cop_evrakno_seri</code></td><td>Evrak serisi</td><td>nvarchar</td></tr>
+<tr><td><code>cop_evrakno_sira</code></td><td>Evrak sıra numarası</td><td>int</td></tr>
+<tr><td><code>cop_vade</code></td><td>Taksitin vadesi</td><td>-</td></tr>
+<tr><td><code>cop_tutar</code></td><td>Taksit tutarı</td><td>float</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>cop_evrakno_sira</code></td><td><a href="CARI_HESAP_HAREKETLERI.html"><code>CARI_HESAP_HAREKETLERI</code></a></td><td>cha_evrak_tip = cop_evrak_tip, cha_evrakno_seri = cop_evrakno_seri, cha_evrakno_sira = cop_evrakno_sira</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/02-cari-hareketler.md#cari_hareket_odeme_vadeleri">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

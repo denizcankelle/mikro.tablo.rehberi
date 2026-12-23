@@ -16,12 +16,18 @@
 | [Kasa ve banka bakiyeleri](10-kasa-ve-banka-bakiyeleri.sql) | Kasa ve banka hesaplarına giren, çıkan ve kalan tutar |
 | [Mizan](11-mizan.sql) | Hesap bazında borç, alacak ve bakiye |
 | [En az stok altındakiler](12-en-az-stok-altindakiler.sql) | En az stok düzeyinin altına düşen ürünler ve yoldaki siparişler |
+| [Cari ekstre](13-cari-ekstre.sql) | Bir carinin devri, dönem hareketleri ve yürüyen bakiyesi |
+| [Temsilci satışları](14-temsilci-satislari.sql) | Satış temsilcisi bazında satış, iade ve müşteri sayısı |
+| [Faturalanmamış irsaliyeler](15-faturalanmamis-irsaliyeler.sql) | Faturaya bağlanmamış çıkış ve giriş irsaliyeleri, bekleme süresi |
+| [Firma çek ödeme takvimi](16-firma-cek-odeme-takvimi.sql) | Kendi çek ve senetlerimizin ay bazında ödeme tutarı |
+| [Son alış ve satış fiyatı](17-son-alis-ve-satis-fiyati.sql) | Son alış fiyatı ile liste satış fiyatının karşılaştırması |
+| [İş emri ilerlemesi](18-is-emri-ilerleme.sql) | Aktif iş emirlerinde operasyon bazında planlanan ve tamamlanan miktar |
 
 ## Çalıştırmadan önce
 
 - Sorgular **SQL Server (T-SQL)** içindir ve firma veritabanında çalışır, örneğin `MikroDB_V16_FIRMA`. Önce `USE` ile veritabanınızı seçin.
 - Tarih ve benzeri değerleri her sorgunun başındaki `DECLARE` satırından değiştirin.
-- Sorgular v16 ve sonrası adlarıyla yazıldı. Bu raporlar `Guid` alanlarını birleştirmede kullanmadığı için v15'te de aynı alanlara dayanır, ama v15'te denenmedi.
+- Sorgular v16 ve sonrası adlarıyla yazıldı. Faturalanmamış irsaliyeler dışındakiler `Guid` alanı kullanmaz, bu yüzden v15'te de aynı alanlara dayanır; ama v15'te denenmedi.
 - Firma her mali yıl için ayrı veritabanı kullanıyorsa rapor yalnızca bağlı olduğunuz yılı görür. Önceki yıldan devir, açılış fişiyle gelir.
 - Birden çok firma veya şube aynı veritabanındaysa `cha_firmano`, `cha_subeno`, `sth_firmano`, `sth_subeno` gibi alanlarla süzün.
 - TL karşılıkları hareketteki kurla (`cha_d_kur`, `sth_har_doviz_kuru`) bulunur. Dövizli carinin bakiyesini kendi dövizinde görmek için tutarı kurla çarpmayın ve `cha_d_cins` alanına göre gruplayın.

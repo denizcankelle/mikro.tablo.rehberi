@@ -1,11 +1,11 @@
 # Firma, Kullanıcı ve Genel Tanımlar Modülü
 
-[← Ana sayfa](../README.md) · 9 tablo
+[← Ana sayfa](../README.md) · 11 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`FIRMALAR`](#firmalar) | Firma tanımları | 13 |
-| [`SUBELER`](#subeler) | Şube tanımları | 14 |
+| [`FIRMALAR`](#firmalar) | Firma tanımları | 15 |
+| [`SUBELER`](#subeler) | Şube tanımları | 25 |
 | [`KULLANICILAR`](#kullanicilar) | Program kullanıcıları | 12 |
 | [`VERI_TABANLARI`](#veri_tabanlari) | Programa tanımlı firma veritabanları | 1 |
 | [`DOVIZ_KURLARI`](#doviz_kurlari) | Günlük döviz kurları | 7 |
@@ -13,6 +13,8 @@
 | [`STOKLAR_USER`](#stoklar_user) | Stok kartının kullanıcı tanımlı alanları | 1 |
 | [`CARI_HESAPLAR_USER`](#cari_hesaplar_user) | Cari kartın kullanıcı tanımlı alanları | 1 |
 | [`STOK_HAREKETLERI_USER`](#stok_hareketleri_user) | Stok hareketinin kullanıcı tanımlı alanları | 1 |
+| [`VERI_TABANI_PARAMETRELERI`](#veri_tabani_parametreleri) | Firma veritabanına özel program ayarları; ikili (binary) olarak saklanır | 4 |
+| [`EVRAK_GENEL_PARAMETRELERI`](#evrak_genel_parametreleri) | Evrak ekranlarının ayarları | 1 |
 
 ## FIRMALAR
 
@@ -32,6 +34,8 @@ Firma tanımları
 | `fir_FVergiNo` | nvarchar |  | Vergi numarası |
 | `fir_web_sayfasi` | nvarchar |  | Web sitesi |
 | `fir_TicSicilNo` | nvarchar |  | Ticaret sicil numarası |
+| `fir_KEP_adresi` | nvarchar |  | Kayıtlı elektronik posta (KEP) adresi |
+| `fir_nace_kodu` | nvarchar |  | NACE faaliyet kodu |
 | `fir_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `fir_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `fir_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
@@ -57,6 +61,17 @@ Firma tanımları
 | `sube_Sokak` | nvarchar |  | Sokak |
 | `sube_Ilce` | nvarchar |  | İlçe |
 | `sube_Il` | nvarchar |  | İl |
+| `sube_Mahalle` | nvarchar |  | Mahalle |
+| `sube_Semt` | nvarchar |  | Semt |
+| `sube_Apt_No` | nvarchar |  | Apartman numarası |
+| `sube_Daire_No` | nvarchar |  | Daire numarası |
+| `sube_Posta_Kodu` | nvarchar |  | Posta kodu |
+| `sube_Ulke` | nvarchar |  | Ülke |
+| `sube_TelNo1` | nvarchar |  | Birinci telefon numarası |
+| `sube_TelNo2` | nvarchar |  | İkinci telefon numarası |
+| `sube_TelFaxno` | nvarchar |  | Faks numarası |
+| `sube_yetkili_email` | nvarchar |  | Yetkilinin e-posta adresi |
+| `sube_muhgrupkodu` | nvarchar |  | Muhasebe grubu kodu |
 | `Sube_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `Sube_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `Sube_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
@@ -202,3 +217,28 @@ Stok hareketinin kullanıcı tanımlı alanları
 | `Record_uid` | [`STOK_HAREKETLERI`](04-stok-hareketleri-ve-depo.md#stok_hareketleri) | sth_Guid = Record_uid |
 
 > Diğer alanlar her kurulumda farklıdır; programda tanımlanan adlarla oluşur.
+
+## VERI_TABANI_PARAMETRELERI
+
+Firma veritabanına özel program ayarları; ikili (binary) olarak saklanır
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `Param_id` | int |  | Ayar grubunun numarası |
+| `Param_item` | int |  | Grubun parça sırası |
+| `Param_size` | int |  | Parçanın boyutu |
+| `Param_buf` | - |  | Ayarın ikili içeriği |
+
+> İçerik ikili olduğu için SQL ile okunamaz; ayarlar programdan değiştirilir.
+
+## EVRAK_GENEL_PARAMETRELERI
+
+Evrak ekranlarının ayarları
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `egp_program_no` | int |  | Ayarın ait olduğu program (menü) numarası |

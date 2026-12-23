@@ -1,6 +1,6 @@
 # Alan Listesi Olmayan Diğer Tablolar Modülü
 
-[← Ana sayfa](../README.md) · 93 tablo
+[← Ana sayfa](../README.md) · 98 tablo
 
 Bu tabloların adı açık kaynaklarla denetlendi, alan listeleri ise yeterince doğrulanamadığı için yazılmadı. Alanları [şema sorgusuyla](../dogrulama/README.md) kendi veritabanınızdan alabilirsiniz.
 
@@ -9,7 +9,6 @@ Bu tabloların adı açık kaynaklarla denetlendi, alan listeleri ise yeterince 
 | [`ODEME_LISTESI`](#odeme_listesi) | Hazırlanan ödeme listeleri | - |
 | [`ODEME_TANIMLARI`](#odeme_tanimlari) | Ödeme türü tanımları | - |
 | [`ODEME_EMRI_ACILISLARI`](#odeme_emri_acilislari) | Devir sırasında girilen açılış çek ve senetleri | - |
-| [`CARI_HAREKET_ODEME_VADELERI`](#cari_hareket_odeme_vadeleri) | Cari hareketinin taksit ve vade kırılımı | - |
 | [`CARI_HESAP_SOZLESMELERI`](#cari_hesap_sozlesmeleri) | Carilerle yapılan sözleşmeler | - |
 | [`CARI_HESAP_TASIT_PLAKALARI`](#cari_hesap_tasit_plakalari) | Carilere ait araç plakaları | - |
 | [`CARI_MUSTAHSIL_TANIMLARI`](#cari_mustahsil_tanimlari) | Müstahsil (üretici) carilerin ek bilgileri | - |
@@ -25,7 +24,6 @@ Bu tabloların adı açık kaynaklarla denetlendi, alan listeleri ise yeterince 
 | [`TAMAMLAYICI_STOKLAR`](#tamamlayici_stoklar) | Bir ürünle birlikte önerilen ürünler | - |
 | [`RAKIP_STOKLAR`](#rakip_stoklar) | İzlenen rakip ürünler | - |
 | [`PROMOSYON_TANIMLARI`](#promosyon_tanimlari) | Promosyon tanımları | - |
-| [`PROMOSYON_HAREKETLERI`](#promosyon_hareketleri) | Uygulanan promosyonların kayıtları | - |
 | [`SIPARIS_ESLEME`](#siparis_esleme) | Siparişlerin birbirine ve başka kayıtlara eşlenmesi | - |
 | [`SIPARISLER_OZET`](#siparisler_ozet) | Siparişlerin döneme göre özet toplamları | - |
 | [`TEKLIF_TANIMLARI`](#teklif_tanimlari) | Teklif başlığına ait tanımlar | - |
@@ -54,9 +52,7 @@ Bu tabloların adı açık kaynaklarla denetlendi, alan listeleri ise yeterince 
 | [`URUN_ROTA_DETAYLARI`](#urun_rota_detaylari) | Ürün rotasının ayrıntı satırları | - |
 | [`URUN_RECETE_REVIZYONLARI`](#urun_recete_revizyonlari) | Ürün reçetesinin revizyonları | - |
 | [`URETIM_TALEPLERI`](#uretim_talepleri) | Üretim talepleri | - |
-| [`URETIM_GECIKME_NEDENLERI`](#uretim_gecikme_nedenleri) | Üretim gecikme nedeni tanımları | - |
 | [`URETIM_HATALARI`](#uretim_hatalari) | Üretim hatası tanımları | - |
-| [`URETIM_OPERASYON_GECIKMELERI`](#uretim_operasyon_gecikmeleri) | Operasyonlarda yaşanan gecikmeler | - |
 | [`URETIM_OPERASYON_HATALARI`](#uretim_operasyon_hatalari) | Operasyonlarda oluşan hatalar | - |
 | [`VARDIYALAR`](#vardiyalar) | Vardiya tanımları | - |
 | [`KALIP_APARAT_TANIMLARI`](#kalip_aparat_tanimlari) | Kalıp ve aparat kartları | - |
@@ -72,7 +68,6 @@ Bu tabloların adı açık kaynaklarla denetlendi, alan listeleri ise yeterince 
 | [`ZIMMET_YERLERI`](#zimmet_yerleri) | Demirbaş zimmet yerleri | - |
 | [`E_FATURA_ISLEMLERI`](#e_fatura_islemleri) | e-fatura gönderim ve alım işlemlerinin kayıtları | - |
 | [`E_FATURA_TANIMLARI`](#e_fatura_tanimlari) | e-fatura kullanımına ilişkin firma tanımları | - |
-| [`EBELGE_EVRAK_HAREKETLERI`](#ebelge_evrak_hareketleri) | e-belge olarak düzenlenen evrakların kayıtları | - |
 | [`GTIP_TANIMLARI`](#gtip_tanimlari) | Gümrük tarife istatistik pozisyonu tanımları | - |
 | [`ITHALAT_MUHASEBE_GRUPLARI`](#ithalat_muhasebe_gruplari) | İthalat muhasebe grupları | - |
 | [`YATIRIM_TESVIKLERI`](#yatirim_tesvikleri) | Yatırım teşvik belgeleri | - |
@@ -87,18 +82,28 @@ Bu tabloların adı açık kaynaklarla denetlendi, alan listeleri ise yeterince 
 | [`PERSONEL_GOREV_TANIMLARI`](#personel_gorev_tanimlari) | Personel görev tanımları | - |
 | [`PERSONEL_UNVAN_TANIMLARI`](#personel_unvan_tanimlari) | Personel ünvan tanımları | - |
 | [`PERSONEL_DEVAM_KONTROL`](#personel_devam_kontrol) | Personelin giriş ve çıkış kayıtları | - |
-| [`PERSONEL_TAHAKKUK_OZETLERI`](#personel_tahakkuk_ozetleri) | Bordro sonuçlarının özetleri | - |
 | [`PERSONEL_ICRA_TANIMLARI`](#personel_icra_tanimlari) | Personelin icra dosyaları | - |
 | [`PERSONEL_AVANS_TALEPLERI`](#personel_avans_talepleri) | Personel avans talepleri | - |
 | [`PERSONEL_AILE_TANIMLARI`](#personel_aile_tanimlari) | Personelin aile bireyleri | - |
-| [`VERI_TABANI_PARAMETRELERI`](#veri_tabani_parametreleri) | Firma veritabanına özel program ayarları | - |
-| [`EVRAK_GENEL_PARAMETRELERI`](#evrak_genel_parametreleri) | Evrak bazındaki program ayarları | - |
 | [`GENEL_PARAMETRELER`](#genel_parametreler) | Genel program ayarları | - |
 | [`KULLANICI_GRUPLARI`](#kullanici_gruplari) | Kullanıcı grupları | - |
 | [`KULLANICI_ONAY_TANIMLARI`](#kullanici_onay_tanimlari) | Kullanıcıların onay yetkileri | - |
 | [`PERIYODIK_EVRAKLAR`](#periyodik_evraklar) | Belirli aralıklarla yinelenen evraklar | - |
 | [`ILLER`](#iller) | İl listesi | - |
 | [`ULKELER`](#ulkeler) | Ülke listesi | - |
+| [`ALINAN_TEKLIFLER`](#alinan_teklifler) | Satıcılardan alınan teklifler | - |
+| [`BAKIM_HAREKETLERI`](#bakim_hareketleri) | Servis ve bakım işlemleri | - |
+| [`BAKIM_KABUL_HAREKETLERI`](#bakim_kabul_hareketleri) | Servise kabul edilen cihazlar | - |
+| [`BAKIM_SOZLESME_HAREKETLERI`](#bakim_sozlesme_hareketleri) | Bakım sözleşmeleri | - |
+| [`BAKIM_SARFIYATLARI`](#bakim_sarfiyatlari) | Bakımda kullanılan malzeme ve işçilikler | - |
+| [`E_IRSALIYE_DETAYLARI`](#e_irsaliye_detaylari) | Sevk irsaliyelerinin e-irsaliye, araç ve şoför bilgileri | - |
+| [`CIHAZ_GRUPLARI`](#cihaz_gruplari) | Seri numaralı cihaz grupları | - |
+| [`STOK_BAG_TANIMLARI`](#stok_bag_tanimlari) | Bağ ile izlenen stokların bağ tanımları | - |
+| [`PROMOPUAN_TANIMLARI`](#promopuan_tanimlari) | Promosyon puanı tanımları | - |
+| [`KIRALAMA_HAREKETLERI`](#kiralama_hareketleri) | Kiralama işlemlerinin hareketleri | - |
+| [`TAKVIMLER`](#takvimler) | Çalışma takvimleri | - |
+| [`YUKLEME_KABUL`](#yukleme_kabul) | Araç yükleme ve kabul evrakları | - |
+| [`YUKLEME_KABUL_DETAY`](#yukleme_kabul_detay) | Yükleme ve kabul evraklarının satırları | - |
 
 ## ODEME_LISTESI
 
@@ -111,10 +116,6 @@ Hazırlanan ödeme listeleri
 ## ODEME_EMRI_ACILISLARI
 
 Devir sırasında girilen açılış çek ve senetleri
-
-## CARI_HAREKET_ODEME_VADELERI
-
-Cari hareketinin taksit ve vade kırılımı
 
 ## CARI_HESAP_SOZLESMELERI
 
@@ -175,10 +176,6 @@ Bir ürünle birlikte önerilen ürünler
 ## PROMOSYON_TANIMLARI
 
 Promosyon tanımları
-
-## PROMOSYON_HAREKETLERI
-
-Uygulanan promosyonların kayıtları
 
 ## SIPARIS_ESLEME
 
@@ -292,17 +289,9 @@ Vergi tahakkuk kayıtları
 
 Üretim talepleri
 
-## URETIM_GECIKME_NEDENLERI
-
-Üretim gecikme nedeni tanımları
-
 ## URETIM_HATALARI
 
 Üretim hatası tanımları
-
-## URETIM_OPERASYON_GECIKMELERI
-
-Operasyonlarda yaşanan gecikmeler
 
 ## URETIM_OPERASYON_HATALARI
 
@@ -364,10 +353,6 @@ e-fatura gönderim ve alım işlemlerinin kayıtları
 
 e-fatura kullanımına ilişkin firma tanımları
 
-## EBELGE_EVRAK_HAREKETLERI
-
-e-belge olarak düzenlenen evrakların kayıtları
-
 ## GTIP_TANIMLARI
 
 Gümrük tarife istatistik pozisyonu tanımları
@@ -424,10 +409,6 @@ Personel ünvan tanımları
 
 Personelin giriş ve çıkış kayıtları
 
-## PERSONEL_TAHAKKUK_OZETLERI
-
-Bordro sonuçlarının özetleri
-
 ## PERSONEL_ICRA_TANIMLARI
 
 Personelin icra dosyaları
@@ -439,14 +420,6 @@ Personel avans talepleri
 ## PERSONEL_AILE_TANIMLARI
 
 Personelin aile bireyleri
-
-## VERI_TABANI_PARAMETRELERI
-
-Firma veritabanına özel program ayarları
-
-## EVRAK_GENEL_PARAMETRELERI
-
-Evrak bazındaki program ayarları
 
 ## GENEL_PARAMETRELER
 
@@ -471,3 +444,55 @@ Belirli aralıklarla yinelenen evraklar
 ## ULKELER
 
 Ülke listesi
+
+## ALINAN_TEKLIFLER
+
+Satıcılardan alınan teklifler
+
+## BAKIM_HAREKETLERI
+
+Servis ve bakım işlemleri
+
+## BAKIM_KABUL_HAREKETLERI
+
+Servise kabul edilen cihazlar
+
+## BAKIM_SOZLESME_HAREKETLERI
+
+Bakım sözleşmeleri
+
+## BAKIM_SARFIYATLARI
+
+Bakımda kullanılan malzeme ve işçilikler
+
+## E_IRSALIYE_DETAYLARI
+
+Sevk irsaliyelerinin e-irsaliye, araç ve şoför bilgileri
+
+## CIHAZ_GRUPLARI
+
+Seri numaralı cihaz grupları
+
+## STOK_BAG_TANIMLARI
+
+Bağ ile izlenen stokların bağ tanımları
+
+## PROMOPUAN_TANIMLARI
+
+Promosyon puanı tanımları
+
+## KIRALAMA_HAREKETLERI
+
+Kiralama işlemlerinin hareketleri
+
+## TAKVIMLER
+
+Çalışma takvimleri
+
+## YUKLEME_KABUL
+
+Araç yükleme ve kabul evrakları
+
+## YUKLEME_KABUL_DETAY
+
+Yükleme ve kabul evraklarının satırları

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MUHASEBE_HESAP_PLANI tablosu: Hesap planı | Mikro ERP</title>
-<meta name="description" content="Mikro ERP MUHASEBE_HESAP_PLANI tablosu: Hesap planı. 16 alanın Türkçe açıklaması ve tipi: muh_Guid, muh_hesap_kod, muh_hesap_isim1, muh_hesap_isim2, muh_hesap_tip, muh_doviz_cinsi.">
+<meta name="description" content="Mikro ERP MUHASEBE_HESAP_PLANI tablosu: Hesap planı. 20 alanın Türkçe açıklaması ve tipi: muh_Guid, muh_hesap_kod, muh_hesap_isim1, muh_hesap_isim2, muh_hesap_tip, muh_doviz_cinsi.">
 <link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/MUHASEBE_HESAP_PLANI.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -29,6 +29,10 @@
 <tr><td><code>muh_kilittarihi</code></td><td>Bu tarihe kadar kayıt girişi kapalıdır</td><td>datetime</td></tr>
 <tr><td><code>muh_grupkodu</code></td><td>Hesap grubu kodu</td><td>nvarchar</td></tr>
 <tr><td><code>muh_proje_detayi</code></td><td>Proje ayrıntısı izlenip izlenmediği</td><td>tinyint</td></tr>
+<tr><td><code>muh_calisma_sekli</code></td><td>Hesabın çalışma şekli</td><td>tinyint</td></tr>
+<tr><td><code>muh_hes_dav_bicimi</code></td><td>Hesabın davranış biçimi (borç, alacak) *</td><td>tinyint</td></tr>
+<tr><td><code>muh_miktar_oto_fl</code></td><td>Miktar otomatik aktarılıyorsa 1</td><td>bit</td></tr>
+<tr><td><code>muh_ticariden_bilgi_girisi_fl</code></td><td>Ticari modülden kayıt girişine açıksa 1</td><td>bit</td></tr>
 <tr><td><code>muh_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
 <tr><td><code>muh_create_user</code></td><td>Kaydı açan kullanıcının numarası</td><td>smallint</td></tr>
 <tr><td><code>muh_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>

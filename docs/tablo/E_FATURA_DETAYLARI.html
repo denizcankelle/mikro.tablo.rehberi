@@ -19,10 +19,10 @@
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>efd_Guid</code></td><td>Kaydın anahtarı (v16 ve sonrası); v15&#x27;te yerine <code>efd_RECno</code> bulunur</td><td>uniqueidentifier</td></tr>
-<tr><td><code>efd_uuid</code></td><td>Faturanın tekil kimliği (ETTN)</td><td>nvarchar</td></tr>
+<tr><td><code>efd_uuid</code></td><td>Faturanın tekil kimliği (ETTN)</td><td>-</td></tr>
 <tr><td><code>efd_gib_seri</code></td><td>e-fatura numarasının seri bölümü</td><td>nvarchar</td></tr>
 <tr><td><code>efd_gib_sira</code></td><td>e-fatura numarasının sıra bölümü</td><td>int</td></tr>
-<tr><td><code>efd_pozisyon</code></td><td>0 gönderilen, 1 gelen fatura</td><td>tinyint</td></tr>
+<tr><td><code>efd_pozisyon</code></td><td>e-faturanın yönünü veya aşamasını gösteren kod *</td><td>tinyint</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/11-e-belge.md#e_fatura_detaylari">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

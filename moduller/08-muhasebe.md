@@ -4,11 +4,11 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`MUHASEBE_HESAP_PLANI`](#muhasebe_hesap_plani) | Hesap planı | 16 |
-| [`MUHASEBE_FISLERI`](#muhasebe_fisleri) | Muhasebe fişlerinin satırları; ayrı bir başlık tablosu yoktur | 36 |
-| [`MUHASEBE_FIS_DETAYLARI`](#muhasebe_fis_detaylari) | Muhasebe fişi satırlarının e-defter ve belge ayrıntıları | 11 |
+| [`MUHASEBE_HESAP_PLANI`](#muhasebe_hesap_plani) | Hesap planı | 20 |
+| [`MUHASEBE_FISLERI`](#muhasebe_fisleri) | Muhasebe fişlerinin satırları; ayrı bir başlık tablosu yoktur | 33 |
+| [`MUHASEBE_FIS_DETAYLARI`](#muhasebe_fis_detaylari) | Muhasebe fişi satırlarının e-defter ve belge ayrıntıları | 17 |
 | [`SORUMLULUK_MERKEZLERI`](#sorumluluk_merkezleri) | Sorumluluk (maliyet) merkezleri | 3 |
-| [`PROJELER`](#projeler) | Proje kartları | 18 |
+| [`PROJELER`](#projeler) | Proje kartları | 19 |
 
 ## MUHASEBE_HESAP_PLANI
 
@@ -31,6 +31,10 @@ Hesap planı
 | `muh_kilittarihi` | datetime |  | Bu tarihe kadar kayıt girişi kapalıdır |
 | `muh_grupkodu` | nvarchar |  | Hesap grubu kodu |
 | `muh_proje_detayi` | tinyint |  | Proje ayrıntısı izlenip izlenmediği |
+| `muh_calisma_sekli` | tinyint |  | Hesabın çalışma şekli |
+| `muh_hes_dav_bicimi` | tinyint |  | Hesabın davranış biçimi (borç, alacak) * |
+| `muh_miktar_oto_fl` | bit |  | Miktar otomatik aktarılıyorsa 1 |
+| `muh_ticariden_bilgi_girisi_fl` | bit |  | Ticari modülden kayıt girişine açıksa 1 |
 | `muh_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `muh_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `muh_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
@@ -53,20 +57,16 @@ Muhasebe fişlerinin satırları; ayrı bir başlık tablosu yoktur
 | `fis_maliyil` | int |  | Mali yıl |
 | `fis_tarih` | datetime |  | Fiş tarihi |
 | `fis_sira_no` | int |  | Fişin gün içindeki sıra numarası |
-| `fis_tur` | tinyint |  | Fişin türü: 0 mahsup, 1 tahsil, 2 tediye, 3 açılış, 4 kapanış |
+| `fis_tur` | tinyint |  | 0 mahsup, 1 tahsil, 2 tediye, 3 açılış, 4 kapanış * |
 | `fis_hesap_kod` | nvarchar |  | Hesap kodu |
 | `fis_satir_no` | int |  | Satır numarası |
 | `fis_aciklama1` | nvarchar |  | Açıklama |
 | `fis_meblag0` | float |  | Ana döviz (TL) tutarı; artı değer borç, eksi değer alacaktır |
 | `fis_meblag1` | float |  | Alternatif döviz tutarı |
 | `fis_meblag2` | float |  | Hesabın kendi dövizi cinsinden tutar |
-| `fis_meblag3` | float |  | Stok hesaplarında birinci birim cinsinden miktar |
-| `fis_meblag4` | float |  | Stok hesaplarında ikinci birim cinsinden miktar |
-| `fis_meblag5` | float |  | Stok hesaplarında üçüncü birim cinsinden miktar |
-| `fis_meblag6` | float |  | Stok hesaplarında dördüncü birim cinsinden miktar |
 | `fis_sorumluluk_kodu` | nvarchar |  | Sorumluluk merkezi kodu |
 | `fis_proje_kodu` | nvarchar |  | Proje kodu |
-| `fis_ticari_tip` | tinyint |  | Fişi oluşturan kaydın türü: 0 yok, 1 stok hareketi, 2 cari hareket, 3 sipariş, 4 bordro gibi |
+| `fis_ticari_tip` | tinyint |  | Fişi oluşturan ticari kaydın türü |
 | `fis_ticari_uid` | uniqueidentifier |  | Fişi oluşturan ticari kaydın anahtarı |
 | `fis_kurfarkifl` | bit |  | Kur farkı satırıysa 1 |
 | `fis_ticari_evraktip` | tinyint |  | Fişi oluşturan evrakın türü |
@@ -78,6 +78,7 @@ Muhasebe fişlerinin satırları; ayrı bir başlık tablosu yoktur
 | `fis_katagori` | tinyint |  | Fişin kategorisi |
 | `fis_evrak_DBCno` | smallint |  | Fişi oluşturan evrakın veritabanı numarası |
 | `fis_fmahsup_tipi` | tinyint |  | Mahsup fişinin alt türü |
+| `fis_grupkodu` | nvarchar |  | Fiş grubu kodu |
 | `fis_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `fis_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `fis_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
@@ -112,6 +113,12 @@ Muhasebe fişi satırlarının e-defter ve belge ayrıntıları
 | `mfd_evrak_sira` | int |  | Belge sıra numarası |
 | `mfd_cariunvan` | nvarchar |  | Karşı tarafın ünvanı |
 | `mfd_belgeno` | nvarchar |  | Belge numarası |
+| `mfd_aciklama` | nvarchar |  | Açıklama |
+| `mfd_evraktur` | tinyint |  | Belgenin türü |
+| `mfd_belgetarihi` | datetime |  | Belge tarihi |
+| `mfd_kisaevraktipi` | nvarchar |  | Belge türünün kısa adı |
+| `mfd_carikodu` | nvarchar |  | Karşı tarafın cari kodu |
+| `mfd_e_belgemi` | bit |  | Belge elektronikse 1 |
 | `mfd_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `mfd_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `mfd_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
@@ -155,6 +162,7 @@ Proje kartları
 | `pro_bitis_tarihi` | datetime |  | Bitiş tarihi |
 | `pro_durumu` | tinyint |  | Projenin durumu |
 | `pro_aciklama` | nvarchar |  | Açıklama |
+| `pro_ana_projekodu` | nvarchar |  | Bağlı olduğu ana projenin kodu |
 | `pro_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `pro_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `pro_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |

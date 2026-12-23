@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>STOK_MUHASEBE_GRUPLARI tablosu: Stok muhasebe grupları; hesap kodlarını tek yerden vermeye yarar | Mikro ERP</title>
-<meta name="description" content="Mikro ERP STOK_MUHASEBE_GRUPLARI tablosu: Stok muhasebe grupları; hesap kodlarını tek yerden vermeye yarar. 8 alanın Türkçe açıklaması ve tipi: stmuh_Guid, stmuh_kod, stmuh_ismi, stmuh_iptal, stmuh_create_user, stmuh_create_date.">
+<meta name="description" content="Mikro ERP STOK_MUHASEBE_GRUPLARI tablosu: Stok muhasebe grupları; hesap kodlarını tek yerden vermeye yarar. 19 alanın Türkçe açıklaması ve tipi: stmuh_Guid, stmuh_kod, stmuh_ismi, stmuh_muh_kod, stmuh_iade_muh_kod, stmuh_YurtIciSatMuhK.">
 <link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/STOK_MUHASEBE_GRUPLARI.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -21,6 +21,17 @@
 <tr><td><code>stmuh_Guid</code></td><td>Kaydın anahtarı (v16 ve sonrası); v15&#x27;te yerine <code>stmuh_RECno</code> bulunur</td><td>uniqueidentifier</td></tr>
 <tr><td><code>stmuh_kod</code></td><td>Muhasebe grubu kodu</td><td>nvarchar</td></tr>
 <tr><td><code>stmuh_ismi</code></td><td>Muhasebe grubu adı</td><td>nvarchar</td></tr>
+<tr><td><code>stmuh_muh_kod</code></td><td>Stok (alış) muhasebe hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>stmuh_iade_muh_kod</code></td><td>Alış iadelerinin muhasebe hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>stmuh_YurtIciSatMuhK</code></td><td>Yurt içi satışların muhasebe hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>stmuh_YurtDisiSatMuh</code></td><td>Yurt dışı satışların muhasebe hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>stmuh_SatIadeMuhKod</code></td><td>Satış iadelerinin muhasebe hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>stmuh_SatIskMuhKod</code></td><td>Satış iskontolarının muhasebe hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>stmuh_Al_IskMKod</code></td><td>Alış iskontolarının muhasebe hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>stmuh_SatMalMuhKod</code></td><td>Satılan malın maliyetinin muhasebe hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>stmuh_ilavemasmuhkod</code></td><td>İlave masrafların muhasebe hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>stmuh_depsatmuhkod</code></td><td>Depolar arası satışların muhasebe hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>stmuh_depsatmalmuhkod</code></td><td>Depolar arası satışta malın maliyet hesabı</td><td>nvarchar</td></tr>
 <tr><td><code>stmuh_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
 <tr><td><code>stmuh_create_user</code></td><td>Kaydı açan kullanıcının numarası</td><td>smallint</td></tr>
 <tr><td><code>stmuh_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>

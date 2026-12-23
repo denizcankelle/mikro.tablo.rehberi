@@ -79,7 +79,7 @@ Aşağıdaki alanlar tablonun kendi önekiyle hemen her tabloda bulunur (`sto_ip
 
 ## Kullanıcı tanımlı alanlar
 
-Programda eklenen özel alanlar ana tabloya değil, sonu `_USER` ile biten eş tabloya yazılır: `CARI_HESAPLAR_USER`, `STOKLAR_USER`, `STOK_HAREKETLERI_USER`. Bu tabloda `Record_uid`, ana kaydın `Guid` değeridir.
+Programda eklenen özel alanlar ana tabloya değil, sonu `_USER` ile biten eş tabloya yazılır: `CARI_HESAPLAR_USER`, `STOKLAR_USER`, `STOK_HAREKETLERI_USER`. Bu tabloda `Record_uid`, ana kaydın `Guid` değeridir. Sipariş, teklif, çek ve senet, barkod, fiyat listesi, cari adres ve temsilci tablolarının da `_USER` eşi vardır (`SIPARISLER_USER`, `ODEME_EMIRLERI_USER` gibi).
 
 ```sql
 SELECT s.sto_kod, u.*

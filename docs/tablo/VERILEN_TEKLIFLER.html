@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>VERILEN_TEKLIFLER tablosu: Müşterilere verilen tekliflerin satırları | Mikro ERP</title>
-<meta name="description" content="Mikro ERP VERILEN_TEKLIFLER tablosu: Müşterilere verilen tekliflerin satırları. 47 alanın Türkçe açıklaması ve tipi: tkl_Guid, tkl_firmano, tkl_subeno, tkl_stok_kod, tkl_cari_kod, tkl_evrakno_seri.">
+<meta name="description" content="Mikro ERP VERILEN_TEKLIFLER tablosu: Müşterilere verilen tekliflerin satırları. 60 alanın Türkçe açıklaması ve tipi: tkl_Guid, tkl_firmano, tkl_subeno, tkl_stok_kod, tkl_cari_kod, tkl_evrakno_seri.">
 <link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/VERILEN_TEKLIFLER.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -60,6 +60,19 @@
 <tr><td><code>tkl_cari_sormerk</code></td><td>Cari tarafının sorumluluk merkezi</td><td>nvarchar</td></tr>
 <tr><td><code>tkl_stok_sormerk</code></td><td>Stok tarafının sorumluluk merkezi</td><td>nvarchar</td></tr>
 <tr><td><code>tkl_harekettipi</code></td><td>Satırın türü (stok, hizmet gibi)</td><td>tinyint</td></tr>
+<tr><td><code>tkl_masraf1</code></td><td>1. masraf tutarı</td><td>float</td></tr>
+<tr><td><code>tkl_masraf2</code></td><td>2. masraf tutarı</td><td>float</td></tr>
+<tr><td><code>tkl_masraf3</code></td><td>3. masraf tutarı</td><td>float</td></tr>
+<tr><td><code>tkl_masraf4</code></td><td>4. masraf tutarı</td><td>float</td></tr>
+<tr><td><code>tkl_asgari_miktar</code></td><td>En az sipariş miktarı</td><td>float</td></tr>
+<tr><td><code>tkl_teslimat_suresi</code></td><td>Teslim süresi (gün)</td><td>smallint</td></tr>
+<tr><td><code>tkl_yetkili_uid</code></td><td>Carinin yetkili kişisinin anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>tkl_paket_kod</code></td><td>Paket kodu</td><td>nvarchar</td></tr>
+<tr><td><code>tkl_isk_mas1</code></td><td>Birinci iskontonun hesaplama biçimi</td><td>tinyint</td></tr>
+<tr><td><code>tkl_Tevkifat_turu</code></td><td>KDV tevkifatı türü</td><td>tinyint</td></tr>
+<tr><td><code>tkl_kapatmanedenkod</code></td><td>Kapatma nedeninin kodu</td><td>nvarchar</td></tr>
+<tr><td><code>tkl_OnaylayanKulNo</code></td><td>Onaylayan kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>tkl_HareketGrupKodu1</code></td><td>Birinci hareket grup kodu</td><td>nvarchar</td></tr>
 <tr><td><code>tkl_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
 <tr><td><code>tkl_create_user</code></td><td>Kaydı açan kullanıcının numarası</td><td>smallint</td></tr>
 <tr><td><code>tkl_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>

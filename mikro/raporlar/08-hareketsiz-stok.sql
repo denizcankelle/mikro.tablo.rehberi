@@ -1,5 +1,6 @@
 -- Hareketsiz stok: stokta olup belirli süredir satılmayan ya da kullanılmayan ürünler
 -- Çıkış sayılanlar: satış, sarf, üretim ve fason (0, 1, 2, 5, 7, 8, 12). Transfer, sayım, fire ve satıcıya iade sayılmaz.
+-- 8 (fason) ve 12 (ithalat ve ihracat) kodlarının anlamı açık kaynaklarda doğrulanamadı.
 -- Hiç çıkışı yoksa ilk giriş tarihine bakılır; yeni gelen ürün listeye girmez.
 DECLARE @TARIH date = CAST(GETDATE() AS date), @GUN int = 180;
 

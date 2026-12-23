@@ -4,8 +4,8 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`HIZMET_HESAPLARI`](#hizmet_hesaplari) | Alınan ve satılan hizmetlerin kartları | 12 |
-| [`MASRAF_HESAPLARI`](#masraf_hesaplari) | Gider ve masraf kartları | 10 |
+| [`HIZMET_HESAPLARI`](#hizmet_hesaplari) | Alınan ve satılan hizmetlerin kartları | 19 |
+| [`MASRAF_HESAPLARI`](#masraf_hesaplari) | Gider ve masraf kartları | 16 |
 | [`DEMIRBASLAR`](#demirbaslar) | Demirbaş kartları | 2 |
 
 ## HIZMET_HESAPLARI
@@ -23,6 +23,13 @@ Alınan ve satılan hizmetlerin kartları
 | `hiz_tip` | tinyint |  | Hizmetin türü |
 | `hiz_doviz_cinsi` | tinyint |  | Döviz cinsi |
 | `hiz_birim_ad` | nvarchar |  | Birim adı |
+| `hiz_yabanci_isim` | nvarchar |  | Yabancı dildeki adı |
+| `hiz_KDV` | - |  | KDV bilgisi |
+| `hiz_fiyat` | float |  | Birim fiyat |
+| `hiz_sat_iade_muh_kod` | nvarchar |  | Satış iadelerinin muhasebe hesap kodu |
+| `hiz_grupkod` | nvarchar |  | Hizmet grubu kodu |
+| `hiz_sinifkod` | nvarchar |  | Hizmet sınıfı kodu |
+| `hiz_tipkod` | nvarchar |  | Hizmet tipi kodu |
 | `hiz_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `hiz_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `hiz_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
@@ -52,6 +59,12 @@ Gider ve masraf kartları
 | `his_isim` | nvarchar |  | Masraf adı |
 | `his_muhkod` | nvarchar |  | Muhasebe hesap kodu |
 | `his_dovcinsi` | tinyint |  | Döviz cinsi |
+| `his_yabanci_isim` | nvarchar |  | Yabancı dildeki adı |
+| `his_KDV` | - |  | KDV bilgisi |
+| `his_birim_ad` | nvarchar |  | Birim adı |
+| `his_grupkod` | nvarchar |  | Masraf grubu kodu |
+| `his_sinifkod` | nvarchar |  | Masraf sınıfı kodu |
+| `his_tipkod` | nvarchar |  | Masraf tipi kodu |
 | `his_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `his_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `his_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |

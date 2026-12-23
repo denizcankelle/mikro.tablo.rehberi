@@ -2,6 +2,14 @@
 
 Sürüm numarası: ilk sayı yapı değişince, ikinci sayı içerik eklenince, üçüncü sayı küçük düzeltmelerde artar.
 
+## 1.1.0 (2026-12-23)
+
+- Cari, stok, hareket, sipariş, çek ve senet, depo ve personel tablolarında 550'den fazla yeni alan eklendi; alan sayısı 2.098 oldu
+- Yeni alan listeleri: taksit vadeleri, promosyon hareketleri, e-belge ek bilgileri, üretim gecikmeleri, bordro özetleri, program ayarları ve eldeki miktar görünümü
+- 6 yeni rapor: cari ekstre, temsilci satışları, faturalanmamış irsaliyeler, firma çek ödeme takvimi, son alış ve satış fiyatı, iş emri ilerlemesi
+- Kod listeleri açık kaynaklarla yeniden karşılaştırıldı; doğrulanamayan kodlar `*` ile işaretlendi veya çıkarıldı
+- Yeterince doğrulanamayan alanlar ve altı tablonun alan listesi çıkarıldı
+
 ## 1.0.0 (2026-12-23)
 
 - İlk sürüm: 99'u alan listeli 192 tablo, kod listeleri, sürüm farkları, 12 hazır rapor ve arama sayfası

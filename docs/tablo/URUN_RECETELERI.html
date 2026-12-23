@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>URUN_RECETELERI tablosu: Ürün reçeteleri (ürün ağacı) satırları | Mikro ERP</title>
-<meta name="description" content="Mikro ERP URUN_RECETELERI tablosu: Ürün reçeteleri (ürün ağacı) satırları. 16 alanın Türkçe açıklaması ve tipi: rec_Guid, rec_anakod, rec_anabirim, rec_anamiktar, rec_satirno, rec_tuketim_kod.">
+<meta name="description" content="Mikro ERP URUN_RECETELERI tablosu: Ürün reçeteleri (ürün ağacı) satırları. 20 alanın Türkçe açıklaması ve tipi: rec_Guid, rec_anakod, rec_anabirim, rec_anamiktar, rec_satirno, rec_tuketim_kod.">
 <link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/URUN_RECETELERI.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -30,6 +30,10 @@
 <tr><td><code>rec_uretim_tuketim</code></td><td>Satırın yönü (üretim veya tüketim)</td><td>-</td></tr>
 <tr><td><code>rec_depono</code></td><td>Depo numarası</td><td>int</td></tr>
 <tr><td><code>rec_aciklama</code></td><td>Açıklama</td><td>nvarchar</td></tr>
+<tr><td><code>rec_safha_no</code></td><td>Malzemenin tüketildiği üretim safhası</td><td>int</td></tr>
+<tr><td><code>rec_fireyuzde</code></td><td>Fire yüzdesi</td><td>float</td></tr>
+<tr><td><code>rec_baslama_tarihi</code></td><td>Reçete satırının geçerlilik başlangıcı</td><td>datetime</td></tr>
+<tr><td><code>rec_bitis_tarihi</code></td><td>Reçete satırının geçerlilik bitişi</td><td>datetime</td></tr>
 <tr><td><code>rec_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
 <tr><td><code>rec_create_user</code></td><td>Kaydı açan kullanıcının numarası</td><td>smallint</td></tr>
 <tr><td><code>rec_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>

@@ -1,17 +1,18 @@
 # Stok Hareketleri ve Depo Modülü
 
-[← Ana sayfa](../README.md) · 8 tablo
+[← Ana sayfa](../README.md) · 9 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`STOK_HAREKETLERI`](#stok_hareketleri) | Bütün stok giriş, çıkış ve transfer satırları: irsaliye, fatura, üretim, sayım ve depo fişleri | 101 |
+| [`STOK_HAREKETLERI`](#stok_hareketleri) | Bütün stok giriş, çıkış ve transfer satırları: irsaliye, fatura, üretim, sayım ve depo fişleri | 121 |
 | [`STOK_HAREKETLERI_EK`](#stok_hareketleri_ek) | Stok hareketinin ek bilgileri; ana kayda anahtarla bağlanır | 7 |
-| [`STOK_HAREKETLERI_OZET`](#stok_hareketleri_ozet) | Stok hareketlerinin döneme göre özetlenmiş toplamları | 5 |
-| [`DEPOLAR`](#depolar) | Depo tanımları | 31 |
+| [`STOK_HAREKETLERI_OZET`](#stok_hareketleri_ozet) | Stok hareketlerinin döneme göre özetlenmiş toplamları | 13 |
+| [`DEPOLAR`](#depolar) | Depo tanımları | 45 |
 | [`DEPO_GRUPLARI`](#depo_gruplari) | Depo grubu tanımları | 7 |
-| [`STOK_DEPO_DETAYLARI`](#stok_depo_detaylari) | Stokun depoya özel ayarları (en az, en çok stok, raf yeri) | 15 |
-| [`DEPOLAR_ARASI_SIPARISLER`](#depolar_arasi_siparisler) | Depoların birbirinden istediği mallar | 24 |
+| [`STOK_DEPO_DETAYLARI`](#stok_depo_detaylari) | Stokun depoya özel ayarları (en az, en çok stok, raf yeri) | 19 |
+| [`DEPOLAR_ARASI_SIPARISLER`](#depolar_arasi_siparisler) | Depoların birbirinden istediği mallar | 34 |
 | [`SAYIM_SONUCLARI`](#sayim_sonuclari) | Depo sayım fişlerinin satırları | 26 |
+| [`STOK_HAREKETTEN_ELDEKI_MIKTAR_VIEW`](#stok_hareketten_eldeki_miktar_view) | Eldeki miktarı stok hareketlerinden hesaplayan hazır görünüm (tablo değildir) | 8 |
 
 ## STOK_HAREKETLERI
 
@@ -119,6 +120,26 @@ Bütün stok giriş, çıkış ve transfer satırları: irsaliye, fatura, üreti
 | `sth_RECid_RECno` | int |  | Kaydın açıldığı veritabanındaki satır numarası (yalnızca v15) |
 | `sth_sip_recid_dbcno` | smallint |  | Karşıladığı siparişin veritabanı numarası (yalnızca v15) |
 | `sth_fat_recid_dbcno` | smallint |  | Bağlı olduğu faturanın veritabanı numarası (yalnızca v15) |
+| `sth_special1` | nvarchar |  | Birinci özel alan; entegrasyonlar işaret koymak için kullanır |
+| `sth_special2` | nvarchar |  | İkinci özel alan |
+| `sth_special3` | nvarchar |  | Üçüncü özel alan |
+| `sth_sat_iskmas2` | bit |  | 2. iskonto veya masrafın satırda mı evrak altında mı verildiği * |
+| `sth_sat_iskmas3` | bit |  | 3. iskonto veya masrafın satırda mı evrak altında mı verildiği * |
+| `sth_sat_iskmas4` | bit |  | 4. iskonto veya masrafın satırda mı evrak altında mı verildiği * |
+| `sth_sat_iskmas5` | bit |  | 5. iskonto veya masrafın satırda mı evrak altında mı verildiği * |
+| `sth_sat_iskmas6` | bit |  | 6. iskonto veya masrafın satırda mı evrak altında mı verildiği * |
+| `sth_sat_iskmas7` | bit |  | 7. iskonto veya masrafın satırda mı evrak altında mı verildiği * |
+| `sth_sat_iskmas8` | bit |  | 8. iskonto veya masrafın satırda mı evrak altında mı verildiği * |
+| `sth_sat_iskmas9` | bit |  | 9. iskonto veya masrafın satırda mı evrak altında mı verildiği * |
+| `sth_sat_iskmas10` | bit |  | 10. iskonto veya masrafın satırda mı evrak altında mı verildiği * |
+| `sth_otvvergisiz_fl` | bit |  | ÖTV uygulanmıyorsa 1 |
+| `sth_oiv_pntr` | tinyint |  | Özel iletişim vergisinin sıra numarası |
+| `sth_oiv_vergi` | float |  | Özel iletişim vergisinin KDV'si |
+| `sth_oivvergisiz_fl` | bit |  | Özel iletişim vergisi uygulanmıyorsa 1 |
+| `sth_kons_recid_dbcno` | smallint |  | Bağlı konsinye hareketinin veritabanı numarası (yalnızca v15) |
+| `sth_kons_recid_recno` | int |  | Bağlı konsinye hareketinin numarası (yalnızca v15) |
+| `sth_yetkili_recid_dbcno` | smallint |  | Carinin yetkili kişisinin veritabanı numarası (yalnızca v15) |
+| `sth_yetkili_recid_recno` | int |  | Carinin yetkili kişisinin numarası (yalnızca v15) |
 | `sth_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `sth_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `sth_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
@@ -184,6 +205,14 @@ Stok hareketlerinin döneme göre özetlenmiş toplamları
 | `sho_Donem` | tinyint |  | Dönem (ay) |
 | `sho_Depo` | int |  | Depo numarası |
 | `sho_HareketCins` | tinyint |  | Hareketin cinsi |
+| `sho_firmano` | int |  | Firma numarası |
+| `sho_subeno` | int |  | Şube numarası |
+| `sho_ProjeKodu` | nvarchar |  | Proje kodu |
+| `sho_SrmMerkezi` | nvarchar |  | Sorumluluk merkezi kodu |
+| `sho_GirisNormal` | float |  | Normal giriş miktarı |
+| `sho_GirisIade` | float |  | İade giriş miktarı |
+| `sho_CikisNormal` | float |  | Normal çıkış miktarı |
+| `sho_CikisIade` | float |  | İade çıkış miktarı |
 
 **İlişkiler**
 
@@ -191,6 +220,8 @@ Stok hareketlerinin döneme göre özetlenmiş toplamları
 |---|---|---|
 | `sho_StokKodu` | [`STOKLAR`](03-stok-kartlari.md#stoklar) | sto_kod = sho_StokKodu |
 | `sho_Depo` | [`DEPOLAR`](#depolar) | dep_no = sho_Depo |
+
+> Büyük veritabanlarında dönem toplamı almak için hareket tablosundan daha hızlıdır. Gün bazında bilgi vermez.
 
 ## DEPOLAR
 
@@ -228,6 +259,20 @@ Depo tanımları
 | `dep_envanter_harici_fl` | bit |  | Depo envanter dışındaysa 1 |
 | `dep_alani` | float |  | Alanı (metrekare) |
 | `dep_satis_alani` | float |  | Satış alanı (metrekare) |
+| `dep_Adres_kodu` | nvarchar |  | Adres kodu |
+| `dep_Apt_No` | nvarchar |  | Apartman numarası |
+| `dep_Daire_No` | nvarchar |  | Daire numarası |
+| `dep_tel_ulke_kodu` | nvarchar |  | Telefon ülke kodu |
+| `dep_tel_bolge_kodu` | nvarchar |  | Telefon alan kodu |
+| `dep_tel_faxno` | nvarchar |  | Faks numarası |
+| `dep_tel_modem` | nvarchar |  | Modem telefonu |
+| `dep_bolge_kodu` | nvarchar |  | Bölge kodu |
+| `dep_gps_enlem` | float |  | Deponun enlemi |
+| `dep_gps_boylam` | float |  | Deponun boylamı |
+| `dep_detay_takibi` | tinyint |  | Depoda yer bazında ayrıntılı izleme yapılıp yapılmadığı * |
+| `dep_kasa_sayisi` | int |  | Mağazadaki kasa sayısı |
+| `dep_otopark_kapasite` | int |  | Otopark kapasitesi |
+| `dep_barkod_yazici_yolu` | nvarchar |  | Barkod yazıcısının yolu |
 | `dep_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `dep_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `dep_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
@@ -278,6 +323,10 @@ Stokun depoya özel ayarları (en az, en çok stok, raf yeri)
 | `sdp_satisdursun` | tinyint |  | Satışın durdurulma durumu |
 | `sdp_malkabuldursun` | tinyint |  | Mal kabulün durdurulma durumu |
 | `sdp_yerkodu` | nvarchar |  | Depodaki yer kodu |
+| `sdp_sat_cari_kod` | nvarchar |  | Bu depo için malın alındığı satıcı |
+| `sdp_sipsure` | smallint |  | Bu depo için tedarik süresi (gün) |
+| `sdp_siparisGun1` | bit |  | Haftanın birinci günü sipariş verilebiliyorsa 1; alan her gün için yinelenir |
+| `sdp_max_stok_belirleme_gun` | smallint |  | En çok stok hesaplanırken esas alınan gün sayısı |
 | `sdp_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `sdp_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `sdp_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
@@ -320,6 +369,16 @@ Depoların birbirinden istediği mallar
 | `ssip_kapat_fl` | bit |  | Kapatıldıysa 1 |
 | `ssip_birim_pntr` | tinyint |  | Birim sırası |
 | `ssip_fiyat_liste_no` | int |  | Fiyat listesinin sıra numarası |
+| `ssip_firmano` | int |  | Firma numarası |
+| `ssip_subeno` | int |  | Şube numarası |
+| `ssip_paket_kod` | nvarchar |  | Paket kodu |
+| `ssip_projekodu` | nvarchar |  | Proje kodu |
+| `ssip_sormerkezi` | nvarchar |  | Sorumluluk merkezi kodu |
+| `ssip_stal_uid` | uniqueidentifier |  | Bağlı satın alma talebinin anahtarı |
+| `ssip_kapatmanedenkod` | nvarchar |  | Kapatma nedeninin kodu |
+| `ssip_gecerlilik_tarihi` | datetime |  | Geçerlilik tarihi |
+| `ssip_rezervasyon_miktari` | float |  | Rezerve edilen miktar |
+| `ssip_rezerveden_teslim_edilen` | float |  | Rezerveden teslim edilen miktar |
 | `ssip_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `ssip_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `ssip_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
@@ -377,3 +436,30 @@ Depo sayım fişlerinin satırları
 |---|---|---|
 | `sym_Stokkodu` | [`STOKLAR`](03-stok-kartlari.md#stoklar) | sto_kod = sym_Stokkodu |
 | `sym_depono` | [`DEPOLAR`](#depolar) | dep_no = sym_depono |
+
+## STOK_HAREKETTEN_ELDEKI_MIKTAR_VIEW
+
+Eldeki miktarı stok hareketlerinden hesaplayan hazır görünüm (tablo değildir)
+
+**Birincil anahtar:** `sth_Guid`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `sth_Guid` | uniqueidentifier |  | Kaydın anahtarı (v16 ve sonrası); v15'te yerine `sth_RECno` bulunur |
+| `sth_stok_kod` | nvarchar |  | Stok kodu |
+| `sth_eldeki_miktar` | float |  | Bütün depolardaki eldeki miktar |
+| `sth_iptal` | bit |  | Kayıt iptal edildiyse 1 |
+| `sth_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
+| `sth_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
+| `sth_lastup_user` | smallint |  | Son değiştiren kullanıcının numarası |
+| `sth_lastup_date` | datetime |  | Son değişiklik tarihi ve saati |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `sth_stok_kod` | [`STOKLAR`](03-stok-kartlari.md#stoklar) | sto_kod = sth_stok_kod |
+
+> Programın kurduğu bir görünümdür. Kurulumunuzda yoksa [stok durumu raporundaki](../mikro/raporlar/03-stok-durumu.sql) hesabı kullanın.
