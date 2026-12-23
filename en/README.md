@@ -2,7 +2,7 @@
 
 # Mikro Table Guide
 
-A reference to the SQL Server database of Mikro ERP (Jump, Fly, v15, v16 and v17), a Turkish ERP system. 102 tables and 2,098 fields with their keys, types, descriptions and relationships. 98 more tables are listed by name and purpose.
+A reference to the SQL Server database of Mikro ERP (Jump, Fly, v15, v16 and v17), a Turkish ERP system. 102 tables and 2,098 fields with their keys, types, descriptions and relationships. 292 more tables are listed by name and purpose.
 
 > **Note:** The descriptions were prepared with the help of AI. This project is not official Mikro Yazılım documentation and may contain errors. Tables change by version and installation; check them on your own system before use.
 
@@ -27,6 +27,11 @@ A reference to the SQL Server database of Mikro ERP (Jump, Fly, v15, v16 and v17
 | [Personnel and Payroll](modules/13-personel.md) | 6 |
 | [Companies, Users and General Definitions](modules/14-genel-tanimlar.md) | 11 |
 | [Other Tables Without Field Lists](modules/15-diger-tablolar.md) | 98 |
+| [Human Resources and Training](modules/16-insan-kaynaklari-ve-egitim.md) | 61 |
+| [Rentals, Shopping Malls and Fuel Stations](modules/17-kira-avm-ve-istasyon.md) | 28 |
+| [Additional Production, Maintenance and Service Tables](modules/18-uretim-bakim-ve-servis-ek.md) | 29 |
+| [Additional Accounting, Tax and IFRS Tables](modules/19-muhasebe-vergi-ve-ufrs-ek.md) | 37 |
+| [Additional Sales, Inventory and System Tables](modules/20-satis-stok-ve-sistem-ek.md) | 39 |
 
 Each table shows its main fields, not all of them. You can get the full list of your own database with the [schema query](../dogrulama/semayi-listele.sql).
 
