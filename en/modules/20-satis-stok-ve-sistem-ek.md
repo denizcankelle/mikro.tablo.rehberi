@@ -1,6 +1,6 @@
 # Additional Sales, Inventory and System Tables
 
-[← Home](../README.md) · [Türkçe](../../moduller/20-satis-stok-ve-sistem-ek.md) · 39 tables
+[← Home](../README.md) · [Türkçe](../../moduller/20-satis-stok-ve-sistem-ek.md) · 37 tables
 
 | Table | Description |
 |---|---|
@@ -8,9 +8,7 @@
 | [`STOK_CARI_KAMPANYA_TANIMLARI`](#stok_cari_kampanya_tanimlari) | Item and account campaigns * |
 | [`STOK_HAREKET_MALIYET_DETAYLARI`](#stok_hareket_maliyet_detaylari) | Cost details of stock transactions * |
 | [`STOK_HAREKETLERINE_MALIYET_YANSITMA`](#stok_hareketlerine_maliyet_yansitma) | Costs reflected to stock transactions * |
-| [`RAKIP_STOK_DEPO_DETAYLARI`](#rakip_stok_depo_detaylari) | Details of competitor items by warehouse * |
 | [`ASORTI_TANIM_KODLARI`](#asorti_tanim_kodlari) | Assortment codes * |
-| [`BEDEN_HAREKETLERI`](#beden_hareketleri) | Stock transactions by size and color * |
 | [`KONSINYE_HAREKETLERI_OZET`](#konsinye_hareketleri_ozet) | Summaries of consignment transactions * |
 | [`CIRO_PRIMLERI`](#ciro_primleri) | Turnover bonuses * |
 | [`PROFORMA_FIYAT_DEGISIKLIKLERI`](#proforma_fiyat_degisiklikleri) | Price changes in proforma documents * |
@@ -60,17 +58,9 @@ Cost details of stock transactions *
 
 Costs reflected to stock transactions *
 
-## RAKIP_STOK_DEPO_DETAYLARI
-
-Details of competitor items by warehouse *
-
 ## ASORTI_TANIM_KODLARI
 
 Assortment codes *
-
-## BEDEN_HAREKETLERI
-
-Stock transactions by size and color *
 
 ## KONSINYE_HAREKETLERI_OZET
 

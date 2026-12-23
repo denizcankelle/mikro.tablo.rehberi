@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FIRMA_MALIYIL_BILGILERI tablosu: Firmanın mali yıl bilgileri | Mikro ERP</title>
+<meta name="description" content="Mikro ERP FIRMA_MALIYIL_BILGILERI tablosu: Firmanın mali yıl bilgileri. 31 alanın Türkçe açıklaması ve tipi: fmy_Guid, fmy_sirano, fmy_maliyil, fmy_yevmiye_tarih, fmy_evrak_ilk_tarih, fmy_evrak_son_tarih.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/FIRMA_MALIYIL_BILGILERI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/FIRMA_MALIYIL_BILGILERI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/FIRMA_MALIYIL_BILGILERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FIRMA_MALIYIL_BILGILERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/FIRMA_MALIYIL_BILGILERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m13">Firma, Kullanıcı ve Genel Tanımlar</a></nav>
+<h1><code>FIRMA_MALIYIL_BILGILERI</code> tablosu</h1>
+<p>Firmanın mali yıl bilgileri. Mikro ERP veritabanında, Firma, Kullanıcı ve Genel Tanımlar modülünde yer alır.</p>
+<p class="not">Tabloda 152 alan vardır; başlıca alanlar yazıldı. E-beyanname kullanıcı adı ve şifresi de bu tablodadır; tabloyu olduğu gibi dışa aktarmayın.</p>
+<p>Birincil anahtar: <code>fmy_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>fmy_Guid</code></td><td>Kaydın anahtarı (v16 ve sonrası)</td><td>uniqueidentifier</td></tr>
+<tr><td><code>fmy_sirano</code></td><td>Firma sıra numarası</td><td>int</td></tr>
+<tr><td><code>fmy_maliyil</code></td><td>Mali yıl</td><td>int</td></tr>
+<tr><td><code>fmy_yevmiye_tarih</code></td><td>Son yevmiye tarihi *</td><td>datetime</td></tr>
+<tr><td><code>fmy_evrak_ilk_tarih</code></td><td>Evrak girilebilecek ilk tarih</td><td>datetime</td></tr>
+<tr><td><code>fmy_evrak_son_tarih</code></td><td>Evrak girilebilecek son tarih</td><td>datetime</td></tr>
+<tr><td><code>fmy_faiz_orani1 … fmy_faiz_orani12</code></td><td>Ay ay faiz oranları</td><td>float</td></tr>
+<tr><td><code>fmy_firma_muh_kodu</code></td><td>Firmanın muhasebe hesabı *</td><td>nvarchar</td></tr>
+<tr><td><code>fmy_stopaj_orani</code></td><td>Stopaj oranı</td><td>float</td></tr>
+<tr><td><code>fmy_kdv_orani</code></td><td>KDV oranı</td><td>float</td></tr>
+<tr><td><code>fmy_satistevkifatmuhkodu</code></td><td>Satış KDV tevkifatı hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>fmy_alistevkifatmuhkodu</code></td><td>Alış KDV tevkifatı hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>fmy_karyuvarlamamuhkodu</code></td><td>Yuvarlama kârı hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>fmy_zararyuvarlamamuhkodu</code></td><td>Yuvarlama zararı hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>fmy_otvmuhkodu</code></td><td>ÖTV hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>fmy_oivmuhkodu</code></td><td>ÖİV hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>fmy_damgapulumuhkodu</code></td><td>Damga pulu hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>fmy_yansitma_hesaplari1 … fmy_yansitma_hesaplari14</code></td><td>Yansıtma hesapları</td><td>nvarchar</td></tr>
+<tr><td><code>fmy_alis_irs_mal_bed_muhkodu</code></td><td>Faturası gelmemiş alış irsaliyelerinin mal bedeli hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>fmy_satis_irs_mal_bed_muhkodu</code></td><td>Faturası kesilmemiş satış irsaliyelerinin mal bedeli hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>fmy_alacaksenedireeskontmuhkodu</code></td><td>Alacak senedi reeskont hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>fmy_borcsenedireeskontmuhkodu</code></td><td>Borç senedi reeskont hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>fmy_arge_gider_hesapkodu</code></td><td>AR-GE gider hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>fmy_pazarlama_gider_hesapkodu</code></td><td>Pazarlama gider hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>fmy_yonetim_gider_hesapkodu</code></td><td>Genel yönetim gider hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>fmy_finansman_gider_hesapkodu</code></td><td>Finansman gider hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>fmy_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
+<tr><td><code>fmy_create_user</code></td><td>Kaydı açan kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>fmy_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>
+<tr><td><code>fmy_lastup_user</code></td><td>Son değiştiren kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>fmy_lastup_date</code></td><td>Son değişiklik tarihi ve saati</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>fmy_sirano</code></td><td><a href="FIRMALAR.html"><code>FIRMALAR</code></a></td><td>fir_sirano = fmy_sirano</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/14-genel-tanimlar.md#firma_maliyil_bilgileri">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/FIRMA_MALIYIL_BILGILERI.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

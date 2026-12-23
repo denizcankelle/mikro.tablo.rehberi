@@ -1,18 +1,19 @@
 # Stok Hareketleri ve Depo Modülü
 
-[← Ana sayfa](../README.md) · 9 tablo
+[← Ana sayfa](../README.md) · 10 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
 | [`STOK_HAREKETLERI`](#stok_hareketleri) | Bütün stok giriş, çıkış ve transfer satırları: irsaliye, fatura, üretim, sayım ve depo fişleri | 121 |
-| [`STOK_HAREKETLERI_EK`](#stok_hareketleri_ek) | Stok hareketinin ek bilgileri; ana kayda anahtarla bağlanır | 7 |
+| [`STOK_HAREKETLERI_EK`](#stok_hareketleri_ek) | Stok hareketinin ek bilgileri; ana kayda anahtarla bağlanır | 18 |
 | [`STOK_HAREKETLERI_OZET`](#stok_hareketleri_ozet) | Stok hareketlerinin döneme göre özetlenmiş toplamları | 13 |
 | [`DEPOLAR`](#depolar) | Depo tanımları | 45 |
 | [`DEPO_GRUPLARI`](#depo_gruplari) | Depo grubu tanımları | 7 |
-| [`STOK_DEPO_DETAYLARI`](#stok_depo_detaylari) | Stokun depoya özel ayarları (en az, en çok stok, raf yeri) | 19 |
+| [`STOK_DEPO_DETAYLARI`](#stok_depo_detaylari) | Stokun depoya özel ayarları (en az, en çok stok, raf yeri) | 28 |
 | [`DEPOLAR_ARASI_SIPARISLER`](#depolar_arasi_siparisler) | Depoların birbirinden istediği mallar | 34 |
 | [`SAYIM_SONUCLARI`](#sayim_sonuclari) | Depo sayım fişlerinin satırları | 26 |
 | [`STOK_HAREKETTEN_ELDEKI_MIKTAR_VIEW`](#stok_hareketten_eldeki_miktar_view) | Eldeki miktarı stok hareketlerinden hesaplayan hazır görünüm (tablo değildir) | 8 |
+| [`BEDEN_HAREKETLERI`](#beden_hareketleri) | Beden ve renk kırılımlı stok hareketleri | 15 |
 
 ## STOK_HAREKETLERI
 
@@ -180,6 +181,17 @@ Stok hareketinin ek bilgileri; ana kayda anahtarla bağlanır
 |---|---|---|---|
 | `sthek_Guid` | uniqueidentifier |  | Kaydın anahtarı (v16 ve sonrası); v15'te yerine `sthek_RECno` bulunur |
 | `sthek_related_uid` | uniqueidentifier |  | Ait olduğu stok hareketinin anahtarı |
+| `sth_iade_evrak_seri` | nvarchar |  | İade edilen evrakın serisi |
+| `sth_iade_evrak_sira` | int |  | İade edilen evrakın sıra numarası |
+| `sth_fiyfark_esas_evrak_seri` | nvarchar |  | Fiyat farkı faturasının ait olduğu evrakın serisi |
+| `sth_fiyfark_esas_evrak_sira` | int |  | Fiyat farkı faturasının ait olduğu evrakın sıra numarası |
+| `sth_fiyfark_esas_satir_no` | int |  | Fiyat farkı faturasının ait olduğu evrak satırı |
+| `sth_istisna` | nvarchar |  | KDV istisna kodu |
+| `sth_otv_tevkifat_tutari` | float |  | ÖTV tevkifatı tutarı |
+| `sth_mensey_ulke_kodu` | nvarchar |  | Menşe ülkenin kodu |
+| `sth_vardiya_tarihi` | datetime |  | Vardiya tarihi |
+| `sth_vardiya_no` | tinyint |  | Vardiya numarası |
+| `sth_hks_kunye_no` | nvarchar |  | Hal kayıt sistemi künye numarası |
 | `sthek_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `sthek_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `sthek_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
@@ -327,6 +339,15 @@ Stokun depoya özel ayarları (en az, en çok stok, raf yeri)
 | `sdp_sipsure` | smallint |  | Bu depo için tedarik süresi (gün) |
 | `sdp_siparisGun1` | bit |  | Haftanın birinci günü sipariş verilebiliyorsa 1; alan her gün için yinelenir |
 | `sdp_max_stok_belirleme_gun` | smallint |  | En çok stok hesaplanırken esas alınan gün sayısı |
+| `sdp_kar_orani` | float |  | Depodaki kâr oranı |
+| `sdp_ver_sipbirimpntr` | tinyint |  | Verilen siparişte kullanılacak birimin numarası |
+| `sdp_al_sipbirimpntr` | tinyint |  | Alınan siparişte kullanılacak birimin numarası |
+| `sdp_siparisGun2 … sdp_siparisGun7` | bit |  | Haftanın diğer günlerinde sipariş verilebiliyorsa 1 |
+| `sdp_MalKabulGun1 … sdp_MalKabulGun7` | bit |  | Haftanın günlerinde mal kabul yapılıyorsa 1 |
+| `sdp_IskontoYapilamaz` | bit |  | Bu depoda iskonto yapılamazsa 1 |
+| `sdp_Pasif_fl` | bit |  | Stok bu depoda pasifse 1 |
+| `sdp_eksiyedusebilir_fl` | bit |  | Bu depoda stok eksiye düşebilirse 1 |
+| `sdp_UrunSorumlusuKodu` | nvarchar |  | Bu depodaki ürün sorumlusu |
 | `sdp_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `sdp_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `sdp_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
@@ -463,3 +484,38 @@ Eldeki miktarı stok hareketlerinden hesaplayan hazır görünüm (tablo değild
 | `sth_stok_kod` | [`STOKLAR`](03-stok-kartlari.md#stoklar) | sto_kod = sth_stok_kod |
 
 > Programın kurduğu bir görünümdür. Kurulumunuzda yoksa [stok durumu raporundaki](../mikro/raporlar/03-stok-durumu.sql) hesabı kullanın.
+
+## BEDEN_HAREKETLERI
+
+Beden ve renk kırılımlı stok hareketleri
+
+**Birincil anahtar:** `BdnHar_Guid`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `BdnHar_Guid` | uniqueidentifier |  | Kaydın anahtarı (v16 ve sonrası) |
+| `BdnHar_Tipi` | tinyint |  | Satırın hangi harekete ait olduğu; sipariş, stok hareketi gibi * |
+| `BdnHar_Har_uid` | uniqueidentifier |  | Bağlı olduğu hareketin `Guid` değeri |
+| `BdnHar_BedenNo` | smallint |  | Renk ve beden kırılımının numarası |
+| `BdnHar_HarGor` | float |  | Hareketteki miktar |
+| `BdnHar_KnsIsGor` | float |  | Konsinyeden işlem gören miktar * |
+| `BdnHar_KnsFat` | float |  | Konsinyeden faturalanan miktar * |
+| `BdnHar_TesMik` | float |  | Teslim edilen miktar |
+| `BdnHar_rezervasyon_miktari` | float |  | Ayrılan miktar |
+| `BdnHar_rezerveden_teslim_edilen` | float |  | Ayrılan miktardan teslim edilen |
+| `BdnHar_iptal` | bit |  | Kayıt iptal edildiyse 1 |
+| `BdnHar_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
+| `BdnHar_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
+| `BdnHar_lastup_user` | smallint |  | Son değiştiren kullanıcının numarası |
+| `BdnHar_lastup_date` | datetime |  | Son değişiklik tarihi ve saati |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `BdnHar_Har_uid` | [`STOK_HAREKETLERI`](#stok_hareketleri) | sth_Guid = BdnHar_Har_uid |
+| `BdnHar_Har_uid` | [`SIPARISLER`](06-siparis-ve-teklif.md#siparisler) | sip_Guid = BdnHar_Har_uid |
+
+> Renkli ve bedenli stoklarda hareketin miktarı bu tabloda renk ve bedene bölünür. Bir hareket satırının birden çok kaydı olur; hareket miktarını bu tabloyla bağlayıp toplamayın.

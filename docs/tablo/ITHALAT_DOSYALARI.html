@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ITHALAT_DOSYALARI tablosu: İthalat dosyaları | Mikro ERP</title>
-<meta name="description" content="Mikro ERP ITHALAT_DOSYALARI tablosu: İthalat dosyaları. 19 alanın Türkçe açıklaması ve tipi: ith_Guid, ith_kodu, ith_ismi, ith_GGB_tarihi, ith_Araci_CariKodu, ith_dovizcinsi.">
+<meta name="description" content="Mikro ERP ITHALAT_DOSYALARI tablosu: İthalat dosyaları. 29 alanın Türkçe açıklaması ve tipi: ith_Guid, ith_kodu, ith_ismi, ith_GGB_tarihi, ith_Araci_CariKodu, ith_dovizcinsi.">
 <link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/ITHALAT_DOSYALARI.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/ITHALAT_DOSYALARI.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/ITHALAT_DOSYALARI.html">
@@ -30,15 +30,30 @@
 <tr><td><code>ith_ulkekodu</code></td><td>Ülke kodu</td><td>nvarchar</td></tr>
 <tr><td><code>ith_gumrukkodu</code></td><td>Gümrük idaresinin kodu</td><td>nvarchar</td></tr>
 <tr><td><code>ith_gumrukmusaviri</code></td><td>Gümrük müşaviri</td><td>nvarchar</td></tr>
-<tr><td><code>ith_teslimsekli</code></td><td>Teslim şekli</td><td>-</td></tr>
+<tr><td><code>ith_teslimsekli</code></td><td>Teslim şekli</td><td>tinyint</td></tr>
 <tr><td><code>ith_odemesekli</code></td><td>Ödeme şekli</td><td>tinyint</td></tr>
 <tr><td><code>ith_nakliyeci</code></td><td>Nakliyeci</td><td>nvarchar</td></tr>
 <tr><td><code>ith_Akreditif</code></td><td>Akreditif bilgisi</td><td>nvarchar</td></tr>
+<tr><td><code>ith_firmano</code></td><td>Firma numarası</td><td>int</td></tr>
+<tr><td><code>ith_subeno</code></td><td>Şube numarası</td><td>int</td></tr>
+<tr><td><code>ith_satici</code></td><td>Malın alındığı satıcı</td><td>nvarchar</td></tr>
+<tr><td><code>ith_Araci_Banka</code></td><td>Aracı banka</td><td>nvarchar</td></tr>
+<tr><td><code>ith_tasimasekli</code></td><td>Taşıma şekli *</td><td>tinyint</td></tr>
+<tr><td><code>ith_vasitano</code></td><td>Taşıtın plakası veya numarası</td><td>nvarchar</td></tr>
+<tr><td><code>ith_MalBedeliMuhKodu</code></td><td>Mal bedeli hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>ith_MuhGrupKodu</code></td><td>İthalat muhasebe grubu</td><td>nvarchar</td></tr>
+<tr><td><code>ith_MuhKodu_1 … ith_MuhKodu_20</code></td><td>Masraf kalemlerinin hesapları</td><td>nvarchar</td></tr>
+<tr><td><code>ith_Mense_ulkekodu</code></td><td>Menşe ülkenin kodu</td><td>nvarchar</td></tr>
 <tr><td><code>ith_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
 <tr><td><code>ith_create_user</code></td><td>Kaydı açan kullanıcının numarası</td><td>smallint</td></tr>
 <tr><td><code>ith_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>
 <tr><td><code>ith_lastup_user</code></td><td>Son değiştiren kullanıcının numarası</td><td>smallint</td></tr>
 <tr><td><code>ith_lastup_date</code></td><td>Son değişiklik tarihi ve saati</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>ith_satici</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = ith_satici</td></tr>
+<tr><td><code>ith_MuhGrupKodu</code></td><td><a href="ITHALAT_MUHASEBE_GRUPLARI.html"><code>ITHALAT_MUHASEBE_GRUPLARI</code></a></td><td>IthMuh_kod = ith_MuhGrupKodu</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/12-dis-ticaret-ve-servis.md#ithalat_dosyalari">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

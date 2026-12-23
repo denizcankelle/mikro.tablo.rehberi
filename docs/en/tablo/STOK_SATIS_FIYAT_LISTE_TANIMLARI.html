@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>STOK_SATIS_FIYAT_LISTE_TANIMLARI table: Sales price list definitions | Mikro ERP</title>
-<meta name="description" content="Mikro ERP table STOK_SATIS_FIYAT_LISTE_TANIMLARI: Sales price list definitions. Descriptions and types of its 15 fields: sfl_Guid, sfl_sirano, sfl_aciklama, sfl_fiyatuygulama, sfl_fiyatformul, sfl_kdvdahil.">
+<meta name="description" content="Mikro ERP table STOK_SATIS_FIYAT_LISTE_TANIMLARI: Sales price list definitions. Descriptions and types of its 23 fields: sfl_Guid, sfl_sirano, sfl_aciklama, sfl_fiyatuygulama, sfl_fiyatformul, sfl_kdvdahil.">
 <link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/STOK_SATIS_FIYAT_LISTE_TANIMLARI.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/STOK_SATIS_FIYAT_LISTE_TANIMLARI.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/STOK_SATIS_FIYAT_LISTE_TANIMLARI.html">
@@ -30,6 +30,14 @@
 <tr><td><code>sfl_sontarih</code></td><td>End date of the list</td><td>datetime</td></tr>
 <tr><td><code>sfl_odepluygulama</code></td><td>How the payment plan is applied</td><td>tinyint</td></tr>
 <tr><td><code>sfl_odeplformul</code></td><td>Payment plan formula</td><td>nvarchar</td></tr>
+<tr><td><code>sfl_sabit_odeme_plani</code></td><td>Fixed payment plan of the list</td><td>int</td></tr>
+<tr><td><code>sfl_doviz_uygulama</code></td><td>How the currency is applied *</td><td>tinyint</td></tr>
+<tr><td><code>sfl_sabit_doviz</code></td><td>Fixed currency of the list</td><td>tinyint</td></tr>
+<tr><td><code>sfl_sabit_kur</code></td><td>Fixed exchange rate of the list</td><td>float</td></tr>
+<tr><td><code>sfl_iskonto_uygulama</code></td><td>How the discount is applied *</td><td>tinyint</td></tr>
+<tr><td><code>sfl_sabit_iskonto</code></td><td>Fixed discount code of the list</td><td>nvarchar</td></tr>
+<tr><td><code>sfl_otvdahil</code></td><td>1 if the price includes special consumption tax</td><td>bit</td></tr>
+<tr><td><code>sfl_oivdahil</code></td><td>1 if the price includes special communication tax</td><td>bit</td></tr>
 <tr><td><code>sfl_iptal</code></td><td>1 if the record is canceled</td><td>bit</td></tr>
 <tr><td><code>sfl_create_user</code></td><td>Number of the user who created the record</td><td>smallint</td></tr>
 <tr><td><code>sfl_create_date</code></td><td>Date and time the record was created</td><td>datetime</td></tr>

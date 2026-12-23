@@ -1,6 +1,6 @@
 # Accounting
 
-[← Home](../README.md) · [Türkçe](../../moduller/08-muhasebe.md) · 5 tables
+[← Home](../README.md) · [Türkçe](../../moduller/08-muhasebe.md) · 7 tables
 
 | Table | Description |
 |---|---|
@@ -9,6 +9,8 @@
 | [`MUHASEBE_FIS_DETAYLARI`](#muhasebe_fis_detaylari) | E-ledger and document details of accounting slip lines |
 | [`SORUMLULUK_MERKEZLERI`](#sorumluluk_merkezleri) | Responsibility (cost) centers |
 | [`PROJELER`](#projeler) | Project cards |
+| [`MUHASEBE_HESAP_GRUPLARI`](#muhasebe_hesap_gruplari) | G/L account groups |
+| [`MUHASEBE_FIS_GRUBU_TANIMLARI`](#muhasebe_fis_grubu_tanimlari) | Accounting slip groups |
 
 ## MUHASEBE_HESAP_PLANI
 
@@ -79,7 +81,7 @@ Lines of accounting slips; there is no separate header table
 | `fis_tic_belgeno` | nvarchar |  | Document number of the document that generated the slip |
 | `fis_tic_belgetarihi` | datetime |  | Document date of the document that generated the slip |
 | `fis_yevmiye_no` | int |  | Journal entry number |
-| `fis_katagori` | tinyint |  | Slip category |
+| `fis_katagori` | smallint |  | Slip category |
 | `fis_evrak_DBCno` | smallint |  | Database number of the document that generated the slip |
 | `fis_fmahsup_tipi` | tinyint |  | Subtype of the journal slip |
 | `fis_grupkodu` | nvarchar |  | Slip group code |
@@ -138,6 +140,10 @@ Responsibility (cost) centers
 | `som_Guid` | uniqueidentifier |  | Record key (v16 and later); in v15 it is `som_RECno` instead |
 | `som_kod` | nvarchar |  | Responsibility center code |
 | `som_isim` | nvarchar |  | Responsibility center name |
+| `som_tipi` | tinyint |  | Responsibility center type * |
+| `som_DagAnahKodu` | nvarchar |  | Distribution key code |
+| `som_MuhArtikeli` | nvarchar |  | Suffix added to the G/L account code |
+| `som_satis_fiyat_liste_no` | int |  | Sales price list to use |
 
 ## PROJELER
 
@@ -175,3 +181,41 @@ Project cards
 |---|---|---|
 | `pro_musterikodu` | [`CARI_HESAPLAR`](01-cari-hesaplar.md#cari_hesaplar) | cari_kod = pro_musterikodu |
 | `pro_sormerkodu` | [`SORUMLULUK_MERKEZLERI`](#sorumluluk_merkezleri) | som_kod = pro_sormerkodu |
+
+## MUHASEBE_HESAP_GRUPLARI
+
+G/L account groups
+
+**Primary key:** `mhg_Guid`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `mhg_Guid` | uniqueidentifier |  | Record key (v16 and later) |
+| `mhg_kodu` | nvarchar |  | Account group code |
+| `mhg_aciklama` | nvarchar |  | Account group description |
+| `mhg_iptal` | bit |  | 1 if the record is canceled |
+| `mhg_create_user` | smallint |  | Number of the user who created the record |
+| `mhg_create_date` | datetime |  | Date and time the record was created |
+| `mhg_lastup_user` | smallint |  | Number of the user who last changed the record |
+| `mhg_lastup_date` | datetime |  | Date and time of the last change |
+
+## MUHASEBE_FIS_GRUBU_TANIMLARI
+
+Accounting slip groups
+
+**Primary key:** `mfg_Guid`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `mfg_Guid` | uniqueidentifier |  | Record key (v16 and later) |
+| `mfg_kodu` | nvarchar |  | Slip group code |
+| `mfg_aciklama` | nvarchar |  | Slip group description |
+| `mfg_iptal` | bit |  | 1 if the record is canceled |
+| `mfg_create_user` | smallint |  | Number of the user who created the record |
+| `mfg_create_date` | datetime |  | Date and time the record was created |
+| `mfg_lastup_user` | smallint |  | Number of the user who last changed the record |
+| `mfg_lastup_date` | datetime |  | Date and time of the last change |

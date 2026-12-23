@@ -1,16 +1,17 @@
 # Fiyat ve Ticari Koşullar Modülü
 
-[← Ana sayfa](../README.md) · 7 tablo
+[← Ana sayfa](../README.md) · 8 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
 | [`STOK_SATIS_FIYAT_LISTELERI`](#stok_satis_fiyat_listeleri) | Stokların satış fiyatları: liste, depo, ödeme planı ve birim bazında | 17 |
-| [`STOK_SATIS_FIYAT_LISTE_TANIMLARI`](#stok_satis_fiyat_liste_tanimlari) | Satış fiyat listesi tanımları | 15 |
+| [`STOK_SATIS_FIYAT_LISTE_TANIMLARI`](#stok_satis_fiyat_liste_tanimlari) | Satış fiyat listesi tanımları | 23 |
 | [`STOK_FIYAT_DEGISIKLIKLERI`](#stok_fiyat_degisiklikleri) | Fiyat değişikliği evrakları | 25 |
 | [`STOK_CARI_ISKONTO_TANIMLARI`](#stok_cari_iskonto_tanimlari) | Stok ve cari gruplarına göre iskonto tanımları | 20 |
 | [`SATINALMA_SARTLARI`](#satinalma_sartlari) | Satıcılarla anlaşılan alış fiyatı ve iskontolar | 30 |
-| [`SATIS_SARTLARI`](#satis_sartlari) | Müşterilerle anlaşılan satış fiyatı ve iskontolar | 8 |
+| [`SATIS_SARTLARI`](#satis_sartlari) | Müşterilerle anlaşılan satış fiyatı ve iskontolar | 23 |
 | [`PROMOSYON_HAREKETLERI`](#promosyon_hareketleri) | Evraklarda uygulanan promosyonların kayıtları | 5 |
+| [`STOK_PRIM_TANIMLARI`](#stok_prim_tanimlari) | Satış primi tanımları | 16 |
 
 ## STOK_SATIS_FIYAT_LISTELERI
 
@@ -71,6 +72,14 @@ Satış fiyat listesi tanımları
 | `sfl_sontarih` | datetime |  | Listenin geçerlilik bitişi |
 | `sfl_odepluygulama` | tinyint |  | Ödeme planı uygulama biçimi |
 | `sfl_odeplformul` | nvarchar |  | Ödeme planı formülü |
+| `sfl_sabit_odeme_plani` | int |  | Listenin sabit ödeme planı |
+| `sfl_doviz_uygulama` | tinyint |  | Dövizin nasıl uygulanacağı * |
+| `sfl_sabit_doviz` | tinyint |  | Listenin sabit döviz cinsi |
+| `sfl_sabit_kur` | float |  | Listenin sabit kuru |
+| `sfl_iskonto_uygulama` | tinyint |  | İskontonun nasıl uygulanacağı * |
+| `sfl_sabit_iskonto` | nvarchar |  | Listenin sabit iskonto kodu |
+| `sfl_otvdahil` | bit |  | Fiyata ÖTV dahilse 1 |
+| `sfl_oivdahil` | bit |  | Fiyata ÖİV dahilse 1 |
 | `sfl_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `sfl_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `sfl_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
@@ -212,9 +221,24 @@ Müşterilerle anlaşılan satış fiyatı ve iskontolar
 | `sat_basla_tarih` | datetime |  | Şartın başlangıç tarihi |
 | `sat_bitis_tarih` | datetime |  | Şartın bitiş tarihi |
 | `sat_brut_fiyat` | float |  | İskontosuz birim fiyat |
-| `sat_doviz_cinsi` | - |  | Döviz cinsi |
+| `sat_doviz_cinsi` | tinyint |  | Döviz cinsi |
 | `sat_odeme_plan` | int |  | Ödeme planı numarası |
 | `sat_depo_no` | int |  | Geçerli olduğu depo |
+| `sat_evrakno_seri` | nvarchar |  | Satış şartı evrakının serisi |
+| `sat_evrakno_sira` | int |  | Satış şartı evrakının sıra numarası |
+| `sat_satirno` | int |  | Evrak satır numarası |
+| `sat_evrak_tarih` | datetime |  | Evrak tarihi |
+| `sat_belgeno` | nvarchar |  | Belge numarası |
+| `sat_belge_tarih` | datetime |  | Belge tarihi |
+| `sat_asgari_miktar` | float |  | Şartın geçerli olduğu en az miktar |
+| `sat_teslimat_sure` | smallint |  | Teslimat süresi |
+| `sat_fiyat_liste_no` | int |  | Fiyat listesi numarası |
+| `sat_det_isk_acik1` | nvarchar |  | 1. iskontonun açıklaması |
+| `sat_det_isk_uyg1` | tinyint |  | 1. iskontonun uygulama şekli * |
+| `sat_det_isk_yuzde1` | float |  | 1. iskontonun yüzdesi |
+| `sat_det_isk_miktar1` | float |  | 1. iskontonun tutarı veya miktarı * |
+| `sat_det_mas_acik1` | nvarchar |  | 1. masrafın açıklaması |
+| `sat_det_mas_yuzde1` | float |  | 1. masrafın yüzdesi |
 
 **İlişkiler**
 
@@ -222,6 +246,8 @@ Müşterilerle anlaşılan satış fiyatı ve iskontolar
 |---|---|---|
 | `sat_stok_kod` | [`STOKLAR`](03-stok-kartlari.md#stoklar) | sto_kod = sat_stok_kod |
 | `sat_cari_kod` | [`CARI_HESAPLAR`](01-cari-hesaplar.md#cari_hesaplar) | cari_kod = sat_cari_kod |
+
+> İskonto alanları 1'den 6'ya, masraf alanları 1'den 4'e kadar aynı adla sürer: `sat_det_isk_yuzde2` gibi.
 
 ## PROMOSYON_HAREKETLERI
 
@@ -236,3 +262,30 @@ Evraklarda uygulanan promosyonların kayıtları
 | `prh_sth_evraktip` | tinyint |  | Promosyonun uygulandığı evrakın türü |
 | `prh_sth_evrakno_seri` | nvarchar |  | Promosyonun uygulandığı evrakın serisi |
 | `prh_sth_evrakno_sira` | int |  | Promosyonun uygulandığı evrakın sıra numarası |
+
+## STOK_PRIM_TANIMLARI
+
+Satış primi tanımları
+
+**Birincil anahtar:** `prim_Guid`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `prim_Guid` | uniqueidentifier |  | Kaydın anahtarı (v16 ve sonrası) |
+| `prim_kod` | nvarchar |  | Prim tanımının kodu |
+| `prim_adi` | nvarchar |  | Prim tanımının adı |
+| `prim_satirno` | int |  | Tanım içindeki satır numarası |
+| `prim_yuzdesi` | float |  | Prim yüzdesi |
+| `prim_min_isk` | float |  | Satırın geçerli olduğu en düşük iskonto |
+| `prim_max_isk` | float |  | Satırın geçerli olduğu en yüksek iskonto |
+| `prim_min_vade_sapma` | int |  | Satırın geçerli olduğu en düşük vade sapması |
+| `prim_max_vade_sapma` | int |  | Satırın geçerli olduğu en yüksek vade sapması |
+| `prim_hesap_sekli` | tinyint |  | Primin hesaplama şekli * |
+| `prim_odemeye_bagli` | bit |  | Prim tahsilata bağlıysa 1 |
+| `prim_iptal` | bit |  | Kayıt iptal edildiyse 1 |
+| `prim_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
+| `prim_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
+| `prim_lastup_user` | smallint |  | Son değiştiren kullanıcının numarası |
+| `prim_lastup_date` | datetime |  | Son değişiklik tarihi ve saati |

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SORUMLULUK_MERKEZLERI table: Responsibility (cost) centers | Mikro ERP</title>
-<meta name="description" content="Mikro ERP table SORUMLULUK_MERKEZLERI: Responsibility (cost) centers. Descriptions and types of its 3 fields: som_Guid, som_kod, som_isim.">
+<meta name="description" content="Mikro ERP table SORUMLULUK_MERKEZLERI: Responsibility (cost) centers. Descriptions and types of its 7 fields: som_Guid, som_kod, som_isim, som_tipi, som_DagAnahKodu, som_MuhArtikeli.">
 <link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/SORUMLULUK_MERKEZLERI.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/SORUMLULUK_MERKEZLERI.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/SORUMLULUK_MERKEZLERI.html">
@@ -23,9 +23,13 @@
 <tr><td><code>som_Guid</code></td><td>Record key (v16 and later); in v15 it is <code>som_RECno</code> instead</td><td>uniqueidentifier</td></tr>
 <tr><td><code>som_kod</code></td><td>Responsibility center code</td><td>nvarchar</td></tr>
 <tr><td><code>som_isim</code></td><td>Responsibility center name</td><td>nvarchar</td></tr>
+<tr><td><code>som_tipi</code></td><td>Responsibility center type *</td><td>tinyint</td></tr>
+<tr><td><code>som_DagAnahKodu</code></td><td>Distribution key code</td><td>nvarchar</td></tr>
+<tr><td><code>som_MuhArtikeli</code></td><td>Suffix added to the G/L account code</td><td>nvarchar</td></tr>
+<tr><td><code>som_satis_fiyat_liste_no</code></td><td>Sales price list to use</td><td>int</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
-<p><a href="CARI_HESAP_HAREKETLERI.html"><code>CARI_HESAP_HAREKETLERI</code></a>, <a href="STOK_HAREKETLERI.html"><code>STOK_HAREKETLERI</code></a>, <a href="DEPOLAR.html"><code>DEPOLAR</code></a>, <a href="MUHASEBE_FISLERI.html"><code>MUHASEBE_FISLERI</code></a>, <a href="PROJELER.html"><code>PROJELER</code></a></p>
+<p><a href="CARI_HESAP_HAREKETLERI.html"><code>CARI_HESAP_HAREKETLERI</code></a>, <a href="STOK_HAREKETLERI.html"><code>STOK_HAREKETLERI</code></a>, <a href="DEPOLAR.html"><code>DEPOLAR</code></a>, <a href="MUHASEBE_FISLERI.html"><code>MUHASEBE_FISLERI</code></a>, <a href="PROJELER.html"><code>PROJELER</code></a>, <a href="DEMIRBASLAR.html"><code>DEMIRBASLAR</code></a>, <a href="DONEMLERE_YAYILAN_HIZMETLER.html"><code>DONEMLERE_YAYILAN_HIZMETLER</code></a></p>
 <p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/08-muhasebe.md#sorumluluk_merkezleri">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>

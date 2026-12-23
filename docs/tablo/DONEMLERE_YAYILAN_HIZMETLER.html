@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DONEMLERE_YAYILAN_HIZMETLER tablosu: Gelecek dönemlere yayılan gelir ve giderler | Mikro ERP</title>
+<meta name="description" content="Mikro ERP DONEMLERE_YAYILAN_HIZMETLER tablosu: Gelecek dönemlere yayılan gelir ve giderler. 30 alanın Türkçe açıklaması ve tipi: dyh_Guid, dyh_kodu, dyh_ismi, dyh_aciklama, dyh_tipi, dyh_firmano.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/DONEMLERE_YAYILAN_HIZMETLER.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/DONEMLERE_YAYILAN_HIZMETLER.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/DONEMLERE_YAYILAN_HIZMETLER.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "DONEMLERE_YAYILAN_HIZMETLER", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/DONEMLERE_YAYILAN_HIZMETLER.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m9">Hizmet, Masraf ve Demirbaş</a></nav>
+<h1><code>DONEMLERE_YAYILAN_HIZMETLER</code> tablosu</h1>
+<p>Gelecek dönemlere yayılan gelir ve giderler. Mikro ERP veritabanında, Hizmet, Masraf ve Demirbaş modülünde yer alır.</p>
+<p>Birincil anahtar: <code>dyh_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>dyh_Guid</code></td><td>Kaydın anahtarı (v16 ve sonrası)</td><td>uniqueidentifier</td></tr>
+<tr><td><code>dyh_kodu</code></td><td>Kayıt kodu</td><td>nvarchar</td></tr>
+<tr><td><code>dyh_ismi</code></td><td>Kayıt adı</td><td>nvarchar</td></tr>
+<tr><td><code>dyh_aciklama</code></td><td>Açıklama</td><td>nvarchar</td></tr>
+<tr><td><code>dyh_tipi</code></td><td>Kaydın tipi; gider veya gelir ayrımı *</td><td>tinyint</td></tr>
+<tr><td><code>dyh_firmano</code></td><td>Firma numarası</td><td>int</td></tr>
+<tr><td><code>dyh_subeno</code></td><td>Şube numarası</td><td>int</td></tr>
+<tr><td><code>dyh_tipkod</code></td><td>Tip kodu</td><td>nvarchar</td></tr>
+<tr><td><code>dyh_sinifkod</code></td><td>Sınıf kodu</td><td>nvarchar</td></tr>
+<tr><td><code>dyh_grupkod</code></td><td>Grup kodu</td><td>nvarchar</td></tr>
+<tr><td><code>dyh_carikodu</code></td><td>İlgili cari</td><td>nvarchar</td></tr>
+<tr><td><code>dyh_belgeno</code></td><td>Belge numarası</td><td>nvarchar</td></tr>
+<tr><td><code>dyh_baslangictarihi</code></td><td>Yayılmanın başladığı tarih</td><td>datetime</td></tr>
+<tr><td><code>dyh_bitistarihi</code></td><td>Yayılmanın bittiği tarih</td><td>datetime</td></tr>
+<tr><td><code>dyh_dovizcinsi</code></td><td>Tutarın döviz cinsi</td><td>tinyint</td></tr>
+<tr><td><code>dyh_tutari</code></td><td>Dönemlere yayılacak toplam tutar</td><td>float</td></tr>
+<tr><td><code>dyh_kdvpntr</code></td><td>Vergi (KDV) oranının sıra numarası</td><td>tinyint</td></tr>
+<tr><td><code>dyh_stopajfonpntr</code></td><td>Stopaj oranının sıra numarası</td><td>tinyint</td></tr>
+<tr><td><code>dyh_muhkod1 … dyh_muhkod2</code></td><td>Muhasebe hesapları</td><td>nvarchar</td></tr>
+<tr><td><code>dyh_hizmetmasrafkodu</code></td><td>Hizmet veya masraf kodu</td><td>nvarchar</td></tr>
+<tr><td><code>dyh_dagitimanahtarkodu</code></td><td>Dağıtım anahtarı kodu</td><td>nvarchar</td></tr>
+<tr><td><code>dyh_projekodu</code></td><td>Proje kodu</td><td>nvarchar</td></tr>
+<tr><td><code>dyh_srmmrkkodu</code></td><td>Sorumluluk merkezi kodu</td><td>nvarchar</td></tr>
+<tr><td><code>dyh_hesaplamatipi</code></td><td>Tutarın dönemlere dağıtılma şekli *</td><td>tinyint</td></tr>
+<tr><td><code>dyh_ufrs_tutari</code></td><td>UFRS&#x27;ye göre tutar</td><td>float</td></tr>
+<tr><td><code>dyh_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
+<tr><td><code>dyh_create_user</code></td><td>Kaydı açan kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>dyh_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>
+<tr><td><code>dyh_lastup_user</code></td><td>Son değiştiren kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>dyh_lastup_date</code></td><td>Son değişiklik tarihi ve saati</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>dyh_carikodu</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = dyh_carikodu</td></tr>
+<tr><td><code>dyh_projekodu</code></td><td><a href="PROJELER.html"><code>PROJELER</code></a></td><td>pro_kodu = dyh_projekodu</td></tr>
+<tr><td><code>dyh_srmmrkkodu</code></td><td><a href="SORUMLULUK_MERKEZLERI.html"><code>SORUMLULUK_MERKEZLERI</code></a></td><td>som_kod = dyh_srmmrkkodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/10-hizmet-masraf-demirbas.md#donemlere_yayilan_hizmetler">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/DONEMLERE_YAYILAN_HIZMETLER.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,6 +1,6 @@
 # Personnel and Payroll
 
-[← Home](../README.md) · [Türkçe](../../moduller/13-personel.md) · 6 tables
+[← Home](../README.md) · [Türkçe](../../moduller/13-personel.md) · 9 tables
 
 | Table | Description |
 |---|---|
@@ -10,6 +10,9 @@
 | [`PERSONEL_IZIN_TALEPLERI`](#personel_izin_talepleri) | Employees' leave requests |
 | [`PERSONEL_TAHAKKUKLARI`](#personel_tahakkuklari) | Monthly payroll results |
 | [`PERSONEL_TAHAKKUK_OZETLERI`](#personel_tahakkuk_ozetleri) | Annual payroll summary and carried-over leave of employees |
+| [`PERSONEL_BOLGELERI`](#personel_bolgeleri) | Regions where employees work |
+| [`PERSONEL_BOLUM_TANIMLARI`](#personel_bolum_tanimlari) | Employee departments |
+| [`PERSONEL_MUHASEBE_GRUPLARI`](#personel_muhasebe_gruplari) | Employee accounting groups |
 
 ## PERSONELLER
 
@@ -29,7 +32,7 @@ Payroll employee cards
 | `per_soyadi` | nvarchar |  | Last name |
 | `per_giris_tar` | datetime |  | Hire date |
 | `per_cikis_tar` | datetime |  | Termination date |
-| `per_cikis_neden` | - |  | Reason for termination |
+| `per_cikis_neden` | nvarchar |  | Reason for termination |
 | `per_ucret` | float |  | Wage |
 | `per_ucr_tip` | tinyint |  | Wage type (hourly, daily, monthly) |
 | `per_kim_gorev` | nvarchar |  | Job |
@@ -45,7 +48,7 @@ Payroll employee cards
 | `per_ucr_hesapno` | nvarchar |  | Account number the wage is paid into |
 | `per_sicil_no` | nvarchar |  | Registry number |
 | `per_tip` | tinyint |  | Type of employee |
-| `per_kim_gorev_kod` | - |  | Job code |
+| `per_kim_gorev_kod` | tinyint |  | Job code |
 | `per_is_grup_kodu` | nvarchar |  | Work group code |
 | `Per_Muh_Grup_Kodu` | nvarchar |  | Accounting group code |
 | `per_calisma_kodu` | nvarchar |  | Code of the work arrangement definition |
@@ -210,3 +213,75 @@ Annual payroll summary and carried-over leave of employees
 | Field | Table | Condition |
 |---|---|---|
 | `pro_kodozet` | [`PERSONELLER`](#personeller) | per_kod = pro_kodozet |
+
+## PERSONEL_BOLGELERI
+
+Regions where employees work
+
+**Primary key:** `pbl_Guid`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `pbl_Guid` | uniqueidentifier |  | Record key (v16 and later) |
+| `pbl_bolge_kodu` | nvarchar |  | Region code |
+| `pbl_bolge_adi` | nvarchar |  | Region name |
+| `pbl_iptal` | bit |  | 1 if the record is canceled |
+| `pbl_create_user` | smallint |  | Number of the user who created the record |
+| `pbl_create_date` | datetime |  | Date and time the record was created |
+| `pbl_lastup_user` | smallint |  | Number of the user who last changed the record |
+| `pbl_lastup_date` | datetime |  | Date and time of the last change |
+
+## PERSONEL_BOLUM_TANIMLARI
+
+Employee departments
+
+**Primary key:** `bl_Guid`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `bl_Guid` | uniqueidentifier |  | Record key (v16 and later) |
+| `bl_kod` | nvarchar |  | Department code |
+| `bl_adi` | nvarchar |  | Department name |
+| `bl_iptal` | bit |  | 1 if the record is canceled |
+| `bl_create_user` | smallint |  | Number of the user who created the record |
+| `bl_create_date` | datetime |  | Date and time the record was created |
+| `bl_lastup_user` | smallint |  | Number of the user who last changed the record |
+| `bl_lastup_date` | datetime |  | Date and time of the last change |
+
+## PERSONEL_MUHASEBE_GRUPLARI
+
+Employee accounting groups
+
+> The table has 316 fields; the main ones with the accounts of the payroll slip are listed. The same name ending with `cns` holds the account type and with `grupno` the group number *.
+
+**Primary key:** `pmg_Guid`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `pmg_Guid` | uniqueidentifier |  | Record key (v16 and later) |
+| `pmg_kodu` | nvarchar |  | Employee accounting group code |
+| `pmg_adi` | nvarchar |  | Employee accounting group name |
+| `pmg_alcnetkod` | nvarchar |  | Credit account of the net wage payable |
+| `pmg_alcgvkodu` | nvarchar |  | Credit account of income tax |
+| `pmg_alcdvkodu` | nvarchar |  | Credit account of stamp duty |
+| `pmg_alcsskpaykod` | nvarchar |  | Credit account of the employee social security share |
+| `pmg_alcsskisvhkod` | nvarchar |  | Credit account of the employer social security share * |
+| `pmg_alcissigperpkod` | nvarchar |  | Credit account of the employee unemployment insurance share |
+| `pmg_alcissigisvpkod` | nvarchar |  | Credit account of the employer unemployment insurance share |
+| `pmg_brcnorkaz1kod … pmg_brcnorkaz6kod` | nvarchar |  | Debit accounts of normal earnings |
+| `pmg_brcekkaz1kod … pmg_brcekkaz11kod` | nvarchar |  | Debit accounts of additional earnings |
+| `pmg_brcsosyrd1kod … pmg_brcsosyrd32kod` | nvarchar |  | Debit accounts of social benefits |
+| `pmg_brcsskisvgdkod` | nvarchar |  | Employer social security expense account |
+| `pmg_brcissigisvgkod` | nvarchar |  | Employer unemployment insurance expense account |
+| `pmg_ozelalacakkod1 … pmg_ozelalacakkod24` | nvarchar |  | Credit accounts of special deductions * |
+| `pmg_iptal` | bit |  | 1 if the record is canceled |
+| `pmg_create_user` | smallint |  | Number of the user who created the record |
+| `pmg_create_date` | datetime |  | Date and time the record was created |
+| `pmg_lastup_user` | smallint |  | Number of the user who last changed the record |
+| `pmg_lastup_date` | datetime |  | Date and time of the last change |

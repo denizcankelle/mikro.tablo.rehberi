@@ -27,7 +27,7 @@
 <tr><td><code>per_soyadi</code></td><td>Last name</td><td>nvarchar</td></tr>
 <tr><td><code>per_giris_tar</code></td><td>Hire date</td><td>datetime</td></tr>
 <tr><td><code>per_cikis_tar</code></td><td>Termination date</td><td>datetime</td></tr>
-<tr><td><code>per_cikis_neden</code></td><td>Reason for termination</td><td>-</td></tr>
+<tr><td><code>per_cikis_neden</code></td><td>Reason for termination</td><td>nvarchar</td></tr>
 <tr><td><code>per_ucret</code></td><td>Wage</td><td>float</td></tr>
 <tr><td><code>per_ucr_tip</code></td><td>Wage type (hourly, daily, monthly)</td><td>tinyint</td></tr>
 <tr><td><code>per_kim_gorev</code></td><td>Job</td><td>nvarchar</td></tr>
@@ -43,7 +43,7 @@
 <tr><td><code>per_ucr_hesapno</code></td><td>Account number the wage is paid into</td><td>nvarchar</td></tr>
 <tr><td><code>per_sicil_no</code></td><td>Registry number</td><td>nvarchar</td></tr>
 <tr><td><code>per_tip</code></td><td>Type of employee</td><td>tinyint</td></tr>
-<tr><td><code>per_kim_gorev_kod</code></td><td>Job code</td><td>-</td></tr>
+<tr><td><code>per_kim_gorev_kod</code></td><td>Job code</td><td>tinyint</td></tr>
 <tr><td><code>per_is_grup_kodu</code></td><td>Work group code</td><td>nvarchar</td></tr>
 <tr><td><code>Per_Muh_Grup_Kodu</code></td><td>Accounting group code</td><td>nvarchar</td></tr>
 <tr><td><code>per_calisma_kodu</code></td><td>Code of the work arrangement definition</td><td>nvarchar</td></tr>
@@ -76,7 +76,7 @@
 <tr><td><code>per_dept_kod</code></td><td><a href="DEPARTMANLAR.html"><code>DEPARTMANLAR</code></a></td><td>pdp_kodu = per_dept_kod</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
-<p><a href="PERSONEL_IZINLERI.html"><code>PERSONEL_IZINLERI</code></a>, <a href="PERSONEL_IZIN_TALEPLERI.html"><code>PERSONEL_IZIN_TALEPLERI</code></a>, <a href="PERSONEL_TAHAKKUKLARI.html"><code>PERSONEL_TAHAKKUKLARI</code></a>, <a href="PERSONEL_TAHAKKUK_OZETLERI.html"><code>PERSONEL_TAHAKKUK_OZETLERI</code></a></p>
+<p><a href="PERSONEL_IZINLERI.html"><code>PERSONEL_IZINLERI</code></a>, <a href="PERSONEL_IZIN_TALEPLERI.html"><code>PERSONEL_IZIN_TALEPLERI</code></a>, <a href="PERSONEL_TAHAKKUKLARI.html"><code>PERSONEL_TAHAKKUKLARI</code></a>, <a href="PERSONEL_TAHAKKUK_OZETLERI.html"><code>PERSONEL_TAHAKKUK_OZETLERI</code></a>, <a href="PERSONEL_ALINAN_EGITIMLER.html"><code>PERSONEL_ALINAN_EGITIMLER</code></a></p>
 <p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/13-personel.md#personeller">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>

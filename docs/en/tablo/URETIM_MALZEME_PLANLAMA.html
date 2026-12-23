@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>URETIM_MALZEME_PLANLAMA table: Products to be made and materials to be consumed by the work order | Mikro ERP</title>
-<meta name="description" content="Mikro ERP table URETIM_MALZEME_PLANLAMA: Products to be made and materials to be consumed by the work order. Descriptions and types of its 10 fields: upl_Guid, upl_isemri, upl_satirno, upl_kodu, upl_miktar, upl_uretim_tuket.">
+<meta name="description" content="Mikro ERP table URETIM_MALZEME_PLANLAMA: Products to be made and materials to be consumed by the work order. Descriptions and types of its 19 fields: upl_Guid, upl_isemri, upl_satirno, upl_kodu, upl_miktar, upl_uretim_tuket.">
 <link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/URETIM_MALZEME_PLANLAMA.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/URETIM_MALZEME_PLANLAMA.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/URETIM_MALZEME_PLANLAMA.html">
@@ -29,12 +29,23 @@
 <tr><td><code>upl_urstokkod</code></td><td>Code of the product being made, on a consumption line</td><td>nvarchar</td></tr>
 <tr><td><code>upl_uret_miktar</code></td><td>Quantity produced or consumed *</td><td>float</td></tr>
 <tr><td><code>upl_aciklama</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>upl_har_tarih</code></td><td>Transaction date</td><td>datetime</td></tr>
+<tr><td><code>upl_depno</code></td><td>Warehouse number</td><td>int</td></tr>
+<tr><td><code>upl_parti_kod</code></td><td>Batch code</td><td>nvarchar</td></tr>
+<tr><td><code>upl_lotno</code></td><td>Lot number</td><td>int</td></tr>
+<tr><td><code>upl_safhano</code></td><td>Routing step number</td><td>smallint</td></tr>
+<tr><td><code>upl_sarfmiktari</code></td><td>Consumed quantity</td><td>float</td></tr>
+<tr><td><code>upl_rezervasyon_miktari</code></td><td>Reserved quantity</td><td>float</td></tr>
+<tr><td><code>upl_rezerveden_teslim_edilen</code></td><td>Quantity delivered from the reservation</td><td>float</td></tr>
+<tr><td><code>upl_fasoncukod</code></td><td>Account code of the subcontractor</td><td>nvarchar</td></tr>
 <tr><td><code>upl_create_date</code></td><td>Date and time the record was created</td><td>datetime</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>upl_isemri</code></td><td><a href="ISEMIRLERI.html"><code>ISEMIRLERI</code></a></td><td>is_Kod = upl_isemri</td></tr>
 <tr><td><code>upl_kodu</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = upl_kodu</td></tr>
+<tr><td><code>upl_depno</code></td><td><a href="DEPOLAR.html"><code>DEPOLAR</code></a></td><td>dep_no = upl_depno</td></tr>
+<tr><td><code>upl_fasoncukod</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = upl_fasoncukod</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/09-uretim.md#uretim_malzeme_planlama">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

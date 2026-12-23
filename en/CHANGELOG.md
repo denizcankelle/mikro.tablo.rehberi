@@ -2,6 +2,13 @@
 
 [← Home](README.md) · [Türkçe](../DEGISIKLIKLER.md)
 
+## 1.5.0 (2026-12-23)
+
+- Field lists added for 30 tables, such as finance leases, fixed assets, color and size quantities, competitor items, end users, employee and fiscal year settings
+- Missing fields completed in 24 tables, such as fixed assets, loan agreements, sales terms, serial numbers, batches and lots, export files
+- Tables with a field list went from 102 to 132, fields from 2,098 to 2,816
+- Types of 16 fields corrected or completed
+
 ## 1.4.0 (2026-12-23)
 
 - 4 new reports: profitability, inventory turnover, purchasing performance, VAT check

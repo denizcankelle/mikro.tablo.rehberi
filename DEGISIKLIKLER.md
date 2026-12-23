@@ -2,6 +2,13 @@
 
 Sürüm numarası: ilk sayı yapı değişince, ikinci sayı içerik eklenince, üçüncü sayı küçük düzeltmelerde artar.
 
+## 1.5.0 (2026-12-23)
+
+- 30 tablonun alan listesi eklendi: finansal sözleşme, demirbaş, renk ve beden hareketleri, rakip ürünler, son kullanıcılar, personel ve mali yıl tanımları gibi
+- 24 tabloda eksik alanlar tamamlandı: demirbaş, kredi sözleşmesi, satış şartları, seri numarası, parti ve lot, ihracat dosyası gibi
+- Alan listesi olan tablo sayısı 102'den 132'ye, alan sayısı 2.098'den 2.816'a çıktı
+- 16 alanın tipi düzeltildi veya tamamlandı
+
 ## 1.4.0 (2026-12-23)
 
 - 4 yeni rapor: kârlılık, stok devir hızı, satınalma performansı, KDV kontrolü

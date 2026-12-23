@@ -326,8 +326,8 @@ Checks, promissory notes, bank transfers, payment orders and credit card records
 | `sck_odul_katkisi_tutari` | float |  | Reward contribution amount on a card transaction |
 | `sck_servis_komisyon_tutari` | float |  | Commission amount on a card transaction |
 | `sck_kredi_karti_tipi` | tinyint |  | Type of credit card |
-| `sck_taksit_sayisi` | tinyint |  | Total number of installments |
-| `sck_kacinci_taksit` | tinyint |  | Installment number |
+| `sck_taksit_sayisi` | smallint |  | Total number of installments |
+| `sck_kacinci_taksit` | smallint |  | Installment number |
 | `sck_uye_isyeri_no` | nvarchar |  | Merchant number |
 | `sck_kredi_karti_no` | nvarchar |  | Card number; must not be included in reports |
 | `sck_provizyon_kodu` | nvarchar |  | Authorization code |
@@ -335,8 +335,8 @@ Checks, promissory notes, bank transfers, payment orders and credit card records
 | `sck_special1` | nvarchar |  | First custom field; integrations use it to leave a marker |
 | `sck_special2` | nvarchar |  | Second custom field |
 | `sck_special3` | nvarchar |  | Third custom field |
-| `sck_masraf1_isleme` | bit |  | Whether the first expense was posted |
-| `sck_masraf2_isleme` | bit |  | Whether the second expense was posted |
+| `sck_masraf1_isleme` | tinyint |  | Whether the first expense was posted |
+| `sck_masraf2_isleme` | tinyint |  | Whether the second expense was posted |
 | `sck_erken_odeme_faiz_tutari` | float |  | Early payment interest amount on a card transaction |
 | `sck_odul_katkisi_tutari_islendi_fl` | bit |  | 1 if the reward contribution was posted |
 | `sck_servis_komisyon_tutari_islendi_fl` | bit |  | 1 if the commission was posted |

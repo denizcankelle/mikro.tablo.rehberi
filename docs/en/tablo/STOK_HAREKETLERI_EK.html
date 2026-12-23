@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>STOK_HAREKETLERI_EK table: Additional information for stock movements; linked to the main record by key | Mikro ERP</title>
-<meta name="description" content="Mikro ERP table STOK_HAREKETLERI_EK: Additional information for stock movements; linked to the main record by key. Descriptions and types of its 7 fields: sthek_Guid, sthek_related_uid, sthek_iptal, sthek_create_user, sthek_create_date, sthek_lastup_user.">
+<meta name="description" content="Mikro ERP table STOK_HAREKETLERI_EK: Additional information for stock movements; linked to the main record by key. Descriptions and types of its 18 fields: sthek_Guid, sthek_related_uid, sth_iade_evrak_seri, sth_iade_evrak_sira, sth_fiyfark_esas_evrak_seri, sth_fiyfark_esas_evrak_sira.">
 <link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/STOK_HAREKETLERI_EK.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/STOK_HAREKETLERI_EK.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/STOK_HAREKETLERI_EK.html">
@@ -22,6 +22,17 @@
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>sthek_Guid</code></td><td>Record key (v16 and later); in v15 it is <code>sthek_RECno</code> instead</td><td>uniqueidentifier</td></tr>
 <tr><td><code>sthek_related_uid</code></td><td>Key of the stock movement it belongs to</td><td>uniqueidentifier</td></tr>
+<tr><td><code>sth_iade_evrak_seri</code></td><td>Series of the returned document</td><td>nvarchar</td></tr>
+<tr><td><code>sth_iade_evrak_sira</code></td><td>Sequence number of the returned document</td><td>int</td></tr>
+<tr><td><code>sth_fiyfark_esas_evrak_seri</code></td><td>Series of the document the price difference invoice refers to</td><td>nvarchar</td></tr>
+<tr><td><code>sth_fiyfark_esas_evrak_sira</code></td><td>Sequence number of the document the price difference invoice refers to</td><td>int</td></tr>
+<tr><td><code>sth_fiyfark_esas_satir_no</code></td><td>Document line the price difference invoice refers to</td><td>int</td></tr>
+<tr><td><code>sth_istisna</code></td><td>VAT exemption code</td><td>nvarchar</td></tr>
+<tr><td><code>sth_otv_tevkifat_tutari</code></td><td>Special consumption tax (OTV) withholding amount</td><td>float</td></tr>
+<tr><td><code>sth_mensey_ulke_kodu</code></td><td>Code of the country of origin</td><td>nvarchar</td></tr>
+<tr><td><code>sth_vardiya_tarihi</code></td><td>Shift date</td><td>datetime</td></tr>
+<tr><td><code>sth_vardiya_no</code></td><td>Shift number</td><td>tinyint</td></tr>
+<tr><td><code>sth_hks_kunye_no</code></td><td>Tag number in the wholesale market registration system</td><td>nvarchar</td></tr>
 <tr><td><code>sthek_iptal</code></td><td>1 if the record is canceled</td><td>bit</td></tr>
 <tr><td><code>sthek_create_user</code></td><td>Number of the user who created the record</td><td>smallint</td></tr>
 <tr><td><code>sthek_create_date</code></td><td>Date and time the record was created</td><td>datetime</td></tr>

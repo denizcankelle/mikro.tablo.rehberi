@@ -1,6 +1,6 @@
 # Additional Production, Maintenance and Service Tables
 
-[← Home](../README.md) · [Türkçe](../../moduller/18-uretim-bakim-ve-servis-ek.md) · 29 tables
+[← Home](../README.md) · [Türkçe](../../moduller/18-uretim-bakim-ve-servis-ek.md) · 27 tables
 
 | Table | Description |
 |---|---|
@@ -9,7 +9,6 @@
 | [`OPERASYON_RECETELERI`](#operasyon_receteleri) | Operation recipes * |
 | [`OPERASYON_MALIYET_DETAYLARI`](#operasyon_maliyet_detaylari) | Operation cost details * |
 | [`RECETE_KRITERLERI`](#recete_kriterleri) | Recipe criteria * |
-| [`STOK_SARF_RECETELERI`](#stok_sarf_receteleri) | Consumption recipes of items * |
 | [`DIIB_RECETELERI`](#diib_receteleri) | Inward processing permit recipes * |
 | [`URETIM_OPERASYON_DETAYLARI`](#uretim_operasyon_detaylari) | Details of production operations * |
 | [`URETIM_OPERASYON_CALISANLARI`](#uretim_operasyon_calisanlari) | Employees on production operations * |
@@ -29,7 +28,6 @@
 | [`ARIZA_GRUPLARI`](#ariza_gruplari) | Fault groups * |
 | [`ARIZA_SINIFLARI`](#ariza_siniflari) | Fault classes * |
 | [`CIHAZ_DURUMLARI`](#cihaz_durumlari) | Device statuses in service * |
-| [`CIHAZ_SORUNLARI`](#cihaz_sorunlari) | Device problems in service * |
 | [`SIKAYET_TANIMLARI`](#sikayet_tanimlari) | Complaint definitions * |
 | [`SERVIS_MALZEME_PLANLARI`](#servis_malzeme_planlari) | Service material plans * |
 | [`SERVIS_ROTA_PLANLARI`](#servis_rota_planlari) | Service route plans * |
@@ -53,10 +51,6 @@ Operation cost details *
 ## RECETE_KRITERLERI
 
 Recipe criteria *
-
-## STOK_SARF_RECETELERI
-
-Consumption recipes of items *
 
 ## DIIB_RECETELERI
 
@@ -133,10 +127,6 @@ Fault classes *
 ## CIHAZ_DURUMLARI
 
 Device statuses in service *
-
-## CIHAZ_SORUNLARI
-
-Device problems in service *
 
 ## SIKAYET_TANIMLARI
 

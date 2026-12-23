@@ -1,16 +1,13 @@
 # İnsan Kaynakları ve Eğitim Modülü
 
-[← Ana sayfa](../README.md) · 61 tablo
+[← Ana sayfa](../README.md) · 58 tablo
 
 Bu tabloların yalnızca adı herkese açık bir listede görüldü; açıklamaları adlarına bakılarak yazıldı ve `*` ile işaretlendi. Alanları [şema sorgusuyla](../dogrulama/README.md) kendi veritabanınızdan alabilirsiniz.
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`PERSONEL_BOLUM_TANIMLARI`](#personel_bolum_tanimlari) | Personel bölümleri * | - |
-| [`PERSONEL_BOLGELERI`](#personel_bolgeleri) | Personelin çalıştığı bölgeler * | - |
 | [`PERSONEL_CALISMA_TANIMLARI`](#personel_calisma_tanimlari) | Personel çalışma biçimleri * | - |
 | [`PERSONEL_IS_GRUP_TANIMLARI`](#personel_is_grup_tanimlari) | Personel iş grupları * | - |
-| [`PERSONEL_MUHASEBE_GRUPLARI`](#personel_muhasebe_gruplari) | Personelin muhasebe grupları * | - |
 | [`PERSONEL_EKKAZANC_TANIMLARI`](#personel_ekkazanc_tanimlari) | Ek kazanç türleri * | - |
 | [`PERSONEL_SOSYALYARDIM_TANIMLARI`](#personel_sosyalyardim_tanimlari) | Sosyal yardım türleri * | - |
 | [`PERSONEL_SSK_TANIMLARI`](#personel_ssk_tanimlari) | SGK ile ilgili personel tanımları * | - |
@@ -55,7 +52,7 @@ Bu tabloların yalnızca adı herkese açık bir listede görüldü; açıklamal
 | [`PERSONEL_EGITIM_SINAVLARI`](#personel_egitim_sinavlari) | Eğitimlere bağlı sınavlar * | - |
 | [`PERSONEL_EGITIM_YERI_TANIMLARI`](#personel_egitim_yeri_tanimlari) | Eğitim yerleri * | - |
 | [`PERSONEL_EGITMENLERI`](#personel_egitmenleri) | Eğitmenler * | - |
-| [`PERSONEL_ALINAN_EGITIMLER`](#personel_alinan_egitimler) | Personelin aldığı eğitimler * | - |
+| [`PERSONEL_ALINAN_EGITIMLER`](#personel_alinan_egitimler) | Personelin aldığı eğitimler | 24 |
 | [`PERSONEL_SINAV_TANIMLARI`](#personel_sinav_tanimlari) | Sınav tanımları * | - |
 | [`PERSONEL_SINAV_GRUPLARI`](#personel_sinav_gruplari) | Sınav grupları * | - |
 | [`PERSONEL_SINAV_LISTESI`](#personel_sinav_listesi) | Sınav listesi * | - |
@@ -68,14 +65,6 @@ Bu tabloların yalnızca adı herkese açık bir listede görüldü; açıklamal
 | [`EGITIM_KONU_TANIMLARI`](#egitim_konu_tanimlari) | Eğitim konuları * | - |
 | [`EGITIM_DEVAM_KONTROL`](#egitim_devam_kontrol) | Eğitime devam kayıtları * | - |
 
-## PERSONEL_BOLUM_TANIMLARI
-
-Personel bölümleri *
-
-## PERSONEL_BOLGELERI
-
-Personelin çalıştığı bölgeler *
-
 ## PERSONEL_CALISMA_TANIMLARI
 
 Personel çalışma biçimleri *
@@ -83,10 +72,6 @@ Personel çalışma biçimleri *
 ## PERSONEL_IS_GRUP_TANIMLARI
 
 Personel iş grupları *
-
-## PERSONEL_MUHASEBE_GRUPLARI
-
-Personelin muhasebe grupları *
 
 ## PERSONEL_EKKAZANC_TANIMLARI
 
@@ -266,7 +251,44 @@ Eğitmenler *
 
 ## PERSONEL_ALINAN_EGITIMLER
 
-Personelin aldığı eğitimler *
+Personelin aldığı eğitimler
+
+**Birincil anahtar:** `aeg_Guid`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `aeg_Guid` | uniqueidentifier |  | Kaydın anahtarı (v16 ve sonrası) |
+| `aeg_firmano` | int |  | Firma numarası |
+| `aeg_subeno` | int |  | Şube numarası |
+| `aeg_tarih` | datetime |  | Evrak tarihi |
+| `aeg_evrakno_seri` | nvarchar |  | Evrak serisi |
+| `aeg_evrakno_sira` | int |  | Evrak sıra numarası |
+| `aeg_satirno` | int |  | Evrak satır numarası |
+| `aeg_egitim_kodu` | nvarchar |  | Alınan eğitimin kodu |
+| `aeg_egitim_grup_kodu` | nvarchar |  | Eğitim grubu kodu |
+| `aeg_egitim_alt_grup_kodu` | nvarchar |  | Eğitim alt grubu kodu |
+| `aeg_per_kodu` | nvarchar |  | Eğitimi alan personel |
+| `aeg_durumu` | tinyint |  | Eğitimin durumu * |
+| `aeg_bastar` | datetime |  | Eğitimin başlangıç tarihi |
+| `aeg_bitistar` | datetime |  | Eğitimin bitiş tarihi |
+| `aeg_butce` | float |  | Eğitimin bütçesi |
+| `aeg_sinav_puan` | float |  | Sınav puanı |
+| `aeg_Onay_puan1 … aeg_Onay_puan3` | float |  | Onaylayanların verdiği puanlar * |
+| `aeg_aciklama1 … aeg_aciklama3` | nvarchar |  | Açıklamalar |
+| `aeg_bagli_talep_uid` | uniqueidentifier |  | Bağlı olduğu eğitim talebinin kaydı |
+| `aeg_iptal` | bit |  | Kayıt iptal edildiyse 1 |
+| `aeg_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
+| `aeg_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
+| `aeg_lastup_user` | smallint |  | Son değiştiren kullanıcının numarası |
+| `aeg_lastup_date` | datetime |  | Son değişiklik tarihi ve saati |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `aeg_per_kodu` | [`PERSONELLER`](13-personel.md#personeller) | per_kod = aeg_per_kodu |
 
 ## PERSONEL_SINAV_TANIMLARI
 

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>STOK_DEPO_DETAYLARI table: Warehouse-specific settings of an item (minimum and maximum stock, shelf location) | Mikro ERP</title>
-<meta name="description" content="Mikro ERP table STOK_DEPO_DETAYLARI: Warehouse-specific settings of an item (minimum and maximum stock, shelf location). Descriptions and types of its 19 fields: sdp_Guid, sdp_depo_kod, sdp_depo_no, sdp_min_stok, sdp_sip_stok, sdp_max_stok.">
+<meta name="description" content="Mikro ERP table STOK_DEPO_DETAYLARI: Warehouse-specific settings of an item (minimum and maximum stock, shelf location). Descriptions and types of its 28 fields: sdp_Guid, sdp_depo_kod, sdp_depo_no, sdp_min_stok, sdp_sip_stok, sdp_max_stok.">
 <link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/STOK_DEPO_DETAYLARI.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/STOK_DEPO_DETAYLARI.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/STOK_DEPO_DETAYLARI.html">
@@ -34,6 +34,15 @@
 <tr><td><code>sdp_sipsure</code></td><td>Procurement lead time for this warehouse (days)</td><td>smallint</td></tr>
 <tr><td><code>sdp_siparisGun1</code></td><td>1 if orders can be placed on the first day of the week; the field repeats for each day</td><td>bit</td></tr>
 <tr><td><code>sdp_max_stok_belirleme_gun</code></td><td>Number of days used to calculate the maximum stock</td><td>smallint</td></tr>
+<tr><td><code>sdp_kar_orani</code></td><td>Profit rate in the warehouse</td><td>float</td></tr>
+<tr><td><code>sdp_ver_sipbirimpntr</code></td><td>Unit number to use in purchase orders</td><td>tinyint</td></tr>
+<tr><td><code>sdp_al_sipbirimpntr</code></td><td>Unit number to use in sales orders</td><td>tinyint</td></tr>
+<tr><td><code>sdp_siparisGun2 … sdp_siparisGun7</code></td><td>1 if orders can be placed on the other days of the week</td><td>bit</td></tr>
+<tr><td><code>sdp_MalKabulGun1 … sdp_MalKabulGun7</code></td><td>1 if goods are received on the given day of the week</td><td>bit</td></tr>
+<tr><td><code>sdp_IskontoYapilamaz</code></td><td>1 if no discount is allowed in this warehouse</td><td>bit</td></tr>
+<tr><td><code>sdp_Pasif_fl</code></td><td>1 if the item is inactive in this warehouse</td><td>bit</td></tr>
+<tr><td><code>sdp_eksiyedusebilir_fl</code></td><td>1 if stock can go negative in this warehouse</td><td>bit</td></tr>
+<tr><td><code>sdp_UrunSorumlusuKodu</code></td><td>Product manager in this warehouse</td><td>nvarchar</td></tr>
 <tr><td><code>sdp_iptal</code></td><td>1 if the record is canceled</td><td>bit</td></tr>
 <tr><td><code>sdp_create_user</code></td><td>Number of the user who created the record</td><td>smallint</td></tr>
 <tr><td><code>sdp_create_date</code></td><td>Date and time the record was created</td><td>datetime</td></tr>

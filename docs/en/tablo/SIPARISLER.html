@@ -59,7 +59,7 @@
 <tr><td><code>sip_aciklama</code></td><td>Description</td><td>nvarchar</td></tr>
 <tr><td><code>sip_aciklama2</code></td><td>Second description</td><td>nvarchar</td></tr>
 <tr><td><code>sip_depono</code></td><td>Warehouse number</td><td>int</td></tr>
-<tr><td><code>sip_OnaylayanKulNo</code></td><td>Number of the approving user; 0 means not approved</td><td>int</td></tr>
+<tr><td><code>sip_OnaylayanKulNo</code></td><td>Number of the approving user; 0 means not approved</td><td>smallint</td></tr>
 <tr><td><code>sip_vergisiz_fl</code></td><td>1 if VAT is not applied</td><td>bit</td></tr>
 <tr><td><code>sip_kapat_fl</code></td><td>1 if the order is closed; the remaining quantity is no longer expected</td><td>bit</td></tr>
 <tr><td><code>sip_promosyon_fl</code></td><td>1 if it is a promotion line</td><td>bit</td></tr>
@@ -147,7 +147,7 @@
 <tr><td><code>sip_projekodu</code></td><td><a href="PROJELER.html"><code>PROJELER</code></a></td><td>pro_kodu = sip_projekodu</td></tr>
 </tbody></table>
 <h2>Tables that refer to this table</h2>
-<p><a href="STOK_HAREKETLERI.html"><code>STOK_HAREKETLERI</code></a></p>
+<p><a href="STOK_HAREKETLERI.html"><code>STOK_HAREKETLERI</code></a>, <a href="BEDEN_HAREKETLERI.html"><code>BEDEN_HAREKETLERI</code></a></p>
 <p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/06-siparis-ve-teklif.md#siparisler">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>

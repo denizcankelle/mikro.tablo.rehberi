@@ -2,7 +2,7 @@
 
 # Mikro Table Guide
 
-A reference to the SQL Server database of Mikro ERP (Jump, Fly, v15, v16 and v17), a Turkish ERP system. 102 tables and 2,098 fields with their keys, types, descriptions and relationships. 292 more tables are listed by name and purpose.
+A reference to the SQL Server database of Mikro ERP (Jump, Fly, v15, v16 and v17), a Turkish ERP system. 132 tables and 2,816 fields with their keys, types, descriptions and relationships. 262 more tables are listed by name and purpose.
 
 > **Note:** The descriptions were prepared with the help of AI. This project is not official Mikro Yazılım documentation and may contain errors. Tables change by version and installation; check them on your own system before use.
 
@@ -12,26 +12,26 @@ A reference to the SQL Server database of Mikro ERP (Jump, Fly, v15, v16 and v17
 
 | Module | Tables |
 |---|---|
-| [Customer/Vendor Accounts](modules/01-cari-hesaplar.md) | 8 |
+| [Customer/Vendor Accounts](modules/01-cari-hesaplar.md) | 11 |
 | [Account Transactions and Payments](modules/02-cari-hareketler.md) | 7 |
-| [Stock Cards](modules/03-stok-kartlari.md) | 20 |
-| [Stock Movements and Warehouses](modules/04-stok-hareketleri-ve-depo.md) | 9 |
-| [Prices and Commercial Terms](modules/05-fiyat-ve-kosullar.md) | 7 |
-| [Orders and Quotations](modules/06-siparis-ve-teklif.md) | 6 |
-| [Cash, Bank and Loans](modules/07-kasa-ve-banka.md) | 4 |
-| [Accounting](modules/08-muhasebe.md) | 5 |
-| [Production](modules/09-uretim.md) | 11 |
-| [Services, Expenses and Fixed Assets](modules/10-hizmet-masraf-demirbas.md) | 3 |
+| [Stock Cards](modules/03-stok-kartlari.md) | 24 |
+| [Stock Movements and Warehouses](modules/04-stok-hareketleri-ve-depo.md) | 10 |
+| [Prices and Commercial Terms](modules/05-fiyat-ve-kosullar.md) | 8 |
+| [Orders and Quotations](modules/06-siparis-ve-teklif.md) | 7 |
+| [Cash, Bank and Loans](modules/07-kasa-ve-banka.md) | 7 |
+| [Accounting](modules/08-muhasebe.md) | 7 |
+| [Production](modules/09-uretim.md) | 12 |
+| [Services, Expenses and Fixed Assets](modules/10-hizmet-masraf-demirbas.md) | 6 |
 | [E-Documents](modules/11-e-belge.md) | 2 |
-| [Foreign Trade, Service and Maintenance](modules/12-dis-ticaret-ve-servis.md) | 3 |
-| [Personnel and Payroll](modules/13-personel.md) | 6 |
-| [Companies, Users and General Definitions](modules/14-genel-tanimlar.md) | 11 |
-| [Other Tables Without Field Lists](modules/15-diger-tablolar.md) | 98 |
-| [Human Resources and Training](modules/16-insan-kaynaklari-ve-egitim.md) | 61 |
+| [Foreign Trade, Service and Maintenance](modules/12-dis-ticaret-ve-servis.md) | 6 |
+| [Personnel and Payroll](modules/13-personel.md) | 9 |
+| [Companies, Users and General Definitions](modules/14-genel-tanimlar.md) | 15 |
+| [Other Tables Without Field Lists](modules/15-diger-tablolar.md) | 81 |
+| [Human Resources and Training](modules/16-insan-kaynaklari-ve-egitim.md) | 58 |
 | [Rentals, Shopping Malls and Fuel Stations](modules/17-kira-avm-ve-istasyon.md) | 28 |
-| [Additional Production, Maintenance and Service Tables](modules/18-uretim-bakim-ve-servis-ek.md) | 29 |
-| [Additional Accounting, Tax and IFRS Tables](modules/19-muhasebe-vergi-ve-ufrs-ek.md) | 37 |
-| [Additional Sales, Inventory and System Tables](modules/20-satis-stok-ve-sistem-ek.md) | 39 |
+| [Additional Production, Maintenance and Service Tables](modules/18-uretim-bakim-ve-servis-ek.md) | 27 |
+| [Additional Accounting, Tax and IFRS Tables](modules/19-muhasebe-vergi-ve-ufrs-ek.md) | 32 |
+| [Additional Sales, Inventory and System Tables](modules/20-satis-stok-ve-sistem-ek.md) | 37 |
 
 Each table shows its main fields, not all of them. You can get the full list of your own database with the [schema query](../dogrulama/semayi-listele.sql).
 
@@ -66,7 +66,7 @@ Search and table equivalents across several ERP programs: [ERP Table Guide](http
 ## Reading notes
 
 - The meaning of fields marked `*` and types shown as `-` could not be verified in open sources. Check them in your own database before use.
-- Every field name was checked in at least one public source: about 45% in openly licensed projects, the rest in public projects without a stated license.
+- Every field name was checked in at least one public source: about a third in openly licensed projects, the rest in public projects without a stated license.
 - Types are SQL Server types. Some were inferred from the field name and similar fields. Lengths are not given; text lengths vary by version.
 - Field names follow v16 and later. In v15 there are number fields instead of `Guid` and `_uid` fields; see [versions](guide/versions.md).
 - Upper and lower case are mixed in field names (such as `cha_normal_Iade`). This is not a problem in a usual SQL Server installation.

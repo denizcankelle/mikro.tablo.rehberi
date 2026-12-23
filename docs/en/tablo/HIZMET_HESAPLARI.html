@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>HIZMET_HESAPLARI table: Cards of services bought and sold | Mikro ERP</title>
-<meta name="description" content="Mikro ERP table HIZMET_HESAPLARI: Cards of services bought and sold. Descriptions and types of its 19 fields: hiz_kod, hiz_isim, hiz_sat_muh_kod, hiz_mal_muh_kod, hiz_tip, hiz_doviz_cinsi.">
+<meta name="description" content="Mikro ERP table HIZMET_HESAPLARI: Cards of services bought and sold. Descriptions and types of its 23 fields: hiz_kod, hiz_isim, hiz_sat_muh_kod, hiz_mal_muh_kod, hiz_tip, hiz_doviz_cinsi.">
 <link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/HIZMET_HESAPLARI.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/HIZMET_HESAPLARI.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/HIZMET_HESAPLARI.html">
@@ -28,12 +28,16 @@
 <tr><td><code>hiz_doviz_cinsi</code></td><td>Currency</td><td>tinyint</td></tr>
 <tr><td><code>hiz_birim_ad</code></td><td>Unit name</td><td>nvarchar</td></tr>
 <tr><td><code>hiz_yabanci_isim</code></td><td>Name in a foreign language</td><td>nvarchar</td></tr>
-<tr><td><code>hiz_KDV</code></td><td>VAT information</td><td>-</td></tr>
+<tr><td><code>hiz_KDV</code></td><td>VAT information</td><td>tinyint</td></tr>
 <tr><td><code>hiz_fiyat</code></td><td>Unit price</td><td>float</td></tr>
 <tr><td><code>hiz_sat_iade_muh_kod</code></td><td>G/L account code for sales returns</td><td>nvarchar</td></tr>
 <tr><td><code>hiz_grupkod</code></td><td>Service group code</td><td>nvarchar</td></tr>
 <tr><td><code>hiz_sinifkod</code></td><td>Service class code</td><td>nvarchar</td></tr>
 <tr><td><code>hiz_tipkod</code></td><td>Service type code</td><td>nvarchar</td></tr>
+<tr><td><code>hiz_isk_grup</code></td><td>Discount group code</td><td>nvarchar</td></tr>
+<tr><td><code>hiz_muh_sat_isk_kod</code></td><td>Sales discount account</td><td>nvarchar</td></tr>
+<tr><td><code>hiz_ilavemasmuhkod</code></td><td>Additional expense account</td><td>nvarchar</td></tr>
+<tr><td><code>hiz_operasyon_suresi</code></td><td>Duration of the service *</td><td>int</td></tr>
 <tr><td><code>hiz_iptal</code></td><td>1 if the record is canceled</td><td>bit</td></tr>
 <tr><td><code>hiz_create_user</code></td><td>Number of the user who created the record</td><td>smallint</td></tr>
 <tr><td><code>hiz_create_date</code></td><td>Date and time the record was created</td><td>datetime</td></tr>

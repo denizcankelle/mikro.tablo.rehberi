@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SON_KULLANICILAR tablosu: Ürünün son kullanıcıları | Mikro ERP</title>
+<meta name="description" content="Mikro ERP SON_KULLANICILAR tablosu: Ürünün son kullanıcıları. 27 alanın Türkçe açıklaması ve tipi: tuk_Guid, tuk_kodu, tuk_ismi, tuk_Adr1_Cadde, tuk_Adr1_mahalle, tuk_Adr1_Sokak.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/SON_KULLANICILAR.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/SON_KULLANICILAR.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/SON_KULLANICILAR.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SON_KULLANICILAR", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/SON_KULLANICILAR.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m11">Dış Ticaret, Servis ve Bakım</a></nav>
+<h1><code>SON_KULLANICILAR</code> tablosu</h1>
+<p>Ürünün son kullanıcıları. Mikro ERP veritabanında, Dış Ticaret, Servis ve Bakım modülünde yer alır.</p>
+<p class="not">İkinci adres ve telefon için aynı alanlar <code>tuk_Adr2_</code> ve <code>tuk_Tel2_</code> ile başlar.</p>
+<p>Birincil anahtar: <code>tuk_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>tuk_Guid</code></td><td>Kaydın anahtarı (v16 ve sonrası)</td><td>uniqueidentifier</td></tr>
+<tr><td><code>tuk_kodu</code></td><td>Son kullanıcı kodu</td><td>nvarchar</td></tr>
+<tr><td><code>tuk_ismi</code></td><td>Son kullanıcının adı</td><td>nvarchar</td></tr>
+<tr><td><code>tuk_Adr1_Cadde</code></td><td>Birinci adresin caddesi</td><td>nvarchar</td></tr>
+<tr><td><code>tuk_Adr1_mahalle</code></td><td>Birinci adresin mahallesi</td><td>nvarchar</td></tr>
+<tr><td><code>tuk_Adr1_Sokak</code></td><td>Birinci adresin sokağı</td><td>nvarchar</td></tr>
+<tr><td><code>tuk_Adr1_Postakodu</code></td><td>Birinci adresin posta kodu</td><td>nvarchar</td></tr>
+<tr><td><code>tuk_Adr1_Ilce</code></td><td>Birinci adresin ilçesi</td><td>nvarchar</td></tr>
+<tr><td><code>tuk_Adr1_Il</code></td><td>Birinci adresin ili</td><td>nvarchar</td></tr>
+<tr><td><code>tuk_Adr1_Ulke</code></td><td>Birinci adresin ülkesi</td><td>nvarchar</td></tr>
+<tr><td><code>tuk_Tel1_Ulkekod</code></td><td>Birinci telefonun ülke kodu</td><td>nvarchar</td></tr>
+<tr><td><code>tuk_Tel1_Bolgekod</code></td><td>Birinci telefonun alan kodu</td><td>nvarchar</td></tr>
+<tr><td><code>tuk_Tel1_TelNo1</code></td><td>Birinci telefon numarası</td><td>nvarchar</td></tr>
+<tr><td><code>tuk_yetkili1 … tuk_yetkili2</code></td><td>İlgili kişiler</td><td>nvarchar</td></tr>
+<tr><td><code>tuk_ceptel1 … tuk_ceptel2</code></td><td>Cep telefonları</td><td>nvarchar</td></tr>
+<tr><td><code>tuk_email1 … tuk_email2</code></td><td>E-posta adresleri</td><td>nvarchar</td></tr>
+<tr><td><code>tuk_GrpKodu</code></td><td>Grup kodu</td><td>nvarchar</td></tr>
+<tr><td><code>tuk_MuhKodu</code></td><td>Muhasebe hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>tuk_cari_kodu</code></td><td>Bağlı olduğu cari</td><td>nvarchar</td></tr>
+<tr><td><code>tuk_sektor_kodu</code></td><td>Sektör kodu</td><td>nvarchar</td></tr>
+<tr><td><code>tuk_bolge_kodu</code></td><td>Bölge kodu</td><td>nvarchar</td></tr>
+<tr><td><code>tuk_kilitli_flg</code></td><td>Kayıt kilitliyse 1</td><td>bit</td></tr>
+<tr><td><code>tuk_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
+<tr><td><code>tuk_create_user</code></td><td>Kaydı açan kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>tuk_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>
+<tr><td><code>tuk_lastup_user</code></td><td>Son değiştiren kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>tuk_lastup_date</code></td><td>Son değişiklik tarihi ve saati</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>tuk_cari_kodu</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = tuk_cari_kodu</td></tr>
+<tr><td><code>tuk_bolge_kodu</code></td><td><a href="CARI_HESAP_BOLGELERI.html"><code>CARI_HESAP_BOLGELERI</code></a></td><td>bol_kod = tuk_bolge_kodu</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="STOK_SERINO_TANIMLARI.html"><code>STOK_SERINO_TANIMLARI</code></a></p>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/12-dis-ticaret-ve-servis.md#son_kullanicilar">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/SON_KULLANICILAR.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,6 +1,6 @@
 # Personel ve Bordro Modülü
 
-[← Ana sayfa](../README.md) · 6 tablo
+[← Ana sayfa](../README.md) · 9 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
@@ -10,6 +10,9 @@
 | [`PERSONEL_IZIN_TALEPLERI`](#personel_izin_talepleri) | Personelin izin talepleri | 18 |
 | [`PERSONEL_TAHAKKUKLARI`](#personel_tahakkuklari) | Aylık bordro sonuçları | 7 |
 | [`PERSONEL_TAHAKKUK_OZETLERI`](#personel_tahakkuk_ozetleri) | Personelin yıllık bordro özeti ve devreden izin hakları | 10 |
+| [`PERSONEL_BOLGELERI`](#personel_bolgeleri) | Personelin çalıştığı bölgeler | 8 |
+| [`PERSONEL_BOLUM_TANIMLARI`](#personel_bolum_tanimlari) | Personel bölümleri | 8 |
+| [`PERSONEL_MUHASEBE_GRUPLARI`](#personel_muhasebe_gruplari) | Personelin muhasebe grupları | 21 |
 
 ## PERSONELLER
 
@@ -27,7 +30,7 @@ Bordro personeli kartları
 | `per_soyadi` | nvarchar |  | Soyadı |
 | `per_giris_tar` | datetime |  | İşe giriş tarihi |
 | `per_cikis_tar` | datetime |  | İşten çıkış tarihi |
-| `per_cikis_neden` | - |  | İşten çıkış nedeni |
+| `per_cikis_neden` | nvarchar |  | İşten çıkış nedeni |
 | `per_ucret` | float |  | Ücret |
 | `per_ucr_tip` | tinyint |  | Ücretin türü (saatlik, günlük, aylık) |
 | `per_kim_gorev` | nvarchar |  | Görevi |
@@ -43,7 +46,7 @@ Bordro personeli kartları
 | `per_ucr_hesapno` | nvarchar |  | Ücretin yattığı hesap numarası |
 | `per_sicil_no` | nvarchar |  | Sicil numarası |
 | `per_tip` | tinyint |  | Personelin türü |
-| `per_kim_gorev_kod` | - |  | Görev kodu |
+| `per_kim_gorev_kod` | tinyint |  | Görev kodu |
 | `per_is_grup_kodu` | nvarchar |  | İş grubu kodu |
 | `Per_Muh_Grup_Kodu` | nvarchar |  | Muhasebe grubu kodu |
 | `per_calisma_kodu` | nvarchar |  | Çalışma şekli tanımının kodu |
@@ -210,3 +213,75 @@ Personelin yıllık bordro özeti ve devreden izin hakları
 | `pro_kodozet` | [`PERSONELLER`](#personeller) | per_kod = pro_kodozet |
 
 > `pro_` öneki burada özet anlamındadır; `PROJELER` ve `PROFORMA_SIPARISLER` tablolarıyla ilgisi yoktur.
+
+## PERSONEL_BOLGELERI
+
+Personelin çalıştığı bölgeler
+
+**Birincil anahtar:** `pbl_Guid`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `pbl_Guid` | uniqueidentifier |  | Kaydın anahtarı (v16 ve sonrası) |
+| `pbl_bolge_kodu` | nvarchar |  | Bölge kodu |
+| `pbl_bolge_adi` | nvarchar |  | Bölge adı |
+| `pbl_iptal` | bit |  | Kayıt iptal edildiyse 1 |
+| `pbl_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
+| `pbl_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
+| `pbl_lastup_user` | smallint |  | Son değiştiren kullanıcının numarası |
+| `pbl_lastup_date` | datetime |  | Son değişiklik tarihi ve saati |
+
+## PERSONEL_BOLUM_TANIMLARI
+
+Personel bölümleri
+
+**Birincil anahtar:** `bl_Guid`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `bl_Guid` | uniqueidentifier |  | Kaydın anahtarı (v16 ve sonrası) |
+| `bl_kod` | nvarchar |  | Bölüm kodu |
+| `bl_adi` | nvarchar |  | Bölüm adı |
+| `bl_iptal` | bit |  | Kayıt iptal edildiyse 1 |
+| `bl_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
+| `bl_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
+| `bl_lastup_user` | smallint |  | Son değiştiren kullanıcının numarası |
+| `bl_lastup_date` | datetime |  | Son değişiklik tarihi ve saati |
+
+## PERSONEL_MUHASEBE_GRUPLARI
+
+Personelin muhasebe grupları
+
+**Birincil anahtar:** `pmg_Guid`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `pmg_Guid` | uniqueidentifier |  | Kaydın anahtarı (v16 ve sonrası) |
+| `pmg_kodu` | nvarchar |  | Personel muhasebe grubu kodu |
+| `pmg_adi` | nvarchar |  | Personel muhasebe grubunun adı |
+| `pmg_alcnetkod` | nvarchar |  | Ödenecek net ücretin alacak hesabı |
+| `pmg_alcgvkodu` | nvarchar |  | Gelir vergisinin alacak hesabı |
+| `pmg_alcdvkodu` | nvarchar |  | Damga vergisinin alacak hesabı |
+| `pmg_alcsskpaykod` | nvarchar |  | İşçi SGK payının alacak hesabı |
+| `pmg_alcsskisvhkod` | nvarchar |  | İşveren SGK payının alacak hesabı * |
+| `pmg_alcissigperpkod` | nvarchar |  | İşçi işsizlik sigortası payının alacak hesabı |
+| `pmg_alcissigisvpkod` | nvarchar |  | İşveren işsizlik sigortası payının alacak hesabı |
+| `pmg_brcnorkaz1kod … pmg_brcnorkaz6kod` | nvarchar |  | Normal kazançların borç hesapları |
+| `pmg_brcekkaz1kod … pmg_brcekkaz11kod` | nvarchar |  | Ek kazançların borç hesapları |
+| `pmg_brcsosyrd1kod … pmg_brcsosyrd32kod` | nvarchar |  | Sosyal yardımların borç hesapları |
+| `pmg_brcsskisvgdkod` | nvarchar |  | İşveren SGK gider hesabı |
+| `pmg_brcissigisvgkod` | nvarchar |  | İşveren işsizlik sigortası gider hesabı |
+| `pmg_ozelalacakkod1 … pmg_ozelalacakkod24` | nvarchar |  | Özel kesintilerin alacak hesapları * |
+| `pmg_iptal` | bit |  | Kayıt iptal edildiyse 1 |
+| `pmg_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
+| `pmg_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
+| `pmg_lastup_user` | smallint |  | Son değiştiren kullanıcının numarası |
+| `pmg_lastup_date` | datetime |  | Son değişiklik tarihi ve saati |
+
+> Tabloda 316 alan vardır; bordro fişinin hesaplarını taşıyan başlıca alanlar yazıldı. Aynı adın `cns` ile biteni hesabın cinsini, `grupno` ile biteni grup numarasını tutar *.

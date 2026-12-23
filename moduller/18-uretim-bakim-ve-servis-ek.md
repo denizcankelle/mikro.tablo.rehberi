@@ -1,6 +1,6 @@
 # Üretim, Bakım ve Servis Ek Tabloları Modülü
 
-[← Ana sayfa](../README.md) · 29 tablo
+[← Ana sayfa](../README.md) · 27 tablo
 
 Bu tabloların yalnızca adı herkese açık bir listede görüldü; açıklamaları adlarına bakılarak yazıldı ve `*` ile işaretlendi. Alanları [şema sorgusuyla](../dogrulama/README.md) kendi veritabanınızdan alabilirsiniz.
 
@@ -11,7 +11,6 @@ Bu tabloların yalnızca adı herkese açık bir listede görüldü; açıklamal
 | [`OPERASYON_RECETELERI`](#operasyon_receteleri) | Operasyon reçeteleri * | - |
 | [`OPERASYON_MALIYET_DETAYLARI`](#operasyon_maliyet_detaylari) | Operasyon maliyet ayrıntıları * | - |
 | [`RECETE_KRITERLERI`](#recete_kriterleri) | Reçete ölçütleri * | - |
-| [`STOK_SARF_RECETELERI`](#stok_sarf_receteleri) | Stok sarf reçeteleri * | - |
 | [`DIIB_RECETELERI`](#diib_receteleri) | Dahilde işleme izin belgesi reçeteleri * | - |
 | [`URETIM_OPERASYON_DETAYLARI`](#uretim_operasyon_detaylari) | Üretim operasyonlarının ayrıntıları * | - |
 | [`URETIM_OPERASYON_CALISANLARI`](#uretim_operasyon_calisanlari) | Üretim operasyonunda çalışanlar * | - |
@@ -31,7 +30,6 @@ Bu tabloların yalnızca adı herkese açık bir listede görüldü; açıklamal
 | [`ARIZA_GRUPLARI`](#ariza_gruplari) | Arıza grupları * | - |
 | [`ARIZA_SINIFLARI`](#ariza_siniflari) | Arıza sınıfları * | - |
 | [`CIHAZ_DURUMLARI`](#cihaz_durumlari) | Servisteki cihaz durumları * | - |
-| [`CIHAZ_SORUNLARI`](#cihaz_sorunlari) | Servisteki cihaz sorunları * | - |
 | [`SIKAYET_TANIMLARI`](#sikayet_tanimlari) | Şikâyet tanımları * | - |
 | [`SERVIS_MALZEME_PLANLARI`](#servis_malzeme_planlari) | Servis malzeme planları * | - |
 | [`SERVIS_ROTA_PLANLARI`](#servis_rota_planlari) | Servis rota planları * | - |
@@ -55,10 +53,6 @@ Operasyon maliyet ayrıntıları *
 ## RECETE_KRITERLERI
 
 Reçete ölçütleri *
-
-## STOK_SARF_RECETELERI
-
-Stok sarf reçeteleri *
 
 ## DIIB_RECETELERI
 
@@ -135,10 +129,6 @@ Arıza sınıfları *
 ## CIHAZ_DURUMLARI
 
 Servisteki cihaz durumları *
-
-## CIHAZ_SORUNLARI
-
-Servisteki cihaz sorunları *
 
 ## SIKAYET_TANIMLARI
 

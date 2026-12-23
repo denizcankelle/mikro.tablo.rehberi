@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FIRMA_TEMSILCILERI tablosu: Firma temsilcileri | Mikro ERP</title>
+<meta name="description" content="Mikro ERP FIRMA_TEMSILCILERI tablosu: Firma temsilcileri. 26 alanın Türkçe açıklaması ve tipi: tms_Guid, tms_Bag_Firma_No, tms_Kodu, tms_Adi, tms_Soyadi, tms_Sifat.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/FIRMA_TEMSILCILERI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/FIRMA_TEMSILCILERI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/FIRMA_TEMSILCILERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FIRMA_TEMSILCILERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/FIRMA_TEMSILCILERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m13">Firma, Kullanıcı ve Genel Tanımlar</a></nav>
+<h1><code>FIRMA_TEMSILCILERI</code> tablosu</h1>
+<p>Firma temsilcileri. Mikro ERP veritabanında, Firma, Kullanıcı ve Genel Tanımlar modülünde yer alır.</p>
+<p class="not">Ev adresi ve nüfus bilgisi alanları da vardır (<code>tms_Ikm…</code>, <code>tms_nuf_…</code>); kişisel veridir.</p>
+<p>Birincil anahtar: <code>tms_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>tms_Guid</code></td><td>Kaydın anahtarı (v16 ve sonrası)</td><td>uniqueidentifier</td></tr>
+<tr><td><code>tms_Bag_Firma_No</code></td><td>Bağlı olduğu firma numarası</td><td>int</td></tr>
+<tr><td><code>tms_Kodu</code></td><td>Temsilci kodu</td><td>nvarchar</td></tr>
+<tr><td><code>tms_Adi</code></td><td>Temsilcinin adı</td><td>nvarchar</td></tr>
+<tr><td><code>tms_Soyadi</code></td><td>Temsilcinin soyadı</td><td>nvarchar</td></tr>
+<tr><td><code>tms_Sifat</code></td><td>Temsilcinin sıfatı *</td><td>tinyint</td></tr>
+<tr><td><code>tms_VDaire</code></td><td>Vergi dairesi</td><td>nvarchar</td></tr>
+<tr><td><code>tms_VKimlikNo</code></td><td>Vergi kimlik numarası</td><td>nvarchar</td></tr>
+<tr><td><code>tms_TcKimlikNo</code></td><td>T.C. kimlik numarası</td><td>nvarchar</td></tr>
+<tr><td><code>tms_Hisse</code></td><td>Ortaklık hissesi</td><td>float</td></tr>
+<tr><td><code>tms_TicOdaSicilNo</code></td><td>Ticaret odası sicil numarası</td><td>nvarchar</td></tr>
+<tr><td><code>tms_Uyruk</code></td><td>Uyruk</td><td>nvarchar</td></tr>
+<tr><td><code>tms_Email</code></td><td>E-posta adresi</td><td>nvarchar</td></tr>
+<tr><td><code>tms_IsCadde</code></td><td>İş adresinin caddesi</td><td>nvarchar</td></tr>
+<tr><td><code>tms_IsIlce</code></td><td>İş adresinin ilçesi</td><td>nvarchar</td></tr>
+<tr><td><code>tms_IsIl</code></td><td>İş adresinin ili</td><td>nvarchar</td></tr>
+<tr><td><code>tms_IsPosta_Kodu</code></td><td>İş adresinin posta kodu</td><td>nvarchar</td></tr>
+<tr><td><code>tms_IsTelNo1 … tms_IsTelNo2</code></td><td>İş telefonları</td><td>nvarchar</td></tr>
+<tr><td><code>tms_sozlesme_tarihi</code></td><td>Sözleşme tarihi</td><td>datetime</td></tr>
+<tr><td><code>tms_sozlesme_no</code></td><td>Sözleşme numarası</td><td>nvarchar</td></tr>
+<tr><td><code>tms_sozlesme_aciklama</code></td><td>Sözleşmenin açıklaması</td><td>nvarchar</td></tr>
+<tr><td><code>tms_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
+<tr><td><code>tms_create_user</code></td><td>Kaydı açan kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>tms_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>
+<tr><td><code>tms_lastup_user</code></td><td>Son değiştiren kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>tms_lastup_date</code></td><td>Son değişiklik tarihi ve saati</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>tms_Bag_Firma_No</code></td><td><a href="FIRMALAR.html"><code>FIRMALAR</code></a></td><td>fir_sirano = tms_Bag_Firma_No</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/14-genel-tanimlar.md#firma_temsilcileri">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/FIRMA_TEMSILCILERI.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

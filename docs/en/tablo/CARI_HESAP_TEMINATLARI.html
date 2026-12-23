@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CARI_HESAP_TEMINATLARI table: Collateral received from or given to accounts | Mikro ERP</title>
-<meta name="description" content="Mikro ERP table CARI_HESAP_TEMINATLARI: Collateral received from or given to accounts. Descriptions and types of its 4 fields: ct_carikodu, ct_tutari, ct_vade, ct_iptal.">
+<meta name="description" content="Mikro ERP table CARI_HESAP_TEMINATLARI: Collateral received from or given to accounts. Descriptions and types of its 11 fields: ct_carikodu, ct_tutari, ct_vade, ct_DovizCinsi, ct_icerigi, ct_GirisTarihi.">
 <link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/CARI_HESAP_TEMINATLARI.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/CARI_HESAP_TEMINATLARI.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/CARI_HESAP_TEMINATLARI.html">
@@ -22,6 +22,13 @@
 <tr><td><code>ct_carikodu</code></td><td>Account the collateral belongs to</td><td>nvarchar</td></tr>
 <tr><td><code>ct_tutari</code></td><td>Collateral amount</td><td>float</td></tr>
 <tr><td><code>ct_vade</code></td><td>Expiry date of the collateral</td><td>datetime</td></tr>
+<tr><td><code>ct_DovizCinsi</code></td><td>Currency of the collateral</td><td>tinyint</td></tr>
+<tr><td><code>ct_icerigi</code></td><td>Kind of collateral *</td><td>tinyint</td></tr>
+<tr><td><code>ct_GirisTarihi</code></td><td>Date the collateral was received</td><td>datetime</td></tr>
+<tr><td><code>ct_GecerliFirma</code></td><td>Company the collateral is valid for</td><td>int</td></tr>
+<tr><td><code>ct_srmrkkodu</code></td><td>Responsibility center code</td><td>nvarchar</td></tr>
+<tr><td><code>ct_bgevrakno_seri</code></td><td>Series of the linked document</td><td>nvarchar</td></tr>
+<tr><td><code>ct_bgevrakno_sira</code></td><td>Sequence number of the linked document</td><td>int</td></tr>
 <tr><td><code>ct_iptal</code></td><td>1 if the record is canceled</td><td>bit</td></tr>
 </tbody></table>
 <h2>Related tables</h2>

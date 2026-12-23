@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RAKIP_STOKLAR tablosu: İzlenen rakip ürünler | Mikro ERP</title>
+<meta name="description" content="Mikro ERP RAKIP_STOKLAR tablosu: İzlenen rakip ürünler. 27 alanın Türkçe açıklaması ve tipi: raks_Guid, raks_kod, raks_isim, raks_sat_cari_kod, raks_cins, raks_doviz_cinsi.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/RAKIP_STOKLAR.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/RAKIP_STOKLAR.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/RAKIP_STOKLAR.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "RAKIP_STOKLAR", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/RAKIP_STOKLAR.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m2">Stok Kartları</a></nav>
+<h1><code>RAKIP_STOKLAR</code> tablosu</h1>
+<p>İzlenen rakip ürünler. Mikro ERP veritabanında, Stok Kartları modülünde yer alır.</p>
+<p class="not">2, 3 ve 4 numaralı birimler için aynı alanlar vardır: <code>raks_birim2_ad</code>, <code>raks_birim2_katsayi</code> gibi.</p>
+<p>Birincil anahtar: <code>raks_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>raks_Guid</code></td><td>Kaydın anahtarı (v16 ve sonrası)</td><td>uniqueidentifier</td></tr>
+<tr><td><code>raks_kod</code></td><td>Rakip ürünün kodu</td><td>nvarchar</td></tr>
+<tr><td><code>raks_isim</code></td><td>Rakip ürünün adı</td><td>nvarchar</td></tr>
+<tr><td><code>raks_sat_cari_kod</code></td><td>Ürünü satan cari</td><td>nvarchar</td></tr>
+<tr><td><code>raks_cins</code></td><td>Ürünün cinsi *</td><td>tinyint</td></tr>
+<tr><td><code>raks_doviz_cinsi</code></td><td>Ürünün döviz cinsi</td><td>tinyint</td></tr>
+<tr><td><code>raks_birim1_ad</code></td><td>1. birimin adı</td><td>nvarchar</td></tr>
+<tr><td><code>raks_birim1_katsayi</code></td><td>1. birimin katsayısı</td><td>float</td></tr>
+<tr><td><code>raks_birim1_agirlik</code></td><td>1. birimin ağırlığı</td><td>float</td></tr>
+<tr><td><code>raks_birim1_en</code></td><td>1. birimin eni</td><td>float</td></tr>
+<tr><td><code>raks_birim1_boy</code></td><td>1. birimin boyu</td><td>float</td></tr>
+<tr><td><code>raks_birim1_yuksekli</code></td><td>1. birimin yüksekliği</td><td>float</td></tr>
+<tr><td><code>raks_birim1_dara</code></td><td>1. birimin darası</td><td>float</td></tr>
+<tr><td><code>raks_karorani</code></td><td>Kâr oranı</td><td>float</td></tr>
+<tr><td><code>raks_reyon_kodu</code></td><td>Reyon kodu</td><td>nvarchar</td></tr>
+<tr><td><code>raks_ambalaj_kodu</code></td><td>Ambalaj kodu</td><td>nvarchar</td></tr>
+<tr><td><code>raks_biz_stok_kodu</code></td><td>Bizdeki karşılığı olan stok</td><td>nvarchar</td></tr>
+<tr><td><code>raks_satisfiat</code></td><td>Rakibin satış fiyatı</td><td>float</td></tr>
+<tr><td><code>raks_fiat_doviz</code></td><td>Fiyatın döviz cinsi</td><td>tinyint</td></tr>
+<tr><td><code>raks_fiat_opno</code></td><td>Fiyatın ödeme planı numarası</td><td>int</td></tr>
+<tr><td><code>raks_fiat_iskonto</code></td><td>Fiyata uygulanan iskonto kodu</td><td>nvarchar</td></tr>
+<tr><td><code>raks_kdvdahil</code></td><td>Fiyat KDV dahilse 1</td><td>bit</td></tr>
+<tr><td><code>raks_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
+<tr><td><code>raks_create_user</code></td><td>Kaydı açan kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>raks_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>
+<tr><td><code>raks_lastup_user</code></td><td>Son değiştiren kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>raks_lastup_date</code></td><td>Son değişiklik tarihi ve saati</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>raks_biz_stok_kodu</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = raks_biz_stok_kodu</td></tr>
+<tr><td><code>raks_sat_cari_kod</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = raks_sat_cari_kod</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/03-stok-kartlari.md#rakip_stoklar">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/RAKIP_STOKLAR.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

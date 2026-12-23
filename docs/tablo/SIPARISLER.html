@@ -59,7 +59,7 @@
 <tr><td><code>sip_aciklama</code></td><td>Açıklama</td><td>nvarchar</td></tr>
 <tr><td><code>sip_aciklama2</code></td><td>İkinci açıklama</td><td>nvarchar</td></tr>
 <tr><td><code>sip_depono</code></td><td>Depo numarası</td><td>int</td></tr>
-<tr><td><code>sip_OnaylayanKulNo</code></td><td>Onaylayan kullanıcının numarası; 0 ise onaylanmamıştır</td><td>int</td></tr>
+<tr><td><code>sip_OnaylayanKulNo</code></td><td>Onaylayan kullanıcının numarası; 0 ise onaylanmamıştır</td><td>smallint</td></tr>
 <tr><td><code>sip_vergisiz_fl</code></td><td>KDV uygulanmıyorsa 1</td><td>bit</td></tr>
 <tr><td><code>sip_kapat_fl</code></td><td>Sipariş kapatıldıysa 1; kalan miktar artık beklenmez</td><td>bit</td></tr>
 <tr><td><code>sip_promosyon_fl</code></td><td>Promosyon satırıysa 1</td><td>bit</td></tr>
@@ -147,7 +147,7 @@
 <tr><td><code>sip_projekodu</code></td><td><a href="PROJELER.html"><code>PROJELER</code></a></td><td>pro_kodu = sip_projekodu</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="STOK_HAREKETLERI.html"><code>STOK_HAREKETLERI</code></a></p>
+<p><a href="STOK_HAREKETLERI.html"><code>STOK_HAREKETLERI</code></a>, <a href="BEDEN_HAREKETLERI.html"><code>BEDEN_HAREKETLERI</code></a></p>
 <p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/06-siparis-ve-teklif.md#siparisler">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MASRAF_HESAPLARI table: Expense cards | Mikro ERP</title>
-<meta name="description" content="Mikro ERP table MASRAF_HESAPLARI: Expense cards. Descriptions and types of its 16 fields: his_Guid, his_kod, his_isim, his_muhkod, his_dovcinsi, his_yabanci_isim.">
+<meta name="description" content="Mikro ERP table MASRAF_HESAPLARI: Expense cards. Descriptions and types of its 18 fields: his_Guid, his_kod, his_isim, his_muhkod, his_dovcinsi, his_yabanci_isim.">
 <link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/MASRAF_HESAPLARI.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/MASRAF_HESAPLARI.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/MASRAF_HESAPLARI.html">
@@ -27,11 +27,13 @@
 <tr><td><code>his_muhkod</code></td><td>G/L account code</td><td>nvarchar</td></tr>
 <tr><td><code>his_dovcinsi</code></td><td>Currency</td><td>tinyint</td></tr>
 <tr><td><code>his_yabanci_isim</code></td><td>Name in a foreign language</td><td>nvarchar</td></tr>
-<tr><td><code>his_KDV</code></td><td>VAT information</td><td>-</td></tr>
+<tr><td><code>his_KDV</code></td><td>VAT information</td><td>tinyint</td></tr>
 <tr><td><code>his_birim_ad</code></td><td>Unit name</td><td>nvarchar</td></tr>
 <tr><td><code>his_grupkod</code></td><td>Expense group code</td><td>nvarchar</td></tr>
 <tr><td><code>his_sinifkod</code></td><td>Expense class code</td><td>nvarchar</td></tr>
 <tr><td><code>his_tipkod</code></td><td>Expense type code</td><td>nvarchar</td></tr>
+<tr><td><code>his_kkeg_muhkod</code></td><td>Non-deductible expense account</td><td>nvarchar</td></tr>
+<tr><td><code>his_ilavemasmuhkod</code></td><td>Additional expense account</td><td>nvarchar</td></tr>
 <tr><td><code>his_iptal</code></td><td>1 if the record is canceled</td><td>bit</td></tr>
 <tr><td><code>his_create_user</code></td><td>Number of the user who created the record</td><td>smallint</td></tr>
 <tr><td><code>his_create_date</code></td><td>Date and time the record was created</td><td>datetime</td></tr>

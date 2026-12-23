@@ -1,17 +1,20 @@
 # Cari Hesaplar Modülü
 
-[← Ana sayfa](../README.md) · 8 tablo
+[← Ana sayfa](../README.md) · 11 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
 | [`CARI_HESAPLAR`](#cari_hesaplar) | Cari hesap kartları: müşteri, satıcı ve diğer cariler | 148 |
 | [`CARI_HESAP_ADRESLERI`](#cari_hesap_adresleri) | Carilerin fatura, sevk ve diğer adresleri; bir carinin birden çok adresi olabilir | 36 |
-| [`CARI_HESAP_YETKILILERI`](#cari_hesap_yetkilileri) | Carilerin yetkili kişileri ve iletişim bilgileri | 21 |
+| [`CARI_HESAP_YETKILILERI`](#cari_hesap_yetkilileri) | Carilerin yetkili kişileri ve iletişim bilgileri | 27 |
 | [`CARI_PERSONEL_TANIMLARI`](#cari_personel_tanimlari) | Satış temsilcisi, satın almacı ve benzeri cari personel kartları | 43 |
-| [`CARI_HESAP_GRUPLARI`](#cari_hesap_gruplari) | Cari grup tanımları | 7 |
+| [`CARI_HESAP_GRUPLARI`](#cari_hesap_gruplari) | Cari grup tanımları | 8 |
 | [`CARI_HESAP_BOLGELERI`](#cari_hesap_bolgeleri) | Cari bölge tanımları | 2 |
-| [`CARI_HESAP_TEMINATLARI`](#cari_hesap_teminatlari) | Carilerden alınan veya verilen teminatlar | 4 |
+| [`CARI_HESAP_TEMINATLARI`](#cari_hesap_teminatlari) | Carilerden alınan veya verilen teminatlar | 11 |
 | [`ADAY_CARI_HESAPLAR`](#aday_cari_hesaplar) | Henüz cari kart açılmamış aday müşteriler | 31 |
+| [`CARI_HESAP_SOZLESMELERI`](#cari_hesap_sozlesmeleri) | Carilerle yapılan sözleşmeler | 12 |
+| [`CARI_HESAP_TASIT_PLAKALARI`](#cari_hesap_tasit_plakalari) | Carilere ait araç plakaları | 9 |
+| [`CARI_MUSTAHSIL_TANIMLARI`](#cari_mustahsil_tanimlari) | Müstahsil (üretici) carilerin ek bilgileri | 32 |
 
 ## CARI_HESAPLAR
 
@@ -135,7 +138,7 @@ Cari hesap kartları: müşteri, satıcı ve diğer cariler
 | `cari_etiket_bas_fl` | bit |  | Adres etiketi basılacaksa 1 |
 | `cari_Detay_incele_flg` | bit |  | Carinin ayrıntılı izlenip izlenmeyeceği * |
 | `cari_POS_ongpesyuzde` | float |  | Taksitli satışta öngörülen peşinat yüzdesi |
-| `cari_POS_ongtaksayi` | - |  | Taksitli satışta öngörülen taksit sayısı |
+| `cari_POS_ongtaksayi` | float |  | Taksitli satışta öngörülen taksit sayısı |
 | `cari_POS_ongIskOran` | float |  | Satış noktasında öngörülen iskonto oranı |
 | `cari_KabEdFCekTutar` | float |  | Kabul edilecek firma çeki tutarı |
 | `cari_hal_caritip` | tinyint |  | Hal işlemlerinde carinin türü |
@@ -269,6 +272,12 @@ Carilerin yetkili kişileri ve iletişim bilgileri
 | `mye_unvan` | tinyint |  | Ünvan bilgisi, kod olarak * |
 | `mye_tc_kimlikno` | nvarchar |  | T.C. kimlik numarası; kişisel veridir |
 | `mye_dogum_yeri` | nvarchar |  | Doğum yeri |
+| `mye_hitap` | tinyint |  | Hitap şekli * |
+| `mye_vergi_dairesi` | nvarchar |  | Vergi dairesi |
+| `mye_vergi_kimlikno` | nvarchar |  | Vergi kimlik numarası |
+| `mye_mutabakat_yetkilisi_fl` | bit |  | Mutabakat yetkilisiyse 1 |
+| `mye_sosyal_linkedin` | nvarchar |  | LinkedIn adresi |
+| `mye_sosyal_webadresi` | nvarchar |  | Web adresi |
 | `mye_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `mye_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `mye_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
@@ -354,6 +363,7 @@ Cari grup tanımları
 |---|---|---|---|
 | `crg_kod` | nvarchar |  | Grup kodu |
 | `crg_isim` | nvarchar |  | Grup adı |
+| `crg_muhasebe_kodu` | nvarchar |  | Gruba ait muhasebe kodu |
 | `crg_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `crg_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `crg_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
@@ -382,6 +392,13 @@ Carilerden alınan veya verilen teminatlar
 | `ct_carikodu` | nvarchar |  | Teminatın ait olduğu cari |
 | `ct_tutari` | float |  | Teminat tutarı |
 | `ct_vade` | datetime |  | Teminatın geçerlilik bitişi |
+| `ct_DovizCinsi` | tinyint |  | Teminatın döviz cinsi |
+| `ct_icerigi` | tinyint |  | Teminatın türü * |
+| `ct_GirisTarihi` | datetime |  | Teminatın giriş tarihi |
+| `ct_GecerliFirma` | int |  | Teminatın geçerli olduğu firma |
+| `ct_srmrkkodu` | nvarchar |  | Sorumluluk merkezi kodu |
+| `ct_bgevrakno_seri` | nvarchar |  | Bağlı evrakın serisi |
+| `ct_bgevrakno_sira` | int |  | Bağlı evrakın sıra numarası |
 | `ct_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 
 **İlişkiler**
@@ -439,3 +456,109 @@ Henüz cari kart açılmamış aday müşteriler
 | `adaycr_temsilci_kodu` | [`CARI_PERSONEL_TANIMLARI`](#cari_personel_tanimlari) | cari_per_kod = adaycr_temsilci_kodu |
 | `adaycr_grup_kodu` | [`CARI_HESAP_GRUPLARI`](#cari_hesap_gruplari) | crg_kod = adaycr_grup_kodu |
 | `adaycr_bolge_kodu` | [`CARI_HESAP_BOLGELERI`](#cari_hesap_bolgeleri) | bol_kod = adaycr_bolge_kodu |
+
+## CARI_HESAP_SOZLESMELERI
+
+Carilerle yapılan sözleşmeler
+
+**Birincil anahtar:** `csoz_Guid`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `csoz_Guid` | uniqueidentifier |  | Kaydın anahtarı (v16 ve sonrası) |
+| `csoz_sozlesmekodu` | nvarchar |  | Sözleşme kodu |
+| `csoz_sozlesmeaciklamasi` | nvarchar |  | Sözleşmenin açıklaması |
+| `csoz_baglicarikod` | nvarchar |  | Sözleşmenin bağlı olduğu cari |
+| `csoz_sozlesmebaslamatarihi` | datetime |  | Sözleşmenin başlangıç tarihi |
+| `csoz_sozlesmebitistarihi` | datetime |  | Sözleşmenin bitiş tarihi |
+| `csoz_sozlesmeuygulama` | tinyint |  | Sözleşmenin uygulama şekli * |
+| `csoz_iptal` | bit |  | Kayıt iptal edildiyse 1 |
+| `csoz_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
+| `csoz_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
+| `csoz_lastup_user` | smallint |  | Son değiştiren kullanıcının numarası |
+| `csoz_lastup_date` | datetime |  | Son değişiklik tarihi ve saati |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `csoz_baglicarikod` | [`CARI_HESAPLAR`](#cari_hesaplar) | cari_kod = csoz_baglicarikod |
+
+## CARI_HESAP_TASIT_PLAKALARI
+
+Carilere ait araç plakaları
+
+**Birincil anahtar:** `plk_Guid`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `plk_Guid` | uniqueidentifier |  | Kaydın anahtarı (v16 ve sonrası) |
+| `plk_kod` | nvarchar |  | Plaka |
+| `plk_arac` | nvarchar |  | Aracın tanımı |
+| `plk_musterikodu` | nvarchar |  | Aracın ait olduğu cari |
+| `plk_iptal` | bit |  | Kayıt iptal edildiyse 1 |
+| `plk_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
+| `plk_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
+| `plk_lastup_user` | smallint |  | Son değiştiren kullanıcının numarası |
+| `plk_lastup_date` | datetime |  | Son değişiklik tarihi ve saati |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `plk_musterikodu` | [`CARI_HESAPLAR`](#cari_hesaplar) | cari_kod = plk_musterikodu |
+
+## CARI_MUSTAHSIL_TANIMLARI
+
+Müstahsil (üretici) carilerin ek bilgileri
+
+**Birincil anahtar:** `Cm_Guid`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `Cm_Guid` | uniqueidentifier |  | Kaydın anahtarı (v16 ve sonrası) |
+| `Cm_carikodu` | nvarchar |  | Müstahsilin cari kodu |
+| `Cm_Bagkurlu` | bit |  | Müstahsil Bağ-Kur'luysa 1 |
+| `Cm_BagkurBasTar` | datetime |  | Bağ-Kur başlangıç tarihi |
+| `Cm_BagkurBitTar` | datetime |  | Bağ-Kur bitiş tarihi |
+| `Cm_BagkurNo` | nvarchar |  | Bağ-Kur numarası |
+| `Cm_BabaAdi` | nvarchar |  | Baba adı |
+| `Cm_DogumYer` | nvarchar |  | Doğum yeri |
+| `Cm_DogumTar` | datetime |  | Doğum tarihi |
+| `Cm_SosGuvDurumu` | nvarchar |  | Sosyal güvenlik durumu |
+| `Cm_Donum` | float |  | Ekili arazinin dönüm olarak büyüklüğü * |
+| `Cm_CuzdanNo` | nvarchar |  | Müstahsil cüzdanının numarası * |
+| `Cm_FabrikaKodu` | nvarchar |  | Fabrika kodu |
+| `Cm_FabrikaAdi` | nvarchar |  | Fabrika adı |
+| `Cm_RuhsatNo` | nvarchar |  | Ruhsat numarası |
+| `Cm_BelgeNo` | nvarchar |  | Belge numarası |
+| `Cm_GecerlilikTarihi` | datetime |  | Belgenin geçerlilik tarihi |
+| `Cm_ZiraatOdasi` | nvarchar |  | Bağlı olduğu ziraat odası |
+| `Cm_TCKimlikNo` | nvarchar |  | T.C. kimlik numarası |
+| `Cm_Kooperatif` | nvarchar |  | Üyesi olduğu kooperatif |
+| `Cm_UrunBirligi` | nvarchar |  | Üyesi olduğu ürün birliği |
+| `Cm_HastaliktanAriBelgesi` | bit |  | Hastalıktan ari işletme belgesi varsa 1 |
+| `Cm_ABSertifikasi` | bit |  | AB sertifikası varsa 1 |
+| `Cm_DamizlikPrimi` | bit |  | Damızlık primi alıyorsa 1 |
+| `Cm_TesvikAliyor` | bit |  | Teşvik alıyorsa 1 |
+| `Cm_MuafiyetBaslangic` | datetime |  | Muafiyetin başlangıç tarihi |
+| `Cm_MuafiyetBitis` | datetime |  | Muafiyetin bitiş tarihi |
+| `Cm_iptal` | bit |  | Kayıt iptal edildiyse 1 |
+| `Cm_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
+| `Cm_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
+| `Cm_lastup_user` | smallint |  | Son değiştiren kullanıcının numarası |
+| `Cm_lastup_date` | datetime |  | Son değişiklik tarihi ve saati |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Cm_carikodu` | [`CARI_HESAPLAR`](#cari_hesaplar) | cari_kod = Cm_carikodu |
+
+> Kimlik ve sigorta bilgileri kişisel veridir; rapora yalnızca gerekliyse alın.

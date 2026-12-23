@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>STOK_SATIS_FIYAT_LISTE_TANIMLARI tablosu: Satış fiyat listesi tanımları | Mikro ERP</title>
-<meta name="description" content="Mikro ERP STOK_SATIS_FIYAT_LISTE_TANIMLARI tablosu: Satış fiyat listesi tanımları. 15 alanın Türkçe açıklaması ve tipi: sfl_Guid, sfl_sirano, sfl_aciklama, sfl_fiyatuygulama, sfl_fiyatformul, sfl_kdvdahil.">
+<meta name="description" content="Mikro ERP STOK_SATIS_FIYAT_LISTE_TANIMLARI tablosu: Satış fiyat listesi tanımları. 23 alanın Türkçe açıklaması ve tipi: sfl_Guid, sfl_sirano, sfl_aciklama, sfl_fiyatuygulama, sfl_fiyatformul, sfl_kdvdahil.">
 <link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/STOK_SATIS_FIYAT_LISTE_TANIMLARI.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/STOK_SATIS_FIYAT_LISTE_TANIMLARI.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/STOK_SATIS_FIYAT_LISTE_TANIMLARI.html">
@@ -30,6 +30,14 @@
 <tr><td><code>sfl_sontarih</code></td><td>Listenin geçerlilik bitişi</td><td>datetime</td></tr>
 <tr><td><code>sfl_odepluygulama</code></td><td>Ödeme planı uygulama biçimi</td><td>tinyint</td></tr>
 <tr><td><code>sfl_odeplformul</code></td><td>Ödeme planı formülü</td><td>nvarchar</td></tr>
+<tr><td><code>sfl_sabit_odeme_plani</code></td><td>Listenin sabit ödeme planı</td><td>int</td></tr>
+<tr><td><code>sfl_doviz_uygulama</code></td><td>Dövizin nasıl uygulanacağı *</td><td>tinyint</td></tr>
+<tr><td><code>sfl_sabit_doviz</code></td><td>Listenin sabit döviz cinsi</td><td>tinyint</td></tr>
+<tr><td><code>sfl_sabit_kur</code></td><td>Listenin sabit kuru</td><td>float</td></tr>
+<tr><td><code>sfl_iskonto_uygulama</code></td><td>İskontonun nasıl uygulanacağı *</td><td>tinyint</td></tr>
+<tr><td><code>sfl_sabit_iskonto</code></td><td>Listenin sabit iskonto kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sfl_otvdahil</code></td><td>Fiyata ÖTV dahilse 1</td><td>bit</td></tr>
+<tr><td><code>sfl_oivdahil</code></td><td>Fiyata ÖİV dahilse 1</td><td>bit</td></tr>
 <tr><td><code>sfl_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
 <tr><td><code>sfl_create_user</code></td><td>Kaydı açan kullanıcının numarası</td><td>smallint</td></tr>
 <tr><td><code>sfl_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>
