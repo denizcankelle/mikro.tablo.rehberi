@@ -2,6 +2,10 @@
 
 Sürüm numarası: ilk sayı yapı değişince, ikinci sayı içerik eklenince, üçüncü sayı küçük düzeltmelerde artar.
 
+## 1.4.0 (2026-12-23)
+
+- 4 yeni rapor: kârlılık, stok devir hızı, satınalma performansı, KDV kontrolü
+
 ## 1.3.0 (2026-12-23)
 
 - 194 tablonun daha adı ve ne işe yaradığı eklendi, 5 yeni modülde toplandı: insan kaynakları ve eğitim; kira, AVM ve akaryakıt istasyonu; üretim, bakım ve servis; muhasebe, vergi ve UFRS; satış, stok ve sistem

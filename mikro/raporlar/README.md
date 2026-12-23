@@ -22,6 +22,10 @@
 | [Firma çek ödeme takvimi](16-firma-cek-odeme-takvimi.sql) | Kendi çek ve senetlerimizin ay bazında ödeme tutarı |
 | [Son alış ve satış fiyatı](17-son-alis-ve-satis-fiyati.sql) | Son alış fiyatı ile liste satış fiyatının karşılaştırması |
 | [İş emri ilerlemesi](18-is-emri-ilerleme.sql) | Aktif iş emirlerinde operasyon bazında planlanan ve tamamlanan miktar |
+| [Ürün kârlılığı](19-urun-karliligi.sql) | Ürün bazında net satış, maliyet, kâr ve kâr yüzdesi |
+| [Stok devir hızı](20-stok-devir-hizi.sql) | Dönem çıkışının ortalama stoka oranı ve stokta kalma günü |
+| [Satınalma performansı](21-satinalma-performansi.sql) | Satıcı bazında zamanında teslim, gecikme ve karşılama oranı |
+| [KDV kontrolü](22-kdv-kontrolu.sql) | Bilinen KDV oranlarına uymayan stok satırları |
 
 ## Çalıştırmadan önce
 

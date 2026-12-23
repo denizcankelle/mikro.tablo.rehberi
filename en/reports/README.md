@@ -22,6 +22,10 @@
 | [Company check payment schedule](16-firma-cek-odeme-takvimi.sql) | Our own checks and promissory notes payable by month |
 | [Last purchase and sales price](17-son-alis-ve-satis-fiyati.sql) | Last purchase price compared with the list sales price |
 | [Work order progress](18-is-emri-ilerleme.sql) | Planned and completed quantity by operation on active work orders |
+| [Item profitability](19-urun-karliligi.sql) | Net sales, cost, profit and margin by item |
+| [Inventory turnover](20-stok-devir-hizi.sql) | Issues divided by average stock, and days on hand |
+| [Purchasing performance](21-satinalma-performansi.sql) | On-time delivery, delay and fill rate by vendor |
+| [VAT check](22-kdv-kontrolu.sql) | Stock lines that match no known VAT rate |
 
 ## Before you run them
 
