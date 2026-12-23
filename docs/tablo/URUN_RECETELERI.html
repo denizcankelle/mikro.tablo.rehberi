@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>URUN_RECETELERI tablosu: Ürün reçeteleri (ürün ağacı) satırları | Mikro ERP</title>
+<meta name="description" content="Mikro ERP URUN_RECETELERI tablosu: Ürün reçeteleri (ürün ağacı) satırları. 16 alanın Türkçe açıklaması ve tipi: rec_Guid, rec_anakod, rec_anabirim, rec_anamiktar, rec_satirno, rec_tuketim_kod.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/URUN_RECETELERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "URUN_RECETELERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/URUN_RECETELERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m8">Üretim</a></nav>
+<h1><code>URUN_RECETELERI</code> tablosu</h1>
+<p>Ürün reçeteleri (ürün ağacı) satırları. Mikro ERP veritabanında, Üretim modülünde yer alır.</p>
+<p class="not">Yarı mamulün kendi reçetesi de aynı tabloda, <code>rec_anakod</code> alanında yarı mamul koduyla durur. Çok seviyeli ağaç için özyinelemeli sorgu gerekir.</p>
+<p>Birincil anahtar: <code>rec_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>rec_Guid</code></td><td>Kaydın anahtarı (v16 ve sonrası); v15&#x27;te yerine <code>rec_RECno</code> bulunur</td><td>uniqueidentifier</td></tr>
+<tr><td><code>rec_anakod</code></td><td>Üretilen ürünün stok kodu</td><td>nvarchar</td></tr>
+<tr><td><code>rec_anabirim</code></td><td>Ürünün birim sırası</td><td>tinyint</td></tr>
+<tr><td><code>rec_anamiktar</code></td><td>Reçetenin geçerli olduğu ürün miktarı</td><td>float</td></tr>
+<tr><td><code>rec_satirno</code></td><td>Satır numarası</td><td>int</td></tr>
+<tr><td><code>rec_tuketim_kod</code></td><td>Tüketilen stokun kodu</td><td>nvarchar</td></tr>
+<tr><td><code>rec_tuketim_birim</code></td><td>Tüketilen stokun birim sırası</td><td>tinyint</td></tr>
+<tr><td><code>rec_tuketim_miktar</code></td><td>Tüketim miktarı</td><td>float</td></tr>
+<tr><td><code>rec_uretim_tuketim</code></td><td>Satırın yönü (üretim veya tüketim)</td><td>-</td></tr>
+<tr><td><code>rec_depono</code></td><td>Depo numarası</td><td>int</td></tr>
+<tr><td><code>rec_aciklama</code></td><td>Açıklama</td><td>nvarchar</td></tr>
+<tr><td><code>rec_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
+<tr><td><code>rec_create_user</code></td><td>Kaydı açan kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>rec_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>
+<tr><td><code>rec_lastup_user</code></td><td>Son değiştiren kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>rec_lastup_date</code></td><td>Son değişiklik tarihi ve saati</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>rec_anakod</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = rec_anakod</td></tr>
+<tr><td><code>rec_tuketim_kod</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = rec_tuketim_kod</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/09-uretim.md#urun_receteleri">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

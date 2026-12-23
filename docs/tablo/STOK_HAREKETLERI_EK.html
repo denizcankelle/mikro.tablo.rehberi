@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>STOK_HAREKETLERI_EK tablosu: Stok hareketinin ek bilgileri; ana kayda anahtarla bağlanır | Mikro ERP</title>
+<meta name="description" content="Mikro ERP STOK_HAREKETLERI_EK tablosu: Stok hareketinin ek bilgileri; ana kayda anahtarla bağlanır. 7 alanın Türkçe açıklaması ve tipi: sthek_Guid, sthek_related_uid, sthek_iptal, sthek_create_user, sthek_create_date, sthek_lastup_user.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/STOK_HAREKETLERI_EK.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "STOK_HAREKETLERI_EK", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/STOK_HAREKETLERI_EK.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m3">Stok Hareketleri ve Depo</a></nav>
+<h1><code>STOK_HAREKETLERI_EK</code> tablosu</h1>
+<p>Stok hareketinin ek bilgileri; ana kayda anahtarla bağlanır. Mikro ERP veritabanında, Stok Hareketleri ve Depo modülünde yer alır.</p>
+<p>Birincil anahtar: <code>sthek_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>sthek_Guid</code></td><td>Kaydın anahtarı (v16 ve sonrası); v15&#x27;te yerine <code>sthek_RECno</code> bulunur</td><td>uniqueidentifier</td></tr>
+<tr><td><code>sthek_related_uid</code></td><td>Ait olduğu stok hareketinin anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>sthek_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
+<tr><td><code>sthek_create_user</code></td><td>Kaydı açan kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>sthek_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>
+<tr><td><code>sthek_lastup_user</code></td><td>Son değiştiren kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>sthek_lastup_date</code></td><td>Son değişiklik tarihi ve saati</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>sthek_related_uid</code></td><td><a href="STOK_HAREKETLERI.html"><code>STOK_HAREKETLERI</code></a></td><td>sth_Guid = sthek_related_uid</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/04-stok-hareketleri-ve-depo.md#stok_hareketleri_ek">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

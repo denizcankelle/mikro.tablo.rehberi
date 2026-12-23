@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ODEME_EMIRLERI tablosu: Çek, senet, havale, ödeme emri ve kredi kartı kayıtları | Mikro ERP</title>
+<meta name="description" content="Mikro ERP ODEME_EMIRLERI tablosu: Çek, senet, havale, ödeme emri ve kredi kartı kayıtları. 54 alanın Türkçe açıklaması ve tipi: sck_Guid, sck_firmano, sck_subeno, sck_tip, sck_refno, sck_bankano.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/ODEME_EMIRLERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ODEME_EMIRLERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/ODEME_EMIRLERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m1">Cari Hareketler ve Ödeme</a></nav>
+<h1><code>ODEME_EMIRLERI</code> tablosu</h1>
+<p>Çek, senet, havale, ödeme emri ve kredi kartı kayıtları. Mikro ERP veritabanında, Cari Hareketler ve Ödeme modülünde yer alır.</p>
+<p class="not">Çek veya senedin giriş, ciro ve tahsil hareketleri <code>CARI_HESAP_HAREKETLERI</code> tablosunda aynı referans numarasıyla (<code>cha_trefno</code>) izlenir.</p>
+<p>Birincil anahtar: <code>sck_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>sck_Guid</code></td><td>Kaydın anahtarı (v16 ve sonrası); v15&#x27;te yerine <code>sck_RECno</code> bulunur</td><td>uniqueidentifier</td></tr>
+<tr><td><code>sck_firmano</code></td><td>Firma numarası</td><td>int</td></tr>
+<tr><td><code>sck_subeno</code></td><td>Şube numarası</td><td>int</td></tr>
+<tr><td><code>sck_tip</code></td><td>Kıymetin türü: 0 müşteri çeki, 1 müşteri senedi, 2 firma çeki, 3 firma senedi, 6 müşteri kredi kartı gibi</td><td>tinyint</td></tr>
+<tr><td><code>sck_refno</code></td><td>Programın verdiği referans numarası; tipiyle birlikte kaydı tanımlar</td><td>nvarchar</td></tr>
+<tr><td><code>sck_bankano</code></td><td>Banka kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sck_borclu</code></td><td>Borçlunun adı</td><td>nvarchar</td></tr>
+<tr><td><code>sck_vdaire_no</code></td><td>Borçlunun vergi dairesi ve numarası</td><td>nvarchar</td></tr>
+<tr><td><code>sck_vade</code></td><td>Vade tarihi</td><td>datetime</td></tr>
+<tr><td><code>sck_tutar</code></td><td>Tutar</td><td>float</td></tr>
+<tr><td><code>sck_doviz</code></td><td>Döviz cinsi</td><td>tinyint</td></tr>
+<tr><td><code>sck_odenen</code></td><td>Ödenen kısım</td><td>float</td></tr>
+<tr><td><code>sck_degerleme_islendi</code></td><td>Değerlemesinin yapılıp yapılmadığı</td><td>tinyint</td></tr>
+<tr><td><code>sck_banka_adres1</code></td><td>Banka adı</td><td>nvarchar</td></tr>
+<tr><td><code>sck_sube_adres2</code></td><td>Banka şubesi</td><td>nvarchar</td></tr>
+<tr><td><code>sck_borclu_tel</code></td><td>Borçlunun telefonu</td><td>nvarchar</td></tr>
+<tr><td><code>sck_hesapno_sehir</code></td><td>Hesap numarası veya şehir</td><td>nvarchar</td></tr>
+<tr><td><code>sck_no</code></td><td>Çek veya senedin üzerindeki numara</td><td>nvarchar</td></tr>
+<tr><td><code>sck_duzen_tarih</code></td><td>Düzenlenme tarihi</td><td>datetime</td></tr>
+<tr><td><code>sck_sahip_cari_cins</code></td><td>Kıymeti veren hesabın cinsi</td><td>tinyint</td></tr>
+<tr><td><code>sck_sahip_cari_kodu</code></td><td>Kıymeti veren carinin kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sck_sahip_cari_grupno</code></td><td>Kıymeti veren carinin döviz grubu</td><td>tinyint</td></tr>
+<tr><td><code>sck_nerede_cari_cins</code></td><td>Kıymetin şu an bulunduğu hesabın cinsi</td><td>tinyint</td></tr>
+<tr><td><code>sck_nerede_cari_kodu</code></td><td>Kıymetin şu an bulunduğu hesabın kodu (kasa, banka veya ciro edilen cari)</td><td>nvarchar</td></tr>
+<tr><td><code>sck_nerede_cari_grupno</code></td><td>Bulunduğu hesabın döviz grubu</td><td>tinyint</td></tr>
+<tr><td><code>sck_ilk_hareket_tarihi</code></td><td>İlk hareketinin tarihi</td><td>datetime</td></tr>
+<tr><td><code>sck_ilk_evrak_seri</code></td><td>İlk evrakının serisi</td><td>nvarchar</td></tr>
+<tr><td><code>sck_ilk_evrak_sira_no</code></td><td>İlk evrakının sıra numarası</td><td>int</td></tr>
+<tr><td><code>sck_ilk_evrak_satir_no</code></td><td>İlk evrakındaki satır numarası</td><td>int</td></tr>
+<tr><td><code>sck_son_hareket_tarihi</code></td><td>Son hareketinin tarihi</td><td>datetime</td></tr>
+<tr><td><code>sck_doviz_kur</code></td><td>Döviz kuru</td><td>float</td></tr>
+<tr><td><code>sck_sonpoz</code></td><td>Son pozisyon: 0 portföyde, 1 ciro edildi, 2 tahsilde, 3 teminatta, 10 ödendi gibi</td><td>tinyint</td></tr>
+<tr><td><code>sck_imza</code></td><td>0 kendi çeki, 1 müşterisinin çeki</td><td>tinyint</td></tr>
+<tr><td><code>sck_srmmrk</code></td><td>Sorumluluk merkezi kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sck_kesideyeri</code></td><td>Keşide yeri</td><td>nvarchar</td></tr>
+<tr><td><code>Sck_TCMB_Banka_kodu</code></td><td>Bankanın Merkez Bankası kodu</td><td>nvarchar</td></tr>
+<tr><td><code>Sck_TCMB_Sube_kodu</code></td><td>Şubenin Merkez Bankası kodu</td><td>nvarchar</td></tr>
+<tr><td><code>Sck_TCMB_il_kodu</code></td><td>Şubenin il kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sck_projekodu</code></td><td>Proje kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sck_masraf1</code></td><td>Birinci masraf tutarı</td><td>float</td></tr>
+<tr><td><code>sck_masraf2</code></td><td>İkinci masraf tutarı</td><td>float</td></tr>
+<tr><td><code>sck_odul_katkisi_tutari</code></td><td>Kart işleminde ödül katkısı tutarı</td><td>float</td></tr>
+<tr><td><code>sck_servis_komisyon_tutari</code></td><td>Kart işleminde komisyon tutarı</td><td>float</td></tr>
+<tr><td><code>sck_kredi_karti_tipi</code></td><td>Kredi kartının türü</td><td>tinyint</td></tr>
+<tr><td><code>sck_taksit_sayisi</code></td><td>Toplam taksit sayısı</td><td>tinyint</td></tr>
+<tr><td><code>sck_kacinci_taksit</code></td><td>Kaçıncı taksit olduğu</td><td>tinyint</td></tr>
+<tr><td><code>sck_uye_isyeri_no</code></td><td>Üye iş yeri numarası</td><td>nvarchar</td></tr>
+<tr><td><code>sck_kredi_karti_no</code></td><td>Kart numarası; raporlara alınmamalıdır</td><td>nvarchar</td></tr>
+<tr><td><code>sck_provizyon_kodu</code></td><td>Provizyon kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sck_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
+<tr><td><code>sck_create_user</code></td><td>Kaydı açan kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>sck_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>
+<tr><td><code>sck_lastup_user</code></td><td>Son değiştiren kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>sck_lastup_date</code></td><td>Son değişiklik tarihi ve saati</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>sck_sahip_cari_kodu</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = sck_sahip_cari_kodu ve sck_sahip_cari_cins = 0</td></tr>
+<tr><td><code>sck_nerede_cari_kodu</code></td><td><a href="BANKALAR.html"><code>BANKALAR</code></a></td><td>ban_kod = sck_nerede_cari_kodu ve sck_nerede_cari_cins = 2</td></tr>
+<tr><td><code>sck_nerede_cari_kodu</code></td><td><a href="KASALAR.html"><code>KASALAR</code></a></td><td>kas_kod = sck_nerede_cari_kodu ve sck_nerede_cari_cins = 4</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="CARI_HESAP_HAREKETLERI.html"><code>CARI_HESAP_HAREKETLERI</code></a></p>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/02-cari-hareketler.md#odeme_emirleri">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

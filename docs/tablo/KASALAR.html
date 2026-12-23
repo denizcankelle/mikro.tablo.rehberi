@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KASALAR tablosu: Kasa kartları; nakit dışında çek, senet ve kart kasaları da burada tutulur | Mikro ERP</title>
+<meta name="description" content="Mikro ERP KASALAR tablosu: Kasa kartları; nakit dışında çek, senet ve kart kasaları da burada tutulur. 11 alanın Türkçe açıklaması ve tipi: kas_kod, kas_isim, kas_tip, kas_firma_no, kas_muh_kod, kas_doviz_cinsi.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/KASALAR.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "KASALAR", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/KASALAR.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m6">Kasa, Banka ve Kredi</a></nav>
+<h1><code>KASALAR</code> tablosu</h1>
+<p>Kasa kartları; nakit dışında çek, senet ve kart kasaları da burada tutulur. Mikro ERP veritabanında, Kasa, Banka ve Kredi modülünde yer alır.</p>
+<p class="not">Kasa hareketleri <code>CARI_HESAP_HAREKETLERI</code> tablosunda <code>cha_cari_cins = 4</code> veya <code>cha_kasa_hizmet = 4</code> koşuluyla bulunur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>kas_kod</code></td><td>Kasa kodu</td><td>nvarchar</td></tr>
+<tr><td><code>kas_isim</code></td><td>Kasa adı</td><td>nvarchar</td></tr>
+<tr><td><code>kas_tip</code></td><td>Kasanın türü: 0 nakit, 1 çek, 3 senet, 5 verilen senet kasası gibi</td><td>tinyint</td></tr>
+<tr><td><code>kas_firma_no</code></td><td>Bağlı olduğu firma</td><td>int</td></tr>
+<tr><td><code>kas_muh_kod</code></td><td>Muhasebe hesap kodu</td><td>nvarchar</td></tr>
+<tr><td><code>kas_doviz_cinsi</code></td><td>Döviz cinsi</td><td>tinyint</td></tr>
+<tr><td><code>kas_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
+<tr><td><code>kas_create_user</code></td><td>Kaydı açan kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>kas_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>
+<tr><td><code>kas_lastup_user</code></td><td>Son değiştiren kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>kas_lastup_date</code></td><td>Son değişiklik tarihi ve saati</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>kas_muh_kod</code></td><td><a href="MUHASEBE_HESAP_PLANI.html"><code>MUHASEBE_HESAP_PLANI</code></a></td><td>muh_hesap_kod = kas_muh_kod</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="CARI_HESAP_HAREKETLERI.html"><code>CARI_HESAP_HAREKETLERI</code></a>, <a href="ODEME_EMIRLERI.html"><code>ODEME_EMIRLERI</code></a></p>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/07-kasa-ve-banka.md#kasalar">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

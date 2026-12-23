@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>STOK_HAREKETLERI tablosu: Bütün stok giriş, çıkış ve transfer satırları: irsaliye, fatura, üretim, sayım ve depo fişleri | Mikro ERP</title>
+<meta name="description" content="Mikro ERP STOK_HAREKETLERI tablosu: Bütün stok giriş, çıkış ve transfer satırları: irsaliye, fatura, üretim, sayım ve depo fişleri. 101 alanın Türkçe açıklaması ve tipi: sth_Guid, sth_firmano, sth_subeno, sth_tarih, sth_tip, sth_cins.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/STOK_HAREKETLERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "STOK_HAREKETLERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/STOK_HAREKETLERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m3">Stok Hareketleri ve Depo</a></nav>
+<h1><code>STOK_HAREKETLERI</code> tablosu</h1>
+<p>Bütün stok giriş, çıkış ve transfer satırları: irsaliye, fatura, üretim, sayım ve depo fişleri. Mikro ERP veritabanında, Stok Hareketleri ve Depo modülünde yer alır.</p>
+<p class="not">Depo transferi tek satırdır (<code>sth_tip = 2</code>). Depo bazında miktar alırken aynı satır giriş deposuna artı, çıkış deposuna eksi yazılmalıdır.</p>
+<p class="not">Giriş ve çıkış satırlarında iki depo alanı da dolu olabilir; hangisinin geçerli olduğunu <code>sth_tip</code> belirler.</p>
+<p class="not">Net tutar <code>sth_tutar</code> eksi altı iskonto artı masraflardır. Değer farkı satırları (<code>sth_cins = 9</code>) miktar hesabına katılmaz.</p>
+<p>Birincil anahtar: <code>sth_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>sth_Guid</code></td><td>Kaydın anahtarı (v16 ve sonrası); v15&#x27;te yerine <code>sth_RECno</code> bulunur</td><td>uniqueidentifier</td></tr>
+<tr><td><code>sth_firmano</code></td><td>Firma numarası</td><td>int</td></tr>
+<tr><td><code>sth_subeno</code></td><td>Şube numarası</td><td>int</td></tr>
+<tr><td><code>sth_tarih</code></td><td>Hareket tarihi</td><td>datetime</td></tr>
+<tr><td><code>sth_tip</code></td><td>0 giriş, 1 çıkış, 2 depo transferi</td><td>tinyint</td></tr>
+<tr><td><code>sth_cins</code></td><td>Hareketin cinsi: 0 toptan, 1 perakende, 2 dış ticaret, 7 üretim, 10 sayım gibi</td><td>tinyint</td></tr>
+<tr><td><code>sth_normal_iade</code></td><td>0 normal, 1 iade</td><td>tinyint</td></tr>
+<tr><td><code>sth_evraktip</code></td><td>Evrakın türü: 1 çıkış irsaliyesi, 3 giriş faturası, 4 çıkış faturası, 13 giriş irsaliyesi gibi</td><td>tinyint</td></tr>
+<tr><td><code>sth_evrakno_seri</code></td><td>Evrak serisi</td><td>nvarchar</td></tr>
+<tr><td><code>sth_evrakno_sira</code></td><td>Evrak sıra numarası</td><td>int</td></tr>
+<tr><td><code>sth_satirno</code></td><td>Evraktaki satır numarası; 0&#x27;dan başlar</td><td>int</td></tr>
+<tr><td><code>sth_belge_no</code></td><td>İrsaliye veya fatura numarası</td><td>nvarchar</td></tr>
+<tr><td><code>sth_belge_tarih</code></td><td>Belge tarihi</td><td>datetime</td></tr>
+<tr><td><code>sth_stok_kod</code></td><td>Stok kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sth_isk_mas1</code></td><td>1. iskonto veya masrafın hesaplama biçimi</td><td>tinyint</td></tr>
+<tr><td><code>sth_isk_mas2</code></td><td>2. iskonto veya masrafın hesaplama biçimi</td><td>tinyint</td></tr>
+<tr><td><code>sth_isk_mas3</code></td><td>3. iskonto veya masrafın hesaplama biçimi</td><td>tinyint</td></tr>
+<tr><td><code>sth_isk_mas4</code></td><td>4. iskonto veya masrafın hesaplama biçimi</td><td>tinyint</td></tr>
+<tr><td><code>sth_isk_mas5</code></td><td>5. iskonto veya masrafın hesaplama biçimi</td><td>tinyint</td></tr>
+<tr><td><code>sth_isk_mas6</code></td><td>6. iskonto veya masrafın hesaplama biçimi</td><td>tinyint</td></tr>
+<tr><td><code>sth_isk_mas7</code></td><td>7. iskonto veya masrafın hesaplama biçimi</td><td>tinyint</td></tr>
+<tr><td><code>sth_isk_mas8</code></td><td>8. iskonto veya masrafın hesaplama biçimi</td><td>tinyint</td></tr>
+<tr><td><code>sth_isk_mas9</code></td><td>9. iskonto veya masrafın hesaplama biçimi</td><td>tinyint</td></tr>
+<tr><td><code>sth_isk_mas10</code></td><td>10. iskonto veya masrafın hesaplama biçimi</td><td>tinyint</td></tr>
+<tr><td><code>sth_sat_iskmas1</code></td><td>Birinci iskontonun satırda mı evrak altında mı verildiği *</td><td>bit</td></tr>
+<tr><td><code>sth_pos_satis</code></td><td>Satış noktasından gelen hareketin türü</td><td>tinyint</td></tr>
+<tr><td><code>sth_promosyon_fl</code></td><td>Promosyon satırıysa 1</td><td>bit</td></tr>
+<tr><td><code>sth_cari_cinsi</code></td><td>sth_cari_kodu alanının hangi hesaba ait olduğu; 0 cari</td><td>tinyint</td></tr>
+<tr><td><code>sth_cari_kodu</code></td><td>Cari kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sth_cari_grup_no</code></td><td>Carinin döviz grubu</td><td>tinyint</td></tr>
+<tr><td><code>sth_isemri_gider_kodu</code></td><td>İş emri veya gider kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sth_plasiyer_kodu</code></td><td>Satış temsilcisinin kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sth_har_doviz_cinsi</code></td><td>Hareketin döviz cinsi</td><td>tinyint</td></tr>
+<tr><td><code>sth_har_doviz_kuru</code></td><td>Hareket dövizinin kuru</td><td>float</td></tr>
+<tr><td><code>sth_alt_doviz_kuru</code></td><td>Alternatif döviz kuru</td><td>float</td></tr>
+<tr><td><code>sth_stok_doviz_cinsi</code></td><td>Stokun döviz cinsi</td><td>tinyint</td></tr>
+<tr><td><code>sth_stok_doviz_kuru</code></td><td>Stok dövizinin kuru</td><td>float</td></tr>
+<tr><td><code>sth_miktar</code></td><td>Birinci birim cinsinden miktar</td><td>float</td></tr>
+<tr><td><code>sth_miktar2</code></td><td>İkinci miktar</td><td>float</td></tr>
+<tr><td><code>sth_birim_pntr</code></td><td>Evrakın girildiği birimin sırası (1-4)</td><td>tinyint</td></tr>
+<tr><td><code>sth_tutar</code></td><td>İskontolar düşülmeden önceki satır tutarı, hareket dövizi cinsinden</td><td>float</td></tr>
+<tr><td><code>sth_iskonto1</code></td><td>1. iskonto tutarı</td><td>float</td></tr>
+<tr><td><code>sth_iskonto2</code></td><td>2. iskonto tutarı</td><td>float</td></tr>
+<tr><td><code>sth_iskonto3</code></td><td>3. iskonto tutarı</td><td>float</td></tr>
+<tr><td><code>sth_iskonto4</code></td><td>4. iskonto tutarı</td><td>float</td></tr>
+<tr><td><code>sth_iskonto5</code></td><td>5. iskonto tutarı</td><td>float</td></tr>
+<tr><td><code>sth_iskonto6</code></td><td>6. iskonto tutarı</td><td>float</td></tr>
+<tr><td><code>sth_masraf1</code></td><td>1. masraf tutarı</td><td>float</td></tr>
+<tr><td><code>sth_masraf2</code></td><td>2. masraf tutarı</td><td>float</td></tr>
+<tr><td><code>sth_masraf3</code></td><td>3. masraf tutarı</td><td>float</td></tr>
+<tr><td><code>sth_masraf4</code></td><td>4. masraf tutarı</td><td>float</td></tr>
+<tr><td><code>sth_vergi_pntr</code></td><td>Uygulanan verginin sıra numarası</td><td>tinyint</td></tr>
+<tr><td><code>sth_vergi</code></td><td>KDV tutarı</td><td>float</td></tr>
+<tr><td><code>sth_masraf_vergi_pntr</code></td><td>Masrafa uygulanan verginin sıra numarası</td><td>tinyint</td></tr>
+<tr><td><code>sth_masraf_vergi</code></td><td>Masrafın KDV tutarı</td><td>float</td></tr>
+<tr><td><code>sth_netagirlik</code></td><td>Net ağırlık</td><td>float</td></tr>
+<tr><td><code>sth_brutagirlik</code></td><td>Brüt ağırlık</td><td>float</td></tr>
+<tr><td><code>sth_odeme_op</code></td><td>Ödeme planı numarası veya vade bilgisi</td><td>int</td></tr>
+<tr><td><code>sth_aciklama</code></td><td>Satır açıklaması</td><td>nvarchar</td></tr>
+<tr><td><code>sth_sip_uid</code></td><td>Karşıladığı siparişin anahtarı (v16 ve sonrası)</td><td>uniqueidentifier</td></tr>
+<tr><td><code>sth_fat_uid</code></td><td>Bağlı olduğu faturanın (cari hareketin) anahtarı (v16 ve sonrası)</td><td>uniqueidentifier</td></tr>
+<tr><td><code>sth_kons_uid</code></td><td>Bağlı konsinye hareketinin anahtarı (v16 ve sonrası)</td><td>uniqueidentifier</td></tr>
+<tr><td><code>sth_sip_recid_recno</code></td><td>Karşıladığı siparişin numarası (yalnızca v15)</td><td>int</td></tr>
+<tr><td><code>sth_fat_recid_recno</code></td><td>Bağlı olduğu faturanın numarası (yalnızca v15)</td><td>int</td></tr>
+<tr><td><code>sth_giris_depo_no</code></td><td>Malın girdiği depo</td><td>int</td></tr>
+<tr><td><code>sth_cikis_depo_no</code></td><td>Malın çıktığı depo</td><td>int</td></tr>
+<tr><td><code>sth_malkbl_sevk_tarihi</code></td><td>Mal kabul veya sevk tarihi</td><td>datetime</td></tr>
+<tr><td><code>sth_cari_srm_merkezi</code></td><td>Cari tarafının sorumluluk merkezi</td><td>nvarchar</td></tr>
+<tr><td><code>sth_stok_srm_merkezi</code></td><td>Stok tarafının sorumluluk merkezi</td><td>nvarchar</td></tr>
+<tr><td><code>sth_fis_tarihi</code></td><td>Aktarıldığı muhasebe fişinin tarihi</td><td>datetime</td></tr>
+<tr><td><code>sth_fis_sirano</code></td><td>Aktarıldığı muhasebe fişinin sıra numarası</td><td>int</td></tr>
+<tr><td><code>sth_vergisiz_fl</code></td><td>KDV uygulanmıyorsa 1</td><td>bit</td></tr>
+<tr><td><code>sth_maliyet_ana</code></td><td>Ana döviz cinsinden maliyet</td><td>float</td></tr>
+<tr><td><code>sth_maliyet_alternatif</code></td><td>Alternatif döviz cinsinden maliyet</td><td>float</td></tr>
+<tr><td><code>sth_maliyet_orjinal</code></td><td>Stokun kendi dövizi cinsinden maliyet</td><td>float</td></tr>
+<tr><td><code>sth_adres_no</code></td><td>Sevk adresinin sıra numarası</td><td>int</td></tr>
+<tr><td><code>sth_parti_kodu</code></td><td>Parti kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sth_lot_no</code></td><td>Lot numarası</td><td>int</td></tr>
+<tr><td><code>sth_proje_kodu</code></td><td>Proje kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sth_exim_kodu</code></td><td>İthalat veya ihracat dosya kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sth_otv_pntr</code></td><td>ÖTV sıra numarası</td><td>tinyint</td></tr>
+<tr><td><code>sth_otv_vergi</code></td><td>ÖTV üzerinden hesaplanan KDV</td><td>float</td></tr>
+<tr><td><code>sth_otvtutari</code></td><td>ÖTV tutarı</td><td>float</td></tr>
+<tr><td><code>sth_oivtutari</code></td><td>Özel iletişim vergisi tutarı</td><td>float</td></tr>
+<tr><td><code>sth_disticaret_turu</code></td><td>Yurt içi, ihraç kayıtlı veya yurt dışı ticaret ayrımı</td><td>tinyint</td></tr>
+<tr><td><code>sth_fiyat_liste_no</code></td><td>Fiyatın alındığı listenin sıra numarası</td><td>int</td></tr>
+<tr><td><code>sth_Tevkifat_turu</code></td><td>KDV tevkifatı türü</td><td>tinyint</td></tr>
+<tr><td><code>sth_nakliyedeposu</code></td><td>Yoldaki malın izlendiği depo</td><td>int</td></tr>
+<tr><td><code>sth_nakliyedurumu</code></td><td>Nakliye durumu</td><td>tinyint</td></tr>
+<tr><td><code>sth_taxfree_fl</code></td><td>Vergi iadeli (tax free) satışsa 1</td><td>bit</td></tr>
+<tr><td><code>sth_ilave_edilecek_kdv</code></td><td>İlave edilecek KDV tutarı</td><td>float</td></tr>
+<tr><td><code>sth_RECno</code></td><td>Kaydın satır numarası (yalnızca v15)</td><td>int</td></tr>
+<tr><td><code>sth_RECid_DBCno</code></td><td>Kaydın açıldığı veritabanının numarası (yalnızca v15)</td><td>smallint</td></tr>
+<tr><td><code>sth_RECid_RECno</code></td><td>Kaydın açıldığı veritabanındaki satır numarası (yalnızca v15)</td><td>int</td></tr>
+<tr><td><code>sth_sip_recid_dbcno</code></td><td>Karşıladığı siparişin veritabanı numarası (yalnızca v15)</td><td>smallint</td></tr>
+<tr><td><code>sth_fat_recid_dbcno</code></td><td>Bağlı olduğu faturanın veritabanı numarası (yalnızca v15)</td><td>smallint</td></tr>
+<tr><td><code>sth_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
+<tr><td><code>sth_create_user</code></td><td>Kaydı açan kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>sth_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>
+<tr><td><code>sth_lastup_user</code></td><td>Son değiştiren kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>sth_lastup_date</code></td><td>Son değişiklik tarihi ve saati</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>sth_stok_kod</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = sth_stok_kod</td></tr>
+<tr><td><code>sth_cari_kodu</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = sth_cari_kodu ve sth_cari_cinsi = 0</td></tr>
+<tr><td><code>sth_fat_uid</code></td><td><a href="CARI_HESAP_HAREKETLERI.html"><code>CARI_HESAP_HAREKETLERI</code></a></td><td>cha_Guid = sth_fat_uid</td></tr>
+<tr><td><code>sth_sip_uid</code></td><td><a href="SIPARISLER.html"><code>SIPARISLER</code></a></td><td>sip_Guid = sth_sip_uid</td></tr>
+<tr><td><code>sth_giris_depo_no</code></td><td><a href="DEPOLAR.html"><code>DEPOLAR</code></a></td><td>dep_no = sth_giris_depo_no</td></tr>
+<tr><td><code>sth_cikis_depo_no</code></td><td><a href="DEPOLAR.html"><code>DEPOLAR</code></a></td><td>dep_no = sth_cikis_depo_no</td></tr>
+<tr><td><code>sth_plasiyer_kodu</code></td><td><a href="CARI_PERSONEL_TANIMLARI.html"><code>CARI_PERSONEL_TANIMLARI</code></a></td><td>cari_per_kod = sth_plasiyer_kodu</td></tr>
+<tr><td><code>sth_isemri_gider_kodu</code></td><td><a href="ISEMIRLERI.html"><code>ISEMIRLERI</code></a></td><td>is_Kod = sth_isemri_gider_kodu</td></tr>
+<tr><td><code>sth_parti_kodu</code></td><td><a href="PARTILOT.html"><code>PARTILOT</code></a></td><td>pl_partikodu = sth_parti_kodu ve pl_lotno = sth_lot_no</td></tr>
+<tr><td><code>sth_stok_srm_merkezi</code></td><td><a href="SORUMLULUK_MERKEZLERI.html"><code>SORUMLULUK_MERKEZLERI</code></a></td><td>som_kod = sth_stok_srm_merkezi</td></tr>
+<tr><td><code>sth_proje_kodu</code></td><td><a href="PROJELER.html"><code>PROJELER</code></a></td><td>pro_kodu = sth_proje_kodu</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="STOK_HAREKETLERI_EK.html"><code>STOK_HAREKETLERI_EK</code></a>, <a href="CIHAZ_HAREKETLERI.html"><code>CIHAZ_HAREKETLERI</code></a>, <a href="STOK_HAREKETLERI_USER.html"><code>STOK_HAREKETLERI_USER</code></a></p>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/04-stok-hareketleri-ve-depo.md#stok_hareketleri">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

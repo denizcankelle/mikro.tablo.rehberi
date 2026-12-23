@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EVRAK_ACIKLAMALARI tablosu: Evrakların altındaki açıklama satırları ile teslim bilgileri | Mikro ERP</title>
+<meta name="description" content="Mikro ERP EVRAK_ACIKLAMALARI tablosu: Evrakların altındaki açıklama satırları ile teslim bilgileri. 27 alanın Türkçe açıklaması ve tipi: egk_Guid, egk_dosyano, egk_hareket_tip, egk_evr_tip, egk_evr_seri, egk_evr_sira.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/EVRAK_ACIKLAMALARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "EVRAK_ACIKLAMALARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/EVRAK_ACIKLAMALARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m5">Sipariş ve Teklif</a></nav>
+<h1><code>EVRAK_ACIKLAMALARI</code> tablosu</h1>
+<p>Evrakların altındaki açıklama satırları ile teslim bilgileri. Mikro ERP veritabanında, Sipariş ve Teklif modülünde yer alır.</p>
+<p class="not">Hangi evrakın açıklaması olduğu tablo numarası, tip, seri ve sıra birlikte eşleştirilerek bulunur. Örneğin stok hareketi için <code>egk_dosyano = 16</code>, cari hareket için 51, sipariş için 21 kullanılır.</p>
+<p>Birincil anahtar: <code>egk_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>egk_Guid</code></td><td>Kaydın anahtarı (v16 ve sonrası); v15&#x27;te yerine <code>egk_RECno</code> bulunur</td><td>uniqueidentifier</td></tr>
+<tr><td><code>egk_dosyano</code></td><td>Açıklamanın ait olduğu tablonun numarası</td><td>smallint</td></tr>
+<tr><td><code>egk_hareket_tip</code></td><td>Evrakın hareket tipi</td><td>tinyint</td></tr>
+<tr><td><code>egk_evr_tip</code></td><td>Evrakın türü</td><td>tinyint</td></tr>
+<tr><td><code>egk_evr_seri</code></td><td>Evrak serisi</td><td>nvarchar</td></tr>
+<tr><td><code>egk_evr_sira</code></td><td>Evrak sıra numarası</td><td>int</td></tr>
+<tr><td><code>egk_evr_ustkod</code></td><td>Evrakın üst kodu</td><td>nvarchar</td></tr>
+<tr><td><code>egk_evr_doksayisi</code></td><td>Evrakın kaç kez basıldığı</td><td>smallint</td></tr>
+<tr><td><code>egk_evracik1</code></td><td>1. açıklama satırı</td><td>nvarchar</td></tr>
+<tr><td><code>egk_evracik2</code></td><td>2. açıklama satırı</td><td>nvarchar</td></tr>
+<tr><td><code>egk_evracik3</code></td><td>3. açıklama satırı</td><td>nvarchar</td></tr>
+<tr><td><code>egk_evracik4</code></td><td>4. açıklama satırı</td><td>nvarchar</td></tr>
+<tr><td><code>egk_evracik5</code></td><td>5. açıklama satırı</td><td>nvarchar</td></tr>
+<tr><td><code>egk_evracik6</code></td><td>6. açıklama satırı</td><td>nvarchar</td></tr>
+<tr><td><code>egk_evracik7</code></td><td>7. açıklama satırı</td><td>nvarchar</td></tr>
+<tr><td><code>egk_evracik8</code></td><td>8. açıklama satırı</td><td>nvarchar</td></tr>
+<tr><td><code>egk_evracik9</code></td><td>9. açıklama satırı</td><td>nvarchar</td></tr>
+<tr><td><code>egk_evracik10</code></td><td>10. açıklama satırı</td><td>nvarchar</td></tr>
+<tr><td><code>egk_kargokodu</code></td><td>Kargo firmasının kodu</td><td>nvarchar</td></tr>
+<tr><td><code>egk_kargono</code></td><td>Kargo takip numarası</td><td>nvarchar</td></tr>
+<tr><td><code>egk_tesaltarihi</code></td><td>Teslim alma tarihi</td><td>datetime</td></tr>
+<tr><td><code>egk_tesalkisi</code></td><td>Teslim alan kişi</td><td>nvarchar</td></tr>
+<tr><td><code>egk_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
+<tr><td><code>egk_create_user</code></td><td>Kaydı açan kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>egk_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>
+<tr><td><code>egk_lastup_user</code></td><td>Son değiştiren kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>egk_lastup_date</code></td><td>Son değişiklik tarihi ve saati</td><td>datetime</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/06-siparis-ve-teklif.md#evrak_aciklamalari">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,16 @@
+Mikro Tablo Rehberi
+Copyright 2026 Denizcan Kelle
+
+Bu çalışma Mikro Yazılım'ın resmî dokümanı değildir. Mikro Yazılım ile bir
+bağlantısı yoktur ve Mikro Yazılım tarafından onaylanmamıştır.
+
+Tablo ve alan adları aşağıdaki açık lisanslı kaynaklarla karşılaştırıldı. Türkçe
+açıklamalar bu rehber için yazıldı, bu kaynaklardan metin veya kod alınmadı:
+
+- Retrosero/mikro_sync (MIT)
+- ahmetdeveci3112-crypto/mikro-erp-sql-rehberi (MIT)
+- gulmezeren2-byte/erp-report-engine (MIT)
+- trendsenfoni/b4b-server (Apache License 2.0)
+- thisisalitek/baharoglu ve mrteksoftwares/baharoglu2026 (MIT)
+
+Mikro, Mikro Jump ve Mikro Fly adları Mikro Yazılım'ın markalarıdır.

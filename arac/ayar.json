@@ -1,0 +1,12 @@
+{
+  "tur": "sap",
+  "program": "Mikro ERP",
+  "ad": "Mikro Tablo Rehberi",
+  "site": "https://denizcankelle.github.io/mikro.tablo.rehberi/",
+  "depo": "https://github.com/denizcankelle/mikro.tablo.rehberi",
+  "renk": [
+    "#0f6674",
+    "#6fc7d4"
+  ],
+  "uyari": "* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır."
+}

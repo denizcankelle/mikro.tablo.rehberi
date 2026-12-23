@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>STOK_SATIS_FIYAT_LISTE_TANIMLARI tablosu: Satış fiyat listesi tanımları | Mikro ERP</title>
+<meta name="description" content="Mikro ERP STOK_SATIS_FIYAT_LISTE_TANIMLARI tablosu: Satış fiyat listesi tanımları. 15 alanın Türkçe açıklaması ve tipi: sfl_Guid, sfl_sirano, sfl_aciklama, sfl_fiyatuygulama, sfl_fiyatformul, sfl_kdvdahil.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/STOK_SATIS_FIYAT_LISTE_TANIMLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "STOK_SATIS_FIYAT_LISTE_TANIMLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/STOK_SATIS_FIYAT_LISTE_TANIMLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m4">Fiyat ve Ticari Koşullar</a></nav>
+<h1><code>STOK_SATIS_FIYAT_LISTE_TANIMLARI</code> tablosu</h1>
+<p>Satış fiyat listesi tanımları. Mikro ERP veritabanında, Fiyat ve Ticari Koşullar modülünde yer alır.</p>
+<p>Birincil anahtar: <code>sfl_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>sfl_Guid</code></td><td>Kaydın anahtarı (v16 ve sonrası); v15&#x27;te yerine <code>sfl_RECno</code> bulunur</td><td>uniqueidentifier</td></tr>
+<tr><td><code>sfl_sirano</code></td><td>Liste sıra numarası</td><td>int</td></tr>
+<tr><td><code>sfl_aciklama</code></td><td>Liste adı</td><td>nvarchar</td></tr>
+<tr><td><code>sfl_fiyatuygulama</code></td><td>Fiyatın nasıl belirlendiği</td><td>tinyint</td></tr>
+<tr><td><code>sfl_fiyatformul</code></td><td>Fiyat formülü</td><td>nvarchar</td></tr>
+<tr><td><code>sfl_kdvdahil</code></td><td>Fiyatlar KDV dahilse 1</td><td>bit</td></tr>
+<tr><td><code>sfl_ilktarih</code></td><td>Listenin geçerlilik başlangıcı</td><td>datetime</td></tr>
+<tr><td><code>sfl_sontarih</code></td><td>Listenin geçerlilik bitişi</td><td>datetime</td></tr>
+<tr><td><code>sfl_odepluygulama</code></td><td>Ödeme planı uygulama biçimi</td><td>tinyint</td></tr>
+<tr><td><code>sfl_odeplformul</code></td><td>Ödeme planı formülü</td><td>nvarchar</td></tr>
+<tr><td><code>sfl_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
+<tr><td><code>sfl_create_user</code></td><td>Kaydı açan kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>sfl_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>
+<tr><td><code>sfl_lastup_user</code></td><td>Son değiştiren kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>sfl_lastup_date</code></td><td>Son değişiklik tarihi ve saati</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a>, <a href="STOK_SATIS_FIYAT_LISTELERI.html"><code>STOK_SATIS_FIYAT_LISTELERI</code></a>, <a href="STOK_FIYAT_DEGISIKLIKLERI.html"><code>STOK_FIYAT_DEGISIKLIKLERI</code></a></p>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/05-fiyat-ve-kosullar.md#stok_satis_fiyat_liste_tanimlari">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>
