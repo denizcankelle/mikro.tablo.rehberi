@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CARI_HESAP_HAREKETLERI table: All transactions of customer/vendor, cash, bank, service and expense accounts: invoice headers, receipts, payments, debit/credit memos, checks and promissory notes | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table CARI_HESAP_HAREKETLERI: All transactions of customer/vendor, cash, bank, service and expense accounts: invoice headers, receipts, payments, debit/credit memos, checks and promissory notes. Descriptions and types of its 150 fields: cha_Guid, cha_firmano, cha_subeno, cha_evrak_tip, cha_evrakno_seri, cha_evrakno_sira.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/CARI_HESAP_HAREKETLERI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/CARI_HESAP_HAREKETLERI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/CARI_HESAP_HAREKETLERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CARI_HESAP_HAREKETLERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/CARI_HESAP_HAREKETLERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m1">Account Transactions and Payments</a></nav>
+<h1><code>CARI_HESAP_HAREKETLERI</code> table</h1>
+<p>All transactions of customer/vendor, cash, bank, service and expense accounts: invoice headers, receipts, payments, debit/credit memos, checks and promissory notes. Part of the Account Transactions and Payments module in the Mikro ERP database.</p>
+<p class="not">On a closed (paid at once) invoice <code>cha_kod</code> is a cash or bank code and the customer is in <code>cha_ciro_cari_kodu</code>. Do not forget the <code>cha_cari_cins = 0</code> condition when calculating a customer/vendor balance.</p>
+<p class="not">Item lines of a stock invoice are in <code>STOK_HAREKETLERI</code>; header and line are linked by <code>sth_fat_uid = cha_Guid</code>.</p>
+<p class="not">When summing a balance, leave out the main currency amount of rows with <code>cha_meblag_ana_doviz_icin_gecersiz_fl = 1</code> and the transaction currency amount of rows with <code>cha_meblag_orj_doviz_icin_gecersiz_fl = 1</code>.</p>
+<p>Primary key: <code>cha_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>cha_Guid</code></td><td>Record key (v16 and later); in v15 it is <code>cha_RECno</code> instead</td><td>uniqueidentifier</td></tr>
+<tr><td><code>cha_firmano</code></td><td>Company number</td><td>int</td></tr>
+<tr><td><code>cha_subeno</code></td><td>Branch number</td><td>int</td></tr>
+<tr><td><code>cha_evrak_tip</code></td><td>Document type: 0 purchase invoice, 1 collection receipt, 63 sales invoice, 64 payment receipt, etc.</td><td>tinyint</td></tr>
+<tr><td><code>cha_evrakno_seri</code></td><td>Document series</td><td>nvarchar</td></tr>
+<tr><td><code>cha_evrakno_sira</code></td><td>Document sequence number</td><td>int</td></tr>
+<tr><td><code>cha_satir_no</code></td><td>Line number within the document; starts at 0</td><td>int</td></tr>
+<tr><td><code>cha_tarihi</code></td><td>Transaction date</td><td>datetime</td></tr>
+<tr><td><code>cha_tip</code></td><td>0 debit, 1 credit</td><td>tinyint</td></tr>
+<tr><td><code>cha_cinsi</code></td><td>Transaction kind: 0 cash, 1 customer check, 5 debit/credit memo, 6 wholesale invoice, etc.</td><td>tinyint</td></tr>
+<tr><td><code>cha_normal_Iade</code></td><td>0 normal, 1 return</td><td>tinyint</td></tr>
+<tr><td><code>cha_tpoz</code></td><td>0 open (posted to the customer/vendor account), 1 closed (paid at once, posted to the offset account)</td><td>tinyint</td></tr>
+<tr><td><code>cha_ticaret_turu</code></td><td>Domestic, export-registered or foreign trade</td><td>tinyint</td></tr>
+<tr><td><code>cha_belge_no</code></td><td>Number of the paper document or e-document</td><td>nvarchar</td></tr>
+<tr><td><code>cha_belge_tarih</code></td><td>Document date</td><td>datetime</td></tr>
+<tr><td><code>cha_aciklama</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>cha_satici_kodu</code></td><td>Salesperson (representative) code</td><td>nvarchar</td></tr>
+<tr><td><code>cha_EXIMkodu</code></td><td>Import or export file code</td><td>nvarchar</td></tr>
+<tr><td><code>cha_projekodu</code></td><td>Project code</td><td>nvarchar</td></tr>
+<tr><td><code>cha_yat_tes_kodu</code></td><td>Investment incentive certificate code</td><td>nvarchar</td></tr>
+<tr><td><code>cha_cari_cins</code></td><td>What kind of code cha_kod holds: 0 customer/vendor, 2 bank, 3 service, 4 cash, 5 expense, etc.</td><td>tinyint</td></tr>
+<tr><td><code>cha_kod</code></td><td>Code of the account the transaction is posted to; cha_cari_cins determines its kind</td><td>nvarchar</td></tr>
+<tr><td><code>cha_ciro_cari_kodu</code></td><td>Code of the actual customer/vendor on a closed invoice or an endorsed check</td><td>nvarchar</td></tr>
+<tr><td><code>cha_d_cins</code></td><td>Transaction currency</td><td>tinyint</td></tr>
+<tr><td><code>cha_d_kur</code></td><td>Exchange rate from the transaction currency to the main currency</td><td>float</td></tr>
+<tr><td><code>cha_altd_kur</code></td><td>Alternative currency exchange rate</td><td>float</td></tr>
+<tr><td><code>cha_grupno</code></td><td>Which currency account of the customer/vendor is posted to</td><td>tinyint</td></tr>
+<tr><td><code>cha_srmrkkodu</code></td><td>Responsibility center code</td><td>nvarchar</td></tr>
+<tr><td><code>cha_kasa_hizmet</code></td><td>Kind of the offset account; same codes as cha_cari_cins</td><td>tinyint</td></tr>
+<tr><td><code>cha_kasa_hizkod</code></td><td>Code of the offset account (cash, bank, service, expense)</td><td>nvarchar</td></tr>
+<tr><td><code>cha_karsidcinsi</code></td><td>Currency of the offset account</td><td>tinyint</td></tr>
+<tr><td><code>cha_karsid_kur</code></td><td>Exchange rate of the offset account</td><td>float</td></tr>
+<tr><td><code>cha_karsidgrupno</code></td><td>Currency group number of the offset account</td><td>tinyint</td></tr>
+<tr><td><code>cha_karsisrmrkkodu</code></td><td>Responsibility center of the offset account</td><td>nvarchar</td></tr>
+<tr><td><code>cha_miktari</code></td><td>Quantity on a service invoice</td><td>float</td></tr>
+<tr><td><code>cha_meblag</code></td><td>Total amount of the transaction, in the transaction currency</td><td>float</td></tr>
+<tr><td><code>cha_aratoplam</code></td><td>Subtotal before discounts and taxes</td><td>float</td></tr>
+<tr><td><code>cha_vade</code></td><td>Due date: a date in YYYYMMDD format or a negative number of days</td><td>int</td></tr>
+<tr><td><code>cha_Vade_Farki_Yuz</code></td><td>Late payment charge percentage</td><td>float</td></tr>
+<tr><td><code>cha_ft_iskonto1</code></td><td>Amount of invoice discount 1</td><td>float</td></tr>
+<tr><td><code>cha_ft_iskonto2</code></td><td>Amount of invoice discount 2</td><td>float</td></tr>
+<tr><td><code>cha_ft_iskonto3</code></td><td>Amount of invoice discount 3</td><td>float</td></tr>
+<tr><td><code>cha_ft_iskonto4</code></td><td>Amount of invoice discount 4</td><td>float</td></tr>
+<tr><td><code>cha_ft_iskonto5</code></td><td>Amount of invoice discount 5</td><td>float</td></tr>
+<tr><td><code>cha_ft_iskonto6</code></td><td>Amount of invoice discount 6</td><td>float</td></tr>
+<tr><td><code>cha_ft_masraf1</code></td><td>Amount of invoice expense 1</td><td>float</td></tr>
+<tr><td><code>cha_ft_masraf2</code></td><td>Amount of invoice expense 2</td><td>float</td></tr>
+<tr><td><code>cha_ft_masraf3</code></td><td>Amount of invoice expense 3</td><td>float</td></tr>
+<tr><td><code>cha_ft_masraf4</code></td><td>Amount of invoice expense 4</td><td>float</td></tr>
+<tr><td><code>cha_yuvarlama</code></td><td>Rounding amount</td><td>float</td></tr>
+<tr><td><code>cha_stopaj</code></td><td>Income tax withholding (stopaj) amount</td><td>float</td></tr>
+<tr><td><code>cha_savsandesfonu</code></td><td>Defense industry support fund amount</td><td>float</td></tr>
+<tr><td><code>cha_avansmak_damgapul</code></td><td>Stamp duty amount on an advance receipt</td><td>float</td></tr>
+<tr><td><code>cha_vergipntr</code></td><td>Tax index on a service transaction</td><td>tinyint</td></tr>
+<tr><td><code>cha_vergi1</code></td><td>VAT amount for tax index 1</td><td>float</td></tr>
+<tr><td><code>cha_vergi2</code></td><td>VAT amount for tax index 2</td><td>float</td></tr>
+<tr><td><code>cha_vergi3</code></td><td>VAT amount for tax index 3</td><td>float</td></tr>
+<tr><td><code>cha_vergi4</code></td><td>VAT amount for tax index 4</td><td>float</td></tr>
+<tr><td><code>cha_vergi5</code></td><td>VAT amount for tax index 5</td><td>float</td></tr>
+<tr><td><code>cha_vergi6</code></td><td>VAT amount for tax index 6</td><td>float</td></tr>
+<tr><td><code>cha_vergi7</code></td><td>VAT amount for tax index 7</td><td>float</td></tr>
+<tr><td><code>cha_vergi8</code></td><td>VAT amount for tax index 8</td><td>float</td></tr>
+<tr><td><code>cha_vergi9</code></td><td>VAT amount for tax index 9</td><td>float</td></tr>
+<tr><td><code>cha_vergi10</code></td><td>VAT amount for tax index 10</td><td>float</td></tr>
+<tr><td><code>cha_vergisiz_fl</code></td><td>1 if VAT is not applied</td><td>bit</td></tr>
+<tr><td><code>cha_otvtutari</code></td><td>Special consumption tax (OTV) amount</td><td>float</td></tr>
+<tr><td><code>cha_oivtutari</code></td><td>Special communication tax (OIV) amount</td><td>float</td></tr>
+<tr><td><code>cha_fis_tarih</code></td><td>Date of the accounting slip it was posted to</td><td>datetime</td></tr>
+<tr><td><code>cha_fis_sirano</code></td><td>Sequence number of the accounting slip it was posted to; 0 means not posted</td><td>int</td></tr>
+<tr><td><code>cha_trefno</code></td><td>Reference number of the check, promissory note, transfer or card transaction</td><td>nvarchar</td></tr>
+<tr><td><code>cha_sntck_poz</code></td><td>Status of the check or promissory note after the transaction</td><td>tinyint</td></tr>
+<tr><td><code>cha_reftarihi</code></td><td>Reference date</td><td>datetime</td></tr>
+<tr><td><code>cha_istisnakodu</code></td><td>VAT exemption code</td><td>tinyint</td></tr>
+<tr><td><code>cha_pos_hareketi</code></td><td>Whether the transaction came from a point of sale</td><td>tinyint</td></tr>
+<tr><td><code>cha_e_islem_turu</code></td><td>E-document transaction type</td><td>tinyint</td></tr>
+<tr><td><code>cha_fatura_belge_turu</code></td><td>Type of the invoice document</td><td>tinyint</td></tr>
+<tr><td><code>cha_tevkifat_toplam</code></td><td>Total VAT withholding amount</td><td>float</td></tr>
+<tr><td><code>cha_ebelge_cinsi</code></td><td>Kind of e-document</td><td>tinyint</td></tr>
+<tr><td><code>cha_uuid</code></td><td>Unique ID of the e-document (ETTN)</td><td>nvarchar</td></tr>
+<tr><td><code>cha_sip_uid</code></td><td>Key of the related order (v16 and later)</td><td>uniqueidentifier</td></tr>
+<tr><td><code>cha_sip_recid_recno</code></td><td>Number of the related order (v15 only)</td><td>int</td></tr>
+<tr><td><code>cha_RECno</code></td><td>Row number of the record (v15 only)</td><td>int</td></tr>
+<tr><td><code>cha_RECid_DBCno</code></td><td>Number of the database where the record was created (v15 only)</td><td>smallint</td></tr>
+<tr><td><code>cha_RECid_RECno</code></td><td>Row number in the database where the record was created (v15 only)</td><td>int</td></tr>
+<tr><td><code>cha_sip_recid_dbcno</code></td><td>Database number of the related order (v15 only)</td><td>smallint</td></tr>
+<tr><td><code>cha_special1</code></td><td>First custom field; integrations use it to leave a marker</td><td>nvarchar</td></tr>
+<tr><td><code>cha_special2</code></td><td>Second custom field</td><td>nvarchar</td></tr>
+<tr><td><code>cha_special3</code></td><td>Third custom field</td><td>nvarchar</td></tr>
+<tr><td><code>cha_adres_no</code></td><td>Sequence number of the account&#x27;s address</td><td>int</td></tr>
+<tr><td><code>cha_isk_mas1</code></td><td>Calculation method of discount or expense 1</td><td>tinyint</td></tr>
+<tr><td><code>cha_isk_mas2</code></td><td>Calculation method of discount or expense 2</td><td>tinyint</td></tr>
+<tr><td><code>cha_isk_mas3</code></td><td>Calculation method of discount or expense 3</td><td>tinyint</td></tr>
+<tr><td><code>cha_isk_mas4</code></td><td>Calculation method of discount or expense 4</td><td>tinyint</td></tr>
+<tr><td><code>cha_isk_mas5</code></td><td>Calculation method of discount or expense 5</td><td>tinyint</td></tr>
+<tr><td><code>cha_isk_mas6</code></td><td>Calculation method of discount or expense 6</td><td>tinyint</td></tr>
+<tr><td><code>cha_isk_mas7</code></td><td>Calculation method of discount or expense 7</td><td>tinyint</td></tr>
+<tr><td><code>cha_isk_mas8</code></td><td>Calculation method of discount or expense 8</td><td>tinyint</td></tr>
+<tr><td><code>cha_isk_mas9</code></td><td>Calculation method of discount or expense 9</td><td>tinyint</td></tr>
+<tr><td><code>cha_isk_mas10</code></td><td>Calculation method of discount or expense 10</td><td>tinyint</td></tr>
+<tr><td><code>cha_sat_iskmas1</code></td><td>Whether discount or expense 1 was entered on the line or at document level *</td><td>bit</td></tr>
+<tr><td><code>cha_sat_iskmas2</code></td><td>Whether discount or expense 2 was entered on the line or at document level *</td><td>bit</td></tr>
+<tr><td><code>cha_sat_iskmas3</code></td><td>Whether discount or expense 3 was entered on the line or at document level *</td><td>bit</td></tr>
+<tr><td><code>cha_sat_iskmas4</code></td><td>Whether discount or expense 4 was entered on the line or at document level *</td><td>bit</td></tr>
+<tr><td><code>cha_sat_iskmas5</code></td><td>Whether discount or expense 5 was entered on the line or at document level *</td><td>bit</td></tr>
+<tr><td><code>cha_sat_iskmas6</code></td><td>Whether discount or expense 6 was entered on the line or at document level *</td><td>bit</td></tr>
+<tr><td><code>cha_sat_iskmas7</code></td><td>Whether discount or expense 7 was entered on the line or at document level *</td><td>bit</td></tr>
+<tr><td><code>cha_sat_iskmas8</code></td><td>Whether discount or expense 8 was entered on the line or at document level *</td><td>bit</td></tr>
+<tr><td><code>cha_sat_iskmas9</code></td><td>Whether discount or expense 9 was entered on the line or at document level *</td><td>bit</td></tr>
+<tr><td><code>cha_sat_iskmas10</code></td><td>Whether discount or expense 10 was entered on the line or at document level *</td><td>bit</td></tr>
+<tr><td><code>cha_StFonPntr</code></td><td>Index of the withholding tax and fund rate</td><td>tinyint</td></tr>
+<tr><td><code>cha_otvvergisiz_fl</code></td><td>1 if special consumption tax (OTV) is not applied</td><td>bit</td></tr>
+<tr><td><code>cha_oiv_pntr</code></td><td>Index of the special communication tax (OIV)</td><td>tinyint</td></tr>
+<tr><td><code>cha_oiv_vergi</code></td><td>VAT on the special communication tax (OIV)</td><td>float</td></tr>
+<tr><td><code>cha_oivergisiz_fl</code></td><td>1 if special communication tax (OIV) is not applied</td><td>bit</td></tr>
+<tr><td><code>cha_ilave_edilecek_kdv1</code></td><td>Additional VAT for tax index 1</td><td>float</td></tr>
+<tr><td><code>cha_ilave_edilecek_kdv2</code></td><td>Additional VAT for tax index 2</td><td>float</td></tr>
+<tr><td><code>cha_ilave_edilecek_kdv3</code></td><td>Additional VAT for tax index 3</td><td>float</td></tr>
+<tr><td><code>cha_ilave_edilecek_kdv4</code></td><td>Additional VAT for tax index 4</td><td>float</td></tr>
+<tr><td><code>cha_ilave_edilecek_kdv5</code></td><td>Additional VAT for tax index 5</td><td>float</td></tr>
+<tr><td><code>cha_ilave_edilecek_kdv6</code></td><td>Additional VAT for tax index 6</td><td>float</td></tr>
+<tr><td><code>cha_ilave_edilecek_kdv7</code></td><td>Additional VAT for tax index 7</td><td>float</td></tr>
+<tr><td><code>cha_ilave_edilecek_kdv8</code></td><td>Additional VAT for tax index 8</td><td>float</td></tr>
+<tr><td><code>cha_ilave_edilecek_kdv9</code></td><td>Additional VAT for tax index 9</td><td>float</td></tr>
+<tr><td><code>cha_ilave_edilecek_kdv10</code></td><td>Additional VAT for tax index 10</td><td>float</td></tr>
+<tr><td><code>cha_vergifon_toplam</code></td><td>Total of taxes and funds</td><td>float</td></tr>
+<tr><td><code>cha_meblag_ana_doviz_icin_gecersiz_fl</code></td><td>1 if the amount is excluded from the main currency balance (such as exchange difference entries)</td><td>tinyint</td></tr>
+<tr><td><code>cha_meblag_alt_doviz_icin_gecersiz_fl</code></td><td>1 if the amount is excluded from the alternative currency balance</td><td>tinyint</td></tr>
+<tr><td><code>cha_meblag_orj_doviz_icin_gecersiz_fl</code></td><td>1 if the amount is excluded from the transaction currency balance</td><td>tinyint</td></tr>
+<tr><td><code>cha_kirahar_uid</code></td><td>Key of the related rental transaction (v16 and later)</td><td>uniqueidentifier</td></tr>
+<tr><td><code>cha_kirahar_recid_dbcno</code></td><td>Database number of the related rental transaction (v15 only)</td><td>smallint</td></tr>
+<tr><td><code>cha_kirahar_recid_recno</code></td><td>Number of the related rental transaction (v15 only)</td><td>int</td></tr>
+<tr><td><code>cha_vardiya_tarihi</code></td><td>Date of the shift the transaction belongs to</td><td>datetime</td></tr>
+<tr><td><code>cha_vardiya_no</code></td><td>Shift number</td><td>tinyint</td></tr>
+<tr><td><code>cha_vardiya_evrak_ti</code></td><td>Type of the shift document</td><td>tinyint</td></tr>
+<tr><td><code>cha_diger_belge_adi</code></td><td>Name of the document if its type is &quot;other&quot;</td><td>nvarchar</td></tr>
+<tr><td><code>cha_ebelge_turu</code></td><td>Type of e-document</td><td>tinyint</td></tr>
+<tr><td><code>cha_ebelgeno_seri</code></td><td>Series part of the e-document number</td><td>nvarchar</td></tr>
+<tr><td><code>cha_ebelgeno_sira</code></td><td>Sequence part of the e-document number</td><td>int</td></tr>
+<tr><td><code>cha_bsba_e_belge_mi</code></td><td>Whether it counts as an e-document in the BA and BS purchase/sales declarations</td><td>tinyint</td></tr>
+<tr><td><code>cha_ilk_belge_tarihi</code></td><td>Date of the first document</td><td>datetime</td></tr>
+<tr><td><code>cha_ilk_belge_doviz_kuru</code></td><td>Exchange rate of the first document</td><td>float</td></tr>
+<tr><td><code>cha_eticaret_kanal_kodu</code></td><td>E-commerce channel the sale came from</td><td>nvarchar</td></tr>
+<tr><td><code>cha_HareketGrupKodu1</code></td><td>Transaction group code 1</td><td>nvarchar</td></tr>
+<tr><td><code>cha_HareketGrupKodu2</code></td><td>Transaction group code 2</td><td>nvarchar</td></tr>
+<tr><td><code>cha_HareketGrupKodu3</code></td><td>Transaction group code 3</td><td>nvarchar</td></tr>
+<tr><td><code>cha_iptal</code></td><td>1 if the record is canceled</td><td>bit</td></tr>
+<tr><td><code>cha_create_user</code></td><td>Number of the user who created the record</td><td>smallint</td></tr>
+<tr><td><code>cha_create_date</code></td><td>Date and time the record was created</td><td>datetime</td></tr>
+<tr><td><code>cha_lastup_user</code></td><td>Number of the user who last changed the record</td><td>smallint</td></tr>
+<tr><td><code>cha_lastup_date</code></td><td>Date and time of the last change</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>cha_kod</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = cha_kod and cha_cari_cins = 0</td></tr>
+<tr><td><code>cha_kod</code></td><td><a href="BANKALAR.html"><code>BANKALAR</code></a></td><td>ban_kod = cha_kod and cha_cari_cins = 2</td></tr>
+<tr><td><code>cha_kod</code></td><td><a href="HIZMET_HESAPLARI.html"><code>HIZMET_HESAPLARI</code></a></td><td>hiz_kod = cha_kod and cha_cari_cins = 3</td></tr>
+<tr><td><code>cha_kod</code></td><td><a href="KASALAR.html"><code>KASALAR</code></a></td><td>kas_kod = cha_kod and cha_cari_cins = 4</td></tr>
+<tr><td><code>cha_kasa_hizkod</code></td><td><a href="KASALAR.html"><code>KASALAR</code></a></td><td>kas_kod = cha_kasa_hizkod and cha_kasa_hizmet = 4</td></tr>
+<tr><td><code>cha_kasa_hizkod</code></td><td><a href="BANKALAR.html"><code>BANKALAR</code></a></td><td>ban_kod = cha_kasa_hizkod and cha_kasa_hizmet = 2</td></tr>
+<tr><td><code>cha_satici_kodu</code></td><td><a href="CARI_PERSONEL_TANIMLARI.html"><code>CARI_PERSONEL_TANIMLARI</code></a></td><td>cari_per_kod = cha_satici_kodu</td></tr>
+<tr><td><code>cha_trefno</code></td><td><a href="ODEME_EMIRLERI.html"><code>ODEME_EMIRLERI</code></a></td><td>sck_refno = cha_trefno</td></tr>
+<tr><td><code>cha_srmrkkodu</code></td><td><a href="SORUMLULUK_MERKEZLERI.html"><code>SORUMLULUK_MERKEZLERI</code></a></td><td>som_kod = cha_srmrkkodu</td></tr>
+<tr><td><code>cha_projekodu</code></td><td><a href="PROJELER.html"><code>PROJELER</code></a></td><td>pro_kodu = cha_projekodu</td></tr>
+<tr><td><code>cha_ciro_cari_kodu</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = cha_ciro_cari_kodu</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="CARI_HESAP_HAREKETLERI_EK.html"><code>CARI_HESAP_HAREKETLERI_EK</code></a>, <a href="CARI_HAREKET_BORC_ALACAK_ESLEME.html"><code>CARI_HAREKET_BORC_ALACAK_ESLEME</code></a>, <a href="CARI_HAREKET_ODEME_VADELERI.html"><code>CARI_HAREKET_ODEME_VADELERI</code></a>, <a href="STOK_HAREKETLERI.html"><code>STOK_HAREKETLERI</code></a>, <a href="EBELGE_EVRAK_HAREKETLERI.html"><code>EBELGE_EVRAK_HAREKETLERI</code></a></p>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/02-cari-hareketler.md#cari_hesap_hareketleri">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/CARI_HESAP_HAREKETLERI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

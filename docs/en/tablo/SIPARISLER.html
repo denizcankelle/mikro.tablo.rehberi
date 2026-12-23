@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SIPARISLER table: Lines of sales and purchase orders; there is no separate header table | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table SIPARISLER: Lines of sales and purchase orders; there is no separate header table. Descriptions and types of its 112 fields: sip_Guid, sip_firmano, sip_subeno, sip_tarih, sip_teslim_tarih, sip_tip.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/SIPARISLER.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/SIPARISLER.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/SIPARISLER.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SIPARISLER", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/SIPARISLER.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m5">Orders and Quotations</a></nav>
+<h1><code>SIPARISLER</code> table</h1>
+<p>Lines of sales and purchase orders; there is no separate header table. Part of the Orders and Quotations module in the Mikro ERP database.</p>
+<p class="not">An order number is read from <code>sip_tip</code>, <code>sip_cins</code>, <code>sip_evrakno_seri</code> and <code>sip_evrakno_sira</code> together. The remaining quantity is <code>sip_miktar - sip_teslim_miktar</code>.</p>
+<p>Primary key: <code>sip_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>sip_Guid</code></td><td>Record key (v16 and later); in v15 it is <code>sip_RECno</code> instead</td><td>uniqueidentifier</td></tr>
+<tr><td><code>sip_firmano</code></td><td>Company number</td><td>int</td></tr>
+<tr><td><code>sip_subeno</code></td><td>Branch number</td><td>int</td></tr>
+<tr><td><code>sip_tarih</code></td><td>Order date</td><td>datetime</td></tr>
+<tr><td><code>sip_teslim_tarih</code></td><td>Delivery date</td><td>datetime</td></tr>
+<tr><td><code>sip_tip</code></td><td>0 demand (order received from a customer), 1 supply (order placed with a vendor)</td><td>tinyint</td></tr>
+<tr><td><code>sip_cins</code></td><td>Order kind: 0 normal; 1 consignment, 3 foreign trade, 4 subcontracting *</td><td>tinyint</td></tr>
+<tr><td><code>sip_evrakno_seri</code></td><td>Document series</td><td>nvarchar</td></tr>
+<tr><td><code>sip_evrakno_sira</code></td><td>Document sequence number</td><td>int</td></tr>
+<tr><td><code>sip_satirno</code></td><td>Line number within the document; starts at 0</td><td>int</td></tr>
+<tr><td><code>sip_belgeno</code></td><td>Document number</td><td>nvarchar</td></tr>
+<tr><td><code>sip_belge_tarih</code></td><td>Document date</td><td>datetime</td></tr>
+<tr><td><code>sip_satici_kod</code></td><td>Code of the sales representative or buyer</td><td>nvarchar</td></tr>
+<tr><td><code>sip_musteri_kod</code></td><td>Account code; on a purchase order it is the vendor&#x27;s code</td><td>nvarchar</td></tr>
+<tr><td><code>sip_stok_kod</code></td><td>Stock code</td><td>nvarchar</td></tr>
+<tr><td><code>sip_b_fiyat</code></td><td>Unit price</td><td>float</td></tr>
+<tr><td><code>sip_miktar</code></td><td>Order quantity</td><td>float</td></tr>
+<tr><td><code>sip_birim_pntr</code></td><td>Index of the unit used on the document</td><td>tinyint</td></tr>
+<tr><td><code>sip_teslim_miktar</code></td><td>Quantity delivered</td><td>float</td></tr>
+<tr><td><code>sip_tutar</code></td><td>Line amount before discounts</td><td>float</td></tr>
+<tr><td><code>sip_iskonto_1</code></td><td>Amount of discount 1</td><td>float</td></tr>
+<tr><td><code>sip_iskonto_2</code></td><td>Amount of discount 2</td><td>float</td></tr>
+<tr><td><code>sip_iskonto_3</code></td><td>Amount of discount 3</td><td>float</td></tr>
+<tr><td><code>sip_iskonto_4</code></td><td>Amount of discount 4</td><td>float</td></tr>
+<tr><td><code>sip_iskonto_5</code></td><td>Amount of discount 5</td><td>float</td></tr>
+<tr><td><code>sip_iskonto_6</code></td><td>Amount of discount 6</td><td>float</td></tr>
+<tr><td><code>sip_masraf_1</code></td><td>Amount of expense 1</td><td>float</td></tr>
+<tr><td><code>sip_masraf_2</code></td><td>Amount of expense 2</td><td>float</td></tr>
+<tr><td><code>sip_masraf_3</code></td><td>Amount of expense 3</td><td>float</td></tr>
+<tr><td><code>sip_masraf_4</code></td><td>Amount of expense 4</td><td>float</td></tr>
+<tr><td><code>sip_vergi_pntr</code></td><td>Tax index</td><td>tinyint</td></tr>
+<tr><td><code>sip_vergi</code></td><td>VAT amount</td><td>float</td></tr>
+<tr><td><code>sip_masvergi_pntr</code></td><td>Index of the tax applied to the expense</td><td>tinyint</td></tr>
+<tr><td><code>sip_masvergi</code></td><td>VAT amount of the expense</td><td>float</td></tr>
+<tr><td><code>sip_opno</code></td><td>Payment plan number or due date information</td><td>int</td></tr>
+<tr><td><code>sip_aciklama</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>sip_aciklama2</code></td><td>Second description</td><td>nvarchar</td></tr>
+<tr><td><code>sip_depono</code></td><td>Warehouse number</td><td>int</td></tr>
+<tr><td><code>sip_OnaylayanKulNo</code></td><td>Number of the approving user; 0 means not approved</td><td>int</td></tr>
+<tr><td><code>sip_vergisiz_fl</code></td><td>1 if VAT is not applied</td><td>bit</td></tr>
+<tr><td><code>sip_kapat_fl</code></td><td>1 if the order is closed; the remaining quantity is no longer expected</td><td>bit</td></tr>
+<tr><td><code>sip_promosyon_fl</code></td><td>1 if it is a promotion line</td><td>bit</td></tr>
+<tr><td><code>sip_cari_sormerk</code></td><td>Responsibility center on the account side</td><td>nvarchar</td></tr>
+<tr><td><code>sip_stok_sormerk</code></td><td>Responsibility center on the stock side</td><td>nvarchar</td></tr>
+<tr><td><code>sip_cari_grupno</code></td><td>Currency group of the account</td><td>tinyint</td></tr>
+<tr><td><code>sip_doviz_cinsi</code></td><td>Currency</td><td>tinyint</td></tr>
+<tr><td><code>sip_doviz_kuru</code></td><td>Exchange rate</td><td>float</td></tr>
+<tr><td><code>sip_alt_doviz_kuru</code></td><td>Alternative currency exchange rate</td><td>float</td></tr>
+<tr><td><code>sip_adresno</code></td><td>Sequence number of the shipping address</td><td>int</td></tr>
+<tr><td><code>sip_teslimturu</code></td><td>Delivery type code</td><td>nvarchar</td></tr>
+<tr><td><code>sip_cagrilabilir_fl</code></td><td>1 if it can be called into a delivery note or invoice</td><td>bit</td></tr>
+<tr><td><code>sip_prosip_uid</code></td><td>Key of the related proforma order</td><td>uniqueidentifier</td></tr>
+<tr><td><code>sip_isk1</code></td><td>Whether discount 1 was entered on the line or at document level *</td><td>bit</td></tr>
+<tr><td><code>sip_isk2</code></td><td>Whether discount 2 was entered on the line or at document level *</td><td>bit</td></tr>
+<tr><td><code>sip_isk3</code></td><td>Whether discount 3 was entered on the line or at document level *</td><td>bit</td></tr>
+<tr><td><code>sip_isk4</code></td><td>Whether discount 4 was entered on the line or at document level *</td><td>bit</td></tr>
+<tr><td><code>sip_isk5</code></td><td>Whether discount 5 was entered on the line or at document level *</td><td>bit</td></tr>
+<tr><td><code>sip_isk6</code></td><td>Whether discount 6 was entered on the line or at document level *</td><td>bit</td></tr>
+<tr><td><code>sip_mas1</code></td><td>Whether the first expense was entered on the line or at document level *</td><td>bit</td></tr>
+<tr><td><code>sip_Exp_Imp_Kodu</code></td><td>Import or export file code</td><td>nvarchar</td></tr>
+<tr><td><code>sip_kar_orani</code></td><td>Profit margin</td><td>float</td></tr>
+<tr><td><code>sip_durumu</code></td><td>0 ship from stock, 1 to be produced, 2 to be purchased, 3 reserved *</td><td>tinyint</td></tr>
+<tr><td><code>sip_stal_uid</code></td><td>Key of the related purchase requisition</td><td>uniqueidentifier</td></tr>
+<tr><td><code>sip_planlananmiktar</code></td><td>Planned quantity</td><td>float</td></tr>
+<tr><td><code>sip_teklif_uid</code></td><td>Key of the quotation it was converted from</td><td>uniqueidentifier</td></tr>
+<tr><td><code>sip_parti_kodu</code></td><td>Batch code</td><td>nvarchar</td></tr>
+<tr><td><code>sip_lot_no</code></td><td>Lot number</td><td>int</td></tr>
+<tr><td><code>sip_projekodu</code></td><td>Project code</td><td>nvarchar</td></tr>
+<tr><td><code>sip_fiyat_liste_no</code></td><td>Number of the list the price came from</td><td>int</td></tr>
+<tr><td><code>sip_otvtutari</code></td><td>Special consumption tax (OTV) amount</td><td>float</td></tr>
+<tr><td><code>sip_paket_kod</code></td><td>Package code</td><td>nvarchar</td></tr>
+<tr><td><code>sip_Rez_uid</code></td><td>Key of the related reservation</td><td>uniqueidentifier</td></tr>
+<tr><td><code>sip_harekettipi</code></td><td>Line type: 0 stock, 1 service, 2 expense, 3 fixed asset *</td><td>tinyint</td></tr>
+<tr><td><code>sip_yetkili_uid</code></td><td>Key of the account&#x27;s contact person</td><td>uniqueidentifier</td></tr>
+<tr><td><code>sip_kapatmanedenkod</code></td><td>Code of the closing reason</td><td>nvarchar</td></tr>
+<tr><td><code>sip_gecerlilik_tarihi</code></td><td>Expiry date of validity</td><td>datetime</td></tr>
+<tr><td><code>sip_onodeme_evrak_tip</code></td><td>Type of the prepayment document</td><td>tinyint</td></tr>
+<tr><td><code>sip_onodeme_evrak_seri</code></td><td>Series of the prepayment document</td><td>nvarchar</td></tr>
+<tr><td><code>sip_onodeme_evrak_sira</code></td><td>Sequence number of the prepayment document</td><td>int</td></tr>
+<tr><td><code>sip_rezervasyon_miktari</code></td><td>Quantity reserved</td><td>float</td></tr>
+<tr><td><code>sip_rezerveden_teslim_edilen</code></td><td>Quantity delivered from the reservation</td><td>float</td></tr>
+<tr><td><code>sip_HareketGrupKodu1</code></td><td>First transaction group code</td><td>nvarchar</td></tr>
+<tr><td><code>sip_HareketGrupKodu2</code></td><td>Second transaction group code</td><td>nvarchar</td></tr>
+<tr><td><code>sip_HareketGrupKodu3</code></td><td>Third transaction group code</td><td>nvarchar</td></tr>
+<tr><td><code>sip_special1</code></td><td>First custom field; integrations use it to leave a marker</td><td>nvarchar</td></tr>
+<tr><td><code>sip_special2</code></td><td>Second custom field</td><td>nvarchar</td></tr>
+<tr><td><code>sip_special3</code></td><td>Third custom field</td><td>nvarchar</td></tr>
+<tr><td><code>sip_mas2</code></td><td>Whether expense 2 was entered on the line or at document level *</td><td>bit</td></tr>
+<tr><td><code>sip_mas3</code></td><td>Whether expense 3 was entered on the line or at document level *</td><td>bit</td></tr>
+<tr><td><code>sip_mas4</code></td><td>Whether expense 4 was entered on the line or at document level *</td><td>bit</td></tr>
+<tr><td><code>sip_Otv_Pntr</code></td><td>Special consumption tax (OTV) index</td><td>tinyint</td></tr>
+<tr><td><code>sip_Otv_Vergi</code></td><td>VAT calculated on special consumption tax (OTV)</td><td>float</td></tr>
+<tr><td><code>sip_OtvVergisiz_Fl</code></td><td>1 if special consumption tax (OTV) is not applied</td><td>tinyint</td></tr>
+<tr><td><code>sip_otv_tevkifat_turu</code></td><td>Type of special consumption tax (OTV) withholding</td><td>tinyint</td></tr>
+<tr><td><code>sip_otv_tevkifat_tutari</code></td><td>Special consumption tax (OTV) withholding amount</td><td>float</td></tr>
+<tr><td><code>sip_Tevkifat_turu</code></td><td>Type of VAT withholding</td><td>tinyint</td></tr>
+<tr><td><code>sip_tevkifat_sifirlandi_fl</code></td><td>1 if the withholding was reset to zero</td><td>bit</td></tr>
+<tr><td><code>sip_satis_fiyat_doviz_cinsi</code></td><td>Currency on the price list</td><td>tinyint</td></tr>
+<tr><td><code>sip_satis_fiyat_doviz_kuru</code></td><td>Exchange rate of the price list currency</td><td>float</td></tr>
+<tr><td><code>sip_Olcu1</code></td><td>Measurement 1 (width, length, etc.); used in formula quantities</td><td>float</td></tr>
+<tr><td><code>sip_Olcu2</code></td><td>Measurement 2 (width, length, etc.); used in formula quantities</td><td>float</td></tr>
+<tr><td><code>sip_Olcu3</code></td><td>Measurement 3 (width, length, etc.); used in formula quantities</td><td>float</td></tr>
+<tr><td><code>sip_Olcu4</code></td><td>Measurement 4 (width, length, etc.); used in formula quantities</td><td>float</td></tr>
+<tr><td><code>sip_Olcu5</code></td><td>Measurement 5 (width, length, etc.); used in formula quantities</td><td>float</td></tr>
+<tr><td><code>sip_FormulMiktarNo</code></td><td>Number of the quantity formula</td><td>tinyint</td></tr>
+<tr><td><code>sip_FormulMiktar</code></td><td>Quantity calculated by the formula</td><td>float</td></tr>
+<tr><td><code>sip_eticaret_kanal_kodu</code></td><td>E-commerce channel the order came from</td><td>nvarchar</td></tr>
+<tr><td><code>sip_iptal</code></td><td>1 if the record is canceled</td><td>bit</td></tr>
+<tr><td><code>sip_create_user</code></td><td>Number of the user who created the record</td><td>smallint</td></tr>
+<tr><td><code>sip_create_date</code></td><td>Date and time the record was created</td><td>datetime</td></tr>
+<tr><td><code>sip_lastup_user</code></td><td>Number of the user who last changed the record</td><td>smallint</td></tr>
+<tr><td><code>sip_lastup_date</code></td><td>Date and time of the last change</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>sip_stok_kod</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = sip_stok_kod and sip_harekettipi = 0</td></tr>
+<tr><td><code>sip_stok_kod</code></td><td><a href="HIZMET_HESAPLARI.html"><code>HIZMET_HESAPLARI</code></a></td><td>hiz_kod = sip_stok_kod and sip_harekettipi = 1</td></tr>
+<tr><td><code>sip_musteri_kod</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = sip_musteri_kod</td></tr>
+<tr><td><code>sip_satici_kod</code></td><td><a href="CARI_PERSONEL_TANIMLARI.html"><code>CARI_PERSONEL_TANIMLARI</code></a></td><td>cari_per_kod = sip_satici_kod</td></tr>
+<tr><td><code>sip_depono</code></td><td><a href="DEPOLAR.html"><code>DEPOLAR</code></a></td><td>dep_no = sip_depono</td></tr>
+<tr><td><code>sip_opno</code></td><td><a href="ODEME_PLANLARI.html"><code>ODEME_PLANLARI</code></a></td><td>odp_no = sip_opno</td></tr>
+<tr><td><code>sip_OnaylayanKulNo</code></td><td><a href="KULLANICILAR.html"><code>KULLANICILAR</code></a></td><td>User_no = sip_OnaylayanKulNo</td></tr>
+<tr><td><code>sip_teklif_uid</code></td><td><a href="VERILEN_TEKLIFLER.html"><code>VERILEN_TEKLIFLER</code></a></td><td>tkl_Guid = sip_teklif_uid</td></tr>
+<tr><td><code>sip_projekodu</code></td><td><a href="PROJELER.html"><code>PROJELER</code></a></td><td>pro_kodu = sip_projekodu</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="STOK_HAREKETLERI.html"><code>STOK_HAREKETLERI</code></a></p>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/06-siparis-ve-teklif.md#siparisler">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/SIPARISLER.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CARI_HESAP_YETKILILERI table: Contact persons of accounts and their contact details | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table CARI_HESAP_YETKILILERI: Contact persons of accounts and their contact details. Descriptions and types of its 21 fields: mye_Guid, mye_cari_kod, mye_adres_no, mye_isim, mye_soyisim, mye_dogum_tarihi.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/CARI_HESAP_YETKILILERI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/CARI_HESAP_YETKILILERI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/CARI_HESAP_YETKILILERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CARI_HESAP_YETKILILERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/CARI_HESAP_YETKILILERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m0">Customer/Vendor Accounts</a></nav>
+<h1><code>CARI_HESAP_YETKILILERI</code> table</h1>
+<p>Contact persons of accounts and their contact details. Part of the Customer/Vendor Accounts module in the Mikro ERP database.</p>
+<p>Primary key: <code>mye_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>mye_Guid</code></td><td>Record key (v16 and later); in v15 it is <code>mye_RECno</code> instead</td><td>uniqueidentifier</td></tr>
+<tr><td><code>mye_cari_kod</code></td><td>Account the contact person belongs to</td><td>nvarchar</td></tr>
+<tr><td><code>mye_adres_no</code></td><td>Sequence number of the contact person&#x27;s address</td><td>int</td></tr>
+<tr><td><code>mye_isim</code></td><td>First name</td><td>nvarchar</td></tr>
+<tr><td><code>mye_soyisim</code></td><td>Last name</td><td>nvarchar</td></tr>
+<tr><td><code>mye_dogum_tarihi</code></td><td>Date of birth</td><td>datetime</td></tr>
+<tr><td><code>mye_evlilik_tarihi</code></td><td>Wedding date</td><td>datetime</td></tr>
+<tr><td><code>mye_is_telno</code></td><td>Work telephone</td><td>nvarchar</td></tr>
+<tr><td><code>mye_dahili_telno</code></td><td>Extension number</td><td>nvarchar</td></tr>
+<tr><td><code>mye_email_adres</code></td><td>E-mail address</td><td>nvarchar</td></tr>
+<tr><td><code>mye_cep_telno</code></td><td>Mobile phone</td><td>nvarchar</td></tr>
+<tr><td><code>mye_ev_telno</code></td><td>Home telephone</td><td>nvarchar</td></tr>
+<tr><td><code>mye_KEP_adresi</code></td><td>Registered e-mail (KEP) address</td><td>nvarchar</td></tr>
+<tr><td><code>mye_unvan</code></td><td>Title, stored as a code *</td><td>tinyint</td></tr>
+<tr><td><code>mye_tc_kimlikno</code></td><td>Turkish national ID number; personal data</td><td>nvarchar</td></tr>
+<tr><td><code>mye_dogum_yeri</code></td><td>Place of birth</td><td>nvarchar</td></tr>
+<tr><td><code>mye_iptal</code></td><td>1 if the record is canceled</td><td>bit</td></tr>
+<tr><td><code>mye_create_user</code></td><td>Number of the user who created the record</td><td>smallint</td></tr>
+<tr><td><code>mye_create_date</code></td><td>Date and time the record was created</td><td>datetime</td></tr>
+<tr><td><code>mye_lastup_user</code></td><td>Number of the user who last changed the record</td><td>smallint</td></tr>
+<tr><td><code>mye_lastup_date</code></td><td>Date and time of the last change</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>mye_cari_kod</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = mye_cari_kod</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/01-cari-hesaplar.md#cari_hesap_yetkilileri">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/CARI_HESAP_YETKILILERI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

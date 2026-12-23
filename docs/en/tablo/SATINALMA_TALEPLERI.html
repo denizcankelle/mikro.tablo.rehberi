@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SATINALMA_TALEPLERI table: Purchase requisitions of departments | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table SATINALMA_TALEPLERI: Purchase requisitions of departments. Descriptions and types of its 34 fields: stl_Guid, stl_tarihi, stl_teslim_tarihi, stl_evrak_seri, stl_evrak_sira, stl_satir_no.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/SATINALMA_TALEPLERI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/SATINALMA_TALEPLERI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/SATINALMA_TALEPLERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SATINALMA_TALEPLERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/SATINALMA_TALEPLERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m5">Orders and Quotations</a></nav>
+<h1><code>SATINALMA_TALEPLERI</code> table</h1>
+<p>Purchase requisitions of departments. Part of the Orders and Quotations module in the Mikro ERP database.</p>
+<p>Primary key: <code>stl_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>stl_Guid</code></td><td>Record key (v16 and later); in v15 it is <code>stl_RECno</code> instead</td><td>uniqueidentifier</td></tr>
+<tr><td><code>stl_tarihi</code></td><td>Requisition date</td><td>datetime</td></tr>
+<tr><td><code>stl_teslim_tarihi</code></td><td>Requested delivery date</td><td>datetime</td></tr>
+<tr><td><code>stl_evrak_seri</code></td><td>Document series</td><td>nvarchar</td></tr>
+<tr><td><code>stl_evrak_sira</code></td><td>Document sequence number</td><td>int</td></tr>
+<tr><td><code>stl_satir_no</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>stl_belge_no</code></td><td>Document number</td><td>nvarchar</td></tr>
+<tr><td><code>stl_belge_tarihi</code></td><td>Document date</td><td>datetime</td></tr>
+<tr><td><code>stl_Stok_kodu</code></td><td>Stock code</td><td>nvarchar</td></tr>
+<tr><td><code>stl_Satici_Kodu</code></td><td>Account code of the suggested vendor</td><td>nvarchar</td></tr>
+<tr><td><code>stl_miktari</code></td><td>Requested quantity</td><td>float</td></tr>
+<tr><td><code>stl_teslim_miktari</code></td><td>Quantity converted to an order</td><td>float</td></tr>
+<tr><td><code>stl_aciklama</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>stl_aciklama2</code></td><td>Second description</td><td>nvarchar</td></tr>
+<tr><td><code>stl_depo_no</code></td><td>Warehouse number</td><td>int</td></tr>
+<tr><td><code>stl_kapat_fl</code></td><td>1 if closed</td><td>bit</td></tr>
+<tr><td><code>stl_projekodu</code></td><td>Project code</td><td>nvarchar</td></tr>
+<tr><td><code>stl_birim_pntr</code></td><td>Unit index</td><td>-</td></tr>
+<tr><td><code>stl_Sor_Merk</code></td><td>Responsibility center code</td><td>nvarchar</td></tr>
+<tr><td><code>stl_talep_eden</code></td><td>Code of the requester</td><td>nvarchar</td></tr>
+<tr><td><code>stl_harekettipi</code></td><td>Line type (stock, service, etc.)</td><td>-</td></tr>
+<tr><td><code>stl_OnaylayanKulNo</code></td><td>Number of the approving user</td><td>-</td></tr>
+<tr><td><code>stl_firmano</code></td><td>Company number</td><td>int</td></tr>
+<tr><td><code>stl_subeno</code></td><td>Branch number</td><td>int</td></tr>
+<tr><td><code>stl_kapatmanedenkod</code></td><td>Code of the closing reason</td><td>nvarchar</td></tr>
+<tr><td><code>stl_parti_kodu</code></td><td>Batch code</td><td>nvarchar</td></tr>
+<tr><td><code>stl_lot_no</code></td><td>Lot number</td><td>int</td></tr>
+<tr><td><code>stl_cagrilabilir_fl</code></td><td>1 if it can be called into an order</td><td>-</td></tr>
+<tr><td><code>stl_HareketGrupKodu1</code></td><td>First transaction group code</td><td>nvarchar</td></tr>
+<tr><td><code>stl_iptal</code></td><td>1 if the record is canceled</td><td>bit</td></tr>
+<tr><td><code>stl_create_user</code></td><td>Number of the user who created the record</td><td>smallint</td></tr>
+<tr><td><code>stl_create_date</code></td><td>Date and time the record was created</td><td>datetime</td></tr>
+<tr><td><code>stl_lastup_user</code></td><td>Number of the user who last changed the record</td><td>smallint</td></tr>
+<tr><td><code>stl_lastup_date</code></td><td>Date and time of the last change</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>stl_Stok_kodu</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = stl_Stok_kodu</td></tr>
+<tr><td><code>stl_Satici_Kodu</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = stl_Satici_Kodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/06-siparis-ve-teklif.md#satinalma_talepleri">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/SATINALMA_TALEPLERI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

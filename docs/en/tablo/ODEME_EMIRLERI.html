@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ODEME_EMIRLERI table: Checks, promissory notes, bank transfers, payment orders and credit card records | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table ODEME_EMIRLERI: Checks, promissory notes, bank transfers, payment orders and credit card records. Descriptions and types of its 64 fields: sck_Guid, sck_firmano, sck_subeno, sck_tip, sck_refno, sck_bankano.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/ODEME_EMIRLERI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/ODEME_EMIRLERI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/ODEME_EMIRLERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ODEME_EMIRLERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/ODEME_EMIRLERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m1">Account Transactions and Payments</a></nav>
+<h1><code>ODEME_EMIRLERI</code> table</h1>
+<p>Checks, promissory notes, bank transfers, payment orders and credit card records. Part of the Account Transactions and Payments module in the Mikro ERP database.</p>
+<p class="not">Receipt, endorsement and collection of a check or promissory note can be followed in <code>CARI_HESAP_HAREKETLERI</code> with the same reference number (<code>cha_trefno</code>).</p>
+<p>Primary key: <code>sck_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>sck_Guid</code></td><td>Record key (v16 and later); in v15 it is <code>sck_RECno</code> instead</td><td>uniqueidentifier</td></tr>
+<tr><td><code>sck_firmano</code></td><td>Company number</td><td>int</td></tr>
+<tr><td><code>sck_subeno</code></td><td>Branch number</td><td>int</td></tr>
+<tr><td><code>sck_tip</code></td><td>Type of instrument: 0 customer check, 1 customer promissory note, 2 company check, 3 company promissory note, 6 customer credit card, etc.</td><td>tinyint</td></tr>
+<tr><td><code>sck_refno</code></td><td>Reference number assigned by the program; identifies the record together with its type</td><td>nvarchar</td></tr>
+<tr><td><code>sck_bankano</code></td><td>Bank code</td><td>nvarchar</td></tr>
+<tr><td><code>sck_borclu</code></td><td>Name of the debtor</td><td>nvarchar</td></tr>
+<tr><td><code>sck_vdaire_no</code></td><td>Tax office and number of the debtor</td><td>nvarchar</td></tr>
+<tr><td><code>sck_vade</code></td><td>Due date</td><td>datetime</td></tr>
+<tr><td><code>sck_tutar</code></td><td>Amount</td><td>float</td></tr>
+<tr><td><code>sck_doviz</code></td><td>Currency</td><td>tinyint</td></tr>
+<tr><td><code>sck_odenen</code></td><td>Amount paid</td><td>float</td></tr>
+<tr><td><code>sck_degerleme_islendi</code></td><td>Whether it has been revalued</td><td>tinyint</td></tr>
+<tr><td><code>sck_banka_adres1</code></td><td>Bank name</td><td>nvarchar</td></tr>
+<tr><td><code>sck_sube_adres2</code></td><td>Bank branch</td><td>nvarchar</td></tr>
+<tr><td><code>sck_borclu_tel</code></td><td>Telephone of the debtor</td><td>nvarchar</td></tr>
+<tr><td><code>sck_hesapno_sehir</code></td><td>Account number or city</td><td>nvarchar</td></tr>
+<tr><td><code>sck_no</code></td><td>Number printed on the check or promissory note</td><td>nvarchar</td></tr>
+<tr><td><code>sck_duzen_tarih</code></td><td>Issue date</td><td>datetime</td></tr>
+<tr><td><code>sck_sahip_cari_cins</code></td><td>Kind of the account that gave the instrument</td><td>tinyint</td></tr>
+<tr><td><code>sck_sahip_cari_kodu</code></td><td>Code of the customer/vendor that gave the instrument</td><td>nvarchar</td></tr>
+<tr><td><code>sck_sahip_cari_grupno</code></td><td>Currency group of the customer/vendor that gave the instrument</td><td>tinyint</td></tr>
+<tr><td><code>sck_nerede_cari_cins</code></td><td>Kind of the account where the instrument is now</td><td>tinyint</td></tr>
+<tr><td><code>sck_nerede_cari_kodu</code></td><td>Code of the account where the instrument is now (cash, bank or the account it was endorsed to)</td><td>nvarchar</td></tr>
+<tr><td><code>sck_nerede_cari_grupno</code></td><td>Currency group of the account where it is held</td><td>tinyint</td></tr>
+<tr><td><code>sck_ilk_hareket_tarihi</code></td><td>Date of its first transaction</td><td>datetime</td></tr>
+<tr><td><code>sck_ilk_evrak_seri</code></td><td>Series of its first document</td><td>nvarchar</td></tr>
+<tr><td><code>sck_ilk_evrak_sira_no</code></td><td>Sequence number of its first document</td><td>int</td></tr>
+<tr><td><code>sck_ilk_evrak_satir_no</code></td><td>Line number in its first document</td><td>int</td></tr>
+<tr><td><code>sck_son_hareket_tarihi</code></td><td>Date of its last transaction</td><td>datetime</td></tr>
+<tr><td><code>sck_doviz_kur</code></td><td>Exchange rate</td><td>float</td></tr>
+<tr><td><code>sck_sonpoz</code></td><td>Latest status: 0 in portfolio, 1 endorsed, 2 sent for collection, 3 given as collateral, 10 paid, etc.</td><td>tinyint</td></tr>
+<tr><td><code>sck_imza</code></td><td>Whether it is the customer&#x27;s own check or a check of the customer&#x27;s customer *</td><td>tinyint</td></tr>
+<tr><td><code>sck_srmmrk</code></td><td>Responsibility center code</td><td>nvarchar</td></tr>
+<tr><td><code>sck_kesideyeri</code></td><td>Place of issue</td><td>nvarchar</td></tr>
+<tr><td><code>Sck_TCMB_Banka_kodu</code></td><td>Central bank code of the bank</td><td>nvarchar</td></tr>
+<tr><td><code>Sck_TCMB_Sube_kodu</code></td><td>Central bank code of the branch</td><td>nvarchar</td></tr>
+<tr><td><code>Sck_TCMB_il_kodu</code></td><td>Province code of the branch</td><td>nvarchar</td></tr>
+<tr><td><code>sck_projekodu</code></td><td>Project code</td><td>nvarchar</td></tr>
+<tr><td><code>sck_masraf1</code></td><td>Amount of the first expense</td><td>float</td></tr>
+<tr><td><code>sck_masraf2</code></td><td>Amount of the second expense</td><td>float</td></tr>
+<tr><td><code>sck_odul_katkisi_tutari</code></td><td>Reward contribution amount on a card transaction</td><td>float</td></tr>
+<tr><td><code>sck_servis_komisyon_tutari</code></td><td>Commission amount on a card transaction</td><td>float</td></tr>
+<tr><td><code>sck_kredi_karti_tipi</code></td><td>Type of credit card</td><td>tinyint</td></tr>
+<tr><td><code>sck_taksit_sayisi</code></td><td>Total number of installments</td><td>tinyint</td></tr>
+<tr><td><code>sck_kacinci_taksit</code></td><td>Installment number</td><td>tinyint</td></tr>
+<tr><td><code>sck_uye_isyeri_no</code></td><td>Merchant number</td><td>nvarchar</td></tr>
+<tr><td><code>sck_kredi_karti_no</code></td><td>Card number; must not be included in reports</td><td>nvarchar</td></tr>
+<tr><td><code>sck_provizyon_kodu</code></td><td>Authorization code</td><td>nvarchar</td></tr>
+<tr><td><code>sck_RECno</code></td><td>Row number of the record (v15 only)</td><td>int</td></tr>
+<tr><td><code>sck_special1</code></td><td>First custom field; integrations use it to leave a marker</td><td>nvarchar</td></tr>
+<tr><td><code>sck_special2</code></td><td>Second custom field</td><td>nvarchar</td></tr>
+<tr><td><code>sck_special3</code></td><td>Third custom field</td><td>nvarchar</td></tr>
+<tr><td><code>sck_masraf1_isleme</code></td><td>Whether the first expense was posted</td><td>bit</td></tr>
+<tr><td><code>sck_masraf2_isleme</code></td><td>Whether the second expense was posted</td><td>bit</td></tr>
+<tr><td><code>sck_erken_odeme_faiz_tutari</code></td><td>Early payment interest amount on a card transaction</td><td>float</td></tr>
+<tr><td><code>sck_odul_katkisi_tutari_islendi_fl</code></td><td>1 if the reward contribution was posted</td><td>bit</td></tr>
+<tr><td><code>sck_servis_komisyon_tutari_islendi_fl</code></td><td>1 if the commission was posted</td><td>bit</td></tr>
+<tr><td><code>sck_erken_odeme_faiz_tutari_islendi_fl</code></td><td>1 if the early payment interest was posted</td><td>bit</td></tr>
+<tr><td><code>sck_iptal</code></td><td>1 if the record is canceled</td><td>bit</td></tr>
+<tr><td><code>sck_create_user</code></td><td>Number of the user who created the record</td><td>smallint</td></tr>
+<tr><td><code>sck_create_date</code></td><td>Date and time the record was created</td><td>datetime</td></tr>
+<tr><td><code>sck_lastup_user</code></td><td>Number of the user who last changed the record</td><td>smallint</td></tr>
+<tr><td><code>sck_lastup_date</code></td><td>Date and time of the last change</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>sck_sahip_cari_kodu</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = sck_sahip_cari_kodu and sck_sahip_cari_cins = 0</td></tr>
+<tr><td><code>sck_nerede_cari_kodu</code></td><td><a href="BANKALAR.html"><code>BANKALAR</code></a></td><td>ban_kod = sck_nerede_cari_kodu and sck_nerede_cari_cins = 2</td></tr>
+<tr><td><code>sck_nerede_cari_kodu</code></td><td><a href="KASALAR.html"><code>KASALAR</code></a></td><td>kas_kod = sck_nerede_cari_kodu and sck_nerede_cari_cins = 4</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="CARI_HESAP_HAREKETLERI.html"><code>CARI_HESAP_HAREKETLERI</code></a></p>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/02-cari-hareketler.md#odeme_emirleri">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/ODEME_EMIRLERI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

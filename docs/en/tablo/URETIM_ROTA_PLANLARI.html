@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>URETIM_ROTA_PLANLARI table: Operation (routing) plan of the work order | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table URETIM_ROTA_PLANLARI: Operation (routing) plan of the work order. Descriptions and types of its 15 fields: RtP_Guid, RtP_IsEmriKodu, RtP_SatirNo, RtP_UrunKodu, RtP_OperasyonSafhaNo, RtP_OperasyonKodu.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/URETIM_ROTA_PLANLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/URETIM_ROTA_PLANLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/URETIM_ROTA_PLANLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "URETIM_ROTA_PLANLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/URETIM_ROTA_PLANLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m8">Production</a></nav>
+<h1><code>URETIM_ROTA_PLANLARI</code> table</h1>
+<p>Operation (routing) plan of the work order. Part of the Production module in the Mikro ERP database.</p>
+<p>Primary key: <code>RtP_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>RtP_Guid</code></td><td>Record key (v16 and later); in v15 it is <code>rtp_RECno</code> instead</td><td>uniqueidentifier</td></tr>
+<tr><td><code>RtP_IsEmriKodu</code></td><td>Work order code</td><td>nvarchar</td></tr>
+<tr><td><code>RtP_SatirNo</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>RtP_UrunKodu</code></td><td>Code of the product being made</td><td>nvarchar</td></tr>
+<tr><td><code>RtP_OperasyonSafhaNo</code></td><td>Phase number of the operation</td><td>smallint</td></tr>
+<tr><td><code>RtP_OperasyonKodu</code></td><td>Operation code</td><td>nvarchar</td></tr>
+<tr><td><code>RtP_PlanlananIsMerkezi</code></td><td>Code of the planned work center</td><td>nvarchar</td></tr>
+<tr><td><code>Rtp_PlanlananBaslamaTarihi</code></td><td>Planned start date</td><td>datetime</td></tr>
+<tr><td><code>Rtp_PlanlananBitisTarihi</code></td><td>Planned end date</td><td>datetime</td></tr>
+<tr><td><code>RtP_PlanlananSure</code></td><td>Planned duration</td><td>int</td></tr>
+<tr><td><code>RtP_PlanlananMiktar</code></td><td>Planned quantity</td><td>float</td></tr>
+<tr><td><code>RtP_TamamlananMiktar</code></td><td>Completed quantity</td><td>float</td></tr>
+<tr><td><code>RtP_TamamlananSure</code></td><td>Actual duration</td><td>int</td></tr>
+<tr><td><code>RtP_create_date</code></td><td>Date and time the record was created</td><td>datetime</td></tr>
+<tr><td><code>RtP_lastup_date</code></td><td>Date and time of the last change</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>RtP_IsEmriKodu</code></td><td><a href="ISEMIRLERI.html"><code>ISEMIRLERI</code></a></td><td>is_Kod = RtP_IsEmriKodu</td></tr>
+<tr><td><code>RtP_UrunKodu</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = RtP_UrunKodu</td></tr>
+<tr><td><code>RtP_OperasyonKodu</code></td><td><a href="URETIM_OPERASYONLARI.html"><code>URETIM_OPERASYONLARI</code></a></td><td>Op_Kodu = RtP_OperasyonKodu</td></tr>
+<tr><td><code>RtP_PlanlananIsMerkezi</code></td><td><a href="IS_MERKEZLERI.html"><code>IS_MERKEZLERI</code></a></td><td>IsM_Kodu = RtP_PlanlananIsMerkezi</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/09-uretim.md#uretim_rota_planlari">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/URETIM_ROTA_PLANLARI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

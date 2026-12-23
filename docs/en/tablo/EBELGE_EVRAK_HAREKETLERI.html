@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EBELGE_EVRAK_HAREKETLERI table: Additional information written on e-documents: basis of a return invoice, online sale, shipment and accommodation details | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table EBELGE_EVRAK_HAREKETLERI: Additional information written on e-documents: basis of a return invoice, online sale, shipment and accommodation details. Descriptions and types of its 31 fields: ebh_Guid, ebh_related_uid, ebh_hareket_tipi, ebh_iade_fat_no1, ebh_iade_fat_tarihi1, ebh_Internet_satis_fl.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/EBELGE_EVRAK_HAREKETLERI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/EBELGE_EVRAK_HAREKETLERI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/EBELGE_EVRAK_HAREKETLERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "EBELGE_EVRAK_HAREKETLERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/EBELGE_EVRAK_HAREKETLERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m10">E-Documents</a></nav>
+<h1><code>EBELGE_EVRAK_HAREKETLERI</code> table</h1>
+<p>Additional information written on e-documents: basis of a return invoice, online sale, shipment and accommodation details. Part of the E-Documents module in the Mikro ERP database.</p>
+<p class="not">Look here to find which invoice a return invoice is based on.</p>
+<p>Primary key: <code>ebh_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ebh_Guid</code></td><td>Record key (v16 and later); in v15 it is <code>ebh_RECno</code> instead</td><td>uniqueidentifier</td></tr>
+<tr><td><code>ebh_related_uid</code></td><td>Key of the document it belongs to</td><td>uniqueidentifier</td></tr>
+<tr><td><code>ebh_hareket_tipi</code></td><td>Type of the transaction it belongs to</td><td>tinyint</td></tr>
+<tr><td><code>ebh_iade_fat_no1</code></td><td>Number of the first invoice being returned</td><td>nvarchar</td></tr>
+<tr><td><code>ebh_iade_fat_tarihi1</code></td><td>Date of the first invoice being returned</td><td>datetime</td></tr>
+<tr><td><code>ebh_Internet_satis_fl</code></td><td>1 if it is an online sale</td><td>bit</td></tr>
+<tr><td><code>ebh_satisin_webadresi</code></td><td>Web address where the sale was made</td><td>nvarchar</td></tr>
+<tr><td><code>ebh_odeme_sekli</code></td><td>Payment method</td><td>-</td></tr>
+<tr><td><code>ebh_odeme_aracisi</code></td><td>Payment intermediary</td><td>nvarchar</td></tr>
+<tr><td><code>ebh_odeme_aciklama</code></td><td>Payment description</td><td>nvarchar</td></tr>
+<tr><td><code>ebh_gonderi_tasiyan</code></td><td>Company carrying the shipment</td><td>nvarchar</td></tr>
+<tr><td><code>ebh_gonderi_tarihi</code></td><td>Shipment date</td><td>datetime</td></tr>
+<tr><td><code>ebh_gonderi_no</code></td><td>Shipment number</td><td>nvarchar</td></tr>
+<tr><td><code>ebh_mukellefiyetdosyano</code></td><td>Tax liability file number</td><td>nvarchar</td></tr>
+<tr><td><code>ebh_mukellefiyetdonembasi</code></td><td>Start of the tax liability period</td><td>datetime</td></tr>
+<tr><td><code>ebh_mukellefiyetdonemsonu</code></td><td>End of the tax liability period</td><td>datetime</td></tr>
+<tr><td><code>ebh_konaklamafaturasi_fl</code></td><td>1 if the invoice includes accommodation tax</td><td>bit</td></tr>
+<tr><td><code>ebh_enerjifaturatipi</code></td><td>Type of energy invoice (such as electric vehicle charging)</td><td>tinyint</td></tr>
+<tr><td><code>ebh_sarjunite_serino</code></td><td>Serial number of the charging unit</td><td>nvarchar</td></tr>
+<tr><td><code>ebh_sarj_baslama</code></td><td>Time charging started</td><td>datetime</td></tr>
+<tr><td><code>ebh_sarj_bitis</code></td><td>Time charging ended</td><td>datetime</td></tr>
+<tr><td><code>ebh_arac_plakano</code></td><td>Vehicle license plate</td><td>nvarchar</td></tr>
+<tr><td><code>ebh_esurapor_id</code></td><td>ID of the energy sales report</td><td>nvarchar</td></tr>
+<tr><td><code>ebh_esuRapor_tarihi</code></td><td>Date of the energy sales report</td><td>datetime</td></tr>
+<tr><td><code>ebh_ImeI_no</code></td><td>IMEI number for telephone sales</td><td>nvarchar</td></tr>
+<tr><td><code>ebh_ekli_dosya</code></td><td>File attached to the document</td><td>-</td></tr>
+<tr><td><code>ebh_iptal</code></td><td>1 if the record is canceled</td><td>bit</td></tr>
+<tr><td><code>Ebh_create_user</code></td><td>Number of the user who created the record</td><td>smallint</td></tr>
+<tr><td><code>ebh_create_date</code></td><td>Date and time the record was created</td><td>datetime</td></tr>
+<tr><td><code>ebh_lastup_user</code></td><td>Number of the user who last changed the record</td><td>smallint</td></tr>
+<tr><td><code>ebh_lastup_date</code></td><td>Date and time of the last change</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ebh_related_uid</code></td><td><a href="CARI_HESAP_HAREKETLERI.html"><code>CARI_HESAP_HAREKETLERI</code></a></td><td>cha_Guid = ebh_related_uid</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/11-e-belge.md#ebelge_evrak_hareketleri">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/EBELGE_EVRAK_HAREKETLERI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

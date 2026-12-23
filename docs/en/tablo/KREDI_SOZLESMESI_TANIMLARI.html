@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KREDI_SOZLESMESI_TANIMLARI table: Bank loan agreements | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table KREDI_SOZLESMESI_TANIMLARI: Bank loan agreements. Descriptions and types of its 4 fields: krsoz_kodu, krsoz_sozbankakodu, krsoz_kreditutari, krsoz_iptal.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/KREDI_SOZLESMESI_TANIMLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/KREDI_SOZLESMESI_TANIMLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/KREDI_SOZLESMESI_TANIMLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "KREDI_SOZLESMESI_TANIMLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/KREDI_SOZLESMESI_TANIMLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m6">Cash, Bank and Loans</a></nav>
+<h1><code>KREDI_SOZLESMESI_TANIMLARI</code> table</h1>
+<p>Bank loan agreements. Part of the Cash, Bank and Loans module in the Mikro ERP database.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>krsoz_kodu</code></td><td>Agreement code</td><td>nvarchar</td></tr>
+<tr><td><code>krsoz_sozbankakodu</code></td><td>Bank that granted the loan</td><td>nvarchar</td></tr>
+<tr><td><code>krsoz_kreditutari</code></td><td>Loan amount</td><td>float</td></tr>
+<tr><td><code>krsoz_iptal</code></td><td>1 if the record is canceled</td><td>bit</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>krsoz_sozbankakodu</code></td><td><a href="BANKALAR.html"><code>BANKALAR</code></a></td><td>ban_kod = krsoz_sozbankakodu</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="KREDI_SOZLESMESI_TAKSIT_TANIMLARI.html"><code>KREDI_SOZLESMESI_TAKSIT_TANIMLARI</code></a></p>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/07-kasa-ve-banka.md#kredi_sozlesmesi_tanimlari">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/KREDI_SOZLESMESI_TANIMLARI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

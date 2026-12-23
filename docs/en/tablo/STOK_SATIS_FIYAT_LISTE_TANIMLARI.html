@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>STOK_SATIS_FIYAT_LISTE_TANIMLARI table: Sales price list definitions | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table STOK_SATIS_FIYAT_LISTE_TANIMLARI: Sales price list definitions. Descriptions and types of its 15 fields: sfl_Guid, sfl_sirano, sfl_aciklama, sfl_fiyatuygulama, sfl_fiyatformul, sfl_kdvdahil.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/STOK_SATIS_FIYAT_LISTE_TANIMLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/STOK_SATIS_FIYAT_LISTE_TANIMLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/STOK_SATIS_FIYAT_LISTE_TANIMLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "STOK_SATIS_FIYAT_LISTE_TANIMLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/STOK_SATIS_FIYAT_LISTE_TANIMLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m4">Prices and Commercial Terms</a></nav>
+<h1><code>STOK_SATIS_FIYAT_LISTE_TANIMLARI</code> table</h1>
+<p>Sales price list definitions. Part of the Prices and Commercial Terms module in the Mikro ERP database.</p>
+<p>Primary key: <code>sfl_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>sfl_Guid</code></td><td>Record key (v16 and later); in v15 it is <code>sfl_RECno</code> instead</td><td>uniqueidentifier</td></tr>
+<tr><td><code>sfl_sirano</code></td><td>List number</td><td>int</td></tr>
+<tr><td><code>sfl_aciklama</code></td><td>List name</td><td>nvarchar</td></tr>
+<tr><td><code>sfl_fiyatuygulama</code></td><td>How the price is determined</td><td>tinyint</td></tr>
+<tr><td><code>sfl_fiyatformul</code></td><td>Price formula</td><td>nvarchar</td></tr>
+<tr><td><code>sfl_kdvdahil</code></td><td>1 if prices include VAT</td><td>bit</td></tr>
+<tr><td><code>sfl_ilktarih</code></td><td>Start date of the list</td><td>datetime</td></tr>
+<tr><td><code>sfl_sontarih</code></td><td>End date of the list</td><td>datetime</td></tr>
+<tr><td><code>sfl_odepluygulama</code></td><td>How the payment plan is applied</td><td>tinyint</td></tr>
+<tr><td><code>sfl_odeplformul</code></td><td>Payment plan formula</td><td>nvarchar</td></tr>
+<tr><td><code>sfl_iptal</code></td><td>1 if the record is canceled</td><td>bit</td></tr>
+<tr><td><code>sfl_create_user</code></td><td>Number of the user who created the record</td><td>smallint</td></tr>
+<tr><td><code>sfl_create_date</code></td><td>Date and time the record was created</td><td>datetime</td></tr>
+<tr><td><code>sfl_lastup_user</code></td><td>Number of the user who last changed the record</td><td>smallint</td></tr>
+<tr><td><code>sfl_lastup_date</code></td><td>Date and time of the last change</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a>, <a href="STOK_SATIS_FIYAT_LISTELERI.html"><code>STOK_SATIS_FIYAT_LISTELERI</code></a>, <a href="STOK_FIYAT_DEGISIKLIKLERI.html"><code>STOK_FIYAT_DEGISIKLIKLERI</code></a></p>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/05-fiyat-ve-kosullar.md#stok_satis_fiyat_liste_tanimlari">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/STOK_SATIS_FIYAT_LISTE_TANIMLARI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

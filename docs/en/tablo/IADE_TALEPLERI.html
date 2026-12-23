@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IADE_TALEPLERI table: Customers&#x27; return requests | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table IADE_TALEPLERI: Customers&#x27; return requests. Descriptions and types of its 28 fields: itlp_Guid, itlp_tarihi, itlp_evrak_seri, itlp_evrak_sira, itlp_satir_no, itlp_belge_no.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/IADE_TALEPLERI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/IADE_TALEPLERI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/IADE_TALEPLERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "IADE_TALEPLERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/IADE_TALEPLERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m5">Orders and Quotations</a></nav>
+<h1><code>IADE_TALEPLERI</code> table</h1>
+<p>Customers&#x27; return requests. Part of the Orders and Quotations module in the Mikro ERP database.</p>
+<p>Primary key: <code>itlp_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>itlp_Guid</code></td><td>Record key (v16 and later); in v15 it is <code>itlp_RECno</code> instead</td><td>uniqueidentifier</td></tr>
+<tr><td><code>itlp_tarihi</code></td><td>Requisition date</td><td>datetime</td></tr>
+<tr><td><code>itlp_evrak_seri</code></td><td>Document series</td><td>nvarchar</td></tr>
+<tr><td><code>itlp_evrak_sira</code></td><td>Document sequence number</td><td>int</td></tr>
+<tr><td><code>itlp_satir_no</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>itlp_belge_no</code></td><td>Document number</td><td>nvarchar</td></tr>
+<tr><td><code>itlp_stok_kodu</code></td><td>Stock code</td><td>nvarchar</td></tr>
+<tr><td><code>itlp_musteri_kodu</code></td><td>Account code</td><td>nvarchar</td></tr>
+<tr><td><code>itlp_miktari</code></td><td>Quantity requested to be returned</td><td>float</td></tr>
+<tr><td><code>itlp_aciklama</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>itlp_depo_no</code></td><td>Warehouse number</td><td>int</td></tr>
+<tr><td><code>itlp_firmano</code></td><td>Company number</td><td>int</td></tr>
+<tr><td><code>itlp_subeno</code></td><td>Branch number</td><td>int</td></tr>
+<tr><td><code>itlp_teslim_miktari</code></td><td>Return quantity received</td><td>float</td></tr>
+<tr><td><code>itlp_teslim_tarihi</code></td><td>Delivery date</td><td>datetime</td></tr>
+<tr><td><code>itlp_belge_tarihi</code></td><td>Document date</td><td>datetime</td></tr>
+<tr><td><code>itlp_birim_fiyat</code></td><td>Unit price</td><td>float</td></tr>
+<tr><td><code>itlp_tutar</code></td><td>Amount</td><td>float</td></tr>
+<tr><td><code>itlp_doviz_cinsi</code></td><td>Currency</td><td>tinyint</td></tr>
+<tr><td><code>itlp_projekodu</code></td><td>Project code</td><td>nvarchar</td></tr>
+<tr><td><code>itlp_kapat_fl</code></td><td>1 if closed</td><td>bit</td></tr>
+<tr><td><code>itlp_kapatmanedenkod</code></td><td>Code of the closing reason</td><td>nvarchar</td></tr>
+<tr><td><code>itlp_onaylayan_kulno</code></td><td>Number of the approving user</td><td>smallint</td></tr>
+<tr><td><code>itlp_iptal</code></td><td>1 if the record is canceled</td><td>bit</td></tr>
+<tr><td><code>itlp_create_user</code></td><td>Number of the user who created the record</td><td>smallint</td></tr>
+<tr><td><code>itlp_create_date</code></td><td>Date and time the record was created</td><td>datetime</td></tr>
+<tr><td><code>itlp_lastup_user</code></td><td>Number of the user who last changed the record</td><td>smallint</td></tr>
+<tr><td><code>itlp_lastup_date</code></td><td>Date and time of the last change</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>itlp_stok_kodu</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = itlp_stok_kodu</td></tr>
+<tr><td><code>itlp_musteri_kodu</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = itlp_musteri_kodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/06-siparis-ve-teklif.md#iade_talepleri">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/IADE_TALEPLERI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

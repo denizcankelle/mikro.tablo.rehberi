@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VERILEN_TEKLIFLER table: Lines of quotations given to customers | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table VERILEN_TEKLIFLER: Lines of quotations given to customers. Descriptions and types of its 60 fields: tkl_Guid, tkl_firmano, tkl_subeno, tkl_stok_kod, tkl_cari_kod, tkl_evrakno_seri.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/VERILEN_TEKLIFLER.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/VERILEN_TEKLIFLER.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/VERILEN_TEKLIFLER.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VERILEN_TEKLIFLER", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/VERILEN_TEKLIFLER.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m5">Orders and Quotations</a></nav>
+<h1><code>VERILEN_TEKLIFLER</code> table</h1>
+<p>Lines of quotations given to customers. Part of the Orders and Quotations module in the Mikro ERP database.</p>
+<p>Primary key: <code>tkl_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>tkl_Guid</code></td><td>Record key (v16 and later); in v15 it is <code>tkl_RECno</code> instead</td><td>uniqueidentifier</td></tr>
+<tr><td><code>tkl_firmano</code></td><td>Company number</td><td>int</td></tr>
+<tr><td><code>tkl_subeno</code></td><td>Branch number</td><td>int</td></tr>
+<tr><td><code>tkl_stok_kod</code></td><td>Stock code</td><td>nvarchar</td></tr>
+<tr><td><code>tkl_cari_kod</code></td><td>Account the quotation was given to</td><td>nvarchar</td></tr>
+<tr><td><code>tkl_evrakno_seri</code></td><td>Document series</td><td>nvarchar</td></tr>
+<tr><td><code>tkl_evrakno_sira</code></td><td>Document sequence number</td><td>int</td></tr>
+<tr><td><code>tkl_evrak_tarihi</code></td><td>Quotation date</td><td>datetime</td></tr>
+<tr><td><code>tkl_satirno</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>tkl_belge_no</code></td><td>Document number</td><td>nvarchar</td></tr>
+<tr><td><code>tkl_belge_tarih</code></td><td>Document date</td><td>datetime</td></tr>
+<tr><td><code>tkl_baslangic_tarihi</code></td><td>Start of validity</td><td>datetime</td></tr>
+<tr><td><code>tkl_Gecerlilik_Sures</code></td><td>End of validity</td><td>datetime</td></tr>
+<tr><td><code>tkl_Brut_fiyat</code></td><td>Total gross price</td><td>float</td></tr>
+<tr><td><code>tkl_Birimfiyati</code></td><td>Unit price</td><td>float</td></tr>
+<tr><td><code>tkl_miktar</code></td><td>Quantity</td><td>float</td></tr>
+<tr><td><code>tkl_Alisfiyati</code></td><td>Purchase price</td><td>float</td></tr>
+<tr><td><code>tkl_karorani</code></td><td>Profit margin</td><td>float</td></tr>
+<tr><td><code>tkl_doviz_cins</code></td><td>Currency</td><td>tinyint</td></tr>
+<tr><td><code>tkl_doviz_kur</code></td><td>Exchange rate</td><td>float</td></tr>
+<tr><td><code>tkl_alt_doviz_kur</code></td><td>Alternative currency exchange rate</td><td>float</td></tr>
+<tr><td><code>tkl_Odeme_Plani</code></td><td>Payment plan number</td><td>int</td></tr>
+<tr><td><code>tkl_Aciklama</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>tkl_teslim_miktar</code></td><td>Quantity converted to an order or delivered</td><td>float</td></tr>
+<tr><td><code>tkl_vergi_pntr</code></td><td>Tax index</td><td>tinyint</td></tr>
+<tr><td><code>tkl_vergi</code></td><td>VAT amount</td><td>float</td></tr>
+<tr><td><code>tkl_birim_pntr</code></td><td>Unit index</td><td>tinyint</td></tr>
+<tr><td><code>tkl_kapat_fl</code></td><td>1 if closed</td><td>-</td></tr>
+<tr><td><code>tkl_iskonto1</code></td><td>Amount of discount 1</td><td>float</td></tr>
+<tr><td><code>tkl_iskonto2</code></td><td>Amount of discount 2</td><td>float</td></tr>
+<tr><td><code>tkl_iskonto3</code></td><td>Amount of discount 3</td><td>float</td></tr>
+<tr><td><code>tkl_iskonto4</code></td><td>Amount of discount 4</td><td>float</td></tr>
+<tr><td><code>tkl_iskonto5</code></td><td>Amount of discount 5</td><td>float</td></tr>
+<tr><td><code>tkl_iskonto6</code></td><td>Amount of discount 6</td><td>float</td></tr>
+<tr><td><code>tkl_durumu</code></td><td>Quotation status</td><td>tinyint</td></tr>
+<tr><td><code>tkl_adres_no</code></td><td>Address sequence number</td><td>int</td></tr>
+<tr><td><code>tkl_Sorumlu_Kod</code></td><td>Code of the person responsible for the quotation</td><td>nvarchar</td></tr>
+<tr><td><code>tkl_fiyat_liste_no</code></td><td>Number of the price list</td><td>int</td></tr>
+<tr><td><code>tkl_ProjeKodu</code></td><td>Project code</td><td>nvarchar</td></tr>
+<tr><td><code>tkl_cari_sormerk</code></td><td>Responsibility center on the account side</td><td>nvarchar</td></tr>
+<tr><td><code>tkl_stok_sormerk</code></td><td>Responsibility center on the stock side</td><td>nvarchar</td></tr>
+<tr><td><code>tkl_harekettipi</code></td><td>Line type (stock, service, etc.)</td><td>tinyint</td></tr>
+<tr><td><code>tkl_masraf1</code></td><td>Amount of expense 1</td><td>float</td></tr>
+<tr><td><code>tkl_masraf2</code></td><td>Amount of expense 2</td><td>float</td></tr>
+<tr><td><code>tkl_masraf3</code></td><td>Amount of expense 3</td><td>float</td></tr>
+<tr><td><code>tkl_masraf4</code></td><td>Amount of expense 4</td><td>float</td></tr>
+<tr><td><code>tkl_asgari_miktar</code></td><td>Minimum order quantity</td><td>float</td></tr>
+<tr><td><code>tkl_teslimat_suresi</code></td><td>Delivery time (days)</td><td>smallint</td></tr>
+<tr><td><code>tkl_yetkili_uid</code></td><td>Key of the account&#x27;s contact person</td><td>uniqueidentifier</td></tr>
+<tr><td><code>tkl_paket_kod</code></td><td>Package code</td><td>nvarchar</td></tr>
+<tr><td><code>tkl_isk_mas1</code></td><td>Calculation method of the first discount</td><td>tinyint</td></tr>
+<tr><td><code>tkl_Tevkifat_turu</code></td><td>Type of VAT withholding</td><td>tinyint</td></tr>
+<tr><td><code>tkl_kapatmanedenkod</code></td><td>Code of the closing reason</td><td>nvarchar</td></tr>
+<tr><td><code>tkl_OnaylayanKulNo</code></td><td>Number of the approving user</td><td>smallint</td></tr>
+<tr><td><code>tkl_HareketGrupKodu1</code></td><td>First transaction group code</td><td>nvarchar</td></tr>
+<tr><td><code>tkl_iptal</code></td><td>1 if the record is canceled</td><td>bit</td></tr>
+<tr><td><code>tkl_create_user</code></td><td>Number of the user who created the record</td><td>smallint</td></tr>
+<tr><td><code>tkl_create_date</code></td><td>Date and time the record was created</td><td>datetime</td></tr>
+<tr><td><code>tkl_lastup_user</code></td><td>Number of the user who last changed the record</td><td>smallint</td></tr>
+<tr><td><code>tkl_lastup_date</code></td><td>Date and time of the last change</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>tkl_stok_kod</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = tkl_stok_kod</td></tr>
+<tr><td><code>tkl_cari_kod</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = tkl_cari_kod</td></tr>
+<tr><td><code>tkl_Sorumlu_Kod</code></td><td><a href="CARI_PERSONEL_TANIMLARI.html"><code>CARI_PERSONEL_TANIMLARI</code></a></td><td>cari_per_kod = tkl_Sorumlu_Kod</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="SIPARISLER.html"><code>SIPARISLER</code></a></p>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/06-siparis-ve-teklif.md#verilen_teklifler">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/VERILEN_TEKLIFLER.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>
