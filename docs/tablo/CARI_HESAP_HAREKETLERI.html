@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CARI_HESAP_HAREKETLERI tablosu: Cari, kasa, banka, hizmet ve masraf hesaplarının bütün hareketleri: fatura başlıkları, tahsilat, tediye, dekont, çek ve senet işlemleri | Mikro ERP</title>
-<meta name="description" content="Mikro ERP CARI_HESAP_HAREKETLERI tablosu: Cari, kasa, banka, hizmet ve masraf hesaplarının bütün hareketleri: fatura başlıkları, tahsilat, tediye, dekont, çek ve senet işlemleri. 90 alanın Türkçe açıklaması ve tipi: cha_Guid, cha_firmano, cha_subeno, cha_evrak_tip, cha_evrakno_seri, cha_evrakno_sira.">
+<meta name="description" content="Mikro ERP CARI_HESAP_HAREKETLERI tablosu: Cari, kasa, banka, hizmet ve masraf hesaplarının bütün hareketleri: fatura başlıkları, tahsilat, tediye, dekont, çek ve senet işlemleri. 150 alanın Türkçe açıklaması ve tipi: cha_Guid, cha_firmano, cha_subeno, cha_evrak_tip, cha_evrakno_seri, cha_evrakno_sira.">
 <link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/CARI_HESAP_HAREKETLERI.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -17,6 +17,7 @@
 <p>Cari, kasa, banka, hizmet ve masraf hesaplarının bütün hareketleri: fatura başlıkları, tahsilat, tediye, dekont, çek ve senet işlemleri. Mikro ERP veritabanında, Cari Hareketler ve Ödeme modülünde yer alır.</p>
 <p class="not">Kapalı (peşin) faturada <code>cha_kod</code> kasa ya da banka kodudur, müşteri <code>cha_ciro_cari_kodu</code> alanındadır. Cari bakiyesi alırken <code>cha_cari_cins = 0</code> koşulu unutulmamalıdır.</p>
 <p class="not">Stoklu faturada mal satırları <code>STOK_HAREKETLERI</code> tablosundadır; başlık ile satır <code>sth_fat_uid = cha_Guid</code> ile bağlanır.</p>
+<p class="not">Bakiye toplarken <code>cha_meblag_ana_doviz_icin_gecersiz_fl = 1</code> olan satırların ana döviz tutarını, <code>cha_meblag_orj_doviz_icin_gecersiz_fl = 1</code> olanların hareket dövizi tutarını dışarıda bırakın.</p>
 <p>Birincil anahtar: <code>cha_Guid</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -105,6 +106,66 @@
 <tr><td><code>cha_RECid_DBCno</code></td><td>Kaydın açıldığı veritabanının numarası (yalnızca v15)</td><td>smallint</td></tr>
 <tr><td><code>cha_RECid_RECno</code></td><td>Kaydın açıldığı veritabanındaki satır numarası (yalnızca v15)</td><td>int</td></tr>
 <tr><td><code>cha_sip_recid_dbcno</code></td><td>Bağlı siparişin veritabanı numarası (yalnızca v15)</td><td>smallint</td></tr>
+<tr><td><code>cha_special1</code></td><td>Birinci özel alan; entegrasyonlar işaret koymak için kullanır</td><td>nvarchar</td></tr>
+<tr><td><code>cha_special2</code></td><td>İkinci özel alan</td><td>nvarchar</td></tr>
+<tr><td><code>cha_special3</code></td><td>Üçüncü özel alan</td><td>nvarchar</td></tr>
+<tr><td><code>cha_adres_no</code></td><td>Carinin adres sıra numarası</td><td>int</td></tr>
+<tr><td><code>cha_isk_mas1</code></td><td>1. iskonto veya masrafın hesaplama biçimi</td><td>tinyint</td></tr>
+<tr><td><code>cha_isk_mas2</code></td><td>2. iskonto veya masrafın hesaplama biçimi</td><td>tinyint</td></tr>
+<tr><td><code>cha_isk_mas3</code></td><td>3. iskonto veya masrafın hesaplama biçimi</td><td>tinyint</td></tr>
+<tr><td><code>cha_isk_mas4</code></td><td>4. iskonto veya masrafın hesaplama biçimi</td><td>tinyint</td></tr>
+<tr><td><code>cha_isk_mas5</code></td><td>5. iskonto veya masrafın hesaplama biçimi</td><td>tinyint</td></tr>
+<tr><td><code>cha_isk_mas6</code></td><td>6. iskonto veya masrafın hesaplama biçimi</td><td>tinyint</td></tr>
+<tr><td><code>cha_isk_mas7</code></td><td>7. iskonto veya masrafın hesaplama biçimi</td><td>tinyint</td></tr>
+<tr><td><code>cha_isk_mas8</code></td><td>8. iskonto veya masrafın hesaplama biçimi</td><td>tinyint</td></tr>
+<tr><td><code>cha_isk_mas9</code></td><td>9. iskonto veya masrafın hesaplama biçimi</td><td>tinyint</td></tr>
+<tr><td><code>cha_isk_mas10</code></td><td>10. iskonto veya masrafın hesaplama biçimi</td><td>tinyint</td></tr>
+<tr><td><code>cha_sat_iskmas1</code></td><td>1. iskonto veya masrafın satırda mı evrak altında mı verildiği *</td><td>bit</td></tr>
+<tr><td><code>cha_sat_iskmas2</code></td><td>2. iskonto veya masrafın satırda mı evrak altında mı verildiği *</td><td>bit</td></tr>
+<tr><td><code>cha_sat_iskmas3</code></td><td>3. iskonto veya masrafın satırda mı evrak altında mı verildiği *</td><td>bit</td></tr>
+<tr><td><code>cha_sat_iskmas4</code></td><td>4. iskonto veya masrafın satırda mı evrak altında mı verildiği *</td><td>bit</td></tr>
+<tr><td><code>cha_sat_iskmas5</code></td><td>5. iskonto veya masrafın satırda mı evrak altında mı verildiği *</td><td>bit</td></tr>
+<tr><td><code>cha_sat_iskmas6</code></td><td>6. iskonto veya masrafın satırda mı evrak altında mı verildiği *</td><td>bit</td></tr>
+<tr><td><code>cha_sat_iskmas7</code></td><td>7. iskonto veya masrafın satırda mı evrak altında mı verildiği *</td><td>bit</td></tr>
+<tr><td><code>cha_sat_iskmas8</code></td><td>8. iskonto veya masrafın satırda mı evrak altında mı verildiği *</td><td>bit</td></tr>
+<tr><td><code>cha_sat_iskmas9</code></td><td>9. iskonto veya masrafın satırda mı evrak altında mı verildiği *</td><td>bit</td></tr>
+<tr><td><code>cha_sat_iskmas10</code></td><td>10. iskonto veya masrafın satırda mı evrak altında mı verildiği *</td><td>bit</td></tr>
+<tr><td><code>cha_StFonPntr</code></td><td>Stopaj ve fon oranının sıra numarası</td><td>tinyint</td></tr>
+<tr><td><code>cha_otvvergisiz_fl</code></td><td>ÖTV uygulanmıyorsa 1</td><td>bit</td></tr>
+<tr><td><code>cha_oiv_pntr</code></td><td>Özel iletişim vergisinin sıra numarası</td><td>tinyint</td></tr>
+<tr><td><code>cha_oiv_vergi</code></td><td>Özel iletişim vergisinin KDV&#x27;si</td><td>float</td></tr>
+<tr><td><code>cha_oivergisiz_fl</code></td><td>Özel iletişim vergisi uygulanmıyorsa 1</td><td>bit</td></tr>
+<tr><td><code>cha_ilave_edilecek_kdv1</code></td><td>1. vergi sırasında ilave edilecek KDV</td><td>float</td></tr>
+<tr><td><code>cha_ilave_edilecek_kdv2</code></td><td>2. vergi sırasında ilave edilecek KDV</td><td>float</td></tr>
+<tr><td><code>cha_ilave_edilecek_kdv3</code></td><td>3. vergi sırasında ilave edilecek KDV</td><td>float</td></tr>
+<tr><td><code>cha_ilave_edilecek_kdv4</code></td><td>4. vergi sırasında ilave edilecek KDV</td><td>float</td></tr>
+<tr><td><code>cha_ilave_edilecek_kdv5</code></td><td>5. vergi sırasında ilave edilecek KDV</td><td>float</td></tr>
+<tr><td><code>cha_ilave_edilecek_kdv6</code></td><td>6. vergi sırasında ilave edilecek KDV</td><td>float</td></tr>
+<tr><td><code>cha_ilave_edilecek_kdv7</code></td><td>7. vergi sırasında ilave edilecek KDV</td><td>float</td></tr>
+<tr><td><code>cha_ilave_edilecek_kdv8</code></td><td>8. vergi sırasında ilave edilecek KDV</td><td>float</td></tr>
+<tr><td><code>cha_ilave_edilecek_kdv9</code></td><td>9. vergi sırasında ilave edilecek KDV</td><td>float</td></tr>
+<tr><td><code>cha_ilave_edilecek_kdv10</code></td><td>10. vergi sırasında ilave edilecek KDV</td><td>float</td></tr>
+<tr><td><code>cha_vergifon_toplam</code></td><td>Vergi ve fonların toplamı</td><td>float</td></tr>
+<tr><td><code>cha_meblag_ana_doviz_icin_gecersiz_fl</code></td><td>Tutar ana döviz bakiyesine katılmıyorsa 1 (kur farkı kayıtları gibi)</td><td>tinyint</td></tr>
+<tr><td><code>cha_meblag_alt_doviz_icin_gecersiz_fl</code></td><td>Tutar alternatif döviz bakiyesine katılmıyorsa 1</td><td>tinyint</td></tr>
+<tr><td><code>cha_meblag_orj_doviz_icin_gecersiz_fl</code></td><td>Tutar hareket dövizi bakiyesine katılmıyorsa 1</td><td>tinyint</td></tr>
+<tr><td><code>cha_kirahar_uid</code></td><td>Bağlı kiralama hareketinin anahtarı (v16 ve sonrası)</td><td>uniqueidentifier</td></tr>
+<tr><td><code>cha_kirahar_recid_dbcno</code></td><td>Bağlı kiralama hareketinin veritabanı numarası (yalnızca v15)</td><td>smallint</td></tr>
+<tr><td><code>cha_kirahar_recid_recno</code></td><td>Bağlı kiralama hareketinin numarası (yalnızca v15)</td><td>int</td></tr>
+<tr><td><code>cha_vardiya_tarihi</code></td><td>Hareketin ait olduğu vardiyanın tarihi</td><td>datetime</td></tr>
+<tr><td><code>cha_vardiya_no</code></td><td>Vardiya numarası</td><td>tinyint</td></tr>
+<tr><td><code>cha_vardiya_evrak_ti</code></td><td>Vardiya evrakının türü</td><td>tinyint</td></tr>
+<tr><td><code>cha_diger_belge_adi</code></td><td>Belge türü &quot;diğer&quot; ise belgenin adı</td><td>nvarchar</td></tr>
+<tr><td><code>cha_ebelge_turu</code></td><td>e-belgenin türü</td><td>tinyint</td></tr>
+<tr><td><code>cha_ebelgeno_seri</code></td><td>e-belge numarasının seri bölümü</td><td>nvarchar</td></tr>
+<tr><td><code>cha_ebelgeno_sira</code></td><td>e-belge numarasının sıra bölümü</td><td>int</td></tr>
+<tr><td><code>cha_bsba_e_belge_mi</code></td><td>BA ve BS bildiriminde e-belge sayılıp sayılmadığı</td><td>tinyint</td></tr>
+<tr><td><code>cha_ilk_belge_tarihi</code></td><td>İlk belgenin tarihi</td><td>datetime</td></tr>
+<tr><td><code>cha_ilk_belge_doviz_kuru</code></td><td>İlk belgenin döviz kuru</td><td>float</td></tr>
+<tr><td><code>cha_eticaret_kanal_kodu</code></td><td>Satışın geldiği e-ticaret kanalı</td><td>nvarchar</td></tr>
+<tr><td><code>cha_HareketGrupKodu1</code></td><td>1. hareket grup kodu</td><td>nvarchar</td></tr>
+<tr><td><code>cha_HareketGrupKodu2</code></td><td>2. hareket grup kodu</td><td>nvarchar</td></tr>
+<tr><td><code>cha_HareketGrupKodu3</code></td><td>3. hareket grup kodu</td><td>nvarchar</td></tr>
 <tr><td><code>cha_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
 <tr><td><code>cha_create_user</code></td><td>Kaydı açan kullanıcının numarası</td><td>smallint</td></tr>
 <tr><td><code>cha_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>
@@ -126,7 +187,7 @@
 <tr><td><code>cha_ciro_cari_kodu</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = cha_ciro_cari_kodu</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="CARI_HESAP_HAREKETLERI_EK.html"><code>CARI_HESAP_HAREKETLERI_EK</code></a>, <a href="CARI_HAREKET_BORC_ALACAK_ESLEME.html"><code>CARI_HAREKET_BORC_ALACAK_ESLEME</code></a>, <a href="STOK_HAREKETLERI.html"><code>STOK_HAREKETLERI</code></a></p>
+<p><a href="CARI_HESAP_HAREKETLERI_EK.html"><code>CARI_HESAP_HAREKETLERI_EK</code></a>, <a href="CARI_HAREKET_BORC_ALACAK_ESLEME.html"><code>CARI_HAREKET_BORC_ALACAK_ESLEME</code></a>, <a href="CARI_HAREKET_ODEME_VADELERI.html"><code>CARI_HAREKET_ODEME_VADELERI</code></a>, <a href="STOK_HAREKETLERI.html"><code>STOK_HAREKETLERI</code></a>, <a href="EBELGE_EVRAK_HAREKETLERI.html"><code>EBELGE_EVRAK_HAREKETLERI</code></a></p>
 <p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/02-cari-hareketler.md#cari_hesap_hareketleri">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>

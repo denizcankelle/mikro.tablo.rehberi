@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SATIS_SARTLARI tablosu: Müşterilerle anlaşılan satış fiyatı ve iskontolar | Mikro ERP</title>
-<meta name="description" content="Mikro ERP SATIS_SARTLARI tablosu: Müşterilerle anlaşılan satış fiyatı ve iskontolar. 15 alanın Türkçe açıklaması ve tipi: sat_Guid, sat_stok_kod, sat_cari_kod, sat_evrakno_seri, sat_evrakno_sira, sat_evrak_tarih.">
+<meta name="description" content="Mikro ERP SATIS_SARTLARI tablosu: Müşterilerle anlaşılan satış fiyatı ve iskontolar. 8 alanın Türkçe açıklaması ve tipi: sat_stok_kod, sat_cari_kod, sat_basla_tarih, sat_bitis_tarih, sat_brut_fiyat, sat_doviz_cinsi.">
 <link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/SATIS_SARTLARI.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -15,21 +15,13 @@
 <nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m4">Fiyat ve Ticari Koşullar</a></nav>
 <h1><code>SATIS_SARTLARI</code> tablosu</h1>
 <p>Müşterilerle anlaşılan satış fiyatı ve iskontolar. Mikro ERP veritabanında, Fiyat ve Ticari Koşullar modülünde yer alır.</p>
-<p>Birincil anahtar: <code>sat_Guid</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
-<tr><td><code>sat_Guid</code></td><td>Kaydın anahtarı (v16 ve sonrası); v15&#x27;te yerine <code>sat_RECno</code> bulunur</td><td>uniqueidentifier</td></tr>
 <tr><td><code>sat_stok_kod</code></td><td>Stok kodu</td><td>nvarchar</td></tr>
 <tr><td><code>sat_cari_kod</code></td><td>Müşterinin cari kodu</td><td>nvarchar</td></tr>
-<tr><td><code>sat_evrakno_seri</code></td><td>Evrak serisi</td><td>nvarchar</td></tr>
-<tr><td><code>sat_evrakno_sira</code></td><td>Evrak sıra numarası</td><td>int</td></tr>
-<tr><td><code>sat_evrak_tarih</code></td><td>Evrak tarihi</td><td>datetime</td></tr>
 <tr><td><code>sat_basla_tarih</code></td><td>Şartın başlangıç tarihi</td><td>datetime</td></tr>
 <tr><td><code>sat_bitis_tarih</code></td><td>Şartın bitiş tarihi</td><td>datetime</td></tr>
 <tr><td><code>sat_brut_fiyat</code></td><td>İskontosuz birim fiyat</td><td>float</td></tr>
-<tr><td><code>sat_det_isk_yuzde1</code></td><td>1. satır iskontosu yüzdesi</td><td>float</td></tr>
-<tr><td><code>sat_det_isk_yuzde2</code></td><td>2. satır iskontosu yüzdesi</td><td>float</td></tr>
-<tr><td><code>sat_det_isk_yuzde3</code></td><td>3. satır iskontosu yüzdesi</td><td>float</td></tr>
 <tr><td><code>sat_doviz_cinsi</code></td><td>Döviz cinsi</td><td>-</td></tr>
 <tr><td><code>sat_odeme_plan</code></td><td>Ödeme planı numarası</td><td>int</td></tr>
 <tr><td><code>sat_depo_no</code></td><td>Geçerli olduğu depo</td><td>int</td></tr>

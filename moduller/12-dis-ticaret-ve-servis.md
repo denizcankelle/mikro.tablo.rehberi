@@ -1,15 +1,11 @@
 # Dış Ticaret, Servis ve Bakım Modülü
 
-[← Ana sayfa](../README.md) · 7 tablo
+[← Ana sayfa](../README.md) · 3 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`ITHALAT_DOSYALARI`](#ithalat_dosyalari) | İthalat dosyaları | 11 |
-| [`IHRACAT_DOSYALARI`](#ihracat_dosyalari) | İhracat dosyaları | 3 |
-| [`BAKIM_HAREKETLERI`](#bakim_hareketleri) | Servis ve bakım işlemlerinin kayıtları | 10 |
-| [`BAKIM_KABUL_HAREKETLERI`](#bakim_kabul_hareketleri) | Servise kabul edilen cihazlar | 7 |
-| [`BAKIM_SOZLESME_HAREKETLERI`](#bakim_sozlesme_hareketleri) | Bakım sözleşmeleri | 4 |
-| [`BAKIM_SARFIYATLARI`](#bakim_sarfiyatlari) | Bakımda kullanılan malzeme ve işçilikler | 3 |
+| [`ITHALAT_DOSYALARI`](#ithalat_dosyalari) | İthalat dosyaları | 19 |
+| [`IHRACAT_DOSYALARI`](#ihracat_dosyalari) | İhracat dosyaları | 4 |
 | [`CIHAZ_HAREKETLERI`](#cihaz_hareketleri) | Seri numaralı ürünlerin stok hareketleriyle bağı | 2 |
 
 ## ITHALAT_DOSYALARI
@@ -28,6 +24,14 @@
 | `ith_GGB_tarihi` | datetime |  | Gümrük giriş beyannamesinin tarihi |
 | `ith_Araci_CariKodu` | nvarchar |  | Aracının cari kodu |
 | `ith_dovizcinsi` | tinyint |  | Döviz cinsi |
+| `ith_GGB_no` | nvarchar |  | Gümrük giriş beyannamesinin numarası |
+| `ith_ulkekodu` | nvarchar |  | Ülke kodu |
+| `ith_gumrukkodu` | nvarchar |  | Gümrük idaresinin kodu |
+| `ith_gumrukmusaviri` | nvarchar |  | Gümrük müşaviri |
+| `ith_teslimsekli` | - |  | Teslim şekli |
+| `ith_odemesekli` | tinyint |  | Ödeme şekli |
+| `ith_nakliyeci` | nvarchar |  | Nakliyeci |
+| `ith_Akreditif` | nvarchar |  | Akreditif bilgisi |
 | `ith_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `ith_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `ith_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
@@ -46,75 +50,8 @@
 |---|---|---|---|
 | `ihr_Guid` | uniqueidentifier |  | Kaydın anahtarı (v16 ve sonrası); v15'te yerine `ihr_RECno` bulunur |
 | `ihr_GCB_Tarihi` | datetime |  | Gümrük çıkış beyannamesinin tarihi |
+| `ihr_GCB_No` | nvarchar |  | Gümrük çıkış beyannamesinin numarası |
 | `ihr_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
-
-## BAKIM_HAREKETLERI
-
-Servis ve bakım işlemlerinin kayıtları
-
-**Birincil anahtar:** `bkm_Guid`
-
-**Alanlar**
-
-| Alan | Tip | Uzunluk | Açıklama |
-|---|---|---|---|
-| `bkm_Guid` | uniqueidentifier |  | Kaydın anahtarı (v16 ve sonrası); v15'te yerine `bkm_RECno` bulunur |
-| `bkm_tarihi` | datetime |  | İşlem tarihi |
-| `bkm_evrakno_seri` | nvarchar |  | Evrak serisi |
-| `bkm_evrakno_sira` | int |  | Evrak sıra numarası |
-| `bkm_stok_hizmet_kodu` | nvarchar |  | Stok veya hizmet kodu |
-| `bkm_tuketici_kodu` | nvarchar |  | Son kullanıcının kodu |
-| `bkm_ekip_kodu` | nvarchar |  | Servis ekibinin kodu |
-| `bkm_aciklama` | nvarchar |  | Açıklama |
-| `bkm_belge_tarihi` | datetime |  | Belge tarihi |
-| `bkm_teslim_alinma_tarihi` | datetime |  | Cihazın teslim alındığı tarih |
-
-## BAKIM_KABUL_HAREKETLERI
-
-Servise kabul edilen cihazlar
-
-**Birincil anahtar:** `bkmkb_Guid`
-
-**Alanlar**
-
-| Alan | Tip | Uzunluk | Açıklama |
-|---|---|---|---|
-| `bkmkb_Guid` | uniqueidentifier |  | Kaydın anahtarı (v16 ve sonrası); v15'te yerine `bkmkb_RECno` bulunur |
-| `bkmkb_tarihi` | datetime |  | Kabul tarihi |
-| `bkmkb_evrakno_seri` | nvarchar |  | Evrak serisi |
-| `bkmkb_evrakno_sira` | int |  | Evrak sıra numarası |
-| `bkmkb_depono` | int |  | Depo numarası |
-| `bkmkb_tuketici_kodu` | nvarchar |  | Son kullanıcının kodu |
-| `bkmkb_aciklama` | nvarchar |  | Açıklama |
-
-## BAKIM_SOZLESME_HAREKETLERI
-
-Bakım sözleşmeleri
-
-**Birincil anahtar:** `bsoz_Guid`
-
-**Alanlar**
-
-| Alan | Tip | Uzunluk | Açıklama |
-|---|---|---|---|
-| `bsoz_Guid` | uniqueidentifier |  | Kaydın anahtarı (v16 ve sonrası); v15'te yerine `bsoz_RECno` bulunur |
-| `bsoz_stok_kodu` | nvarchar |  | Stok kodu |
-| `bsoz_cari_kodu` | nvarchar |  | Cari kodu |
-| `bsoz_tarihi` | datetime |  | Sözleşme tarihi |
-
-## BAKIM_SARFIYATLARI
-
-Bakımda kullanılan malzeme ve işçilikler
-
-**Birincil anahtar:** `bsrf_Guid`
-
-**Alanlar**
-
-| Alan | Tip | Uzunluk | Açıklama |
-|---|---|---|---|
-| `bsrf_Guid` | uniqueidentifier |  | Kaydın anahtarı (v16 ve sonrası); v15'te yerine `bsrf_RECno` bulunur |
-| `bsrf_StokKodu` | nvarchar |  | Kullanılan stokun kodu |
-| `bsrf_Miktar` | float |  | Miktar |
 
 ## CIHAZ_HAREKETLERI
 

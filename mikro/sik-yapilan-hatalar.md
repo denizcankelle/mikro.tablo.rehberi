@@ -86,3 +86,21 @@ Mikro boş tarihi çoğunlukla `1899-12-30` olarak yazar. `sck_duzen_tarih`, `fi
 ## 14. Tablolara doğrudan yazmak
 
 Mikro bir evrakı kaydederken stok, cari, sipariş ve özet tablolarını birlikte günceller. Yalnızca birine `INSERT` ya da `UPDATE` yapmak bakiyeleri bozar. Kayıt eklemek için Mikro'nun kendi API'sini kullanın; bu rehberdeki sorgular yalnızca okuma içindir.
+
+## 15. Kur farkı kayıtlarını bakiyeye iki kez katmak
+
+`CARI_HESAP_HAREKETLERI` satırları bazı dövizler için geçersiz sayılabilir. `cha_meblag_ana_doviz_icin_gecersiz_fl = 1` olan satır ana döviz bakiyesine, `cha_meblag_orj_doviz_icin_gecersiz_fl = 1` olan satır hareket dövizi bakiyesine katılmaz. Dövizli cari kullanıyorsanız bakiyeyi `fn_CariHesapAnaDovizBakiye` ile karşılaştırın.
+
+## 16. Barkodu ya da fiyatı birim gözetmeden birleştirmek
+
+Aynı stokun adet, koli ve palet barkodu olabilir; fiyat da birime göre değişebilir. `bar_birimpntr` ile `sfiyat_birim_pntr` alanlarını eşleştirmezseniz satırlar çoğalır.
+
+```sql
+SELECT b.bar_kodu, s.sto_kod, s.sto_isim, f.sfiyat_fiyati
+FROM dbo.BARKOD_TANIMLARI b
+JOIN dbo.STOKLAR s ON s.sto_kod = b.bar_stokkodu
+LEFT JOIN dbo.STOK_SATIS_FIYAT_LISTELERI f
+       ON f.sfiyat_stokkod = b.bar_stokkodu AND f.sfiyat_birim_pntr = b.bar_birimpntr
+      AND f.sfiyat_listesirano = 1 AND f.sfiyat_deposirano = 0 AND f.sfiyat_odemeplan = 0
+WHERE b.bar_iptal = 0;
+```

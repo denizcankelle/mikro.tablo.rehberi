@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SATINALMA_SARTLARI tablosu: Satıcılarla anlaşılan alış fiyatı ve iskontolar | Mikro ERP</title>
-<meta name="description" content="Mikro ERP SATINALMA_SARTLARI tablosu: Satıcılarla anlaşılan alış fiyatı ve iskontolar. 33 alanın Türkçe açıklaması ve tipi: sas_Guid, sas_stok_kod, sas_cari_kod, sas_evrak_no_seri, sas_evrak_no_sira, sas_evrak_tarih.">
+<meta name="description" content="Mikro ERP SATINALMA_SARTLARI tablosu: Satıcılarla anlaşılan alış fiyatı ve iskontolar. 30 alanın Türkçe açıklaması ve tipi: sas_Guid, sas_stok_kod, sas_cari_kod, sas_belge_tarih, sas_basla_tarih, sas_bitis_tarih.">
 <link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/SATINALMA_SARTLARI.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -21,10 +21,6 @@
 <tr><td><code>sas_Guid</code></td><td>Kaydın anahtarı (v16 ve sonrası); v15&#x27;te yerine <code>sas_RECno</code> bulunur</td><td>uniqueidentifier</td></tr>
 <tr><td><code>sas_stok_kod</code></td><td>Stok kodu</td><td>nvarchar</td></tr>
 <tr><td><code>sas_cari_kod</code></td><td>Satıcının cari kodu</td><td>nvarchar</td></tr>
-<tr><td><code>sas_evrak_no_seri</code></td><td>Evrak serisi</td><td>nvarchar</td></tr>
-<tr><td><code>sas_evrak_no_sira</code></td><td>Evrak sıra numarası</td><td>int</td></tr>
-<tr><td><code>sas_evrak_tarih</code></td><td>Evrak tarihi</td><td>datetime</td></tr>
-<tr><td><code>sas_belge_no</code></td><td>Belge numarası</td><td>nvarchar</td></tr>
 <tr><td><code>sas_belge_tarih</code></td><td>Belge tarihi</td><td>datetime</td></tr>
 <tr><td><code>sas_basla_tarih</code></td><td>Şartın başlangıç tarihi</td><td>datetime</td></tr>
 <tr><td><code>sas_bitis_tarih</code></td><td>Şartın bitiş tarihi</td><td>datetime</td></tr>
@@ -47,8 +43,9 @@
 <tr><td><code>sas_mas_miktar2</code></td><td>2. masraf tutarı</td><td>float</td></tr>
 <tr><td><code>sas_mas_miktar3</code></td><td>3. masraf tutarı</td><td>float</td></tr>
 <tr><td><code>sas_mas_miktar4</code></td><td>4. masraf tutarı</td><td>float</td></tr>
-<tr><td><code>sas_doviz_cinsi</code></td><td>Döviz cinsi</td><td>tinyint</td></tr>
 <tr><td><code>sas_depo_no</code></td><td>Geçerli olduğu depo</td><td>int</td></tr>
+<tr><td><code>sas_net_alis_kdvli</code></td><td>İskontolar düşülmüş, KDV dahil birim fiyat</td><td>float</td></tr>
+<tr><td><code>sas_mas_yuzde1</code></td><td>Birinci masraf yüzdesi</td><td>float</td></tr>
 <tr><td><code>sas_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
 <tr><td><code>sas_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>
 </tbody></table>

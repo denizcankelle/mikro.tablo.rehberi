@@ -16,6 +16,7 @@
 | Satış ve satınalma siparişi | [`SIPARISLER`](../moduller/06-siparis-ve-teklif.md#siparisler) |
 | Teklif | [`VERILEN_TEKLIFLER`](../moduller/06-siparis-ve-teklif.md#verilen_teklifler) |
 | Satınalma talebi | [`SATINALMA_TALEPLERI`](../moduller/06-siparis-ve-teklif.md#satinalma_talepleri) |
+| Taksitli vade | [`CARI_HAREKET_ODEME_VADELERI`](../moduller/02-cari-hareketler.md#cari_hareket_odeme_vadeleri), borç kapama [`CARI_HAREKET_BORC_ALACAK_ESLEME`](../moduller/02-cari-hareketler.md#cari_hareket_borc_alacak_esleme) |
 | Çek ve senet | [`ODEME_EMIRLERI`](../moduller/02-cari-hareketler.md#odeme_emirleri) |
 | Kasa ve banka kartı | [`KASALAR`](../moduller/07-kasa-ve-banka.md#kasalar), [`BANKALAR`](../moduller/07-kasa-ve-banka.md#bankalar) |
 | Muhasebe fişi, mizan | [`MUHASEBE_FISLERI`](../moduller/08-muhasebe.md#muhasebe_fisleri), hesap planı [`MUHASEBE_HESAP_PLANI`](../moduller/08-muhasebe.md#muhasebe_hesap_plani) |
@@ -23,9 +24,13 @@
 | Parti, lot ve seri numarası | [`PARTILOT`](../moduller/03-stok-kartlari.md#partilot), [`STOK_SERINO_TANIMLARI`](../moduller/03-stok-kartlari.md#stok_serino_tanimlari), [`CIHAZ_HAREKETLERI`](../moduller/12-dis-ticaret-ve-servis.md#cihaz_hareketleri) |
 | Ürün reçetesi ve iş emri | [`URUN_RECETELERI`](../moduller/09-uretim.md#urun_receteleri), [`ISEMIRLERI`](../moduller/09-uretim.md#isemirleri), [`URETIM_MALZEME_PLANLAMA`](../moduller/09-uretim.md#uretim_malzeme_planlama) |
 | Depo | [`DEPOLAR`](../moduller/04-stok-hareketleri-ve-depo.md#depolar), depolar arası sipariş [`DEPOLAR_ARASI_SIPARISLER`](../moduller/04-stok-hareketleri-ve-depo.md#depolar_arasi_siparisler) |
+| Dönem bazında stok ve cari özetleri | [`STOK_HAREKETLERI_OZET`](../moduller/04-stok-hareketleri-ve-depo.md#stok_hareketleri_ozet), [`CARI_HESAP_HAREKETLERI_OZET`](../moduller/02-cari-hareketler.md#cari_hesap_hareketleri_ozet) |
+| Renk ve beden tanımları | [`STOK_RENK_TANIMLARI`](../moduller/03-stok-kartlari.md#stok_renk_tanimlari), [`STOK_BEDEN_TANIMLARI`](../moduller/03-stok-kartlari.md#stok_beden_tanimlari) |
+| İzin, bordro | [`PERSONEL_IZINLERI`](../moduller/13-personel.md#personel_izinleri), [`PERSONEL_TAHAKKUKLARI`](../moduller/13-personel.md#personel_tahakkuklari), [`PERSONEL_TAHAKKUK_OZETLERI`](../moduller/13-personel.md#personel_tahakkuk_ozetleri) |
 | Sayım | [`SAYIM_SONUCLARI`](../moduller/04-stok-hareketleri-ve-depo.md#sayim_sonuclari) |
 | Satış temsilcisi | [`CARI_PERSONEL_TANIMLARI`](../moduller/01-cari-hesaplar.md#cari_personel_tanimlari) (bordro personeli [`PERSONELLER`](../moduller/13-personel.md#personeller)) |
 | e-Fatura numarası ve ETTN | [`E_FATURA_DETAYLARI`](../moduller/11-e-belge.md#e_fatura_detaylari) |
+| İade faturasının dayandığı fatura | [`EBELGE_EVRAK_HAREKETLERI`](../moduller/11-e-belge.md#ebelge_evrak_hareketleri) |
 | Evrak altı açıklamaları | [`EVRAK_ACIKLAMALARI`](../moduller/06-siparis-ve-teklif.md#evrak_aciklamalari) |
 | Program kullanıcısı | [`KULLANICILAR`](../moduller/14-genel-tanimlar.md#kullanicilar) |
 | Döviz kuru | [`DOVIZ_KURLARI`](../moduller/14-genel-tanimlar.md#doviz_kurlari), döviz adları [`KUR_ISIMLERI`](../moduller/14-genel-tanimlar.md#kur_isimleri) |
@@ -47,7 +52,9 @@ Mikro'da her tablonun alanları kendi önekiyle başlar. Öneki bilmek, sorguda 
 | `fis_`, `muh_` | `MUHASEBE_FISLERI`, `MUHASEBE_HESAP_PLANI` | `tkl_` | `VERILEN_TEKLIFLER` |
 | `hiz_`, `his_` | `HIZMET_HESAPLARI`, `MASRAF_HESAPLARI` | `rec_`, `is_` | `URUN_RECETELERI`, `ISEMIRLERI` |
 
-`pro_` öneki hem `PROJELER` hem `PROFORMA_SIPARISLER` tablosunda kullanılır.
+`pro_` öneki `PROJELER`, `PROFORMA_SIPARISLER` ve `PERSONEL_TAHAKKUK_OZETLERI` tablolarında ortaktır.
+
+Daha az görülen önekler: `cop_` taksit vadeleri, `chk_` borç kapama, `egk_` evrak açıklamaları, `ebh_` e-belge ek bilgileri, `prh_` promosyon hareketleri, `sho_` ve `cho_` dönem özetleri, `sdp_` stokun depo ayarları, `opg_` üretim gecikmeleri.
 
 ## Evrak numarası
 
@@ -64,6 +71,8 @@ Mikro'da sipariş, stok ve cari hareketlerinde ayrı bir başlık tablosu yoktur
 
 ## Kod listeleri
 
+Sonunda `*` olan kodların anlamı açık kaynaklarda doğrulanamadı; kendi verinizde denetleyin.
+
 ### `sth_tip`: stok hareketinin yönü
 
 | Kod | Anlamı |
@@ -76,15 +85,14 @@ Mikro'da sipariş, stok ve cari hareketlerinde ayrı bir başlık tablosu yoktur
 
 | Kod | Anlamı | Kod | Anlamı |
 |---|---|---|---|
-| 0 | Toptan | 7 | Üretim |
-| 1 | Perakende | 8 | Fason |
-| 2 | Dış ticaret | 9 | Değer farkı |
-| 3 | Stok virmanı | 10 | Sayım |
-| 4 | Fire | 11 | Açılış |
-| 5 | Sarf | 12 | İthalat ve ihracat |
-| 6 | Transfer | 13 | Hal |
-
-13'ten sonraki kodlar müstahsil, kabzımal ve gider pusulası içindir; numaraları sürüme göre denetleyin.
+| 0 | Toptan | 8 | Fason * |
+| 1 | Perakende | 9 | Değer farkı |
+| 2 | Dış ticaret | 10 | Sayım |
+| 3 | Stok virmanı | 11 | Açılış * |
+| 4 | Fire, zayiat | 12 | İthalat ve ihracat * |
+| 5 | Sarf, masraf | 13 | Hal * |
+| 6 | Transfer | 16 | Kabzımal (hal alımı) |
+| 7 | Üretim | 17 | Gider pusulası |
 
 ### `sth_evraktip`: stok evrakının türü
 
@@ -121,13 +129,13 @@ Mikro'da sipariş, stok ve cari hareketlerinde ayrı bir başlık tablosu yoktur
 
 | Kod | Anlamı | Kod | Anlamı |
 |---|---|---|---|
-| 0 | Cari | 7 | Personel |
-| 1 | Cari personel (temsilci) | 8 | Demirbaş |
-| 2 | Banka | 9 | İthalat dosyası |
-| 3 | Hizmet | 10 | Finansal sözleşme |
-| 4 | Kasa | 11 | Kredi sözleşmesi |
-| 5 | Gider | 12 | Dönemsel hizmet |
-| 6 | Muhasebe hesabı | 13 | Kredi kartı |
+| 0 | Cari | 5 | Gider, masraf |
+| 1 | Cari personel (temsilci) | 6 | Muhasebe hesabı * |
+| 2 | Banka | 7 | Personel * |
+| 3 | Hizmet | 8 | Demirbaş * |
+| 4 | Kasa | | |
+
+Daha büyük kodlar ithalat dosyası, sözleşme ve kredi kartı gibi hesaplar içindir *.
 
 ### `cha_evrak_tip`: cari evrakının türü (sık kullanılanlar)
 
@@ -158,17 +166,15 @@ ORDER BY ADET DESC;
 
 | Kod | Anlamı | Kod | Anlamı |
 |---|---|---|---|
-| 0 | Nakit | 11 | Kur farkı faturası |
-| 1 | Müşteri çeki | 12 | Fason faturası |
-| 2 | Müşteri senedi | 13 | Dış ticaret faturası |
-| 3 | Firma çeki | 14 | Demirbaş faturası |
-| 4 | Firma senedi | 15 | Değer farkı faturası |
-| 5 | Dekont | 16 | Açılış |
-| 6 | Toptan fatura | 17 | Müşteri havale sözü |
-| 7 | Perakende fatura | 19 | Müşteri kredi kartı |
-| 8 | Hizmet faturası | 20 | Firma havale emri |
-| 9 | Serbest meslek makbuzu | 22 | Firma kredi kartı |
-| 10 | Vade farkı faturası | 27 | Gider pusulası |
+| 0 | Nakit | 10 | Vade farkı faturası * |
+| 1 | Müşteri çeki | 11 | Kur farkı faturası * |
+| 2 | Müşteri senedi | 15 | Değer farkı faturası |
+| 3 | Firma çeki | 17 | Müşteri havalesi |
+| 4 | Firma senedi | 19 | Müşteri kredi kartı |
+| 5 | Dekont | 20 | Firma havalesi |
+| 6 | Toptan fatura | 22 | Firma kredi kartı |
+| 7 | Perakende fatura | 26 | Gider pusulası |
+| 8 | Hizmet faturası | 35 | Kabzımal faturası |
 
 ### `cha_vade`: vade
 
@@ -193,41 +199,38 @@ Tamsayıdır, tarih tipinde değildir.
 
 ### `sip_cins`: siparişin cinsi
 
-| Kod | Anlamı | Kod | Anlamı |
-|---|---|---|---|
-| 0 | Normal | 6 | Depolar arası |
-| 1 | Konsinye | 7 | Satınalma talebi |
-| 2 | Proforma | 8 | Üretim talebi |
-| 3 | Dış ticaret | 9 | İş emri |
-| 4 | Fason | 10 | Fason talebi |
-| 5 | Dahili sarf | | |
+| Kod | Anlamı |
+|---|---|
+| 0 | Normal |
+| 1 | Konsinye * |
+| 2 | Proforma * |
+| 3 | Dış ticaret * |
+| 4 | Fason * |
+| 5 | Dahili sarf * |
 
 ### `sck_tip`: çek, senet ve ödeme kaydının türü
 
 | Kod | Anlamı | Kod | Anlamı |
 |---|---|---|---|
-| 0 | Müşteri çeki | 7 | Firma havale emri |
-| 1 | Müşteri senedi | 8 | Firma ödeme emri |
+| 0 | Müşteri çeki | 6 | Müşteri kredi kartı |
+| 1 | Müşteri senedi | 7 | Firma havalesi |
 | 2 | Firma çeki | 9 | Firma kredi kartı |
-| 3 | Firma senedi | 10 | Müşteri teminat mektubu |
-| 4 | Müşteri havale sözü | 11 | Firma teminat mektubu |
-| 5 | Müşteri ödeme sözü | 12 | Depozito çeki |
-| 6 | Müşteri kredi kartı | 13 | Depozito senedi |
+| 3 | Firma senedi | 11 | Firma teminat mektubu |
+| 4 | Müşteri havalesi | | |
 
 ### `sck_sonpoz` ve `cha_sntck_poz`: çek ve senedin pozisyonu
 
 | Kod | Anlamı | Kod | Anlamı |
 |---|---|---|---|
-| 0 | Portföyde | 6 | Ödenmedi, portföyde |
-| 1 | Ciro edildi | 7 | Ödenmedi, iade edildi |
-| 2 | Tahsilde | 8 | İcrada |
-| 3 | Teminatta | 9 | Kısmen ödendi |
-| 4 | İade edildi | 10 | Ödendi |
-| 5 | Diğer | | |
+| 0 | Portföyde | 6 | Ödenmedi, portföyde * |
+| 1 | Ciro edildi | 8 | İcrada * |
+| 2 | Tahsilde | 9 | Kısmen ödendi * |
+| 3 | Teminatta | 10 | Ödendi |
+| 4 | İade edildi * | | |
 
 ### `fis_tur`: muhasebe fişinin türü
 
-0 mahsup, 1 tahsil, 2 tediye, 3 açılış, 4 kapanış.
+0 mahsup; 1 tahsil, 2 tediye, 3 açılış, 4 kapanış *.
 
 ## Mikro'nun hazır fonksiyonları
 

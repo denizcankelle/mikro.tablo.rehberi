@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>IADE_TALEPLERI tablosu: Müşterilerin iade talepleri | Mikro ERP</title>
-<meta name="description" content="Mikro ERP IADE_TALEPLERI tablosu: Müşterilerin iade talepleri. 16 alanın Türkçe açıklaması ve tipi: itlp_Guid, itlp_tarihi, itlp_evrak_seri, itlp_evrak_sira, itlp_satir_no, itlp_belge_no.">
+<meta name="description" content="Mikro ERP IADE_TALEPLERI tablosu: Müşterilerin iade talepleri. 28 alanın Türkçe açıklaması ve tipi: itlp_Guid, itlp_tarihi, itlp_evrak_seri, itlp_evrak_sira, itlp_satir_no, itlp_belge_no.">
 <link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/IADE_TALEPLERI.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -29,6 +29,18 @@
 <tr><td><code>itlp_miktari</code></td><td>İstenen iade miktarı</td><td>float</td></tr>
 <tr><td><code>itlp_aciklama</code></td><td>Açıklama</td><td>nvarchar</td></tr>
 <tr><td><code>itlp_depo_no</code></td><td>Depo numarası</td><td>int</td></tr>
+<tr><td><code>itlp_firmano</code></td><td>Firma numarası</td><td>int</td></tr>
+<tr><td><code>itlp_subeno</code></td><td>Şube numarası</td><td>int</td></tr>
+<tr><td><code>itlp_teslim_miktari</code></td><td>Teslim alınan iade miktarı</td><td>float</td></tr>
+<tr><td><code>itlp_teslim_tarihi</code></td><td>Teslim tarihi</td><td>datetime</td></tr>
+<tr><td><code>itlp_belge_tarihi</code></td><td>Belge tarihi</td><td>datetime</td></tr>
+<tr><td><code>itlp_birim_fiyat</code></td><td>Birim fiyat</td><td>float</td></tr>
+<tr><td><code>itlp_tutar</code></td><td>Tutar</td><td>float</td></tr>
+<tr><td><code>itlp_doviz_cinsi</code></td><td>Döviz cinsi</td><td>tinyint</td></tr>
+<tr><td><code>itlp_projekodu</code></td><td>Proje kodu</td><td>nvarchar</td></tr>
+<tr><td><code>itlp_kapat_fl</code></td><td>Kapatıldıysa 1</td><td>bit</td></tr>
+<tr><td><code>itlp_kapatmanedenkod</code></td><td>Kapatma nedeninin kodu</td><td>nvarchar</td></tr>
+<tr><td><code>itlp_onaylayan_kulno</code></td><td>Onaylayan kullanıcının numarası</td><td>smallint</td></tr>
 <tr><td><code>itlp_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
 <tr><td><code>itlp_create_user</code></td><td>Kaydı açan kullanıcının numarası</td><td>smallint</td></tr>
 <tr><td><code>itlp_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>

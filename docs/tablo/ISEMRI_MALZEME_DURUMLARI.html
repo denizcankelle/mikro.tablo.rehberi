@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ISEMRI_MALZEME_DURUMLARI tablosu: İş emri malzemelerinin planlanan, sevk edilen ve tüketilen miktarları | Mikro ERP</title>
-<meta name="description" content="Mikro ERP ISEMRI_MALZEME_DURUMLARI tablosu: İş emri malzemelerinin planlanan, sevk edilen ve tüketilen miktarları. 6 alanın Türkçe açıklaması ve tipi: ish_Guid, ish_isemri, ish_stokhizm_gid_kod, ish_uret_miktar, ish_plan_sevkmiktar, ish_sevk_miktar.">
+<meta name="description" content="Mikro ERP ISEMRI_MALZEME_DURUMLARI tablosu: İş emri malzemelerinin planlanan, sevk edilen ve tüketilen miktarları. 2 alanın Türkçe açıklaması ve tipi: ish_isemri, ish_uret_miktar.">
 <link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/ISEMRI_MALZEME_DURUMLARI.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -15,20 +15,14 @@
 <nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m8">Üretim</a></nav>
 <h1><code>ISEMRI_MALZEME_DURUMLARI</code> tablosu</h1>
 <p>İş emri malzemelerinin planlanan, sevk edilen ve tüketilen miktarları. Mikro ERP veritabanında, Üretim modülünde yer alır.</p>
-<p>Birincil anahtar: <code>ish_Guid</code></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
-<tr><td><code>ish_Guid</code></td><td>Kaydın anahtarı (v16 ve sonrası); v15&#x27;te yerine <code>ish_RECno</code> bulunur</td><td>uniqueidentifier</td></tr>
 <tr><td><code>ish_isemri</code></td><td>İş emri kodu</td><td>nvarchar</td></tr>
-<tr><td><code>ish_stokhizm_gid_kod</code></td><td>Stok kodu</td><td>nvarchar</td></tr>
 <tr><td><code>ish_uret_miktar</code></td><td>Üretilen miktar</td><td>float</td></tr>
-<tr><td><code>ish_plan_sevkmiktar</code></td><td>Planlanan sevkiyat</td><td>float</td></tr>
-<tr><td><code>ish_sevk_miktar</code></td><td>Sevk edilen miktar</td><td>float</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>ish_isemri</code></td><td><a href="ISEMIRLERI.html"><code>ISEMIRLERI</code></a></td><td>is_Kod = ish_isemri</td></tr>
-<tr><td><code>ish_stokhizm_gid_kod</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = ish_stokhizm_gid_kod</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/09-uretim.md#isemri_malzeme_durumlari">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>

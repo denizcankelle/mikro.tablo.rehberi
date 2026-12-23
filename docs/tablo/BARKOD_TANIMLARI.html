@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BARKOD_TANIMLARI tablosu: Stokların barkodları; bir stokun birden çok barkodu olabilir | Mikro ERP</title>
-<meta name="description" content="Mikro ERP BARKOD_TANIMLARI tablosu: Stokların barkodları; bir stokun birden çok barkodu olabilir. 19 alanın Türkçe açıklaması ve tipi: bar_Guid, bar_kodu, bar_stokkodu, bar_partikodu, bar_lotno, bar_serino_veya_bagkodu.">
+<meta name="description" content="Mikro ERP BARKOD_TANIMLARI tablosu: Stokların barkodları; bir stokun birden çok barkodu olabilir. 22 alanın Türkçe açıklaması ve tipi: bar_Guid, bar_kodu, bar_stokkodu, bar_partikodu, bar_lotno, bar_serino_veya_bagkodu.">
 <link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/BARKOD_TANIMLARI.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -32,6 +32,9 @@
 <tr><td><code>bar_renkpntr</code></td><td>Renk sırası</td><td>tinyint</td></tr>
 <tr><td><code>bar_baglantitipi</code></td><td>Barkodun bağlandığı kaydın türü</td><td>tinyint</td></tr>
 <tr><td><code>bar_asortitanimkodu</code></td><td>Asorti tanımının kodu</td><td>nvarchar</td></tr>
+<tr><td><code>bar_RECno</code></td><td>Kaydın satır numarası (yalnızca v15)</td><td>int</td></tr>
+<tr><td><code>bar_harrecid_dbcno</code></td><td>Barkodun bağlandığı hareketin veritabanı numarası (yalnızca v15)</td><td>smallint</td></tr>
+<tr><td><code>bar_harrecid_recno</code></td><td>Barkodun bağlandığı hareketin numarası (yalnızca v15)</td><td>int</td></tr>
 <tr><td><code>bar_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
 <tr><td><code>bar_create_user</code></td><td>Kaydı açan kullanıcının numarası</td><td>smallint</td></tr>
 <tr><td><code>bar_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>

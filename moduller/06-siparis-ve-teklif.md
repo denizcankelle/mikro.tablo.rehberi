@@ -1,16 +1,15 @@
 # Sipariş ve Teklif Modülü
 
-[← Ana sayfa](../README.md) · 7 tablo
+[← Ana sayfa](../README.md) · 6 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`SIPARISLER`](#siparisler) | Alınan ve verilen siparişlerin satırları; ayrı bir başlık tablosu yoktur | 89 |
-| [`VERILEN_TEKLIFLER`](#verilen_teklifler) | Müşterilere verilen tekliflerin satırları | 47 |
-| [`PROFORMA_SIPARISLER`](#proforma_siparisler) | Proforma sipariş satırları | 26 |
-| [`SATINALMA_TALEPLERI`](#satinalma_talepleri) | Bölümlerin satın alma talepleri | 27 |
-| [`IADE_TALEPLERI`](#iade_talepleri) | Müşterilerin iade talepleri | 16 |
-| [`ALINAN_TEKLIFLER`](#alinan_teklifler) | Satıcılardan alınan teklifler | 7 |
-| [`EVRAK_ACIKLAMALARI`](#evrak_aciklamalari) | Evrakların altındaki açıklama satırları ile teslim bilgileri | 27 |
+| [`SIPARISLER`](#siparisler) | Alınan ve verilen siparişlerin satırları; ayrı bir başlık tablosu yoktur | 112 |
+| [`VERILEN_TEKLIFLER`](#verilen_teklifler) | Müşterilere verilen tekliflerin satırları | 60 |
+| [`PROFORMA_SIPARISLER`](#proforma_siparisler) | Proforma sipariş satırları | 46 |
+| [`SATINALMA_TALEPLERI`](#satinalma_talepleri) | Bölümlerin satın alma talepleri | 34 |
+| [`IADE_TALEPLERI`](#iade_talepleri) | Müşterilerin iade talepleri | 28 |
+| [`EVRAK_ACIKLAMALARI`](#evrak_aciklamalari) | Evrakların altındaki açıklama satırları ile teslim bilgileri | 28 |
 
 ## SIPARISLER
 
@@ -28,7 +27,7 @@ Alınan ve verilen siparişlerin satırları; ayrı bir başlık tablosu yoktur
 | `sip_tarih` | datetime |  | Sipariş tarihi |
 | `sip_teslim_tarih` | datetime |  | Teslim tarihi |
 | `sip_tip` | tinyint |  | 0 talep (müşteriden alınan sipariş), 1 temin (satıcıya verilen sipariş) |
-| `sip_cins` | tinyint |  | Siparişin cinsi: 0 normal, 1 konsinye, 3 dış ticaret, 4 fason gibi |
+| `sip_cins` | tinyint |  | Siparişin cinsi: 0 normal; 1 konsinye, 3 dış ticaret, 4 fason * |
 | `sip_evrakno_seri` | nvarchar |  | Evrak serisi |
 | `sip_evrakno_sira` | int |  | Evrak sıra numarası |
 | `sip_satirno` | int |  | Evraktaki satır numarası; 0'dan başlar |
@@ -83,7 +82,7 @@ Alınan ve verilen siparişlerin satırları; ayrı bir başlık tablosu yoktur
 | `sip_mas1` | bit |  | Birinci masrafın satırda mı evrak altında mı verildiği * |
 | `sip_Exp_Imp_Kodu` | nvarchar |  | İthalat veya ihracat dosya kodu |
 | `sip_kar_orani` | float |  | Kâr oranı |
-| `sip_durumu` | tinyint |  | 0 stoktan sevk, 1 üretilecek, 2 satın alınacak, 3 rezerve edildi |
+| `sip_durumu` | tinyint |  | 0 stoktan sevk, 1 üretilecek, 2 satın alınacak, 3 rezerve edildi * |
 | `sip_stal_uid` | uniqueidentifier |  | Bağlı satın alma talebinin anahtarı |
 | `sip_planlananmiktar` | float |  | Planlanan miktar |
 | `sip_teklif_uid` | uniqueidentifier |  | Dönüştürüldüğü teklifin anahtarı |
@@ -94,7 +93,7 @@ Alınan ve verilen siparişlerin satırları; ayrı bir başlık tablosu yoktur
 | `sip_otvtutari` | float |  | ÖTV tutarı |
 | `sip_paket_kod` | nvarchar |  | Paket kodu |
 | `sip_Rez_uid` | uniqueidentifier |  | Bağlı rezervasyonun anahtarı |
-| `sip_harekettipi` | tinyint |  | Satırın türü: 0 stok, 1 hizmet, 2 gider, 3 demirbaş |
+| `sip_harekettipi` | tinyint |  | Satırın türü: 0 stok, 1 hizmet, 2 gider, 3 demirbaş * |
 | `sip_yetkili_uid` | uniqueidentifier |  | Carinin yetkili kişisinin anahtarı |
 | `sip_kapatmanedenkod` | nvarchar |  | Kapatma nedeninin kodu |
 | `sip_gecerlilik_tarihi` | datetime |  | Geçerlilik tarihi |
@@ -106,6 +105,29 @@ Alınan ve verilen siparişlerin satırları; ayrı bir başlık tablosu yoktur
 | `sip_HareketGrupKodu1` | nvarchar |  | Birinci hareket grup kodu |
 | `sip_HareketGrupKodu2` | nvarchar |  | İkinci hareket grup kodu |
 | `sip_HareketGrupKodu3` | nvarchar |  | Üçüncü hareket grup kodu |
+| `sip_special1` | nvarchar |  | Birinci özel alan; entegrasyonlar işaret koymak için kullanır |
+| `sip_special2` | nvarchar |  | İkinci özel alan |
+| `sip_special3` | nvarchar |  | Üçüncü özel alan |
+| `sip_mas2` | bit |  | 2. masrafın satırda mı evrak altında mı verildiği * |
+| `sip_mas3` | bit |  | 3. masrafın satırda mı evrak altında mı verildiği * |
+| `sip_mas4` | bit |  | 4. masrafın satırda mı evrak altında mı verildiği * |
+| `sip_Otv_Pntr` | tinyint |  | ÖTV sıra numarası |
+| `sip_Otv_Vergi` | float |  | ÖTV üzerinden hesaplanan KDV |
+| `sip_OtvVergisiz_Fl` | tinyint |  | ÖTV uygulanmıyorsa 1 |
+| `sip_otv_tevkifat_turu` | tinyint |  | ÖTV tevkifatı türü |
+| `sip_otv_tevkifat_tutari` | float |  | ÖTV tevkifatı tutarı |
+| `sip_Tevkifat_turu` | tinyint |  | KDV tevkifatı türü |
+| `sip_tevkifat_sifirlandi_fl` | bit |  | Tevkifat sıfırlandıysa 1 |
+| `sip_satis_fiyat_doviz_cinsi` | tinyint |  | Fiyat listesindeki döviz cinsi |
+| `sip_satis_fiyat_doviz_kuru` | float |  | Fiyat listesindeki dövizin kuru |
+| `sip_Olcu1` | float |  | 1. ölçü (en, boy gibi); formüllü miktarda kullanılır |
+| `sip_Olcu2` | float |  | 2. ölçü (en, boy gibi); formüllü miktarda kullanılır |
+| `sip_Olcu3` | float |  | 3. ölçü (en, boy gibi); formüllü miktarda kullanılır |
+| `sip_Olcu4` | float |  | 4. ölçü (en, boy gibi); formüllü miktarda kullanılır |
+| `sip_Olcu5` | float |  | 5. ölçü (en, boy gibi); formüllü miktarda kullanılır |
+| `sip_FormulMiktarNo` | tinyint |  | Miktar formülünün numarası |
+| `sip_FormulMiktar` | float |  | Formülle bulunan miktar |
+| `sip_eticaret_kanal_kodu` | nvarchar |  | Siparişin geldiği e-ticaret kanalı |
 | `sip_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `sip_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `sip_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
@@ -180,6 +202,19 @@ Müşterilere verilen tekliflerin satırları
 | `tkl_cari_sormerk` | nvarchar |  | Cari tarafının sorumluluk merkezi |
 | `tkl_stok_sormerk` | nvarchar |  | Stok tarafının sorumluluk merkezi |
 | `tkl_harekettipi` | tinyint |  | Satırın türü (stok, hizmet gibi) |
+| `tkl_masraf1` | float |  | 1. masraf tutarı |
+| `tkl_masraf2` | float |  | 2. masraf tutarı |
+| `tkl_masraf3` | float |  | 3. masraf tutarı |
+| `tkl_masraf4` | float |  | 4. masraf tutarı |
+| `tkl_asgari_miktar` | float |  | En az sipariş miktarı |
+| `tkl_teslimat_suresi` | smallint |  | Teslim süresi (gün) |
+| `tkl_yetkili_uid` | uniqueidentifier |  | Carinin yetkili kişisinin anahtarı |
+| `tkl_paket_kod` | nvarchar |  | Paket kodu |
+| `tkl_isk_mas1` | tinyint |  | Birinci iskontonun hesaplama biçimi |
+| `tkl_Tevkifat_turu` | tinyint |  | KDV tevkifatı türü |
+| `tkl_kapatmanedenkod` | nvarchar |  | Kapatma nedeninin kodu |
+| `tkl_OnaylayanKulNo` | smallint |  | Onaylayan kullanıcının numarası |
+| `tkl_HareketGrupKodu1` | nvarchar |  | Birinci hareket grup kodu |
 | `tkl_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `tkl_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `tkl_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
@@ -225,6 +260,26 @@ Proforma sipariş satırları
 | `pro_depono` | int |  | Depo numarası |
 | `pro_dovizcinsi` | tinyint |  | Döviz cinsi |
 | `pro_dovizkuru` | float |  | Döviz kuru |
+| `pro_firmano` | int |  | Firma numarası |
+| `pro_subeno` | int |  | Şube numarası |
+| `pro_iskonto1` | float |  | 1. iskonto tutarı |
+| `pro_iskonto2` | float |  | 2. iskonto tutarı |
+| `pro_iskonto3` | float |  | 3. iskonto tutarı |
+| `pro_iskonto4` | float |  | 4. iskonto tutarı |
+| `pro_iskonto5` | float |  | 5. iskonto tutarı |
+| `pro_iskonto6` | float |  | 6. iskonto tutarı |
+| `pro_masraf1` | float |  | Birinci masraf tutarı |
+| `pro_vergipntr` | tinyint |  | Verginin sıra numarası |
+| `pro_opno` | int |  | Ödeme planı numarası veya vade bilgisi |
+| `pro_altdovizkuru` | float |  | Alternatif döviz kuru |
+| `pro_adresno` | int |  | Sevk adresinin sıra numarası |
+| `pro_teslimturu` | nvarchar |  | Teslim türü kodu |
+| `pro_kapat` | bit |  | Kapatıldıysa 1 |
+| `pro_belge_tarihi` | datetime |  | Belge tarihi |
+| `pro_gecerlilik_tarihi` | datetime |  | Geçerlilik tarihi |
+| `pro_projekodu` | nvarchar |  | Proje kodu |
+| `pro_aciklama2` | nvarchar |  | İkinci açıklama |
+| `pro_promosyon_fl` | bit |  | Promosyon satırıysa 1 |
 | `pro_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `pro_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `pro_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
@@ -271,7 +326,14 @@ Bölümlerin satın alma talepleri
 | `stl_Sor_Merk` | nvarchar |  | Sorumluluk merkezi kodu |
 | `stl_talep_eden` | nvarchar |  | Talep edenin kodu |
 | `stl_harekettipi` | - |  | Satırın türü (stok, hizmet gibi) |
-| `stl_OnaylayanKulNo` | int |  | Onaylayan kullanıcının numarası |
+| `stl_OnaylayanKulNo` | - |  | Onaylayan kullanıcının numarası |
+| `stl_firmano` | int |  | Firma numarası |
+| `stl_subeno` | int |  | Şube numarası |
+| `stl_kapatmanedenkod` | nvarchar |  | Kapatma nedeninin kodu |
+| `stl_parti_kodu` | nvarchar |  | Parti kodu |
+| `stl_lot_no` | int |  | Lot numarası |
+| `stl_cagrilabilir_fl` | - |  | Siparişe çağrılabiliyorsa 1 |
+| `stl_HareketGrupKodu1` | nvarchar |  | Birinci hareket grup kodu |
 | `stl_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `stl_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `stl_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
@@ -306,6 +368,18 @@ Müşterilerin iade talepleri
 | `itlp_miktari` | float |  | İstenen iade miktarı |
 | `itlp_aciklama` | nvarchar |  | Açıklama |
 | `itlp_depo_no` | int |  | Depo numarası |
+| `itlp_firmano` | int |  | Firma numarası |
+| `itlp_subeno` | int |  | Şube numarası |
+| `itlp_teslim_miktari` | float |  | Teslim alınan iade miktarı |
+| `itlp_teslim_tarihi` | datetime |  | Teslim tarihi |
+| `itlp_belge_tarihi` | datetime |  | Belge tarihi |
+| `itlp_birim_fiyat` | float |  | Birim fiyat |
+| `itlp_tutar` | float |  | Tutar |
+| `itlp_doviz_cinsi` | tinyint |  | Döviz cinsi |
+| `itlp_projekodu` | nvarchar |  | Proje kodu |
+| `itlp_kapat_fl` | bit |  | Kapatıldıysa 1 |
+| `itlp_kapatmanedenkod` | nvarchar |  | Kapatma nedeninin kodu |
+| `itlp_onaylayan_kulno` | smallint |  | Onaylayan kullanıcının numarası |
 | `itlp_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `itlp_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `itlp_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
@@ -318,30 +392,6 @@ Müşterilerin iade talepleri
 |---|---|---|
 | `itlp_stok_kodu` | [`STOKLAR`](03-stok-kartlari.md#stoklar) | sto_kod = itlp_stok_kodu |
 | `itlp_musteri_kodu` | [`CARI_HESAPLAR`](01-cari-hesaplar.md#cari_hesaplar) | cari_kod = itlp_musteri_kodu |
-
-## ALINAN_TEKLIFLER
-
-Satıcılardan alınan teklifler
-
-**Birincil anahtar:** `altkl_Guid`
-
-**Alanlar**
-
-| Alan | Tip | Uzunluk | Açıklama |
-|---|---|---|---|
-| `altkl_Guid` | uniqueidentifier |  | Kaydın anahtarı (v16 ve sonrası); v15'te yerine `altkl_RECno` bulunur |
-| `altkl_tarihi` | datetime |  | Teklif tarihi |
-| `altkl_teklif_kodu` | nvarchar |  | Teklif kodu |
-| `altkl_cari_kodu` | nvarchar |  | Satıcının cari kodu |
-| `altkl_miktar` | float |  | Miktar |
-| `altkl_birim_fiyati` | float |  | Birim fiyat |
-| `altkl_doviz_cins` | tinyint |  | Döviz cinsi |
-
-**İlişkiler**
-
-| Alan | Tablo | Koşul |
-|---|---|---|
-| `altkl_cari_kodu` | [`CARI_HESAPLAR`](01-cari-hesaplar.md#cari_hesaplar) | cari_kod = altkl_cari_kodu |
 
 ## EVRAK_ACIKLAMALARI
 
@@ -375,6 +425,7 @@ Evrakların altındaki açıklama satırları ile teslim bilgileri
 | `egk_kargono` | nvarchar |  | Kargo takip numarası |
 | `egk_tesaltarihi` | datetime |  | Teslim alma tarihi |
 | `egk_tesalkisi` | nvarchar |  | Teslim alan kişi |
+| `egk_emailsayisi` | smallint |  | Evrakın kaç kez e-postayla gönderildiği |
 | `egk_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `egk_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `egk_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |

@@ -1,5 +1,6 @@
 -- Müşteri çek ve senetleri: henüz kapanmamış kıymetler, bulundukları yer ve vadeye kalan gün
 -- sck_sonpoz: 0 portföyde, 2 tahsilde, 3 teminatta, 6 ödenmedi portföyde, 8 icrada, 9 kısmen ödendi.
+-- 6, 8 ve 9 kodlarının anlamı açık kaynaklarda doğrulanamadı; programdaki karşılığını denetleyin.
 DECLARE @TARIH date = CAST(GETDATE() AS date);
 
 SELECT CASE e.sck_tip WHEN 0 THEN 'Müşteri çeki' ELSE 'Müşteri senedi' END AS TUR,

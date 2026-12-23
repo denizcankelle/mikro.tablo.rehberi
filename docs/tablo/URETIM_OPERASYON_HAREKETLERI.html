@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>URETIM_OPERASYON_HAREKETLERI tablosu: Operasyonlarda gerçekleşen çalışma ve üretim kayıtları | Mikro ERP</title>
-<meta name="description" content="Mikro ERP URETIM_OPERASYON_HAREKETLERI tablosu: Operasyonlarda gerçekleşen çalışma ve üretim kayıtları. 16 alanın Türkçe açıklaması ve tipi: OpT_Guid, OpT_EvrakNoSeri, OpT_EvrakNoSira, OpT_EvrakSatirNo, OpT_baslamatarihi, OpT_bitis_tarihi.">
+<meta name="description" content="Mikro ERP URETIM_OPERASYON_HAREKETLERI tablosu: Operasyonlarda gerçekleşen çalışma ve üretim kayıtları. 14 alanın Türkçe açıklaması ve tipi: OpT_Guid, OpT_EvrakSatirNo, OpT_baslamatarihi, OpT_bitis_tarihi, OpT_IsEmriKodu, OpT_UrunKodu.">
 <link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/URETIM_OPERASYON_HAREKETLERI.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -19,8 +19,6 @@
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>OpT_Guid</code></td><td>Kaydın anahtarı (v16 ve sonrası); v15&#x27;te yerine <code>OpT_RECno</code> bulunur</td><td>uniqueidentifier</td></tr>
-<tr><td><code>OpT_EvrakNoSeri</code></td><td>Evrak serisi</td><td>nvarchar</td></tr>
-<tr><td><code>OpT_EvrakNoSira</code></td><td>Evrak sıra numarası</td><td>int</td></tr>
 <tr><td><code>OpT_EvrakSatirNo</code></td><td>Satır numarası</td><td>int</td></tr>
 <tr><td><code>OpT_baslamatarihi</code></td><td>Başlama zamanı</td><td>datetime</td></tr>
 <tr><td><code>OpT_bitis_tarihi</code></td><td>Bitiş zamanı</td><td>datetime</td></tr>
@@ -42,6 +40,8 @@
 <tr><td><code>OpT_OperasyonKodu</code></td><td><a href="URETIM_OPERASYONLARI.html"><code>URETIM_OPERASYONLARI</code></a></td><td>Op_Kodu = OpT_OperasyonKodu</td></tr>
 <tr><td><code>OpT_ismerkezi</code></td><td><a href="IS_MERKEZLERI.html"><code>IS_MERKEZLERI</code></a></td><td>IsM_Kodu = OpT_ismerkezi</td></tr>
 </tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="URETIM_OPERASYON_GECIKMELERI.html"><code>URETIM_OPERASYON_GECIKMELERI</code></a></p>
 <p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/09-uretim.md#uretim_operasyon_hareketleri">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>

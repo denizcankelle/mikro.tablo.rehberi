@@ -46,6 +46,8 @@ erDiagram
     MASRAF_HESAPLARI ||--o{ CARI_HESAP_HAREKETLERI : "cins 5"
     ODEME_EMIRLERI ||--o{ CARI_HESAP_HAREKETLERI : "sck_refno = cha_trefno"
     CARI_HESAPLAR ||--o{ ODEME_EMIRLERI : "cari_kod = sck_sahip_cari_kodu"
+    CARI_HESAP_HAREKETLERI ||--o{ CARI_HAREKET_ODEME_VADELERI : "evrak tipi, seri, sıra"
+    CARI_HESAP_HAREKETLERI ||--o| EBELGE_EVRAK_HAREKETLERI : "cha_Guid = ebh_related_uid"
     CARI_HESAP_HAREKETLERI ||--o{ CARI_HAREKET_BORC_ALACAK_ESLEME : "cha_Guid = chk_Borc_uid, chk_Alc_uid"
 ```
 
@@ -70,5 +72,7 @@ erDiagram
     ISEMIRLERI ||--o{ URETIM_ROTA_PLANLARI : "is_Kod = RtP_IsEmriKodu"
     ISEMIRLERI ||--o{ URETIM_OPERASYON_HAREKETLERI : "is_Kod = OpT_IsEmriKodu"
     URETIM_OPERASYONLARI ||--o{ URETIM_ROTA_PLANLARI : "Op_Kodu = RtP_OperasyonKodu"
+    URETIM_OPERASYON_HAREKETLERI ||--o{ URETIM_OPERASYON_GECIKMELERI : "OpT_Guid = opg_OpTamam_uid"
+    URETIM_GECIKME_NEDENLERI ||--o{ URETIM_OPERASYON_GECIKMELERI : "GckNdn_kod = opg_GecikmeKodu"
     ISEMIRLERI ||--o{ STOK_HAREKETLERI : "is_Kod = sth_isemri_gider_kodu"
 ```

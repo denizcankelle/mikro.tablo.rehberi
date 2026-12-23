@@ -1,15 +1,16 @@
 # Cari Hareketler ve Ödeme Modülü
 
-[← Ana sayfa](../README.md) · 6 tablo
+[← Ana sayfa](../README.md) · 7 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`CARI_HESAP_HAREKETLERI`](#cari_hesap_hareketleri) | Cari, kasa, banka, hizmet ve masraf hesaplarının bütün hareketleri: fatura başlıkları, tahsilat, tediye, dekont, çek ve senet işlemleri | 90 |
-| [`CARI_HESAP_HAREKETLERI_OZET`](#cari_hesap_hareketleri_ozet) | Cari hareketlerin döneme göre özetlenmiş toplamları | 6 |
-| [`CARI_HESAP_HAREKETLERI_EK`](#cari_hesap_hareketleri_ek) | Cari hareketlerinin ek bilgileri; ana kayda anahtarla bağlanır | 1 |
-| [`CARI_HAREKET_BORC_ALACAK_ESLEME`](#cari_hareket_borc_alacak_esleme) | Borç hareketleriyle onları kapatan alacak hareketlerinin eşleştirilmesi | 11 |
-| [`ODEME_EMIRLERI`](#odeme_emirleri) | Çek, senet, havale, ödeme emri ve kredi kartı kayıtları | 54 |
+| [`CARI_HESAP_HAREKETLERI`](#cari_hesap_hareketleri) | Cari, kasa, banka, hizmet ve masraf hesaplarının bütün hareketleri: fatura başlıkları, tahsilat, tediye, dekont, çek ve senet işlemleri | 150 |
+| [`CARI_HESAP_HAREKETLERI_OZET`](#cari_hesap_hareketleri_ozet) | Cari hareketlerin döneme göre özetlenmiş toplamları | 11 |
+| [`CARI_HESAP_HAREKETLERI_EK`](#cari_hesap_hareketleri_ek) | Cari hareketlerinin ek bilgileri; ana kayda anahtarla bağlanır | 3 |
+| [`CARI_HAREKET_BORC_ALACAK_ESLEME`](#cari_hareket_borc_alacak_esleme) | Borç hareketleriyle onları kapatan alacak hareketlerinin eşleştirilmesi | 13 |
+| [`ODEME_EMIRLERI`](#odeme_emirleri) | Çek, senet, havale, ödeme emri ve kredi kartı kayıtları | 64 |
 | [`ODEME_PLANLARI`](#odeme_planlari) | Ödeme planı tanımları (vade ve taksit düzeni) | 2 |
+| [`CARI_HAREKET_ODEME_VADELERI`](#cari_hareket_odeme_vadeleri) | Bir evrakın ödeme planına göre taksitlere bölünmüş vadeleri | 5 |
 
 ## CARI_HESAP_HAREKETLERI
 
@@ -106,6 +107,66 @@ Cari, kasa, banka, hizmet ve masraf hesaplarının bütün hareketleri: fatura b
 | `cha_RECid_DBCno` | smallint |  | Kaydın açıldığı veritabanının numarası (yalnızca v15) |
 | `cha_RECid_RECno` | int |  | Kaydın açıldığı veritabanındaki satır numarası (yalnızca v15) |
 | `cha_sip_recid_dbcno` | smallint |  | Bağlı siparişin veritabanı numarası (yalnızca v15) |
+| `cha_special1` | nvarchar |  | Birinci özel alan; entegrasyonlar işaret koymak için kullanır |
+| `cha_special2` | nvarchar |  | İkinci özel alan |
+| `cha_special3` | nvarchar |  | Üçüncü özel alan |
+| `cha_adres_no` | int |  | Carinin adres sıra numarası |
+| `cha_isk_mas1` | tinyint |  | 1. iskonto veya masrafın hesaplama biçimi |
+| `cha_isk_mas2` | tinyint |  | 2. iskonto veya masrafın hesaplama biçimi |
+| `cha_isk_mas3` | tinyint |  | 3. iskonto veya masrafın hesaplama biçimi |
+| `cha_isk_mas4` | tinyint |  | 4. iskonto veya masrafın hesaplama biçimi |
+| `cha_isk_mas5` | tinyint |  | 5. iskonto veya masrafın hesaplama biçimi |
+| `cha_isk_mas6` | tinyint |  | 6. iskonto veya masrafın hesaplama biçimi |
+| `cha_isk_mas7` | tinyint |  | 7. iskonto veya masrafın hesaplama biçimi |
+| `cha_isk_mas8` | tinyint |  | 8. iskonto veya masrafın hesaplama biçimi |
+| `cha_isk_mas9` | tinyint |  | 9. iskonto veya masrafın hesaplama biçimi |
+| `cha_isk_mas10` | tinyint |  | 10. iskonto veya masrafın hesaplama biçimi |
+| `cha_sat_iskmas1` | bit |  | 1. iskonto veya masrafın satırda mı evrak altında mı verildiği * |
+| `cha_sat_iskmas2` | bit |  | 2. iskonto veya masrafın satırda mı evrak altında mı verildiği * |
+| `cha_sat_iskmas3` | bit |  | 3. iskonto veya masrafın satırda mı evrak altında mı verildiği * |
+| `cha_sat_iskmas4` | bit |  | 4. iskonto veya masrafın satırda mı evrak altında mı verildiği * |
+| `cha_sat_iskmas5` | bit |  | 5. iskonto veya masrafın satırda mı evrak altında mı verildiği * |
+| `cha_sat_iskmas6` | bit |  | 6. iskonto veya masrafın satırda mı evrak altında mı verildiği * |
+| `cha_sat_iskmas7` | bit |  | 7. iskonto veya masrafın satırda mı evrak altında mı verildiği * |
+| `cha_sat_iskmas8` | bit |  | 8. iskonto veya masrafın satırda mı evrak altında mı verildiği * |
+| `cha_sat_iskmas9` | bit |  | 9. iskonto veya masrafın satırda mı evrak altında mı verildiği * |
+| `cha_sat_iskmas10` | bit |  | 10. iskonto veya masrafın satırda mı evrak altında mı verildiği * |
+| `cha_StFonPntr` | tinyint |  | Stopaj ve fon oranının sıra numarası |
+| `cha_otvvergisiz_fl` | bit |  | ÖTV uygulanmıyorsa 1 |
+| `cha_oiv_pntr` | tinyint |  | Özel iletişim vergisinin sıra numarası |
+| `cha_oiv_vergi` | float |  | Özel iletişim vergisinin KDV'si |
+| `cha_oivergisiz_fl` | bit |  | Özel iletişim vergisi uygulanmıyorsa 1 |
+| `cha_ilave_edilecek_kdv1` | float |  | 1. vergi sırasında ilave edilecek KDV |
+| `cha_ilave_edilecek_kdv2` | float |  | 2. vergi sırasında ilave edilecek KDV |
+| `cha_ilave_edilecek_kdv3` | float |  | 3. vergi sırasında ilave edilecek KDV |
+| `cha_ilave_edilecek_kdv4` | float |  | 4. vergi sırasında ilave edilecek KDV |
+| `cha_ilave_edilecek_kdv5` | float |  | 5. vergi sırasında ilave edilecek KDV |
+| `cha_ilave_edilecek_kdv6` | float |  | 6. vergi sırasında ilave edilecek KDV |
+| `cha_ilave_edilecek_kdv7` | float |  | 7. vergi sırasında ilave edilecek KDV |
+| `cha_ilave_edilecek_kdv8` | float |  | 8. vergi sırasında ilave edilecek KDV |
+| `cha_ilave_edilecek_kdv9` | float |  | 9. vergi sırasında ilave edilecek KDV |
+| `cha_ilave_edilecek_kdv10` | float |  | 10. vergi sırasında ilave edilecek KDV |
+| `cha_vergifon_toplam` | float |  | Vergi ve fonların toplamı |
+| `cha_meblag_ana_doviz_icin_gecersiz_fl` | tinyint |  | Tutar ana döviz bakiyesine katılmıyorsa 1 (kur farkı kayıtları gibi) |
+| `cha_meblag_alt_doviz_icin_gecersiz_fl` | tinyint |  | Tutar alternatif döviz bakiyesine katılmıyorsa 1 |
+| `cha_meblag_orj_doviz_icin_gecersiz_fl` | tinyint |  | Tutar hareket dövizi bakiyesine katılmıyorsa 1 |
+| `cha_kirahar_uid` | uniqueidentifier |  | Bağlı kiralama hareketinin anahtarı (v16 ve sonrası) |
+| `cha_kirahar_recid_dbcno` | smallint |  | Bağlı kiralama hareketinin veritabanı numarası (yalnızca v15) |
+| `cha_kirahar_recid_recno` | int |  | Bağlı kiralama hareketinin numarası (yalnızca v15) |
+| `cha_vardiya_tarihi` | datetime |  | Hareketin ait olduğu vardiyanın tarihi |
+| `cha_vardiya_no` | tinyint |  | Vardiya numarası |
+| `cha_vardiya_evrak_ti` | tinyint |  | Vardiya evrakının türü |
+| `cha_diger_belge_adi` | nvarchar |  | Belge türü "diğer" ise belgenin adı |
+| `cha_ebelge_turu` | tinyint |  | e-belgenin türü |
+| `cha_ebelgeno_seri` | nvarchar |  | e-belge numarasının seri bölümü |
+| `cha_ebelgeno_sira` | int |  | e-belge numarasının sıra bölümü |
+| `cha_bsba_e_belge_mi` | tinyint |  | BA ve BS bildiriminde e-belge sayılıp sayılmadığı |
+| `cha_ilk_belge_tarihi` | datetime |  | İlk belgenin tarihi |
+| `cha_ilk_belge_doviz_kuru` | float |  | İlk belgenin döviz kuru |
+| `cha_eticaret_kanal_kodu` | nvarchar |  | Satışın geldiği e-ticaret kanalı |
+| `cha_HareketGrupKodu1` | nvarchar |  | 1. hareket grup kodu |
+| `cha_HareketGrupKodu2` | nvarchar |  | 2. hareket grup kodu |
+| `cha_HareketGrupKodu3` | nvarchar |  | 3. hareket grup kodu |
 | `cha_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `cha_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `cha_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
@@ -132,6 +193,8 @@ Cari, kasa, banka, hizmet ve masraf hesaplarının bütün hareketleri: fatura b
 
 > Stoklu faturada mal satırları `STOK_HAREKETLERI` tablosundadır; başlık ile satır `sth_fat_uid = cha_Guid` ile bağlanır.
 
+> Bakiye toplarken `cha_meblag_ana_doviz_icin_gecersiz_fl = 1` olan satırların ana döviz tutarını, `cha_meblag_orj_doviz_icin_gecersiz_fl = 1` olanların hareket dövizi tutarını dışarıda bırakın.
+
 ## CARI_HESAP_HAREKETLERI_OZET
 
 Cari hareketlerin döneme göre özetlenmiş toplamları
@@ -146,6 +209,11 @@ Cari hareketlerin döneme göre özetlenmiş toplamları
 | `cho_Donem` | smallint |  | Dönem (ay) |
 | `cho_GrupNo` | tinyint |  | Döviz grubu numarası |
 | `cho_HareketCins` | tinyint |  | Hareketin cinsi |
+| `cho_Ana_Borc` | float |  | Ana döviz borç toplamı |
+| `cho_Ana_Alacak` | float |  | Ana döviz alacak toplamı |
+| `cho_Alt_Borc` | float |  | Alternatif döviz borç toplamı |
+| `cho_Orj_Borc` | float |  | Hesap dövizi borç toplamı |
+| `cho_Orj_Alacak` | float |  | Hesap dövizi alacak toplamı |
 
 **İlişkiler**
 
@@ -162,6 +230,8 @@ Cari hareketlerinin ek bilgileri; ana kayda anahtarla bağlanır
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `chaek_related_uid` | uniqueidentifier |  | Ait olduğu cari hareketin anahtarı |
+| `chaek_related_DBCno` | smallint |  | Ait olduğu cari hareketin veritabanı numarası (yalnızca v15) |
+| `chaek_related_RECno` | int |  | Ait olduğu cari hareketin numarası (yalnızca v15) |
 
 **İlişkiler**
 
@@ -185,6 +255,8 @@ Borç hareketleriyle onları kapatan alacak hareketlerinin eşleştirilmesi
 | `chk_Tutar` | float |  | Eşleştirilen tutar |
 | `chk_OrjBorcTutar` | float |  | Borç hareketinin dövizi cinsinden tutar |
 | `chk_OrjAlacakTutar` | float |  | Alacak hareketinin dövizi cinsinden tutar |
+| `chk_BorcVade` | - |  | Borç hareketinin vadesi |
+| `chk_Alacakvade` | - |  | Alacak hareketinin vadesi |
 | `chk_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `chk_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `chk_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
@@ -240,7 +312,7 @@ Borç hareketleriyle onları kapatan alacak hareketlerinin eşleştirilmesi
 | `sck_son_hareket_tarihi` | datetime |  | Son hareketinin tarihi |
 | `sck_doviz_kur` | float |  | Döviz kuru |
 | `sck_sonpoz` | tinyint |  | Son pozisyon: 0 portföyde, 1 ciro edildi, 2 tahsilde, 3 teminatta, 10 ödendi gibi |
-| `sck_imza` | tinyint |  | 0 kendi çeki, 1 müşterisinin çeki |
+| `sck_imza` | tinyint |  | Çekin kendi çeki mi müşterisinin çeki mi olduğu * |
 | `sck_srmmrk` | nvarchar |  | Sorumluluk merkezi kodu |
 | `sck_kesideyeri` | nvarchar |  | Keşide yeri |
 | `Sck_TCMB_Banka_kodu` | nvarchar |  | Bankanın Merkez Bankası kodu |
@@ -257,6 +329,16 @@ Borç hareketleriyle onları kapatan alacak hareketlerinin eşleştirilmesi
 | `sck_uye_isyeri_no` | nvarchar |  | Üye iş yeri numarası |
 | `sck_kredi_karti_no` | nvarchar |  | Kart numarası; raporlara alınmamalıdır |
 | `sck_provizyon_kodu` | nvarchar |  | Provizyon kodu |
+| `sck_RECno` | int |  | Kaydın satır numarası (yalnızca v15) |
+| `sck_special1` | nvarchar |  | Birinci özel alan; entegrasyonlar işaret koymak için kullanır |
+| `sck_special2` | nvarchar |  | İkinci özel alan |
+| `sck_special3` | nvarchar |  | Üçüncü özel alan |
+| `sck_masraf1_isleme` | bit |  | Birinci masrafın işlenip işlenmediği |
+| `sck_masraf2_isleme` | bit |  | İkinci masrafın işlenip işlenmediği |
+| `sck_erken_odeme_faiz_tutari` | float |  | Kart işleminde erken ödeme faizi tutarı |
+| `sck_odul_katkisi_tutari_islendi_fl` | bit |  | Ödül katkısı işlendiyse 1 |
+| `sck_servis_komisyon_tutari_islendi_fl` | bit |  | Komisyon işlendiyse 1 |
+| `sck_erken_odeme_faiz_tutari_islendi_fl` | bit |  | Erken ödeme faizi işlendiyse 1 |
 | `sck_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `sck_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `sck_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
@@ -283,3 +365,23 @@ Borç hareketleriyle onları kapatan alacak hareketlerinin eşleştirilmesi
 |---|---|---|---|
 | `odp_no` | int |  | Plan numarası; cari, sipariş ve hareketlerdeki ödeme planı alanları bunu gösterir |
 | `odp_adi` | nvarchar |  | Plan adı |
+
+## CARI_HAREKET_ODEME_VADELERI
+
+Bir evrakın ödeme planına göre taksitlere bölünmüş vadeleri
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `cop_evrak_tip` | tinyint |  | Evrakın türü; cha_evrak_tip ile aynıdır |
+| `cop_evrakno_seri` | nvarchar |  | Evrak serisi |
+| `cop_evrakno_sira` | int |  | Evrak sıra numarası |
+| `cop_vade` | - |  | Taksitin vadesi |
+| `cop_tutar` | float |  | Taksit tutarı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `cop_evrakno_sira` | [`CARI_HESAP_HAREKETLERI`](#cari_hesap_hareketleri) | cha_evrak_tip = cop_evrak_tip, cha_evrakno_seri = cop_evrakno_seri, cha_evrakno_sira = cop_evrakno_sira |

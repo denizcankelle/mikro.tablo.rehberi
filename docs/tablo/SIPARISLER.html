@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SIPARISLER tablosu: Alınan ve verilen siparişlerin satırları; ayrı bir başlık tablosu yoktur | Mikro ERP</title>
-<meta name="description" content="Mikro ERP SIPARISLER tablosu: Alınan ve verilen siparişlerin satırları; ayrı bir başlık tablosu yoktur. 89 alanın Türkçe açıklaması ve tipi: sip_Guid, sip_firmano, sip_subeno, sip_tarih, sip_teslim_tarih, sip_tip.">
+<meta name="description" content="Mikro ERP SIPARISLER tablosu: Alınan ve verilen siparişlerin satırları; ayrı bir başlık tablosu yoktur. 112 alanın Türkçe açıklaması ve tipi: sip_Guid, sip_firmano, sip_subeno, sip_tarih, sip_teslim_tarih, sip_tip.">
 <link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/SIPARISLER.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -25,7 +25,7 @@
 <tr><td><code>sip_tarih</code></td><td>Sipariş tarihi</td><td>datetime</td></tr>
 <tr><td><code>sip_teslim_tarih</code></td><td>Teslim tarihi</td><td>datetime</td></tr>
 <tr><td><code>sip_tip</code></td><td>0 talep (müşteriden alınan sipariş), 1 temin (satıcıya verilen sipariş)</td><td>tinyint</td></tr>
-<tr><td><code>sip_cins</code></td><td>Siparişin cinsi: 0 normal, 1 konsinye, 3 dış ticaret, 4 fason gibi</td><td>tinyint</td></tr>
+<tr><td><code>sip_cins</code></td><td>Siparişin cinsi: 0 normal; 1 konsinye, 3 dış ticaret, 4 fason *</td><td>tinyint</td></tr>
 <tr><td><code>sip_evrakno_seri</code></td><td>Evrak serisi</td><td>nvarchar</td></tr>
 <tr><td><code>sip_evrakno_sira</code></td><td>Evrak sıra numarası</td><td>int</td></tr>
 <tr><td><code>sip_satirno</code></td><td>Evraktaki satır numarası; 0&#x27;dan başlar</td><td>int</td></tr>
@@ -80,7 +80,7 @@
 <tr><td><code>sip_mas1</code></td><td>Birinci masrafın satırda mı evrak altında mı verildiği *</td><td>bit</td></tr>
 <tr><td><code>sip_Exp_Imp_Kodu</code></td><td>İthalat veya ihracat dosya kodu</td><td>nvarchar</td></tr>
 <tr><td><code>sip_kar_orani</code></td><td>Kâr oranı</td><td>float</td></tr>
-<tr><td><code>sip_durumu</code></td><td>0 stoktan sevk, 1 üretilecek, 2 satın alınacak, 3 rezerve edildi</td><td>tinyint</td></tr>
+<tr><td><code>sip_durumu</code></td><td>0 stoktan sevk, 1 üretilecek, 2 satın alınacak, 3 rezerve edildi *</td><td>tinyint</td></tr>
 <tr><td><code>sip_stal_uid</code></td><td>Bağlı satın alma talebinin anahtarı</td><td>uniqueidentifier</td></tr>
 <tr><td><code>sip_planlananmiktar</code></td><td>Planlanan miktar</td><td>float</td></tr>
 <tr><td><code>sip_teklif_uid</code></td><td>Dönüştürüldüğü teklifin anahtarı</td><td>uniqueidentifier</td></tr>
@@ -91,7 +91,7 @@
 <tr><td><code>sip_otvtutari</code></td><td>ÖTV tutarı</td><td>float</td></tr>
 <tr><td><code>sip_paket_kod</code></td><td>Paket kodu</td><td>nvarchar</td></tr>
 <tr><td><code>sip_Rez_uid</code></td><td>Bağlı rezervasyonun anahtarı</td><td>uniqueidentifier</td></tr>
-<tr><td><code>sip_harekettipi</code></td><td>Satırın türü: 0 stok, 1 hizmet, 2 gider, 3 demirbaş</td><td>tinyint</td></tr>
+<tr><td><code>sip_harekettipi</code></td><td>Satırın türü: 0 stok, 1 hizmet, 2 gider, 3 demirbaş *</td><td>tinyint</td></tr>
 <tr><td><code>sip_yetkili_uid</code></td><td>Carinin yetkili kişisinin anahtarı</td><td>uniqueidentifier</td></tr>
 <tr><td><code>sip_kapatmanedenkod</code></td><td>Kapatma nedeninin kodu</td><td>nvarchar</td></tr>
 <tr><td><code>sip_gecerlilik_tarihi</code></td><td>Geçerlilik tarihi</td><td>datetime</td></tr>
@@ -103,6 +103,29 @@
 <tr><td><code>sip_HareketGrupKodu1</code></td><td>Birinci hareket grup kodu</td><td>nvarchar</td></tr>
 <tr><td><code>sip_HareketGrupKodu2</code></td><td>İkinci hareket grup kodu</td><td>nvarchar</td></tr>
 <tr><td><code>sip_HareketGrupKodu3</code></td><td>Üçüncü hareket grup kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sip_special1</code></td><td>Birinci özel alan; entegrasyonlar işaret koymak için kullanır</td><td>nvarchar</td></tr>
+<tr><td><code>sip_special2</code></td><td>İkinci özel alan</td><td>nvarchar</td></tr>
+<tr><td><code>sip_special3</code></td><td>Üçüncü özel alan</td><td>nvarchar</td></tr>
+<tr><td><code>sip_mas2</code></td><td>2. masrafın satırda mı evrak altında mı verildiği *</td><td>bit</td></tr>
+<tr><td><code>sip_mas3</code></td><td>3. masrafın satırda mı evrak altında mı verildiği *</td><td>bit</td></tr>
+<tr><td><code>sip_mas4</code></td><td>4. masrafın satırda mı evrak altında mı verildiği *</td><td>bit</td></tr>
+<tr><td><code>sip_Otv_Pntr</code></td><td>ÖTV sıra numarası</td><td>tinyint</td></tr>
+<tr><td><code>sip_Otv_Vergi</code></td><td>ÖTV üzerinden hesaplanan KDV</td><td>float</td></tr>
+<tr><td><code>sip_OtvVergisiz_Fl</code></td><td>ÖTV uygulanmıyorsa 1</td><td>tinyint</td></tr>
+<tr><td><code>sip_otv_tevkifat_turu</code></td><td>ÖTV tevkifatı türü</td><td>tinyint</td></tr>
+<tr><td><code>sip_otv_tevkifat_tutari</code></td><td>ÖTV tevkifatı tutarı</td><td>float</td></tr>
+<tr><td><code>sip_Tevkifat_turu</code></td><td>KDV tevkifatı türü</td><td>tinyint</td></tr>
+<tr><td><code>sip_tevkifat_sifirlandi_fl</code></td><td>Tevkifat sıfırlandıysa 1</td><td>bit</td></tr>
+<tr><td><code>sip_satis_fiyat_doviz_cinsi</code></td><td>Fiyat listesindeki döviz cinsi</td><td>tinyint</td></tr>
+<tr><td><code>sip_satis_fiyat_doviz_kuru</code></td><td>Fiyat listesindeki dövizin kuru</td><td>float</td></tr>
+<tr><td><code>sip_Olcu1</code></td><td>1. ölçü (en, boy gibi); formüllü miktarda kullanılır</td><td>float</td></tr>
+<tr><td><code>sip_Olcu2</code></td><td>2. ölçü (en, boy gibi); formüllü miktarda kullanılır</td><td>float</td></tr>
+<tr><td><code>sip_Olcu3</code></td><td>3. ölçü (en, boy gibi); formüllü miktarda kullanılır</td><td>float</td></tr>
+<tr><td><code>sip_Olcu4</code></td><td>4. ölçü (en, boy gibi); formüllü miktarda kullanılır</td><td>float</td></tr>
+<tr><td><code>sip_Olcu5</code></td><td>5. ölçü (en, boy gibi); formüllü miktarda kullanılır</td><td>float</td></tr>
+<tr><td><code>sip_FormulMiktarNo</code></td><td>Miktar formülünün numarası</td><td>tinyint</td></tr>
+<tr><td><code>sip_FormulMiktar</code></td><td>Formülle bulunan miktar</td><td>float</td></tr>
+<tr><td><code>sip_eticaret_kanal_kodu</code></td><td>Siparişin geldiği e-ticaret kanalı</td><td>nvarchar</td></tr>
 <tr><td><code>sip_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
 <tr><td><code>sip_create_user</code></td><td>Kaydı açan kullanıcının numarası</td><td>smallint</td></tr>
 <tr><td><code>sip_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>

@@ -4,14 +4,14 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`CARI_HESAPLAR`](#cari_hesaplar) | Cari hesap kartları: müşteri, satıcı ve diğer cariler | 84 |
-| [`CARI_HESAP_ADRESLERI`](#cari_hesap_adresleri) | Carilerin fatura, sevk ve diğer adresleri; bir carinin birden çok adresi olabilir | 35 |
-| [`CARI_HESAP_YETKILILERI`](#cari_hesap_yetkilileri) | Carilerin yetkili kişileri ve iletişim bilgileri | 19 |
-| [`CARI_PERSONEL_TANIMLARI`](#cari_personel_tanimlari) | Satış temsilcisi, satın almacı ve benzeri cari personel kartları | 34 |
+| [`CARI_HESAPLAR`](#cari_hesaplar) | Cari hesap kartları: müşteri, satıcı ve diğer cariler | 148 |
+| [`CARI_HESAP_ADRESLERI`](#cari_hesap_adresleri) | Carilerin fatura, sevk ve diğer adresleri; bir carinin birden çok adresi olabilir | 36 |
+| [`CARI_HESAP_YETKILILERI`](#cari_hesap_yetkilileri) | Carilerin yetkili kişileri ve iletişim bilgileri | 21 |
+| [`CARI_PERSONEL_TANIMLARI`](#cari_personel_tanimlari) | Satış temsilcisi, satın almacı ve benzeri cari personel kartları | 43 |
 | [`CARI_HESAP_GRUPLARI`](#cari_hesap_gruplari) | Cari grup tanımları | 7 |
 | [`CARI_HESAP_BOLGELERI`](#cari_hesap_bolgeleri) | Cari bölge tanımları | 2 |
 | [`CARI_HESAP_TEMINATLARI`](#cari_hesap_teminatlari) | Carilerden alınan veya verilen teminatlar | 4 |
-| [`ADAY_CARI_HESAPLAR`](#aday_cari_hesaplar) | Henüz cari kart açılmamış aday müşteriler | 24 |
+| [`ADAY_CARI_HESAPLAR`](#aday_cari_hesaplar) | Henüz cari kart açılmamış aday müşteriler | 31 |
 
 ## CARI_HESAPLAR
 
@@ -27,8 +27,8 @@ Cari hesap kartları: müşteri, satıcı ve diğer cariler
 | `cari_kod` | nvarchar |  | Cari kodu; hareket, sipariş ve adres tabloları bu kodla bağlanır |
 | `cari_unvan1` | nvarchar |  | Ünvanın ilk satırı |
 | `cari_unvan2` | nvarchar |  | Ünvanın ikinci satırı |
-| `cari_hareket_tipi` | tinyint |  | 0 alış ve satış, 1 yalnızca satış, 2 yalnızca alış, 3 yalnızca para hareketi, 4 hareket yapılmaz |
-| `cari_baglanti_tipi` | tinyint |  | Cari ile ilişkinin türü: 0 müşteri, 1 satıcı, 3 dağıtıcı, 4 bayi gibi |
+| `cari_hareket_tipi` | tinyint |  | Carinin hareket görme biçimi (alış, satış veya yalnızca para hareketi) * |
+| `cari_baglanti_tipi` | tinyint |  | Cari ile ilişkinin türü: 0 müşteri, 1 satıcı |
 | `cari_stok_alim_cinsi` | tinyint |  | Bu cariden yapılan alışların varsayılan cinsi |
 | `cari_stok_satim_cinsi` | tinyint |  | Bu cariye yapılan satışların varsayılan cinsi |
 | `cari_muh_kod` | nvarchar |  | Birinci döviz için muhasebe hesap kodu |
@@ -40,7 +40,7 @@ Cari hesap kartları: müşteri, satıcı ve diğer cariler
 | `cari_vade_fark_yuz` | float |  | Birinci döviz için aylık vade farkı yüzdesi |
 | `cari_vade_fark_yuz1` | float |  | İkinci döviz için vade farkı yüzdesi |
 | `cari_vade_fark_yuz2` | float |  | Üçüncü döviz için vade farkı yüzdesi |
-| `cari_KurHesapSekli` | tinyint |  | Kullanılacak kur: 1 döviz alış, 2 döviz satış, 3 efektif alış, 4 efektif satış |
+| `cari_KurHesapSekli` | tinyint |  | Belgelerde kullanılacak kurun türü (alış, satış, efektif) * |
 | `cari_vdaire_adi` | nvarchar |  | Vergi dairesinin adı |
 | `cari_vdaire_no` | nvarchar |  | Vergi numarası |
 | `cari_sicil_no` | nvarchar |  | Ticaret sicil numarası |
@@ -102,6 +102,70 @@ Cari hesap kartları: müşteri, satıcı ve diğer cariler
 | `cari_ufrs_fark_muh_kod` | nvarchar |  | UFRS farkının izlendiği muhasebe hesabı |
 | `cari_odeme_sekli` | tinyint |  | Ödeme şekli |
 | `cari_RECno` | int |  | Kaydın satır numarası (yalnızca v15) |
+| `cari_special1` | nvarchar |  | Birinci özel alan; entegrasyonlar işaret koymak için kullanır |
+| `cari_special2` | nvarchar |  | İkinci özel alan |
+| `cari_special3` | nvarchar |  | Üçüncü özel alan |
+| `cari_banka_tcmb_subekod4` | nvarchar |  | 4. banka şubesinin kodu |
+| `cari_banka_tcmb_subekod5` | nvarchar |  | 5. banka şubesinin kodu |
+| `cari_banka_tcmb_subekod6` | nvarchar |  | 6. banka şubesinin kodu |
+| `cari_banka_tcmb_subekod7` | nvarchar |  | 7. banka şubesinin kodu |
+| `cari_banka_tcmb_subekod8` | nvarchar |  | 8. banka şubesinin kodu |
+| `cari_banka_tcmb_subekod9` | nvarchar |  | 9. banka şubesinin kodu |
+| `cari_banka_tcmb_subekod10` | nvarchar |  | 10. banka şubesinin kodu |
+| `cari_banka_tcmb_ilkod1` | nvarchar |  | 1. banka şubesinin il kodu |
+| `cari_banka_tcmb_ilkod2` | nvarchar |  | 2. banka şubesinin il kodu |
+| `cari_banka_tcmb_ilkod3` | nvarchar |  | 3. banka şubesinin il kodu |
+| `cari_banka_tcmb_ilkod4` | nvarchar |  | 4. banka şubesinin il kodu |
+| `cari_banka_tcmb_ilkod5` | nvarchar |  | 5. banka şubesinin il kodu |
+| `cari_banka_tcmb_ilkod6` | nvarchar |  | 6. banka şubesinin il kodu |
+| `cari_banka_tcmb_ilkod7` | nvarchar |  | 7. banka şubesinin il kodu |
+| `cari_banka_tcmb_ilkod8` | nvarchar |  | 8. banka şubesinin il kodu |
+| `cari_banka_tcmb_ilkod9` | nvarchar |  | 9. banka şubesinin il kodu |
+| `cari_banka_tcmb_ilkod10` | nvarchar |  | 10. banka şubesinin il kodu |
+| `cari_banka_swiftkodu4` | nvarchar |  | 4. bankanın SWIFT kodu |
+| `cari_banka_swiftkodu5` | nvarchar |  | 5. bankanın SWIFT kodu |
+| `cari_banka_swiftkodu6` | nvarchar |  | 6. bankanın SWIFT kodu |
+| `cari_banka_swiftkodu7` | nvarchar |  | 7. bankanın SWIFT kodu |
+| `cari_banka_swiftkodu8` | nvarchar |  | 8. bankanın SWIFT kodu |
+| `cari_banka_swiftkodu9` | nvarchar |  | 9. bankanın SWIFT kodu |
+| `cari_banka_swiftkodu10` | nvarchar |  | 10. bankanın SWIFT kodu |
+| `cari_EftHesapNum` | tinyint |  | EFT ve havalede kullanılacak banka hesabının sırası |
+| `cari_cariodemetercihi` | tinyint |  | Carinin ödeme tercihi (nakit, çek, senet, havale gibi) * |
+| `cari_BUV_tabi_fl` | bit |  | BUV işaretlenmişse 1 * |
+| `cari_etiket_bas_fl` | bit |  | Adres etiketi basılacaksa 1 |
+| `cari_Detay_incele_flg` | bit |  | Carinin ayrıntılı izlenip izlenmeyeceği * |
+| `cari_POS_ongpesyuzde` | float |  | Taksitli satışta öngörülen peşinat yüzdesi |
+| `cari_POS_ongtaksayi` | - |  | Taksitli satışta öngörülen taksit sayısı |
+| `cari_POS_ongIskOran` | float |  | Satış noktasında öngörülen iskonto oranı |
+| `cari_KabEdFCekTutar` | float |  | Kabul edilecek firma çeki tutarı |
+| `cari_hal_caritip` | tinyint |  | Hal işlemlerinde carinin türü |
+| `cari_HalKomYuzdesi` | float |  | Hal komisyonu yüzdesi |
+| `cari_Portal_Enabled` | bit |  | Carinin internet portalını kullanıp kullanamayacağı |
+| `cari_Portal_PW` | nvarchar |  | Portal şifresi; raporlara alınmamalıdır |
+| `cari_BagliOrtaklisa_Firma` | int |  | Cari bağlı ortaklıksa ilgili firmanın numarası |
+| `cari_b_bakiye_degerlendirilmesin_fl` | bit |  | Borç bakiyesi değerlemeye alınmıyorsa 1 |
+| `cari_a_bakiye_degerlendirilmesin_fl` | bit |  | Alacak bakiyesi değerlemeye alınmıyorsa 1 |
+| `cari_b_irsbakiye_degerlendirilmesin_fl` | bit |  | İrsaliye borç bakiyesi değerlemeye alınmıyorsa 1 |
+| `cari_a_irsbakiye_degerlendirilmesin_fl` | bit |  | İrsaliye alacak bakiyesi değerlemeye alınmıyorsa 1 |
+| `cari_b_sipbakiye_degerlendirilmesin_fl` | bit |  | Sipariş borç bakiyesi değerlemeye alınmıyorsa 1 |
+| `cari_a_sipbakiye_degerlendirilmesin_fl` | bit |  | Sipariş alacak bakiyesi değerlemeye alınmıyorsa 1 |
+| `cari_ufrs_fark_muh_kod1` | nvarchar |  | İkinci döviz için UFRS farkı muhasebe hesabı |
+| `cari_ufrs_fark_muh_kod2` | nvarchar |  | Üçüncü döviz için UFRS farkı muhasebe hesabı |
+| `cari_TeminatMekAlacakMuhKodu` | nvarchar |  | Teminat mektubunun alacak muhasebe hesabı |
+| `cari_TeminatMekAlacakMuhKodu1` | nvarchar |  | Teminat mektubunun ikinci dövizdeki alacak hesabı |
+| `cari_TeminatMekAlacakMuhKodu2` | nvarchar |  | Teminat mektubunun üçüncü dövizdeki alacak hesabı |
+| `cari_TeminatMekBorcMuhKodu` | nvarchar |  | Teminat mektubunun borç muhasebe hesabı |
+| `cari_TeminatMekBorcMuhKodu1` | nvarchar |  | Teminat mektubunun ikinci dövizdeki borç hesabı |
+| `cari_TeminatMekBorcMuhKodu2` | nvarchar |  | Teminat mektubunun üçüncü dövizdeki borç hesabı |
+| `cari_VerilenDepozitoTeminatMuhKodu` | nvarchar |  | Verilen depozito ve teminatların muhasebe hesabı |
+| `cari_VerilenDepozitoTeminatMuhKodu1` | nvarchar |  | Verilen depozitonun ikinci dövizdeki hesabı |
+| `cari_VerilenDepozitoTeminatMuhKodu2` | nvarchar |  | Verilen depozitonun üçüncü dövizdeki hesabı |
+| `cari_AlinanDepozitoTeminatMuhKodu` | nvarchar |  | Alınan depozito ve teminatların muhasebe hesabı |
+| `cari_AlinanDepozitoTeminatMuhKodu1` | nvarchar |  | Alınan depozitonun ikinci dövizdeki hesabı |
+| `cari_AlinanDepozitoTeminatMuhKodu2` | nvarchar |  | Alınan depozitonun üçüncü dövizdeki hesabı |
+| `cari_otv_tevkifatina_tabii_fl` | bit |  | Cari ÖTV tevkifatına tabiyse 1 |
+| `cari_AvmBilgileri1KiraKodu` | nvarchar |  | AVM kiracısının birinci kira kodu; alan 10'a kadar yinelenir |
+| `cari_AvmBilgileri1TebligatSekli` | tinyint |  | AVM kiracısına birinci tebligat şekli; alan 10'a kadar yinelenir |
 | `cari_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `cari_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `cari_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
@@ -163,6 +227,7 @@ Carilerin fatura, sevk ve diğer adresleri; bir carinin birden çok adresi olabi
 | `adr_gps_boylam` | float |  | Adresin boylamı |
 | `adr_efatura_alias` | nvarchar |  | Bu adresin e-fatura posta kutusu etiketi |
 | `adr_eirsaliye_alias` | nvarchar |  | Bu adresin e-irsaliye posta kutusu etiketi |
+| `adr_ozel_not` | nvarchar |  | Adrese ait özel not |
 | `adr_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `adr_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `adr_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
@@ -202,6 +267,8 @@ Carilerin yetkili kişileri ve iletişim bilgileri
 | `mye_ev_telno` | nvarchar |  | Ev telefonu |
 | `mye_KEP_adresi` | nvarchar |  | Kayıtlı elektronik posta (KEP) adresi |
 | `mye_unvan` | tinyint |  | Ünvan bilgisi, kod olarak * |
+| `mye_tc_kimlikno` | nvarchar |  | T.C. kimlik numarası; kişisel veridir |
+| `mye_dogum_yeri` | nvarchar |  | Doğum yeri |
 | `mye_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `mye_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `mye_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
@@ -253,6 +320,15 @@ Satış temsilcisi, satın almacı ve benzeri cari personel kartları
 | `cari_per_cepno` | nvarchar |  | Cep telefonu |
 | `cari_per_mail` | nvarchar |  | E-posta adresi |
 | `cari_per_TcKimlikNo` | nvarchar |  | T.C. kimlik numarası; kişisel veridir |
+| `cari_per_basmprimcirotav3` | float |  | 3. basamak prim cirosu |
+| `cari_per_basmprimcirotav4` | float |  | 4. basamak prim cirosu |
+| `cari_per_basmprimcirotav5` | float |  | 5. basamak prim cirosu |
+| `cari_per_basmprimyuz3` | float |  | 3. basamak prim yüzdesi |
+| `cari_per_basmprimyuz4` | float |  | 4. basamak prim yüzdesi |
+| `cari_per_basmprimyuz5` | float |  | 5. basamak prim yüzdesi |
+| `cari_per_banka_swiftkodu` | nvarchar |  | Bankanın SWIFT kodu |
+| `cari_per_banka_tcmb_ilkod` | nvarchar |  | Banka şubesinin il kodu |
+| `cari_per_kasiyerfirmaid` | nvarchar |  | Kasiyerin firma içi numarası |
 | `cari_per_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `cari_per_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `cari_per_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
@@ -343,6 +419,13 @@ Henüz cari kart açılmamış aday müşteriler
 | `adaycr_wwwadresi` | nvarchar |  | Web sitesi |
 | `adaycr_EMail` | nvarchar |  | E-posta adresi |
 | `adaycr_adr1_tel_no1` | nvarchar |  | Birinci telefon numarası |
+| `adaycr_adr1_Apt_No` | nvarchar |  | Birinci adresin apartman numarası |
+| `adaycr_adr1_Daire_No` | nvarchar |  | Birinci adresin daire numarası |
+| `adaycr_adr2_cadde` | nvarchar |  | İkinci adresin caddesi |
+| `adaycr_adr2_ilce` | nvarchar |  | İkinci adresin ilçesi |
+| `adaycr_adr2_il` | nvarchar |  | İkinci adresin ili |
+| `adaycr_adr2_tel_no1` | nvarchar |  | İkinci adresin telefonu |
+| `adaycr_yetkili1_isim` | nvarchar |  | Birinci yetkilinin adı |
 | `adaycr_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `adaycr_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `adaycr_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |

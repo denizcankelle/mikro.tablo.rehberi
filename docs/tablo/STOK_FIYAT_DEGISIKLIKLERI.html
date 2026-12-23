@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>STOK_FIYAT_DEGISIKLIKLERI tablosu: Fiyat değişikliği evrakları | Mikro ERP</title>
-<meta name="description" content="Mikro ERP STOK_FIYAT_DEGISIKLIKLERI tablosu: Fiyat değişikliği evrakları. 16 alanın Türkçe açıklaması ve tipi: fid_Guid, fid_evrak_seri_no, fid_evrak_sira_no, fid_evrak_satir_no, fid_tarih, fid_stok_kod.">
+<meta name="description" content="Mikro ERP STOK_FIYAT_DEGISIKLIKLERI tablosu: Fiyat değişikliği evrakları. 25 alanın Türkçe açıklaması ve tipi: fid_Guid, fid_evrak_seri_no, fid_evrak_sira_no, fid_evrak_satir_no, fid_tarih, fid_stok_kod.">
 <link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/STOK_FIYAT_DEGISIKLIKLERI.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -29,6 +29,15 @@
 <tr><td><code>fid_yenifiy_tutar</code></td><td>Yeni fiyat</td><td>float</td></tr>
 <tr><td><code>fid_depo_no</code></td><td>Depo numarası</td><td>int</td></tr>
 <tr><td><code>fid_yapildi_fl</code></td><td>Değişikliğin uygulanıp uygulanmadığı</td><td>tinyint</td></tr>
+<tr><td><code>fid_belge_no</code></td><td>Belge numarası</td><td>nvarchar</td></tr>
+<tr><td><code>fid_belge_tarih</code></td><td>Belge tarihi</td><td>datetime</td></tr>
+<tr><td><code>fid_evrak_tarih</code></td><td>Evrak tarihi</td><td>datetime</td></tr>
+<tr><td><code>fid_eskifiy_doviz</code></td><td>Önceki fiyatın döviz cinsi</td><td>tinyint</td></tr>
+<tr><td><code>fid_yenifiy_doviz</code></td><td>Yeni fiyatın döviz cinsi</td><td>tinyint</td></tr>
+<tr><td><code>fid_eskifiy_opno</code></td><td>Önceki fiyatın ödeme planı</td><td>int</td></tr>
+<tr><td><code>fid_eski_karorani</code></td><td>Önceki kâr oranı</td><td>float</td></tr>
+<tr><td><code>fid_yeni_karorani</code></td><td>Yeni kâr oranı</td><td>float</td></tr>
+<tr><td><code>fid_birim_pntr</code></td><td>Birim sırası</td><td>tinyint</td></tr>
 <tr><td><code>fid_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
 <tr><td><code>fid_create_user</code></td><td>Kaydı açan kullanıcının numarası</td><td>smallint</td></tr>
 <tr><td><code>fid_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>

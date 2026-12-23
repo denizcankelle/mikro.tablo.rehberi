@@ -1,15 +1,16 @@
 # Fiyat ve Ticari Koşullar Modülü
 
-[← Ana sayfa](../README.md) · 6 tablo
+[← Ana sayfa](../README.md) · 7 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
 | [`STOK_SATIS_FIYAT_LISTELERI`](#stok_satis_fiyat_listeleri) | Stokların satış fiyatları: liste, depo, ödeme planı ve birim bazında | 17 |
 | [`STOK_SATIS_FIYAT_LISTE_TANIMLARI`](#stok_satis_fiyat_liste_tanimlari) | Satış fiyat listesi tanımları | 15 |
-| [`STOK_FIYAT_DEGISIKLIKLERI`](#stok_fiyat_degisiklikleri) | Fiyat değişikliği evrakları | 16 |
-| [`STOK_CARI_ISKONTO_TANIMLARI`](#stok_cari_iskonto_tanimlari) | Stok ve cari gruplarına göre iskonto tanımları | 13 |
-| [`SATINALMA_SARTLARI`](#satinalma_sartlari) | Satıcılarla anlaşılan alış fiyatı ve iskontolar | 33 |
-| [`SATIS_SARTLARI`](#satis_sartlari) | Müşterilerle anlaşılan satış fiyatı ve iskontolar | 15 |
+| [`STOK_FIYAT_DEGISIKLIKLERI`](#stok_fiyat_degisiklikleri) | Fiyat değişikliği evrakları | 25 |
+| [`STOK_CARI_ISKONTO_TANIMLARI`](#stok_cari_iskonto_tanimlari) | Stok ve cari gruplarına göre iskonto tanımları | 20 |
+| [`SATINALMA_SARTLARI`](#satinalma_sartlari) | Satıcılarla anlaşılan alış fiyatı ve iskontolar | 30 |
+| [`SATIS_SARTLARI`](#satis_sartlari) | Müşterilerle anlaşılan satış fiyatı ve iskontolar | 8 |
+| [`PROMOSYON_HAREKETLERI`](#promosyon_hareketleri) | Evraklarda uygulanan promosyonların kayıtları | 5 |
 
 ## STOK_SATIS_FIYAT_LISTELERI
 
@@ -97,6 +98,15 @@ Fiyat değişikliği evrakları
 | `fid_yenifiy_tutar` | float |  | Yeni fiyat |
 | `fid_depo_no` | int |  | Depo numarası |
 | `fid_yapildi_fl` | tinyint |  | Değişikliğin uygulanıp uygulanmadığı |
+| `fid_belge_no` | nvarchar |  | Belge numarası |
+| `fid_belge_tarih` | datetime |  | Belge tarihi |
+| `fid_evrak_tarih` | datetime |  | Evrak tarihi |
+| `fid_eskifiy_doviz` | tinyint |  | Önceki fiyatın döviz cinsi |
+| `fid_yenifiy_doviz` | tinyint |  | Yeni fiyatın döviz cinsi |
+| `fid_eskifiy_opno` | int |  | Önceki fiyatın ödeme planı |
+| `fid_eski_karorani` | float |  | Önceki kâr oranı |
+| `fid_yeni_karorani` | float |  | Yeni kâr oranı |
+| `fid_birim_pntr` | tinyint |  | Birim sırası |
 | `fid_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `fid_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `fid_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
@@ -128,6 +138,13 @@ Stok ve cari gruplarına göre iskonto tanımları
 | `isk_isk1_yuzde` | float |  | Birinci iskonto yüzdesi |
 | `isk_isk2_yuzde` | float |  | İkinci iskonto yüzdesi |
 | `isk_isk3_yuzde` | float |  | Üçüncü iskonto yüzdesi |
+| `isk_isk4_yuzde` | float |  | 4. iskonto yüzdesi |
+| `isk_isk5_yuzde` | float |  | 5. iskonto yüzdesi |
+| `isk_isk6_yuzde` | float |  | 6. iskonto yüzdesi |
+| `isk_mas1_yuzde` | float |  | 1. masraf yüzdesi |
+| `isk_mas2_yuzde` | float |  | 2. masraf yüzdesi |
+| `isk_mas3_yuzde` | float |  | 3. masraf yüzdesi |
+| `isk_mas4_yuzde` | float |  | 4. masraf yüzdesi |
 | `isk_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `isk_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `isk_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
@@ -147,10 +164,6 @@ Satıcılarla anlaşılan alış fiyatı ve iskontolar
 | `sas_Guid` | uniqueidentifier |  | Kaydın anahtarı (v16 ve sonrası); v15'te yerine `sas_RECno` bulunur |
 | `sas_stok_kod` | nvarchar |  | Stok kodu |
 | `sas_cari_kod` | nvarchar |  | Satıcının cari kodu |
-| `sas_evrak_no_seri` | nvarchar |  | Evrak serisi |
-| `sas_evrak_no_sira` | int |  | Evrak sıra numarası |
-| `sas_evrak_tarih` | datetime |  | Evrak tarihi |
-| `sas_belge_no` | nvarchar |  | Belge numarası |
 | `sas_belge_tarih` | datetime |  | Belge tarihi |
 | `sas_basla_tarih` | datetime |  | Şartın başlangıç tarihi |
 | `sas_bitis_tarih` | datetime |  | Şartın bitiş tarihi |
@@ -173,8 +186,9 @@ Satıcılarla anlaşılan alış fiyatı ve iskontolar
 | `sas_mas_miktar2` | float |  | 2. masraf tutarı |
 | `sas_mas_miktar3` | float |  | 3. masraf tutarı |
 | `sas_mas_miktar4` | float |  | 4. masraf tutarı |
-| `sas_doviz_cinsi` | tinyint |  | Döviz cinsi |
 | `sas_depo_no` | int |  | Geçerli olduğu depo |
+| `sas_net_alis_kdvli` | float |  | İskontolar düşülmüş, KDV dahil birim fiyat |
+| `sas_mas_yuzde1` | float |  | Birinci masraf yüzdesi |
 | `sas_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `sas_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
 
@@ -189,24 +203,15 @@ Satıcılarla anlaşılan alış fiyatı ve iskontolar
 
 Müşterilerle anlaşılan satış fiyatı ve iskontolar
 
-**Birincil anahtar:** `sat_Guid`
-
 **Alanlar**
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
-| `sat_Guid` | uniqueidentifier |  | Kaydın anahtarı (v16 ve sonrası); v15'te yerine `sat_RECno` bulunur |
 | `sat_stok_kod` | nvarchar |  | Stok kodu |
 | `sat_cari_kod` | nvarchar |  | Müşterinin cari kodu |
-| `sat_evrakno_seri` | nvarchar |  | Evrak serisi |
-| `sat_evrakno_sira` | int |  | Evrak sıra numarası |
-| `sat_evrak_tarih` | datetime |  | Evrak tarihi |
 | `sat_basla_tarih` | datetime |  | Şartın başlangıç tarihi |
 | `sat_bitis_tarih` | datetime |  | Şartın bitiş tarihi |
 | `sat_brut_fiyat` | float |  | İskontosuz birim fiyat |
-| `sat_det_isk_yuzde1` | float |  | 1. satır iskontosu yüzdesi |
-| `sat_det_isk_yuzde2` | float |  | 2. satır iskontosu yüzdesi |
-| `sat_det_isk_yuzde3` | float |  | 3. satır iskontosu yüzdesi |
 | `sat_doviz_cinsi` | - |  | Döviz cinsi |
 | `sat_odeme_plan` | int |  | Ödeme planı numarası |
 | `sat_depo_no` | int |  | Geçerli olduğu depo |
@@ -217,3 +222,17 @@ Müşterilerle anlaşılan satış fiyatı ve iskontolar
 |---|---|---|
 | `sat_stok_kod` | [`STOKLAR`](03-stok-kartlari.md#stoklar) | sto_kod = sat_stok_kod |
 | `sat_cari_kod` | [`CARI_HESAPLAR`](01-cari-hesaplar.md#cari_hesaplar) | cari_kod = sat_cari_kod |
+
+## PROMOSYON_HAREKETLERI
+
+Evraklarda uygulanan promosyonların kayıtları
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `prh_evrak_kaynak` | tinyint |  | Evrakın kaynağı |
+| `prh_evrak_cins` | tinyint |  | Evrakın cinsi |
+| `prh_sth_evraktip` | tinyint |  | Promosyonun uygulandığı evrakın türü |
+| `prh_sth_evrakno_seri` | nvarchar |  | Promosyonun uygulandığı evrakın serisi |
+| `prh_sth_evrakno_sira` | int |  | Promosyonun uygulandığı evrakın sıra numarası |

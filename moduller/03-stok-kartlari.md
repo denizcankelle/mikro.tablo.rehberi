@@ -4,8 +4,8 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`STOKLAR`](#stoklar) | Stok kartları: ürünlerin adı, birimleri, vergi, grup ve muhasebe bilgileri | 99 |
-| [`BARKOD_TANIMLARI`](#barkod_tanimlari) | Stokların barkodları; bir stokun birden çok barkodu olabilir | 19 |
+| [`STOKLAR`](#stoklar) | Stok kartları: ürünlerin adı, birimleri, vergi, grup ve muhasebe bilgileri | 165 |
+| [`BARKOD_TANIMLARI`](#barkod_tanimlari) | Stokların barkodları; bir stokun birden çok barkodu olabilir | 22 |
 | [`STOK_ANA_GRUPLARI`](#stok_ana_gruplari) | Stok ana grup tanımları | 8 |
 | [`STOK_ALT_GRUPLARI`](#stok_alt_gruplari) | Stok alt grup tanımları | 9 |
 | [`STOK_KATEGORILERI`](#stok_kategorileri) | Stok kategori tanımları | 3 |
@@ -17,13 +17,13 @@
 | [`STOK_MODEL_TANIMLARI`](#stok_model_tanimlari) | Model tanımları | 8 |
 | [`STOK_YILSEZON_TANIMLARI`](#stok_yilsezon_tanimlari) | Yıl ve sezon tanımları | 8 |
 | [`STOK_ANAHAMMADDELERI`](#stok_anahammaddeleri) | Ana hammadde tanımları | 8 |
-| [`STOK_RENK_TANIMLARI`](#stok_renk_tanimlari) | Renk kartelası tanımları; bir tanımda birden çok renk kırılımı bulunur | 1 |
-| [`STOK_BEDEN_TANIMLARI`](#stok_beden_tanimlari) | Beden seti tanımları; bir tanımda birden çok beden kırılımı bulunur | 1 |
-| [`STOK_MUHASEBE_GRUPLARI`](#stok_muhasebe_gruplari) | Stok muhasebe grupları; hesap kodlarını tek yerden vermeye yarar | 8 |
-| [`STOK_PAKET_TANIMLARI`](#stok_paket_tanimlari) | Birlikte satılan ürünlerden oluşan paketler | 10 |
+| [`STOK_RENK_TANIMLARI`](#stok_renk_tanimlari) | Renk kartelası tanımları; bir tanımda birden çok renk kırılımı bulunur | 2 |
+| [`STOK_BEDEN_TANIMLARI`](#stok_beden_tanimlari) | Beden seti tanımları; bir tanımda birden çok beden kırılımı bulunur | 2 |
+| [`STOK_MUHASEBE_GRUPLARI`](#stok_muhasebe_gruplari) | Stok muhasebe grupları; hesap kodlarını tek yerden vermeye yarar | 19 |
+| [`STOK_PAKET_TANIMLARI`](#stok_paket_tanimlari) | Birlikte satılan ürünlerden oluşan paketler | 13 |
 | [`STOK_KALITE_KONTROL_TANIMLARI`](#stok_kalite_kontrol_tanimlari) | Kalite kontrol ölçütü tanımları | 8 |
-| [`STOK_SERINO_TANIMLARI`](#stok_serino_tanimlari) | Seri numarasıyla izlenen ürün ve cihazların kartları | 3 |
-| [`PARTILOT`](#partilot) | Parti ve lot kartları | 5 |
+| [`STOK_SERINO_TANIMLARI`](#stok_serino_tanimlari) | Seri numarasıyla izlenen ürün ve cihazların kartları | 4 |
+| [`PARTILOT`](#partilot) | Parti ve lot kartları | 6 |
 
 ## STOKLAR
 
@@ -41,9 +41,9 @@ Stok kartları: ürünlerin adı, birimleri, vergi, grup ve muhasebe bilgileri
 | `sto_kisa_ismi` | nvarchar |  | Kısa adı |
 | `sto_yabanci_isim` | nvarchar |  | Yabancı dildeki adı |
 | `sto_sat_cari_kod` | nvarchar |  | Malın alındığı ana satıcının cari kodu |
-| `sto_cins` | tinyint |  | Stokun cinsi: 0 ticari mal, 1 ilk madde, 3 yarı mamul, 4 mamul gibi |
+| `sto_cins` | tinyint |  | Stokun cinsi (ticari mal, hammadde, mamul gibi) * |
 | `sto_doviz_cinsi` | tinyint |  | Kartın döviz cinsi |
-| `sto_detay_takip` | tinyint |  | Ayrıntı takibi: 0 yok, 1 parti, 2 parti ve lot, 3 seri numarası, 4 bağ, 5 parti, lot ve bağ |
+| `sto_detay_takip` | tinyint |  | Ayrıntı takibi: 0 yok, 3 seri numarası; 1 ve 2 parti ve lot takibidir |
 | `sto_birim1_ad` | nvarchar |  | 1. birimin adı |
 | `sto_birim2_ad` | nvarchar |  | 2. birimin adı |
 | `sto_birim3_ad` | nvarchar |  | 3. birimin adı |
@@ -129,6 +129,72 @@ Stok kartları: ürünlerin adı, birimleri, vergi, grup ve muhasebe bilgileri
 | `sto_webe_gonderilecek_fl` | bit |  | Ürün internet satışına gönderilecekse 1 |
 | `sto_resim_url` | nvarchar |  | Ürün resminin adresi |
 | `sto_RECno` | int |  | Kaydın satır numarası (yalnızca v15) |
+| `sto_special1` | nvarchar |  | Birinci özel alan; entegrasyonlar işaret koymak için kullanır |
+| `sto_special2` | nvarchar |  | İkinci özel alan |
+| `sto_special3` | nvarchar |  | Üçüncü özel alan |
+| `sto_birim2_en` | float |  | 2. birimin eni |
+| `sto_birim3_en` | float |  | 3. birimin eni |
+| `sto_birim4_en` | float |  | 4. birimin eni |
+| `sto_birim2_boy` | float |  | 2. birimin boyu |
+| `sto_birim3_boy` | float |  | 3. birimin boyu |
+| `sto_birim4_boy` | float |  | 4. birimin boyu |
+| `sto_birim2_yukseklik` | float |  | 2. birimin yüksekliği |
+| `sto_birim3_yukseklik` | float |  | 3. birimin yüksekliği |
+| `sto_birim4_yukseklik` | float |  | 4. birimin yüksekliği |
+| `sto_birim2_dara` | float |  | 2. birimin darası |
+| `sto_birim3_dara` | float |  | 3. birimin darası |
+| `sto_birim4_dara` | float |  | 4. birimin darası |
+| `sto_yatirimtesmuhkod` | nvarchar |  | Yatırım teşvikli alışların muhasebe hesabı |
+| `sto_depsatmuhkod` | nvarchar |  | Depolar arası satışların muhasebe hesabı |
+| `sto_depsatmalmuhkod` | nvarchar |  | Depolar arası satışta malın maliyet hesabı |
+| `sto_bagortsatmuhkod` | nvarchar |  | Bağlı ortaklığa satışların muhasebe hesabı |
+| `sto_bagortsatIadmuhkod` | nvarchar |  | Bağlı ortaklıktan satış iadelerinin muhasebe hesabı |
+| `sto_bagortsatIskmuhkod` | nvarchar |  | Bağlı ortaklığa satış iskontolarının muhasebe hesabı |
+| `sto_bagortsatmalmuhkod` | nvarchar |  | Bağlı ortaklığa satışta malın maliyet hesabı |
+| `sto_satfiyfarkmuhkod` | nvarchar |  | Satış fiyat farklarının muhasebe hesabı |
+| `sto_yurtdisisatmalmuhkod` | nvarchar |  | Yurt dışı satışta malın maliyet hesabı |
+| `sto_sifirbedsatmalmuhkod` | nvarchar |  | Bedelsiz satışta malın maliyet hesabı |
+| `sto_ufrsfark_kod` | nvarchar |  | Stok hesabının UFRS fark kodu |
+| `sto_iade_ufrsfark_kod` | nvarchar |  | Alış iadelerinin UFRS fark kodu |
+| `sto_yurticisat_ufrsfark_kod` | nvarchar |  | Yurt içi satışların UFRS fark kodu |
+| `sto_satiade_ufrsfark_kod` | nvarchar |  | Satış iadelerinin UFRS fark kodu |
+| `sto_satisk_ufrsfark_kod` | nvarchar |  | Satış iskontolarının UFRS fark kodu |
+| `sto_alisk_ufrsfark_kod` | nvarchar |  | Alış iskontolarının UFRS fark kodu |
+| `sto_satmal_ufrsfark_kod` | nvarchar |  | Satılan malın maliyetinin UFRS fark kodu |
+| `sto_yurtdisisat_ufrsfark_kod` | nvarchar |  | Yurt dışı satışların UFRS fark kodu |
+| `sto_ilavemas_ufrsfark_kod` | nvarchar |  | İlave masrafların UFRS fark kodu |
+| `sto_degerdusuklugu_ufrs_kod` | nvarchar |  | Stok değer düşüklüğünün UFRS kodu |
+| `sto_uretimmaliyet_ufrsfark_kod` | nvarchar |  | Üretim maliyetinin UFRS fark kodu |
+| `sto_uretimkapasite_ufrsfark_kod` | nvarchar |  | Atıl üretim kapasitesinin UFRS fark kodu |
+| `sto_siparis_gun1` | bit |  | Haftanın birinci günü sipariş verilebiliyorsa 1; alan 7'ye kadar her gün için yinelenir |
+| `sto_malkabul_gun1` | bit |  | Haftanın birinci günü mal kabul yapılabiliyorsa 1; alan 7'ye kadar her gün için yinelenir |
+| `sto_alt_grup_no` | smallint |  | Alt grup numarası |
+| `sto_pozisyonbayrak_kodu` | nvarchar |  | Pozisyon bayrağı kodu |
+| `sto_mkod_artik` | nvarchar |  | Muhasebe artikel kodu |
+| `sto_prim_orani` | float |  | Satış primi oranı |
+| `sto_otvbirimi` | tinyint |  | ÖTV'nin hesaplandığı birimin sırası |
+| `sto_otv_tevkifat_turu` | tinyint |  | ÖTV tevkifatı türü |
+| `sto_oivuygulama` | tinyint |  | Özel iletişim vergisi uygulama biçimi |
+| `sto_oivtutar` | float |  | Özel iletişim vergisi tutarı veya oranı |
+| `sto_oivturu` | tinyint |  | Özel iletişim vergisinin türü |
+| `sto_oivvergipntr` | tinyint |  | Özel iletişim vergisinin sıra numarası |
+| `sto_iplik_Ne_no` | float |  | İplik numarası (Ne) |
+| `sto_kanban_kasa_miktari` | float |  | Kanban kasasındaki miktar |
+| `sto_zraporu_stoku_fl` | bit |  | Z raporu aktarımında kullanılan toplu stok kartıysa 1 |
+| `sto_detay_takibinde_depo_kontrolu_fl` | bit |  | Parti ve seri takibinde depo da denetleniyorsa 1 |
+| `sto_tamamlayici_kodu` | nvarchar |  | Tamamlayıcı ürün kodu |
+| `sto_oto_barkod_acma_sekli` | tinyint |  | Kart açılırken otomatik barkod üretme biçimi |
+| `sto_KasaIskontoOrani` | float |  | Kasada uygulanacak iskonto oranı |
+| `sto_KasaIskontoTutari` | float |  | Kasada uygulanacak iskonto tutarı |
+| `sto_KasadaTaksitlenebilir_fl` | bit |  | Kasada taksitle satılabiliyorsa 1 |
+| `sto_gelirpayi` | float |  | Gelir payı oranı |
+| `sto_giderkodu` | nvarchar |  | Bağlı gider kodu |
+| `sto_terazi_SKT` | smallint |  | Teraziye gönderilecek son kullanma süresi (gün) |
+| `sto_halrusumyudesi` | float |  | Hal rüsumu yüzdesi |
+| `sto_min_stok_belirleme_gun` | smallint |  | En az stok hesaplanırken esas alınan gün sayısı |
+| `sto_sip_stok_belirleme_gun` | smallint |  | Sipariş düzeyi hesaplanırken esas alınan gün sayısı |
+| `sto_max_stok_belirleme_gun` | smallint |  | En çok stok hesaplanırken esas alınan gün sayısı |
+| `sto_sev_bel_opr_degerlendime_fl` | bit |  | Sevk belgesi işlemlerinde değerlendiriliyorsa 1 * |
 | `sto_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `sto_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `sto_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
@@ -182,6 +248,9 @@ Stokların barkodları; bir stokun birden çok barkodu olabilir
 | `bar_renkpntr` | tinyint |  | Renk sırası |
 | `bar_baglantitipi` | tinyint |  | Barkodun bağlandığı kaydın türü |
 | `bar_asortitanimkodu` | nvarchar |  | Asorti tanımının kodu |
+| `bar_RECno` | int |  | Kaydın satır numarası (yalnızca v15) |
+| `bar_harrecid_dbcno` | smallint |  | Barkodun bağlandığı hareketin veritabanı numarası (yalnızca v15) |
+| `bar_harrecid_recno` | int |  | Barkodun bağlandığı hareketin numarası (yalnızca v15) |
 | `bar_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `bar_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `bar_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
@@ -414,6 +483,9 @@ Renk kartelası tanımları; bir tanımda birden çok renk kırılımı bulunur
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `rnk_kodu` | nvarchar |  | Renk tanımının kodu |
+| `rnk_kirilim_1` | nvarchar |  | Birinci rengin adı |
+
+> Kırılım alanları numarayla `rnk_kirilim_60` alanına kadar devam eder. Stok kartındaki `sto_renk_kodu` hangi satırın kullanılacağını gösterir.
 
 ## STOK_BEDEN_TANIMLARI
 
@@ -424,6 +496,9 @@ Beden seti tanımları; bir tanımda birden çok beden kırılımı bulunur
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `bdn_kodu` | nvarchar |  | Beden tanımının kodu |
+| `bdn_kirilim_1` | nvarchar |  | Birinci bedenin adı |
+
+> Kırılım alanları numarayla `bdn_kirilim_40` alanına kadar devam eder. Stok kartındaki `sto_beden_kodu` hangi satırın kullanılacağını gösterir.
 
 ## STOK_MUHASEBE_GRUPLARI
 
@@ -438,6 +513,17 @@ Stok muhasebe grupları; hesap kodlarını tek yerden vermeye yarar
 | `stmuh_Guid` | uniqueidentifier |  | Kaydın anahtarı (v16 ve sonrası); v15'te yerine `stmuh_RECno` bulunur |
 | `stmuh_kod` | nvarchar |  | Muhasebe grubu kodu |
 | `stmuh_ismi` | nvarchar |  | Muhasebe grubu adı |
+| `stmuh_muh_kod` | nvarchar |  | Stok (alış) muhasebe hesabı |
+| `stmuh_iade_muh_kod` | nvarchar |  | Alış iadelerinin muhasebe hesabı |
+| `stmuh_YurtIciSatMuhK` | nvarchar |  | Yurt içi satışların muhasebe hesabı |
+| `stmuh_YurtDisiSatMuh` | nvarchar |  | Yurt dışı satışların muhasebe hesabı |
+| `stmuh_SatIadeMuhKod` | nvarchar |  | Satış iadelerinin muhasebe hesabı |
+| `stmuh_SatIskMuhKod` | nvarchar |  | Satış iskontolarının muhasebe hesabı |
+| `stmuh_Al_IskMKod` | nvarchar |  | Alış iskontolarının muhasebe hesabı |
+| `stmuh_SatMalMuhKod` | nvarchar |  | Satılan malın maliyetinin muhasebe hesabı |
+| `stmuh_ilavemasmuhkod` | nvarchar |  | İlave masrafların muhasebe hesabı |
+| `stmuh_depsatmuhkod` | nvarchar |  | Depolar arası satışların muhasebe hesabı |
+| `stmuh_depsatmalmuhkod` | nvarchar |  | Depolar arası satışta malın maliyet hesabı |
 | `stmuh_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `stmuh_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `stmuh_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
@@ -459,6 +545,9 @@ Birlikte satılan ürünlerden oluşan paketler
 | `pak_ismi` | nvarchar |  | Paket adı |
 | `pak_stokkod` | nvarchar |  | Paketteki stokun kodu |
 | `pak_miktar` | float |  | Paketteki miktar |
+| `pak_satirno` | int |  | Satır numarası |
+| `pak_fiyat` | float |  | Paketteki fiyatı |
+| `pak_aciklama` | nvarchar |  | Açıklama |
 | `pak_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `pak_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `pak_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
@@ -495,6 +584,7 @@ Seri numarasıyla izlenen ürün ve cihazların kartları
 | `chz_stok_kodu` | nvarchar |  | Stok kodu |
 | `chz_st_tarih` | datetime |  | Satış tarihi |
 | `chz_st_cari_kodu` | nvarchar |  | Satıldığı cari |
+| `chz_st_evr_seri` | nvarchar |  | Satış evrakının serisi |
 
 **İlişkiler**
 
@@ -515,6 +605,7 @@ Parti ve lot kartları
 | `pl_stokkodu` | nvarchar |  | Stok kodu |
 | `pl_aciklama` | nvarchar |  | Açıklama |
 | `pl_uretim_tar` | datetime |  | Üretim tarihi |
+| `pl_kod5` | nvarchar |  | Beşinci özel kod |
 
 **İlişkiler**
 

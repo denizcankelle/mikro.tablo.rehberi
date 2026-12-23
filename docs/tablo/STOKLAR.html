@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>STOKLAR tablosu: Stok kartları: ürünlerin adı, birimleri, vergi, grup ve muhasebe bilgileri | Mikro ERP</title>
-<meta name="description" content="Mikro ERP STOKLAR tablosu: Stok kartları: ürünlerin adı, birimleri, vergi, grup ve muhasebe bilgileri. 99 alanın Türkçe açıklaması ve tipi: sto_Guid, sto_kod, sto_isim, sto_kisa_ismi, sto_yabanci_isim, sto_sat_cari_kod.">
+<meta name="description" content="Mikro ERP STOKLAR tablosu: Stok kartları: ürünlerin adı, birimleri, vergi, grup ve muhasebe bilgileri. 165 alanın Türkçe açıklaması ve tipi: sto_Guid, sto_kod, sto_isim, sto_kisa_ismi, sto_yabanci_isim, sto_sat_cari_kod.">
 <link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/STOKLAR.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -26,9 +26,9 @@
 <tr><td><code>sto_kisa_ismi</code></td><td>Kısa adı</td><td>nvarchar</td></tr>
 <tr><td><code>sto_yabanci_isim</code></td><td>Yabancı dildeki adı</td><td>nvarchar</td></tr>
 <tr><td><code>sto_sat_cari_kod</code></td><td>Malın alındığı ana satıcının cari kodu</td><td>nvarchar</td></tr>
-<tr><td><code>sto_cins</code></td><td>Stokun cinsi: 0 ticari mal, 1 ilk madde, 3 yarı mamul, 4 mamul gibi</td><td>tinyint</td></tr>
+<tr><td><code>sto_cins</code></td><td>Stokun cinsi (ticari mal, hammadde, mamul gibi) *</td><td>tinyint</td></tr>
 <tr><td><code>sto_doviz_cinsi</code></td><td>Kartın döviz cinsi</td><td>tinyint</td></tr>
-<tr><td><code>sto_detay_takip</code></td><td>Ayrıntı takibi: 0 yok, 1 parti, 2 parti ve lot, 3 seri numarası, 4 bağ, 5 parti, lot ve bağ</td><td>tinyint</td></tr>
+<tr><td><code>sto_detay_takip</code></td><td>Ayrıntı takibi: 0 yok, 3 seri numarası; 1 ve 2 parti ve lot takibidir</td><td>tinyint</td></tr>
 <tr><td><code>sto_birim1_ad</code></td><td>1. birimin adı</td><td>nvarchar</td></tr>
 <tr><td><code>sto_birim2_ad</code></td><td>2. birimin adı</td><td>nvarchar</td></tr>
 <tr><td><code>sto_birim3_ad</code></td><td>3. birimin adı</td><td>nvarchar</td></tr>
@@ -114,6 +114,72 @@
 <tr><td><code>sto_webe_gonderilecek_fl</code></td><td>Ürün internet satışına gönderilecekse 1</td><td>bit</td></tr>
 <tr><td><code>sto_resim_url</code></td><td>Ürün resminin adresi</td><td>nvarchar</td></tr>
 <tr><td><code>sto_RECno</code></td><td>Kaydın satır numarası (yalnızca v15)</td><td>int</td></tr>
+<tr><td><code>sto_special1</code></td><td>Birinci özel alan; entegrasyonlar işaret koymak için kullanır</td><td>nvarchar</td></tr>
+<tr><td><code>sto_special2</code></td><td>İkinci özel alan</td><td>nvarchar</td></tr>
+<tr><td><code>sto_special3</code></td><td>Üçüncü özel alan</td><td>nvarchar</td></tr>
+<tr><td><code>sto_birim2_en</code></td><td>2. birimin eni</td><td>float</td></tr>
+<tr><td><code>sto_birim3_en</code></td><td>3. birimin eni</td><td>float</td></tr>
+<tr><td><code>sto_birim4_en</code></td><td>4. birimin eni</td><td>float</td></tr>
+<tr><td><code>sto_birim2_boy</code></td><td>2. birimin boyu</td><td>float</td></tr>
+<tr><td><code>sto_birim3_boy</code></td><td>3. birimin boyu</td><td>float</td></tr>
+<tr><td><code>sto_birim4_boy</code></td><td>4. birimin boyu</td><td>float</td></tr>
+<tr><td><code>sto_birim2_yukseklik</code></td><td>2. birimin yüksekliği</td><td>float</td></tr>
+<tr><td><code>sto_birim3_yukseklik</code></td><td>3. birimin yüksekliği</td><td>float</td></tr>
+<tr><td><code>sto_birim4_yukseklik</code></td><td>4. birimin yüksekliği</td><td>float</td></tr>
+<tr><td><code>sto_birim2_dara</code></td><td>2. birimin darası</td><td>float</td></tr>
+<tr><td><code>sto_birim3_dara</code></td><td>3. birimin darası</td><td>float</td></tr>
+<tr><td><code>sto_birim4_dara</code></td><td>4. birimin darası</td><td>float</td></tr>
+<tr><td><code>sto_yatirimtesmuhkod</code></td><td>Yatırım teşvikli alışların muhasebe hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>sto_depsatmuhkod</code></td><td>Depolar arası satışların muhasebe hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>sto_depsatmalmuhkod</code></td><td>Depolar arası satışta malın maliyet hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>sto_bagortsatmuhkod</code></td><td>Bağlı ortaklığa satışların muhasebe hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>sto_bagortsatIadmuhkod</code></td><td>Bağlı ortaklıktan satış iadelerinin muhasebe hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>sto_bagortsatIskmuhkod</code></td><td>Bağlı ortaklığa satış iskontolarının muhasebe hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>sto_bagortsatmalmuhkod</code></td><td>Bağlı ortaklığa satışta malın maliyet hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>sto_satfiyfarkmuhkod</code></td><td>Satış fiyat farklarının muhasebe hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>sto_yurtdisisatmalmuhkod</code></td><td>Yurt dışı satışta malın maliyet hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>sto_sifirbedsatmalmuhkod</code></td><td>Bedelsiz satışta malın maliyet hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>sto_ufrsfark_kod</code></td><td>Stok hesabının UFRS fark kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sto_iade_ufrsfark_kod</code></td><td>Alış iadelerinin UFRS fark kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sto_yurticisat_ufrsfark_kod</code></td><td>Yurt içi satışların UFRS fark kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sto_satiade_ufrsfark_kod</code></td><td>Satış iadelerinin UFRS fark kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sto_satisk_ufrsfark_kod</code></td><td>Satış iskontolarının UFRS fark kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sto_alisk_ufrsfark_kod</code></td><td>Alış iskontolarının UFRS fark kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sto_satmal_ufrsfark_kod</code></td><td>Satılan malın maliyetinin UFRS fark kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sto_yurtdisisat_ufrsfark_kod</code></td><td>Yurt dışı satışların UFRS fark kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sto_ilavemas_ufrsfark_kod</code></td><td>İlave masrafların UFRS fark kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sto_degerdusuklugu_ufrs_kod</code></td><td>Stok değer düşüklüğünün UFRS kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sto_uretimmaliyet_ufrsfark_kod</code></td><td>Üretim maliyetinin UFRS fark kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sto_uretimkapasite_ufrsfark_kod</code></td><td>Atıl üretim kapasitesinin UFRS fark kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sto_siparis_gun1</code></td><td>Haftanın birinci günü sipariş verilebiliyorsa 1; alan 7&#x27;ye kadar her gün için yinelenir</td><td>bit</td></tr>
+<tr><td><code>sto_malkabul_gun1</code></td><td>Haftanın birinci günü mal kabul yapılabiliyorsa 1; alan 7&#x27;ye kadar her gün için yinelenir</td><td>bit</td></tr>
+<tr><td><code>sto_alt_grup_no</code></td><td>Alt grup numarası</td><td>smallint</td></tr>
+<tr><td><code>sto_pozisyonbayrak_kodu</code></td><td>Pozisyon bayrağı kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sto_mkod_artik</code></td><td>Muhasebe artikel kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sto_prim_orani</code></td><td>Satış primi oranı</td><td>float</td></tr>
+<tr><td><code>sto_otvbirimi</code></td><td>ÖTV&#x27;nin hesaplandığı birimin sırası</td><td>tinyint</td></tr>
+<tr><td><code>sto_otv_tevkifat_turu</code></td><td>ÖTV tevkifatı türü</td><td>tinyint</td></tr>
+<tr><td><code>sto_oivuygulama</code></td><td>Özel iletişim vergisi uygulama biçimi</td><td>tinyint</td></tr>
+<tr><td><code>sto_oivtutar</code></td><td>Özel iletişim vergisi tutarı veya oranı</td><td>float</td></tr>
+<tr><td><code>sto_oivturu</code></td><td>Özel iletişim vergisinin türü</td><td>tinyint</td></tr>
+<tr><td><code>sto_oivvergipntr</code></td><td>Özel iletişim vergisinin sıra numarası</td><td>tinyint</td></tr>
+<tr><td><code>sto_iplik_Ne_no</code></td><td>İplik numarası (Ne)</td><td>float</td></tr>
+<tr><td><code>sto_kanban_kasa_miktari</code></td><td>Kanban kasasındaki miktar</td><td>float</td></tr>
+<tr><td><code>sto_zraporu_stoku_fl</code></td><td>Z raporu aktarımında kullanılan toplu stok kartıysa 1</td><td>bit</td></tr>
+<tr><td><code>sto_detay_takibinde_depo_kontrolu_fl</code></td><td>Parti ve seri takibinde depo da denetleniyorsa 1</td><td>bit</td></tr>
+<tr><td><code>sto_tamamlayici_kodu</code></td><td>Tamamlayıcı ürün kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sto_oto_barkod_acma_sekli</code></td><td>Kart açılırken otomatik barkod üretme biçimi</td><td>tinyint</td></tr>
+<tr><td><code>sto_KasaIskontoOrani</code></td><td>Kasada uygulanacak iskonto oranı</td><td>float</td></tr>
+<tr><td><code>sto_KasaIskontoTutari</code></td><td>Kasada uygulanacak iskonto tutarı</td><td>float</td></tr>
+<tr><td><code>sto_KasadaTaksitlenebilir_fl</code></td><td>Kasada taksitle satılabiliyorsa 1</td><td>bit</td></tr>
+<tr><td><code>sto_gelirpayi</code></td><td>Gelir payı oranı</td><td>float</td></tr>
+<tr><td><code>sto_giderkodu</code></td><td>Bağlı gider kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sto_terazi_SKT</code></td><td>Teraziye gönderilecek son kullanma süresi (gün)</td><td>smallint</td></tr>
+<tr><td><code>sto_halrusumyudesi</code></td><td>Hal rüsumu yüzdesi</td><td>float</td></tr>
+<tr><td><code>sto_min_stok_belirleme_gun</code></td><td>En az stok hesaplanırken esas alınan gün sayısı</td><td>smallint</td></tr>
+<tr><td><code>sto_sip_stok_belirleme_gun</code></td><td>Sipariş düzeyi hesaplanırken esas alınan gün sayısı</td><td>smallint</td></tr>
+<tr><td><code>sto_max_stok_belirleme_gun</code></td><td>En çok stok hesaplanırken esas alınan gün sayısı</td><td>smallint</td></tr>
+<tr><td><code>sto_sev_bel_opr_degerlendime_fl</code></td><td>Sevk belgesi işlemlerinde değerlendiriliyorsa 1 *</td><td>bit</td></tr>
 <tr><td><code>sto_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
 <tr><td><code>sto_create_user</code></td><td>Kaydı açan kullanıcının numarası</td><td>smallint</td></tr>
 <tr><td><code>sto_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>
@@ -138,7 +204,7 @@
 <tr><td><code>sto_muh_kod</code></td><td><a href="MUHASEBE_HESAP_PLANI.html"><code>MUHASEBE_HESAP_PLANI</code></a></td><td>muh_hesap_kod = sto_muh_kod</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="BARKOD_TANIMLARI.html"><code>BARKOD_TANIMLARI</code></a>, <a href="STOK_SERINO_TANIMLARI.html"><code>STOK_SERINO_TANIMLARI</code></a>, <a href="PARTILOT.html"><code>PARTILOT</code></a>, <a href="STOK_HAREKETLERI.html"><code>STOK_HAREKETLERI</code></a>, <a href="STOK_HAREKETLERI_OZET.html"><code>STOK_HAREKETLERI_OZET</code></a>, <a href="STOK_DEPO_DETAYLARI.html"><code>STOK_DEPO_DETAYLARI</code></a>, <a href="DEPOLAR_ARASI_SIPARISLER.html"><code>DEPOLAR_ARASI_SIPARISLER</code></a>, <a href="SAYIM_SONUCLARI.html"><code>SAYIM_SONUCLARI</code></a>, <a href="STOK_SATIS_FIYAT_LISTELERI.html"><code>STOK_SATIS_FIYAT_LISTELERI</code></a>, <a href="STOK_FIYAT_DEGISIKLIKLERI.html"><code>STOK_FIYAT_DEGISIKLIKLERI</code></a>, <a href="SATINALMA_SARTLARI.html"><code>SATINALMA_SARTLARI</code></a>, <a href="SATIS_SARTLARI.html"><code>SATIS_SARTLARI</code></a>, <a href="SIPARISLER.html"><code>SIPARISLER</code></a>, <a href="VERILEN_TEKLIFLER.html"><code>VERILEN_TEKLIFLER</code></a>, <a href="PROFORMA_SIPARISLER.html"><code>PROFORMA_SIPARISLER</code></a>, <a href="SATINALMA_TALEPLERI.html"><code>SATINALMA_TALEPLERI</code></a>, <a href="IADE_TALEPLERI.html"><code>IADE_TALEPLERI</code></a>, <a href="URETIM_MALZEME_PLANLAMA.html"><code>URETIM_MALZEME_PLANLAMA</code></a>, <a href="ISEMRI_MALZEME_DURUMLARI.html"><code>ISEMRI_MALZEME_DURUMLARI</code></a>, <a href="URETIM_ROTA_PLANLARI.html"><code>URETIM_ROTA_PLANLARI</code></a>, <a href="URETIM_OPERASYON_HAREKETLERI.html"><code>URETIM_OPERASYON_HAREKETLERI</code></a>, <a href="URUN_RECETELERI.html"><code>URUN_RECETELERI</code></a>, <a href="URUN_ROTALARI.html"><code>URUN_ROTALARI</code></a>, <a href="STOKLAR_USER.html"><code>STOKLAR_USER</code></a></p>
+<p><a href="BARKOD_TANIMLARI.html"><code>BARKOD_TANIMLARI</code></a>, <a href="STOK_SERINO_TANIMLARI.html"><code>STOK_SERINO_TANIMLARI</code></a>, <a href="PARTILOT.html"><code>PARTILOT</code></a>, <a href="STOK_HAREKETLERI.html"><code>STOK_HAREKETLERI</code></a>, <a href="STOK_HAREKETLERI_OZET.html"><code>STOK_HAREKETLERI_OZET</code></a>, <a href="STOK_DEPO_DETAYLARI.html"><code>STOK_DEPO_DETAYLARI</code></a>, <a href="DEPOLAR_ARASI_SIPARISLER.html"><code>DEPOLAR_ARASI_SIPARISLER</code></a>, <a href="SAYIM_SONUCLARI.html"><code>SAYIM_SONUCLARI</code></a>, <a href="STOK_HAREKETTEN_ELDEKI_MIKTAR_VIEW.html"><code>STOK_HAREKETTEN_ELDEKI_MIKTAR_VIEW</code></a>, <a href="STOK_SATIS_FIYAT_LISTELERI.html"><code>STOK_SATIS_FIYAT_LISTELERI</code></a>, <a href="STOK_FIYAT_DEGISIKLIKLERI.html"><code>STOK_FIYAT_DEGISIKLIKLERI</code></a>, <a href="SATINALMA_SARTLARI.html"><code>SATINALMA_SARTLARI</code></a>, <a href="SATIS_SARTLARI.html"><code>SATIS_SARTLARI</code></a>, <a href="SIPARISLER.html"><code>SIPARISLER</code></a>, <a href="VERILEN_TEKLIFLER.html"><code>VERILEN_TEKLIFLER</code></a>, <a href="PROFORMA_SIPARISLER.html"><code>PROFORMA_SIPARISLER</code></a>, <a href="SATINALMA_TALEPLERI.html"><code>SATINALMA_TALEPLERI</code></a>, <a href="IADE_TALEPLERI.html"><code>IADE_TALEPLERI</code></a>, <a href="URETIM_MALZEME_PLANLAMA.html"><code>URETIM_MALZEME_PLANLAMA</code></a>, <a href="URETIM_ROTA_PLANLARI.html"><code>URETIM_ROTA_PLANLARI</code></a>, <a href="URETIM_OPERASYON_HAREKETLERI.html"><code>URETIM_OPERASYON_HAREKETLERI</code></a>, <a href="URUN_RECETELERI.html"><code>URUN_RECETELERI</code></a>, <a href="URUN_ROTALARI.html"><code>URUN_ROTALARI</code></a>, <a href="STOKLAR_USER.html"><code>STOKLAR_USER</code></a></p>
 <p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/03-stok-kartlari.md#stoklar">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>

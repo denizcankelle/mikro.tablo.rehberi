@@ -1,18 +1,20 @@
 # Üretim Modülü
 
-[← Ana sayfa](../README.md) · 9 tablo
+[← Ana sayfa](../README.md) · 11 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`ISEMIRLERI`](#isemirleri) | İş emri kartları | 16 |
-| [`URETIM_MALZEME_PLANLAMA`](#uretim_malzeme_planlama) | İş emrinin üreteceği ürünler ile tüketeceği malzemeler | 8 |
-| [`ISEMRI_MALZEME_DURUMLARI`](#isemri_malzeme_durumlari) | İş emri malzemelerinin planlanan, sevk edilen ve tüketilen miktarları | 6 |
-| [`URETIM_ROTA_PLANLARI`](#uretim_rota_planlari) | İş emrinin operasyon (rota) planı | 14 |
-| [`URETIM_OPERASYON_HAREKETLERI`](#uretim_operasyon_hareketleri) | Operasyonlarda gerçekleşen çalışma ve üretim kayıtları | 16 |
+| [`ISEMIRLERI`](#isemirleri) | İş emri kartları | 17 |
+| [`URETIM_MALZEME_PLANLAMA`](#uretim_malzeme_planlama) | İş emrinin üreteceği ürünler ile tüketeceği malzemeler | 10 |
+| [`ISEMRI_MALZEME_DURUMLARI`](#isemri_malzeme_durumlari) | İş emri malzemelerinin planlanan, sevk edilen ve tüketilen miktarları | 2 |
+| [`URETIM_ROTA_PLANLARI`](#uretim_rota_planlari) | İş emrinin operasyon (rota) planı | 15 |
+| [`URETIM_OPERASYON_HAREKETLERI`](#uretim_operasyon_hareketleri) | Operasyonlarda gerçekleşen çalışma ve üretim kayıtları | 14 |
 | [`URETIM_OPERASYONLARI`](#uretim_operasyonlari) | Üretim operasyonu tanımları | 3 |
 | [`IS_MERKEZLERI`](#is_merkezleri) | İş merkezi (makine veya hat) kartları | 4 |
-| [`URUN_RECETELERI`](#urun_receteleri) | Ürün reçeteleri (ürün ağacı) satırları | 16 |
-| [`URUN_ROTALARI`](#urun_rotalari) | Ürünlerin operasyon sırası (rota) tanımları | 10 |
+| [`URUN_RECETELERI`](#urun_receteleri) | Ürün reçeteleri (ürün ağacı) satırları | 20 |
+| [`URUN_ROTALARI`](#urun_rotalari) | Ürünlerin operasyon sırası (rota) tanımları | 11 |
+| [`URETIM_GECIKME_NEDENLERI`](#uretim_gecikme_nedenleri) | Üretimde duruş ve gecikme nedenlerinin tanımları | 3 |
+| [`URETIM_OPERASYON_GECIKMELERI`](#uretim_operasyon_gecikmeleri) | Operasyon kayıtlarındaki duruş ve gecikmeler | 4 |
 
 ## ISEMIRLERI
 
@@ -32,12 +34,13 @@
 | `is_KapanisTarihi` | datetime |  | Kapanış tarihi |
 | `is_SiparisNo_Seri` | nvarchar |  | Kaynak siparişin serisi |
 | `is_SiparisNo_Sira` | int |  | Kaynak siparişin sıra numarası |
-| `is_EmriDurumu` | tinyint |  | 0 planlandı, 1 aktif, 2 kapandı |
+| `is_EmriDurumu` | tinyint |  | 1 aktif; 0 planlandı ve 2 kapandı * |
 | `is_Emri_PlanBitisTarihi` | datetime |  | Planlanan bitiş tarihi |
 | `is_Emri_PlanBaslamaTarihi` | datetime |  | Planlanan başlama tarihi |
 | `is_ProjeKodu` | nvarchar |  | Proje kodu |
 | `is_SorumlulukMerkezi` | nvarchar |  | Sorumluluk merkezi kodu |
 | `is_Onceligi` | tinyint |  | Öncelik |
+| `is_emri_tipi` | - |  | İş emrinin türü |
 | `is_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
 | `is_lastup_date` | datetime |  | Son değişiklik tarihi ve saati |
 
@@ -65,6 +68,8 @@
 | `upl_miktar` | float |  | Planlanan miktar |
 | `upl_uretim_tuket` | tinyint |  | Satırın yönü: 0 tüketim, 1 üretim |
 | `upl_urstokkod` | nvarchar |  | Tüketim satırında üretilen ürünün kodu |
+| `upl_uret_miktar` | float |  | Üretilen veya tüketilen miktar * |
+| `upl_aciklama` | nvarchar |  | Açıklama |
 | `upl_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
 
 **İlişkiler**
@@ -78,25 +83,18 @@
 
 İş emri malzemelerinin planlanan, sevk edilen ve tüketilen miktarları
 
-**Birincil anahtar:** `ish_Guid`
-
 **Alanlar**
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
-| `ish_Guid` | uniqueidentifier |  | Kaydın anahtarı (v16 ve sonrası); v15'te yerine `ish_RECno` bulunur |
 | `ish_isemri` | nvarchar |  | İş emri kodu |
-| `ish_stokhizm_gid_kod` | nvarchar |  | Stok kodu |
 | `ish_uret_miktar` | float |  | Üretilen miktar |
-| `ish_plan_sevkmiktar` | float |  | Planlanan sevkiyat |
-| `ish_sevk_miktar` | float |  | Sevk edilen miktar |
 
 **İlişkiler**
 
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `ish_isemri` | [`ISEMIRLERI`](#isemirleri) | is_Kod = ish_isemri |
-| `ish_stokhizm_gid_kod` | [`STOKLAR`](03-stok-kartlari.md#stoklar) | sto_kod = ish_stokhizm_gid_kod |
 
 ## URETIM_ROTA_PLANLARI
 
@@ -120,6 +118,7 @@
 | `RtP_PlanlananSure` | int |  | Planlanan süre |
 | `RtP_PlanlananMiktar` | float |  | Planlanan miktar |
 | `RtP_TamamlananMiktar` | float |  | Tamamlanan miktar |
+| `RtP_TamamlananSure` | int |  | Gerçekleşen süre |
 | `RtP_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
 | `RtP_lastup_date` | datetime |  | Son değişiklik tarihi ve saati |
 
@@ -143,8 +142,6 @@ Operasyonlarda gerçekleşen çalışma ve üretim kayıtları
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `OpT_Guid` | uniqueidentifier |  | Kaydın anahtarı (v16 ve sonrası); v15'te yerine `OpT_RECno` bulunur |
-| `OpT_EvrakNoSeri` | nvarchar |  | Evrak serisi |
-| `OpT_EvrakNoSira` | int |  | Evrak sıra numarası |
 | `OpT_EvrakSatirNo` | int |  | Satır numarası |
 | `OpT_baslamatarihi` | datetime |  | Başlama zamanı |
 | `OpT_bitis_tarihi` | datetime |  | Bitiş zamanı |
@@ -218,6 +215,10 @@ Operasyonlarda gerçekleşen çalışma ve üretim kayıtları
 | `rec_uretim_tuketim` | - |  | Satırın yönü (üretim veya tüketim) |
 | `rec_depono` | int |  | Depo numarası |
 | `rec_aciklama` | nvarchar |  | Açıklama |
+| `rec_safha_no` | int |  | Malzemenin tüketildiği üretim safhası |
+| `rec_fireyuzde` | float |  | Fire yüzdesi |
+| `rec_baslama_tarihi` | datetime |  | Reçete satırının geçerlilik başlangıcı |
+| `rec_bitis_tarihi` | datetime |  | Reçete satırının geçerlilik bitişi |
 | `rec_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `rec_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `rec_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
@@ -248,6 +249,7 @@ Operasyonlarda gerçekleşen çalışma ve üretim kayıtları
 | `URt_OpKod` | nvarchar |  | Operasyon kodu |
 | `URt_SabitHazirlikSuresi` | int |  | Sabit hazırlık süresi |
 | `URt_DegiskenOperasyonSuresi` | int |  | Birim başına değişken süre |
+| `URt_IsmerkeziveyaGrupKod` | nvarchar |  | İş merkezinin veya iş merkezi grubunun kodu |
 | `URt_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `URt_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `URt_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
@@ -260,3 +262,39 @@ Operasyonlarda gerçekleşen çalışma ve üretim kayıtları
 |---|---|---|
 | `URt_RotaUrunKodu` | [`STOKLAR`](03-stok-kartlari.md#stoklar) | sto_kod = URt_RotaUrunKodu |
 | `URt_OpKod` | [`URETIM_OPERASYONLARI`](#uretim_operasyonlari) | Op_Kodu = URt_OpKod |
+
+## URETIM_GECIKME_NEDENLERI
+
+Üretimde duruş ve gecikme nedenlerinin tanımları
+
+**Birincil anahtar:** `GckNdn_Guid`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `GckNdn_Guid` | uniqueidentifier |  | Kaydın anahtarı (v16 ve sonrası); v15'te yerine `GckNdn_RECno` bulunur |
+| `GckNdn_kod` | nvarchar |  | Neden kodu |
+| `GckNdn_aciklama` | nvarchar |  | Nedenin açıklaması |
+
+## URETIM_OPERASYON_GECIKMELERI
+
+Operasyon kayıtlarındaki duruş ve gecikmeler
+
+**Birincil anahtar:** `opg_Guid`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `opg_Guid` | uniqueidentifier |  | Kaydın anahtarı (v16 ve sonrası); v15'te yerine `opg_RECno` bulunur |
+| `opg_OpTamam_uid` | uniqueidentifier |  | Ait olduğu operasyon hareketinin anahtarı |
+| `opg_GecikmeKodu` | nvarchar |  | Gecikme nedeninin kodu |
+| `opg_GecikmeSuresi` | - |  | Gecikme süresi |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `opg_OpTamam_uid` | [`URETIM_OPERASYON_HAREKETLERI`](#uretim_operasyon_hareketleri) | OpT_Guid = opg_OpTamam_uid |
+| `opg_GecikmeKodu` | [`URETIM_GECIKME_NEDENLERI`](#uretim_gecikme_nedenleri) | GckNdn_kod = opg_GecikmeKodu |

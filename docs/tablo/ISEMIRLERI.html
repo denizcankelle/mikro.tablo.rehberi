@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ISEMIRLERI tablosu: İş emri kartları | Mikro ERP</title>
-<meta name="description" content="Mikro ERP ISEMIRLERI tablosu: İş emri kartları. 16 alanın Türkçe açıklaması ve tipi: is_Guid, is_Kod, is_Ismi, is_BagliOlduguIsemri, is_BaslangicTarihi, is_KapanisTarihi.">
+<meta name="description" content="Mikro ERP ISEMIRLERI tablosu: İş emri kartları. 17 alanın Türkçe açıklaması ve tipi: is_Guid, is_Kod, is_Ismi, is_BagliOlduguIsemri, is_BaslangicTarihi, is_KapanisTarihi.">
 <link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/ISEMIRLERI.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -26,12 +26,13 @@
 <tr><td><code>is_KapanisTarihi</code></td><td>Kapanış tarihi</td><td>datetime</td></tr>
 <tr><td><code>is_SiparisNo_Seri</code></td><td>Kaynak siparişin serisi</td><td>nvarchar</td></tr>
 <tr><td><code>is_SiparisNo_Sira</code></td><td>Kaynak siparişin sıra numarası</td><td>int</td></tr>
-<tr><td><code>is_EmriDurumu</code></td><td>0 planlandı, 1 aktif, 2 kapandı</td><td>tinyint</td></tr>
+<tr><td><code>is_EmriDurumu</code></td><td>1 aktif; 0 planlandı ve 2 kapandı *</td><td>tinyint</td></tr>
 <tr><td><code>is_Emri_PlanBitisTarihi</code></td><td>Planlanan bitiş tarihi</td><td>datetime</td></tr>
 <tr><td><code>is_Emri_PlanBaslamaTarihi</code></td><td>Planlanan başlama tarihi</td><td>datetime</td></tr>
 <tr><td><code>is_ProjeKodu</code></td><td>Proje kodu</td><td>nvarchar</td></tr>
 <tr><td><code>is_SorumlulukMerkezi</code></td><td>Sorumluluk merkezi kodu</td><td>nvarchar</td></tr>
 <tr><td><code>is_Onceligi</code></td><td>Öncelik</td><td>tinyint</td></tr>
+<tr><td><code>is_emri_tipi</code></td><td>İş emrinin türü</td><td>-</td></tr>
 <tr><td><code>is_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>
 <tr><td><code>is_lastup_date</code></td><td>Son değişiklik tarihi ve saati</td><td>datetime</td></tr>
 </tbody></table>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ODEME_EMIRLERI tablosu: Çek, senet, havale, ödeme emri ve kredi kartı kayıtları | Mikro ERP</title>
-<meta name="description" content="Mikro ERP ODEME_EMIRLERI tablosu: Çek, senet, havale, ödeme emri ve kredi kartı kayıtları. 54 alanın Türkçe açıklaması ve tipi: sck_Guid, sck_firmano, sck_subeno, sck_tip, sck_refno, sck_bankano.">
+<meta name="description" content="Mikro ERP ODEME_EMIRLERI tablosu: Çek, senet, havale, ödeme emri ve kredi kartı kayıtları. 64 alanın Türkçe açıklaması ve tipi: sck_Guid, sck_firmano, sck_subeno, sck_tip, sck_refno, sck_bankano.">
 <link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/ODEME_EMIRLERI.html">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../sayfa.css">
@@ -51,7 +51,7 @@
 <tr><td><code>sck_son_hareket_tarihi</code></td><td>Son hareketinin tarihi</td><td>datetime</td></tr>
 <tr><td><code>sck_doviz_kur</code></td><td>Döviz kuru</td><td>float</td></tr>
 <tr><td><code>sck_sonpoz</code></td><td>Son pozisyon: 0 portföyde, 1 ciro edildi, 2 tahsilde, 3 teminatta, 10 ödendi gibi</td><td>tinyint</td></tr>
-<tr><td><code>sck_imza</code></td><td>0 kendi çeki, 1 müşterisinin çeki</td><td>tinyint</td></tr>
+<tr><td><code>sck_imza</code></td><td>Çekin kendi çeki mi müşterisinin çeki mi olduğu *</td><td>tinyint</td></tr>
 <tr><td><code>sck_srmmrk</code></td><td>Sorumluluk merkezi kodu</td><td>nvarchar</td></tr>
 <tr><td><code>sck_kesideyeri</code></td><td>Keşide yeri</td><td>nvarchar</td></tr>
 <tr><td><code>Sck_TCMB_Banka_kodu</code></td><td>Bankanın Merkez Bankası kodu</td><td>nvarchar</td></tr>
@@ -68,6 +68,16 @@
 <tr><td><code>sck_uye_isyeri_no</code></td><td>Üye iş yeri numarası</td><td>nvarchar</td></tr>
 <tr><td><code>sck_kredi_karti_no</code></td><td>Kart numarası; raporlara alınmamalıdır</td><td>nvarchar</td></tr>
 <tr><td><code>sck_provizyon_kodu</code></td><td>Provizyon kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sck_RECno</code></td><td>Kaydın satır numarası (yalnızca v15)</td><td>int</td></tr>
+<tr><td><code>sck_special1</code></td><td>Birinci özel alan; entegrasyonlar işaret koymak için kullanır</td><td>nvarchar</td></tr>
+<tr><td><code>sck_special2</code></td><td>İkinci özel alan</td><td>nvarchar</td></tr>
+<tr><td><code>sck_special3</code></td><td>Üçüncü özel alan</td><td>nvarchar</td></tr>
+<tr><td><code>sck_masraf1_isleme</code></td><td>Birinci masrafın işlenip işlenmediği</td><td>bit</td></tr>
+<tr><td><code>sck_masraf2_isleme</code></td><td>İkinci masrafın işlenip işlenmediği</td><td>bit</td></tr>
+<tr><td><code>sck_erken_odeme_faiz_tutari</code></td><td>Kart işleminde erken ödeme faizi tutarı</td><td>float</td></tr>
+<tr><td><code>sck_odul_katkisi_tutari_islendi_fl</code></td><td>Ödül katkısı işlendiyse 1</td><td>bit</td></tr>
+<tr><td><code>sck_servis_komisyon_tutari_islendi_fl</code></td><td>Komisyon işlendiyse 1</td><td>bit</td></tr>
+<tr><td><code>sck_erken_odeme_faiz_tutari_islendi_fl</code></td><td>Erken ödeme faizi işlendiyse 1</td><td>bit</td></tr>
 <tr><td><code>sck_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
 <tr><td><code>sck_create_user</code></td><td>Kaydı açan kullanıcının numarası</td><td>smallint</td></tr>
 <tr><td><code>sck_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>
