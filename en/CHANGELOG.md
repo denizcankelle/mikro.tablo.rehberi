@@ -2,6 +2,10 @@
 
 [← Home](README.md) · [Türkçe](../DEGISIKLIKLER.md)
 
+## 1.4.0 (2026-12-23)
+
+- 4 new reports: profitability, inventory turnover, purchasing performance, VAT check
+
 ## 1.3.0 (2026-12-23)
 
 - 194 more tables listed by name and purpose in 5 new modules: human resources and training; rentals, shopping malls and fuel stations; production, maintenance and service; accounting, tax and IFRS; sales, inventory and system
