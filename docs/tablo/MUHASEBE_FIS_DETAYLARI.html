@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MUHASEBE_FIS_DETAYLARI tablosu: Muhasebe fişi satırlarının e-defter ve belge ayrıntıları | Mikro ERP</title>
+<meta name="description" content="Mikro ERP MUHASEBE_FIS_DETAYLARI tablosu: Muhasebe fişi satırlarının e-defter ve belge ayrıntıları. 11 alanın Türkçe açıklaması ve tipi: mfd_Guid, mfd_evraktip, mfd_evrak_seri, mfd_evrak_sira, mfd_cariunvan, mfd_belgeno.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/MUHASEBE_FIS_DETAYLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "MUHASEBE_FIS_DETAYLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/MUHASEBE_FIS_DETAYLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m7">Muhasebe</a></nav>
+<h1><code>MUHASEBE_FIS_DETAYLARI</code> tablosu</h1>
+<p>Muhasebe fişi satırlarının e-defter ve belge ayrıntıları. Mikro ERP veritabanında, Muhasebe modülünde yer alır.</p>
+<p>Birincil anahtar: <code>mfd_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>mfd_Guid</code></td><td>Kaydın anahtarı (v16 ve sonrası); v15&#x27;te yerine <code>mfd_RECno</code> bulunur</td><td>uniqueidentifier</td></tr>
+<tr><td><code>mfd_evraktip</code></td><td>Belge türü</td><td>tinyint</td></tr>
+<tr><td><code>mfd_evrak_seri</code></td><td>Belge serisi</td><td>nvarchar</td></tr>
+<tr><td><code>mfd_evrak_sira</code></td><td>Belge sıra numarası</td><td>int</td></tr>
+<tr><td><code>mfd_cariunvan</code></td><td>Karşı tarafın ünvanı</td><td>nvarchar</td></tr>
+<tr><td><code>mfd_belgeno</code></td><td>Belge numarası</td><td>nvarchar</td></tr>
+<tr><td><code>mfd_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
+<tr><td><code>mfd_create_user</code></td><td>Kaydı açan kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>mfd_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>
+<tr><td><code>mfd_lastup_user</code></td><td>Son değiştiren kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>mfd_lastup_date</code></td><td>Son değişiklik tarihi ve saati</td><td>datetime</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/08-muhasebe.md#muhasebe_fis_detaylari">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

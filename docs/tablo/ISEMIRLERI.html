@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ISEMIRLERI tablosu: İş emri kartları | Mikro ERP</title>
+<meta name="description" content="Mikro ERP ISEMIRLERI tablosu: İş emri kartları. 16 alanın Türkçe açıklaması ve tipi: is_Guid, is_Kod, is_Ismi, is_BagliOlduguIsemri, is_BaslangicTarihi, is_KapanisTarihi.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/ISEMIRLERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ISEMIRLERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/ISEMIRLERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m8">Üretim</a></nav>
+<h1><code>ISEMIRLERI</code> tablosu</h1>
+<p>İş emri kartları. Mikro ERP veritabanında, Üretim modülünde yer alır.</p>
+<p>Birincil anahtar: <code>is_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>is_Guid</code></td><td>Kaydın anahtarı (v16 ve sonrası); v15&#x27;te yerine <code>is_RECno</code> bulunur</td><td>uniqueidentifier</td></tr>
+<tr><td><code>is_Kod</code></td><td>İş emri kodu</td><td>nvarchar</td></tr>
+<tr><td><code>is_Ismi</code></td><td>İş emri adı</td><td>nvarchar</td></tr>
+<tr><td><code>is_BagliOlduguIsemri</code></td><td>Bağlı olduğu üst iş emrinin kodu</td><td>nvarchar</td></tr>
+<tr><td><code>is_BaslangicTarihi</code></td><td>Başlangıç tarihi</td><td>datetime</td></tr>
+<tr><td><code>is_KapanisTarihi</code></td><td>Kapanış tarihi</td><td>datetime</td></tr>
+<tr><td><code>is_SiparisNo_Seri</code></td><td>Kaynak siparişin serisi</td><td>nvarchar</td></tr>
+<tr><td><code>is_SiparisNo_Sira</code></td><td>Kaynak siparişin sıra numarası</td><td>int</td></tr>
+<tr><td><code>is_EmriDurumu</code></td><td>0 planlandı, 1 aktif, 2 kapandı</td><td>tinyint</td></tr>
+<tr><td><code>is_Emri_PlanBitisTarihi</code></td><td>Planlanan bitiş tarihi</td><td>datetime</td></tr>
+<tr><td><code>is_Emri_PlanBaslamaTarihi</code></td><td>Planlanan başlama tarihi</td><td>datetime</td></tr>
+<tr><td><code>is_ProjeKodu</code></td><td>Proje kodu</td><td>nvarchar</td></tr>
+<tr><td><code>is_SorumlulukMerkezi</code></td><td>Sorumluluk merkezi kodu</td><td>nvarchar</td></tr>
+<tr><td><code>is_Onceligi</code></td><td>Öncelik</td><td>tinyint</td></tr>
+<tr><td><code>is_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>
+<tr><td><code>is_lastup_date</code></td><td>Son değişiklik tarihi ve saati</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>is_ProjeKodu</code></td><td><a href="PROJELER.html"><code>PROJELER</code></a></td><td>pro_kodu = is_ProjeKodu</td></tr>
+<tr><td><code>is_BagliOlduguIsemri</code></td><td><a href="ISEMIRLERI.html"><code>ISEMIRLERI</code></a></td><td>is_Kod = is_BagliOlduguIsemri</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="STOK_HAREKETLERI.html"><code>STOK_HAREKETLERI</code></a>, <a href="URETIM_MALZEME_PLANLAMA.html"><code>URETIM_MALZEME_PLANLAMA</code></a>, <a href="ISEMRI_MALZEME_DURUMLARI.html"><code>ISEMRI_MALZEME_DURUMLARI</code></a>, <a href="URETIM_ROTA_PLANLARI.html"><code>URETIM_ROTA_PLANLARI</code></a>, <a href="URETIM_OPERASYON_HAREKETLERI.html"><code>URETIM_OPERASYON_HAREKETLERI</code></a></p>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/09-uretim.md#isemirleri">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BANKALAR tablosu: Banka hesap kartları | Mikro ERP</title>
+<meta name="description" content="Mikro ERP BANKALAR tablosu: Banka hesap kartları. 25 alanın Türkçe açıklaması ve tipi: ban_Guid, ban_kod, ban_ismi, ban_sube, ban_hesapno, ban_IBANKodu.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/BANKALAR.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "BANKALAR", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/BANKALAR.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m6">Kasa, Banka ve Kredi</a></nav>
+<h1><code>BANKALAR</code> tablosu</h1>
+<p>Banka hesap kartları. Mikro ERP veritabanında, Kasa, Banka ve Kredi modülünde yer alır.</p>
+<p class="not">Banka hareketleri <code>CARI_HESAP_HAREKETLERI</code> tablosunda <code>cha_cari_cins = 2</code> veya <code>cha_kasa_hizmet = 2</code> koşuluyla bulunur.</p>
+<p>Birincil anahtar: <code>ban_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ban_Guid</code></td><td>Kaydın anahtarı (v16 ve sonrası); v15&#x27;te yerine <code>ban_RECno</code> bulunur</td><td>uniqueidentifier</td></tr>
+<tr><td><code>ban_kod</code></td><td>Banka hesabının kodu</td><td>nvarchar</td></tr>
+<tr><td><code>ban_ismi</code></td><td>Banka hesabının adı</td><td>nvarchar</td></tr>
+<tr><td><code>ban_sube</code></td><td>Şube adı</td><td>nvarchar</td></tr>
+<tr><td><code>ban_hesapno</code></td><td>Hesap numarası</td><td>nvarchar</td></tr>
+<tr><td><code>ban_IBANKodu</code></td><td>IBAN</td><td>nvarchar</td></tr>
+<tr><td><code>ban_firma_no</code></td><td>Bağlı olduğu firma</td><td>int</td></tr>
+<tr><td><code>ban_doviz_cinsi</code></td><td>Döviz cinsi</td><td>tinyint</td></tr>
+<tr><td><code>ban_muh_kod</code></td><td>Muhasebe hesap kodu</td><td>nvarchar</td></tr>
+<tr><td><code>ban_TCMB_Kodu</code></td><td>Bankanın Merkez Bankası kodu</td><td>nvarchar</td></tr>
+<tr><td><code>ban_TCMB_Sube_Kodu</code></td><td>Şubenin Merkez Bankası kodu</td><td>nvarchar</td></tr>
+<tr><td><code>ban_TCMB_Il_kodu</code></td><td>Şubenin il kodu</td><td>nvarchar</td></tr>
+<tr><td><code>ban_SwiftKodu</code></td><td>SWIFT kodu</td><td>nvarchar</td></tr>
+<tr><td><code>ban_adr_cadde</code></td><td>Cadde</td><td>nvarchar</td></tr>
+<tr><td><code>ban_adr_sokak</code></td><td>Sokak</td><td>nvarchar</td></tr>
+<tr><td><code>ban_adr_ilce</code></td><td>İlçe</td><td>nvarchar</td></tr>
+<tr><td><code>ban_adr_il</code></td><td>İl</td><td>nvarchar</td></tr>
+<tr><td><code>ban_adr_ulke</code></td><td>Ülke</td><td>nvarchar</td></tr>
+<tr><td><code>ban_tel_no1</code></td><td>Birinci telefon numarası</td><td>nvarchar</td></tr>
+<tr><td><code>ban_hesap_tip</code></td><td>Hesabın türü</td><td>tinyint</td></tr>
+<tr><td><code>ban_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
+<tr><td><code>ban_create_user</code></td><td>Kaydı açan kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>ban_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>
+<tr><td><code>ban_lastup_user</code></td><td>Son değiştiren kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>ban_lastup_date</code></td><td>Son değişiklik tarihi ve saati</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>ban_muh_kod</code></td><td><a href="MUHASEBE_HESAP_PLANI.html"><code>MUHASEBE_HESAP_PLANI</code></a></td><td>muh_hesap_kod = ban_muh_kod</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="CARI_HESAP_HAREKETLERI.html"><code>CARI_HESAP_HAREKETLERI</code></a>, <a href="ODEME_EMIRLERI.html"><code>ODEME_EMIRLERI</code></a>, <a href="KREDI_SOZLESMESI_TANIMLARI.html"><code>KREDI_SOZLESMESI_TANIMLARI</code></a></p>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/07-kasa-ve-banka.md#bankalar">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

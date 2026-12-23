@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CARI_HESAPLAR tablosu: Cari hesap kartları: müşteri, satıcı ve diğer cariler | Mikro ERP</title>
+<meta name="description" content="Mikro ERP CARI_HESAPLAR tablosu: Cari hesap kartları: müşteri, satıcı ve diğer cariler. 84 alanın Türkçe açıklaması ve tipi: cari_Guid, cari_kod, cari_unvan1, cari_unvan2, cari_hareket_tipi, cari_baglanti_tipi.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/CARI_HESAPLAR.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CARI_HESAPLAR", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/CARI_HESAPLAR.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m0">Cari Hesaplar</a></nav>
+<h1><code>CARI_HESAPLAR</code> tablosu</h1>
+<p>Cari hesap kartları: müşteri, satıcı ve diğer cariler. Mikro ERP veritabanında, Cari Hesaplar modülünde yer alır.</p>
+<p class="not">Bakiye kartta tutulmaz. <code>CARI_HESAP_HAREKETLERI</code> toplanarak bulunur.</p>
+<p>Birincil anahtar: <code>cari_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>cari_Guid</code></td><td>Kaydın anahtarı (v16 ve sonrası); v15&#x27;te yerine <code>cari_RECno</code> bulunur</td><td>uniqueidentifier</td></tr>
+<tr><td><code>cari_kod</code></td><td>Cari kodu; hareket, sipariş ve adres tabloları bu kodla bağlanır</td><td>nvarchar</td></tr>
+<tr><td><code>cari_unvan1</code></td><td>Ünvanın ilk satırı</td><td>nvarchar</td></tr>
+<tr><td><code>cari_unvan2</code></td><td>Ünvanın ikinci satırı</td><td>nvarchar</td></tr>
+<tr><td><code>cari_hareket_tipi</code></td><td>0 alış ve satış, 1 yalnızca satış, 2 yalnızca alış, 3 yalnızca para hareketi, 4 hareket yapılmaz</td><td>tinyint</td></tr>
+<tr><td><code>cari_baglanti_tipi</code></td><td>Cari ile ilişkinin türü: 0 müşteri, 1 satıcı, 3 dağıtıcı, 4 bayi gibi</td><td>tinyint</td></tr>
+<tr><td><code>cari_stok_alim_cinsi</code></td><td>Bu cariden yapılan alışların varsayılan cinsi</td><td>tinyint</td></tr>
+<tr><td><code>cari_stok_satim_cinsi</code></td><td>Bu cariye yapılan satışların varsayılan cinsi</td><td>tinyint</td></tr>
+<tr><td><code>cari_muh_kod</code></td><td>Birinci döviz için muhasebe hesap kodu</td><td>nvarchar</td></tr>
+<tr><td><code>cari_muh_kod1</code></td><td>İkinci döviz için muhasebe hesap kodu</td><td>nvarchar</td></tr>
+<tr><td><code>cari_muh_kod2</code></td><td>Üçüncü döviz için muhasebe hesap kodu</td><td>nvarchar</td></tr>
+<tr><td><code>cari_doviz_cinsi</code></td><td>Carinin birinci (ana) döviz cinsi; 0 genellikle TL</td><td>tinyint</td></tr>
+<tr><td><code>cari_doviz_cinsi1</code></td><td>Carinin ikinci döviz cinsi</td><td>tinyint</td></tr>
+<tr><td><code>cari_doviz_cinsi2</code></td><td>Carinin üçüncü döviz cinsi</td><td>tinyint</td></tr>
+<tr><td><code>cari_vade_fark_yuz</code></td><td>Birinci döviz için aylık vade farkı yüzdesi</td><td>float</td></tr>
+<tr><td><code>cari_vade_fark_yuz1</code></td><td>İkinci döviz için vade farkı yüzdesi</td><td>float</td></tr>
+<tr><td><code>cari_vade_fark_yuz2</code></td><td>Üçüncü döviz için vade farkı yüzdesi</td><td>float</td></tr>
+<tr><td><code>cari_KurHesapSekli</code></td><td>Kullanılacak kur: 1 döviz alış, 2 döviz satış, 3 efektif alış, 4 efektif satış</td><td>tinyint</td></tr>
+<tr><td><code>cari_vdaire_adi</code></td><td>Vergi dairesinin adı</td><td>nvarchar</td></tr>
+<tr><td><code>cari_vdaire_no</code></td><td>Vergi numarası</td><td>nvarchar</td></tr>
+<tr><td><code>cari_sicil_no</code></td><td>Ticaret sicil numarası</td><td>nvarchar</td></tr>
+<tr><td><code>cari_VergiKimlikNo</code></td><td>Vergi kimlik numarası alanı; birçok kurulumda vergi numarası cari_vdaire_no alanında tutulur</td><td>nvarchar</td></tr>
+<tr><td><code>cari_satis_fk</code></td><td>Cariye uygulanacak satış fiyat listesinin sıra numarası</td><td>int</td></tr>
+<tr><td><code>cari_odeme_cinsi</code></td><td>Carinin olağan ödeme cinsi</td><td>tinyint</td></tr>
+<tr><td><code>cari_odeme_gunu</code></td><td>Carinin ödeme yaptığı gün</td><td>tinyint</td></tr>
+<tr><td><code>cari_odemeplan_no</code></td><td>Varsayılan ödeme planının numarası</td><td>int</td></tr>
+<tr><td><code>cari_opsiyon_gun</code></td><td>Vadeye eklenen tolerans günü</td><td>int</td></tr>
+<tr><td><code>cari_fatura_adres_no</code></td><td>Fatura adresinin sıra numarası</td><td>int</td></tr>
+<tr><td><code>cari_sevk_adres_no</code></td><td>Sevk adresinin sıra numarası</td><td>int</td></tr>
+<tr><td><code>cari_banka_tcmb_kod1</code></td><td>1. bankanın kodu</td><td>nvarchar</td></tr>
+<tr><td><code>cari_banka_tcmb_kod2</code></td><td>2. bankanın kodu</td><td>nvarchar</td></tr>
+<tr><td><code>cari_banka_tcmb_kod3</code></td><td>3. bankanın kodu</td><td>nvarchar</td></tr>
+<tr><td><code>cari_banka_tcmb_kod4</code></td><td>4. bankanın kodu</td><td>nvarchar</td></tr>
+<tr><td><code>cari_banka_tcmb_kod5</code></td><td>5. bankanın kodu</td><td>nvarchar</td></tr>
+<tr><td><code>cari_banka_tcmb_kod6</code></td><td>6. bankanın kodu</td><td>nvarchar</td></tr>
+<tr><td><code>cari_banka_tcmb_kod7</code></td><td>7. bankanın kodu</td><td>nvarchar</td></tr>
+<tr><td><code>cari_banka_tcmb_kod8</code></td><td>8. bankanın kodu</td><td>nvarchar</td></tr>
+<tr><td><code>cari_banka_tcmb_kod9</code></td><td>9. bankanın kodu</td><td>nvarchar</td></tr>
+<tr><td><code>cari_banka_tcmb_kod10</code></td><td>10. bankanın kodu</td><td>nvarchar</td></tr>
+<tr><td><code>cari_banka_tcmb_subekod1</code></td><td>1. banka şubesinin kodu</td><td>nvarchar</td></tr>
+<tr><td><code>cari_banka_tcmb_subekod2</code></td><td>2. banka şubesinin kodu</td><td>nvarchar</td></tr>
+<tr><td><code>cari_banka_tcmb_subekod3</code></td><td>3. banka şubesinin kodu</td><td>nvarchar</td></tr>
+<tr><td><code>cari_banka_hesapno1</code></td><td>1. bankadaki hesap numarası veya IBAN</td><td>nvarchar</td></tr>
+<tr><td><code>cari_banka_hesapno2</code></td><td>2. bankadaki hesap numarası veya IBAN</td><td>nvarchar</td></tr>
+<tr><td><code>cari_banka_hesapno3</code></td><td>3. bankadaki hesap numarası veya IBAN</td><td>nvarchar</td></tr>
+<tr><td><code>cari_banka_hesapno4</code></td><td>4. bankadaki hesap numarası veya IBAN</td><td>nvarchar</td></tr>
+<tr><td><code>cari_banka_hesapno5</code></td><td>5. bankadaki hesap numarası veya IBAN</td><td>nvarchar</td></tr>
+<tr><td><code>cari_banka_hesapno6</code></td><td>6. bankadaki hesap numarası veya IBAN</td><td>nvarchar</td></tr>
+<tr><td><code>cari_banka_hesapno7</code></td><td>7. bankadaki hesap numarası veya IBAN</td><td>nvarchar</td></tr>
+<tr><td><code>cari_banka_hesapno8</code></td><td>8. bankadaki hesap numarası veya IBAN</td><td>nvarchar</td></tr>
+<tr><td><code>cari_banka_hesapno9</code></td><td>9. bankadaki hesap numarası veya IBAN</td><td>nvarchar</td></tr>
+<tr><td><code>cari_banka_hesapno10</code></td><td>10. bankadaki hesap numarası veya IBAN</td><td>nvarchar</td></tr>
+<tr><td><code>cari_banka_swiftkodu1</code></td><td>1. bankanın SWIFT kodu</td><td>nvarchar</td></tr>
+<tr><td><code>cari_banka_swiftkodu2</code></td><td>2. bankanın SWIFT kodu</td><td>nvarchar</td></tr>
+<tr><td><code>cari_banka_swiftkodu3</code></td><td>3. bankanın SWIFT kodu</td><td>nvarchar</td></tr>
+<tr><td><code>cari_Ana_cari_kodu</code></td><td>Bağlı olduğu ana carinin kodu (şube veya bayi yapıları için)</td><td>nvarchar</td></tr>
+<tr><td><code>cari_satis_isk_kod</code></td><td>Carinin satış iskonto grubu kodu</td><td>nvarchar</td></tr>
+<tr><td><code>cari_sektor_kodu</code></td><td>Sektör kodu</td><td>nvarchar</td></tr>
+<tr><td><code>cari_bolge_kodu</code></td><td>Bölge kodu</td><td>nvarchar</td></tr>
+<tr><td><code>cari_grup_kodu</code></td><td>Cari grup kodu</td><td>nvarchar</td></tr>
+<tr><td><code>cari_temsilci_kodu</code></td><td>Cariyle ilgilenen satış temsilcisinin kodu</td><td>nvarchar</td></tr>
+<tr><td><code>cari_muhartikeli</code></td><td>Muhasebe artikel kodu</td><td>nvarchar</td></tr>
+<tr><td><code>cari_firma_acik_kapal</code></td><td>Firma kapanmışsa 1</td><td>bit</td></tr>
+<tr><td><code>cari_cari_kilitli_flg</code></td><td>Cari işleme kapatılmışsa 1</td><td>bit</td></tr>
+<tr><td><code>cari_efatura_fl</code></td><td>Cari e-fatura kullanıcısıysa 1</td><td>bit</td></tr>
+<tr><td><code>cari_def_efatura_cinsi</code></td><td>Cariye kesilen e-faturanın varsayılan türü</td><td>tinyint</td></tr>
+<tr><td><code>cari_efatura_xslt_dosya</code></td><td>Cariye özel e-fatura görünüm dosyası</td><td>nvarchar</td></tr>
+<tr><td><code>cari_wwwadresi</code></td><td>Web sitesi</td><td>nvarchar</td></tr>
+<tr><td><code>cari_EMail</code></td><td>E-posta adresi</td><td>nvarchar</td></tr>
+<tr><td><code>cari_CepTel</code></td><td>Cep telefonu</td><td>nvarchar</td></tr>
+<tr><td><code>cari_VarsayilanGirisDepo</code></td><td>Alışlarda önerilen giriş deposu</td><td>int</td></tr>
+<tr><td><code>cari_VarsayilanCikisDepo</code></td><td>Satışlarda önerilen çıkış deposu</td><td>int</td></tr>
+<tr><td><code>cari_TeslimSuresi</code></td><td>Teslim süresi (gün)</td><td>smallint</td></tr>
+<tr><td><code>cari_kaydagiristarihi</code></td><td>Carinin kayda alındığı tarih</td><td>datetime</td></tr>
+<tr><td><code>cari_kampanyakodu</code></td><td>Carinin dahil olduğu kampanya</td><td>nvarchar</td></tr>
+<tr><td><code>cari_KrediRiskTakibiVar_flg</code></td><td>Kredi riski izleniyorsa 1</td><td>bit</td></tr>
+<tr><td><code>cari_ufrs_fark_muh_kod</code></td><td>UFRS farkının izlendiği muhasebe hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>cari_odeme_sekli</code></td><td>Ödeme şekli</td><td>tinyint</td></tr>
+<tr><td><code>cari_RECno</code></td><td>Kaydın satır numarası (yalnızca v15)</td><td>int</td></tr>
+<tr><td><code>cari_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
+<tr><td><code>cari_create_user</code></td><td>Kaydı açan kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>cari_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>
+<tr><td><code>cari_lastup_user</code></td><td>Son değiştiren kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>cari_lastup_date</code></td><td>Son değişiklik tarihi ve saati</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>cari_muh_kod</code></td><td><a href="MUHASEBE_HESAP_PLANI.html"><code>MUHASEBE_HESAP_PLANI</code></a></td><td>muh_hesap_kod = cari_muh_kod</td></tr>
+<tr><td><code>cari_odemeplan_no</code></td><td><a href="ODEME_PLANLARI.html"><code>ODEME_PLANLARI</code></a></td><td>odp_no = cari_odemeplan_no</td></tr>
+<tr><td><code>cari_satis_fk</code></td><td><a href="STOK_SATIS_FIYAT_LISTE_TANIMLARI.html"><code>STOK_SATIS_FIYAT_LISTE_TANIMLARI</code></a></td><td>sfl_sirano = cari_satis_fk</td></tr>
+<tr><td><code>cari_grup_kodu</code></td><td><a href="CARI_HESAP_GRUPLARI.html"><code>CARI_HESAP_GRUPLARI</code></a></td><td>crg_kod = cari_grup_kodu</td></tr>
+<tr><td><code>cari_bolge_kodu</code></td><td><a href="CARI_HESAP_BOLGELERI.html"><code>CARI_HESAP_BOLGELERI</code></a></td><td>bol_kod = cari_bolge_kodu</td></tr>
+<tr><td><code>cari_sektor_kodu</code></td><td><a href="STOK_SEKTORLERI.html"><code>STOK_SEKTORLERI</code></a></td><td>sktr_kod = cari_sektor_kodu</td></tr>
+<tr><td><code>cari_temsilci_kodu</code></td><td><a href="CARI_PERSONEL_TANIMLARI.html"><code>CARI_PERSONEL_TANIMLARI</code></a></td><td>cari_per_kod = cari_temsilci_kodu</td></tr>
+<tr><td><code>cari_Ana_cari_kodu</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = cari_Ana_cari_kodu</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="CARI_HESAP_ADRESLERI.html"><code>CARI_HESAP_ADRESLERI</code></a>, <a href="CARI_HESAP_YETKILILERI.html"><code>CARI_HESAP_YETKILILERI</code></a>, <a href="CARI_HESAP_TEMINATLARI.html"><code>CARI_HESAP_TEMINATLARI</code></a>, <a href="CARI_HESAP_HAREKETLERI.html"><code>CARI_HESAP_HAREKETLERI</code></a>, <a href="CARI_HESAP_HAREKETLERI_OZET.html"><code>CARI_HESAP_HAREKETLERI_OZET</code></a>, <a href="ODEME_EMIRLERI.html"><code>ODEME_EMIRLERI</code></a>, <a href="STOKLAR.html"><code>STOKLAR</code></a>, <a href="STOK_HAREKETLERI.html"><code>STOK_HAREKETLERI</code></a>, <a href="SATINALMA_SARTLARI.html"><code>SATINALMA_SARTLARI</code></a>, <a href="SATIS_SARTLARI.html"><code>SATIS_SARTLARI</code></a>, <a href="SIPARISLER.html"><code>SIPARISLER</code></a>, <a href="VERILEN_TEKLIFLER.html"><code>VERILEN_TEKLIFLER</code></a>, <a href="PROFORMA_SIPARISLER.html"><code>PROFORMA_SIPARISLER</code></a>, <a href="SATINALMA_TALEPLERI.html"><code>SATINALMA_TALEPLERI</code></a>, <a href="IADE_TALEPLERI.html"><code>IADE_TALEPLERI</code></a>, <a href="ALINAN_TEKLIFLER.html"><code>ALINAN_TEKLIFLER</code></a>, <a href="PROJELER.html"><code>PROJELER</code></a>, <a href="CARI_HESAPLAR_USER.html"><code>CARI_HESAPLAR_USER</code></a></p>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/01-cari-hesaplar.md#cari_hesaplar">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

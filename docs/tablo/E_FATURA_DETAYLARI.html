@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>E_FATURA_DETAYLARI tablosu: Faturanın e-fatura ve e-arşiv bilgileri | Mikro ERP</title>
+<meta name="description" content="Mikro ERP E_FATURA_DETAYLARI tablosu: Faturanın e-fatura ve e-arşiv bilgileri. 5 alanın Türkçe açıklaması ve tipi: efd_Guid, efd_uuid, efd_gib_seri, efd_gib_sira, efd_pozisyon.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/E_FATURA_DETAYLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "E_FATURA_DETAYLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/E_FATURA_DETAYLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m10">E-Belge</a></nav>
+<h1><code>E_FATURA_DETAYLARI</code> tablosu</h1>
+<p>Faturanın e-fatura ve e-arşiv bilgileri. Mikro ERP veritabanında, E-Belge modülünde yer alır.</p>
+<p>Birincil anahtar: <code>efd_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>efd_Guid</code></td><td>Kaydın anahtarı (v16 ve sonrası); v15&#x27;te yerine <code>efd_RECno</code> bulunur</td><td>uniqueidentifier</td></tr>
+<tr><td><code>efd_uuid</code></td><td>Faturanın tekil kimliği (ETTN)</td><td>nvarchar</td></tr>
+<tr><td><code>efd_gib_seri</code></td><td>e-fatura numarasının seri bölümü</td><td>nvarchar</td></tr>
+<tr><td><code>efd_gib_sira</code></td><td>e-fatura numarasının sıra bölümü</td><td>int</td></tr>
+<tr><td><code>efd_pozisyon</code></td><td>0 gönderilen, 1 gelen fatura</td><td>tinyint</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/11-e-belge.md#e_fatura_detaylari">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

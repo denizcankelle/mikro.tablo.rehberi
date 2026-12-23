@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SIPARISLER tablosu: Alınan ve verilen siparişlerin satırları; ayrı bir başlık tablosu yoktur | Mikro ERP</title>
+<meta name="description" content="Mikro ERP SIPARISLER tablosu: Alınan ve verilen siparişlerin satırları; ayrı bir başlık tablosu yoktur. 89 alanın Türkçe açıklaması ve tipi: sip_Guid, sip_firmano, sip_subeno, sip_tarih, sip_teslim_tarih, sip_tip.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/SIPARISLER.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SIPARISLER", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/SIPARISLER.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m5">Sipariş ve Teklif</a></nav>
+<h1><code>SIPARISLER</code> tablosu</h1>
+<p>Alınan ve verilen siparişlerin satırları; ayrı bir başlık tablosu yoktur. Mikro ERP veritabanında, Sipariş ve Teklif modülünde yer alır.</p>
+<p class="not">Sipariş numarası <code>sip_tip</code>, <code>sip_cins</code>, <code>sip_evrakno_seri</code> ve <code>sip_evrakno_sira</code> birlikte okunur. Kalan miktar <code>sip_miktar - sip_teslim_miktar</code> ile bulunur.</p>
+<p>Birincil anahtar: <code>sip_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>sip_Guid</code></td><td>Kaydın anahtarı (v16 ve sonrası); v15&#x27;te yerine <code>sip_RECno</code> bulunur</td><td>uniqueidentifier</td></tr>
+<tr><td><code>sip_firmano</code></td><td>Firma numarası</td><td>int</td></tr>
+<tr><td><code>sip_subeno</code></td><td>Şube numarası</td><td>int</td></tr>
+<tr><td><code>sip_tarih</code></td><td>Sipariş tarihi</td><td>datetime</td></tr>
+<tr><td><code>sip_teslim_tarih</code></td><td>Teslim tarihi</td><td>datetime</td></tr>
+<tr><td><code>sip_tip</code></td><td>0 talep (müşteriden alınan sipariş), 1 temin (satıcıya verilen sipariş)</td><td>tinyint</td></tr>
+<tr><td><code>sip_cins</code></td><td>Siparişin cinsi: 0 normal, 1 konsinye, 3 dış ticaret, 4 fason gibi</td><td>tinyint</td></tr>
+<tr><td><code>sip_evrakno_seri</code></td><td>Evrak serisi</td><td>nvarchar</td></tr>
+<tr><td><code>sip_evrakno_sira</code></td><td>Evrak sıra numarası</td><td>int</td></tr>
+<tr><td><code>sip_satirno</code></td><td>Evraktaki satır numarası; 0&#x27;dan başlar</td><td>int</td></tr>
+<tr><td><code>sip_belgeno</code></td><td>Belge numarası</td><td>nvarchar</td></tr>
+<tr><td><code>sip_belge_tarih</code></td><td>Belge tarihi</td><td>datetime</td></tr>
+<tr><td><code>sip_satici_kod</code></td><td>Satış temsilcisinin veya satın almacının kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sip_musteri_kod</code></td><td>Cari kodu; verilen siparişte satıcının kodudur</td><td>nvarchar</td></tr>
+<tr><td><code>sip_stok_kod</code></td><td>Stok kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sip_b_fiyat</code></td><td>Birim fiyat</td><td>float</td></tr>
+<tr><td><code>sip_miktar</code></td><td>Sipariş miktarı</td><td>float</td></tr>
+<tr><td><code>sip_birim_pntr</code></td><td>Evrakın girildiği birimin sırası</td><td>tinyint</td></tr>
+<tr><td><code>sip_teslim_miktar</code></td><td>Teslim edilen miktar</td><td>float</td></tr>
+<tr><td><code>sip_tutar</code></td><td>İskontolar düşülmeden önceki satır tutarı</td><td>float</td></tr>
+<tr><td><code>sip_iskonto_1</code></td><td>1. iskonto tutarı</td><td>float</td></tr>
+<tr><td><code>sip_iskonto_2</code></td><td>2. iskonto tutarı</td><td>float</td></tr>
+<tr><td><code>sip_iskonto_3</code></td><td>3. iskonto tutarı</td><td>float</td></tr>
+<tr><td><code>sip_iskonto_4</code></td><td>4. iskonto tutarı</td><td>float</td></tr>
+<tr><td><code>sip_iskonto_5</code></td><td>5. iskonto tutarı</td><td>float</td></tr>
+<tr><td><code>sip_iskonto_6</code></td><td>6. iskonto tutarı</td><td>float</td></tr>
+<tr><td><code>sip_masraf_1</code></td><td>1. masraf tutarı</td><td>float</td></tr>
+<tr><td><code>sip_masraf_2</code></td><td>2. masraf tutarı</td><td>float</td></tr>
+<tr><td><code>sip_masraf_3</code></td><td>3. masraf tutarı</td><td>float</td></tr>
+<tr><td><code>sip_masraf_4</code></td><td>4. masraf tutarı</td><td>float</td></tr>
+<tr><td><code>sip_vergi_pntr</code></td><td>Verginin sıra numarası</td><td>tinyint</td></tr>
+<tr><td><code>sip_vergi</code></td><td>KDV tutarı</td><td>float</td></tr>
+<tr><td><code>sip_masvergi_pntr</code></td><td>Masrafa uygulanan verginin sıra numarası</td><td>tinyint</td></tr>
+<tr><td><code>sip_masvergi</code></td><td>Masrafın KDV tutarı</td><td>float</td></tr>
+<tr><td><code>sip_opno</code></td><td>Ödeme planı numarası veya vade bilgisi</td><td>int</td></tr>
+<tr><td><code>sip_aciklama</code></td><td>Açıklama</td><td>nvarchar</td></tr>
+<tr><td><code>sip_aciklama2</code></td><td>İkinci açıklama</td><td>nvarchar</td></tr>
+<tr><td><code>sip_depono</code></td><td>Depo numarası</td><td>int</td></tr>
+<tr><td><code>sip_OnaylayanKulNo</code></td><td>Onaylayan kullanıcının numarası; 0 ise onaylanmamıştır</td><td>int</td></tr>
+<tr><td><code>sip_vergisiz_fl</code></td><td>KDV uygulanmıyorsa 1</td><td>bit</td></tr>
+<tr><td><code>sip_kapat_fl</code></td><td>Sipariş kapatıldıysa 1; kalan miktar artık beklenmez</td><td>bit</td></tr>
+<tr><td><code>sip_promosyon_fl</code></td><td>Promosyon satırıysa 1</td><td>bit</td></tr>
+<tr><td><code>sip_cari_sormerk</code></td><td>Cari tarafının sorumluluk merkezi</td><td>nvarchar</td></tr>
+<tr><td><code>sip_stok_sormerk</code></td><td>Stok tarafının sorumluluk merkezi</td><td>nvarchar</td></tr>
+<tr><td><code>sip_cari_grupno</code></td><td>Carinin döviz grubu</td><td>tinyint</td></tr>
+<tr><td><code>sip_doviz_cinsi</code></td><td>Döviz cinsi</td><td>tinyint</td></tr>
+<tr><td><code>sip_doviz_kuru</code></td><td>Döviz kuru</td><td>float</td></tr>
+<tr><td><code>sip_alt_doviz_kuru</code></td><td>Alternatif döviz kuru</td><td>float</td></tr>
+<tr><td><code>sip_adresno</code></td><td>Sevk adresinin sıra numarası</td><td>int</td></tr>
+<tr><td><code>sip_teslimturu</code></td><td>Teslim türü kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sip_cagrilabilir_fl</code></td><td>İrsaliye veya faturaya çağrılabiliyorsa 1</td><td>bit</td></tr>
+<tr><td><code>sip_prosip_uid</code></td><td>Dönüştürüldüğü proforma siparişin anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>sip_isk1</code></td><td>1. iskontonun satırda mı evrak altında mı verildiği *</td><td>bit</td></tr>
+<tr><td><code>sip_isk2</code></td><td>2. iskontonun satırda mı evrak altında mı verildiği *</td><td>bit</td></tr>
+<tr><td><code>sip_isk3</code></td><td>3. iskontonun satırda mı evrak altında mı verildiği *</td><td>bit</td></tr>
+<tr><td><code>sip_isk4</code></td><td>4. iskontonun satırda mı evrak altında mı verildiği *</td><td>bit</td></tr>
+<tr><td><code>sip_isk5</code></td><td>5. iskontonun satırda mı evrak altında mı verildiği *</td><td>bit</td></tr>
+<tr><td><code>sip_isk6</code></td><td>6. iskontonun satırda mı evrak altında mı verildiği *</td><td>bit</td></tr>
+<tr><td><code>sip_mas1</code></td><td>Birinci masrafın satırda mı evrak altında mı verildiği *</td><td>bit</td></tr>
+<tr><td><code>sip_Exp_Imp_Kodu</code></td><td>İthalat veya ihracat dosya kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sip_kar_orani</code></td><td>Kâr oranı</td><td>float</td></tr>
+<tr><td><code>sip_durumu</code></td><td>0 stoktan sevk, 1 üretilecek, 2 satın alınacak, 3 rezerve edildi</td><td>tinyint</td></tr>
+<tr><td><code>sip_stal_uid</code></td><td>Bağlı satın alma talebinin anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>sip_planlananmiktar</code></td><td>Planlanan miktar</td><td>float</td></tr>
+<tr><td><code>sip_teklif_uid</code></td><td>Dönüştürüldüğü teklifin anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>sip_parti_kodu</code></td><td>Parti kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sip_lot_no</code></td><td>Lot numarası</td><td>int</td></tr>
+<tr><td><code>sip_projekodu</code></td><td>Proje kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sip_fiyat_liste_no</code></td><td>Fiyatın alındığı listenin sıra numarası</td><td>int</td></tr>
+<tr><td><code>sip_otvtutari</code></td><td>ÖTV tutarı</td><td>float</td></tr>
+<tr><td><code>sip_paket_kod</code></td><td>Paket kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sip_Rez_uid</code></td><td>Bağlı rezervasyonun anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>sip_harekettipi</code></td><td>Satırın türü: 0 stok, 1 hizmet, 2 gider, 3 demirbaş</td><td>tinyint</td></tr>
+<tr><td><code>sip_yetkili_uid</code></td><td>Carinin yetkili kişisinin anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>sip_kapatmanedenkod</code></td><td>Kapatma nedeninin kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sip_gecerlilik_tarihi</code></td><td>Geçerlilik tarihi</td><td>datetime</td></tr>
+<tr><td><code>sip_onodeme_evrak_tip</code></td><td>Ön ödeme evrakının türü</td><td>tinyint</td></tr>
+<tr><td><code>sip_onodeme_evrak_seri</code></td><td>Ön ödeme evrakının serisi</td><td>nvarchar</td></tr>
+<tr><td><code>sip_onodeme_evrak_sira</code></td><td>Ön ödeme evrakının sıra numarası</td><td>int</td></tr>
+<tr><td><code>sip_rezervasyon_miktari</code></td><td>Rezerve edilen miktar</td><td>float</td></tr>
+<tr><td><code>sip_rezerveden_teslim_edilen</code></td><td>Rezerveden teslim edilen miktar</td><td>float</td></tr>
+<tr><td><code>sip_HareketGrupKodu1</code></td><td>Birinci hareket grup kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sip_HareketGrupKodu2</code></td><td>İkinci hareket grup kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sip_HareketGrupKodu3</code></td><td>Üçüncü hareket grup kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sip_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
+<tr><td><code>sip_create_user</code></td><td>Kaydı açan kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>sip_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>
+<tr><td><code>sip_lastup_user</code></td><td>Son değiştiren kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>sip_lastup_date</code></td><td>Son değişiklik tarihi ve saati</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>sip_stok_kod</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = sip_stok_kod ve sip_harekettipi = 0</td></tr>
+<tr><td><code>sip_stok_kod</code></td><td><a href="HIZMET_HESAPLARI.html"><code>HIZMET_HESAPLARI</code></a></td><td>hiz_kod = sip_stok_kod ve sip_harekettipi = 1</td></tr>
+<tr><td><code>sip_musteri_kod</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = sip_musteri_kod</td></tr>
+<tr><td><code>sip_satici_kod</code></td><td><a href="CARI_PERSONEL_TANIMLARI.html"><code>CARI_PERSONEL_TANIMLARI</code></a></td><td>cari_per_kod = sip_satici_kod</td></tr>
+<tr><td><code>sip_depono</code></td><td><a href="DEPOLAR.html"><code>DEPOLAR</code></a></td><td>dep_no = sip_depono</td></tr>
+<tr><td><code>sip_opno</code></td><td><a href="ODEME_PLANLARI.html"><code>ODEME_PLANLARI</code></a></td><td>odp_no = sip_opno</td></tr>
+<tr><td><code>sip_OnaylayanKulNo</code></td><td><a href="KULLANICILAR.html"><code>KULLANICILAR</code></a></td><td>User_no = sip_OnaylayanKulNo</td></tr>
+<tr><td><code>sip_teklif_uid</code></td><td><a href="VERILEN_TEKLIFLER.html"><code>VERILEN_TEKLIFLER</code></a></td><td>tkl_Guid = sip_teklif_uid</td></tr>
+<tr><td><code>sip_projekodu</code></td><td><a href="PROJELER.html"><code>PROJELER</code></a></td><td>pro_kodu = sip_projekodu</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="STOK_HAREKETLERI.html"><code>STOK_HAREKETLERI</code></a></p>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/06-siparis-ve-teklif.md#siparisler">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

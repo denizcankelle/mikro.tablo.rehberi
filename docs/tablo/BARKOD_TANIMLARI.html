@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BARKOD_TANIMLARI tablosu: Stokların barkodları; bir stokun birden çok barkodu olabilir | Mikro ERP</title>
+<meta name="description" content="Mikro ERP BARKOD_TANIMLARI tablosu: Stokların barkodları; bir stokun birden çok barkodu olabilir. 19 alanın Türkçe açıklaması ve tipi: bar_Guid, bar_kodu, bar_stokkodu, bar_partikodu, bar_lotno, bar_serino_veya_bagkodu.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/BARKOD_TANIMLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "BARKOD_TANIMLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/BARKOD_TANIMLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m2">Stok Kartları</a></nav>
+<h1><code>BARKOD_TANIMLARI</code> tablosu</h1>
+<p>Stokların barkodları; bir stokun birden çok barkodu olabilir. Mikro ERP veritabanında, Stok Kartları modülünde yer alır.</p>
+<p>Birincil anahtar: <code>bar_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>bar_Guid</code></td><td>Kaydın anahtarı (v16 ve sonrası); v15&#x27;te yerine <code>bar_RECno</code> bulunur</td><td>uniqueidentifier</td></tr>
+<tr><td><code>bar_kodu</code></td><td>Barkod</td><td>nvarchar</td></tr>
+<tr><td><code>bar_stokkodu</code></td><td>Barkodun ait olduğu stok</td><td>nvarchar</td></tr>
+<tr><td><code>bar_partikodu</code></td><td>Parti kodu</td><td>nvarchar</td></tr>
+<tr><td><code>bar_lotno</code></td><td>Lot numarası</td><td>int</td></tr>
+<tr><td><code>bar_serino_veya_bagkodu</code></td><td>Seri numarası veya bağ kodu</td><td>nvarchar</td></tr>
+<tr><td><code>bar_barkodtipi</code></td><td>Barkodun türü (EAN13, EAN8 gibi)</td><td>tinyint</td></tr>
+<tr><td><code>bar_icerigi</code></td><td>Barkodun neyi gösterdiği</td><td>tinyint</td></tr>
+<tr><td><code>bar_birimpntr</code></td><td>Barkodun ait olduğu stok biriminin sırası</td><td>tinyint</td></tr>
+<tr><td><code>bar_master</code></td><td>Stokun ana barkoduysa 1</td><td>bit</td></tr>
+<tr><td><code>bar_bedenpntr</code></td><td>Beden sırası</td><td>tinyint</td></tr>
+<tr><td><code>bar_renkpntr</code></td><td>Renk sırası</td><td>tinyint</td></tr>
+<tr><td><code>bar_baglantitipi</code></td><td>Barkodun bağlandığı kaydın türü</td><td>tinyint</td></tr>
+<tr><td><code>bar_asortitanimkodu</code></td><td>Asorti tanımının kodu</td><td>nvarchar</td></tr>
+<tr><td><code>bar_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
+<tr><td><code>bar_create_user</code></td><td>Kaydı açan kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>bar_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>
+<tr><td><code>bar_lastup_user</code></td><td>Son değiştiren kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>bar_lastup_date</code></td><td>Son değişiklik tarihi ve saati</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>bar_stokkodu</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = bar_stokkodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/03-stok-kartlari.md#barkod_tanimlari">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

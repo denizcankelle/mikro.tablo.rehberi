@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CARI_HESAP_ADRESLERI tablosu: Carilerin fatura, sevk ve diğer adresleri; bir carinin birden çok adresi olabilir | Mikro ERP</title>
+<meta name="description" content="Mikro ERP CARI_HESAP_ADRESLERI tablosu: Carilerin fatura, sevk ve diğer adresleri; bir carinin birden çok adresi olabilir. 35 alanın Türkçe açıklaması ve tipi: adr_Guid, adr_cari_kod, adr_adres_no, adr_aprint_fl, adr_cadde, adr_mahalle.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/CARI_HESAP_ADRESLERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CARI_HESAP_ADRESLERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/CARI_HESAP_ADRESLERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m0">Cari Hesaplar</a></nav>
+<h1><code>CARI_HESAP_ADRESLERI</code> tablosu</h1>
+<p>Carilerin fatura, sevk ve diğer adresleri; bir carinin birden çok adresi olabilir. Mikro ERP veritabanında, Cari Hesaplar modülünde yer alır.</p>
+<p class="not">Fatura adresi için <code>adr_adres_no = cari_fatura_adres_no</code>, sevk adresi için <code>cari_sevk_adres_no</code> kullanılır.</p>
+<p>Birincil anahtar: <code>adr_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>adr_Guid</code></td><td>Kaydın anahtarı (v16 ve sonrası); v15&#x27;te yerine <code>adr_RECno</code> bulunur</td><td>uniqueidentifier</td></tr>
+<tr><td><code>adr_cari_kod</code></td><td>Adresin ait olduğu cari</td><td>nvarchar</td></tr>
+<tr><td><code>adr_adres_no</code></td><td>Cari içindeki adres sıra numarası</td><td>int</td></tr>
+<tr><td><code>adr_aprint_fl</code></td><td>Adres etiketi basılacaksa 1</td><td>bit</td></tr>
+<tr><td><code>adr_cadde</code></td><td>Cadde</td><td>nvarchar</td></tr>
+<tr><td><code>adr_mahalle</code></td><td>Mahalle</td><td>nvarchar</td></tr>
+<tr><td><code>adr_sokak</code></td><td>Sokak</td><td>nvarchar</td></tr>
+<tr><td><code>adr_Semt</code></td><td>Semt</td><td>nvarchar</td></tr>
+<tr><td><code>adr_Apt_No</code></td><td>Apartman numarası</td><td>nvarchar</td></tr>
+<tr><td><code>adr_Daire_No</code></td><td>Daire numarası</td><td>nvarchar</td></tr>
+<tr><td><code>adr_posta_kodu</code></td><td>Posta kodu</td><td>nvarchar</td></tr>
+<tr><td><code>adr_ilce</code></td><td>İlçe</td><td>nvarchar</td></tr>
+<tr><td><code>adr_il</code></td><td>İl</td><td>nvarchar</td></tr>
+<tr><td><code>adr_ulke</code></td><td>Ülke</td><td>nvarchar</td></tr>
+<tr><td><code>adr_Adres_kodu</code></td><td>Adres kodu</td><td>nvarchar</td></tr>
+<tr><td><code>adr_tel_ulke_kodu</code></td><td>Telefon ülke kodu</td><td>nvarchar</td></tr>
+<tr><td><code>adr_tel_bolge_kodu</code></td><td>Telefon alan kodu</td><td>nvarchar</td></tr>
+<tr><td><code>adr_tel_no1</code></td><td>Birinci telefon numarası</td><td>nvarchar</td></tr>
+<tr><td><code>adr_tel_no2</code></td><td>İkinci telefon numarası</td><td>nvarchar</td></tr>
+<tr><td><code>adr_tel_faxno</code></td><td>Faks numarası</td><td>nvarchar</td></tr>
+<tr><td><code>adr_tel_modem</code></td><td>Modem telefonu</td><td>nvarchar</td></tr>
+<tr><td><code>adr_yon_kodu</code></td><td>Adrese giden rota veya yön kodu</td><td>nvarchar</td></tr>
+<tr><td><code>adr_uzaklik_kodu</code></td><td>Uzaklık bilgisi</td><td>smallint</td></tr>
+<tr><td><code>adr_temsilci_kodu</code></td><td>Bu adrese bakan temsilcinin kodu</td><td>nvarchar</td></tr>
+<tr><td><code>adr_ziyarethaftasi</code></td><td>Ziyaretin yapılacağı hafta</td><td>tinyint</td></tr>
+<tr><td><code>adr_ziyaretgunu</code></td><td>Ziyaret günü</td><td>float</td></tr>
+<tr><td><code>adr_gps_enlem</code></td><td>Adresin enlemi</td><td>float</td></tr>
+<tr><td><code>adr_gps_boylam</code></td><td>Adresin boylamı</td><td>float</td></tr>
+<tr><td><code>adr_efatura_alias</code></td><td>Bu adresin e-fatura posta kutusu etiketi</td><td>nvarchar</td></tr>
+<tr><td><code>adr_eirsaliye_alias</code></td><td>Bu adresin e-irsaliye posta kutusu etiketi</td><td>nvarchar</td></tr>
+<tr><td><code>adr_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
+<tr><td><code>adr_create_user</code></td><td>Kaydı açan kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>adr_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>
+<tr><td><code>adr_lastup_user</code></td><td>Son değiştiren kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>adr_lastup_date</code></td><td>Son değişiklik tarihi ve saati</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>adr_cari_kod</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = adr_cari_kod</td></tr>
+<tr><td><code>adr_temsilci_kodu</code></td><td><a href="CARI_PERSONEL_TANIMLARI.html"><code>CARI_PERSONEL_TANIMLARI</code></a></td><td>cari_per_kod = adr_temsilci_kodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/01-cari-hesaplar.md#cari_hesap_adresleri">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

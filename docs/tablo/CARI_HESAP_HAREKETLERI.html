@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CARI_HESAP_HAREKETLERI tablosu: Cari, kasa, banka, hizmet ve masraf hesaplarının bütün hareketleri: fatura başlıkları, tahsilat, tediye, dekont, çek ve senet işlemleri | Mikro ERP</title>
+<meta name="description" content="Mikro ERP CARI_HESAP_HAREKETLERI tablosu: Cari, kasa, banka, hizmet ve masraf hesaplarının bütün hareketleri: fatura başlıkları, tahsilat, tediye, dekont, çek ve senet işlemleri. 90 alanın Türkçe açıklaması ve tipi: cha_Guid, cha_firmano, cha_subeno, cha_evrak_tip, cha_evrakno_seri, cha_evrakno_sira.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/CARI_HESAP_HAREKETLERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CARI_HESAP_HAREKETLERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/CARI_HESAP_HAREKETLERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m1">Cari Hareketler ve Ödeme</a></nav>
+<h1><code>CARI_HESAP_HAREKETLERI</code> tablosu</h1>
+<p>Cari, kasa, banka, hizmet ve masraf hesaplarının bütün hareketleri: fatura başlıkları, tahsilat, tediye, dekont, çek ve senet işlemleri. Mikro ERP veritabanında, Cari Hareketler ve Ödeme modülünde yer alır.</p>
+<p class="not">Kapalı (peşin) faturada <code>cha_kod</code> kasa ya da banka kodudur, müşteri <code>cha_ciro_cari_kodu</code> alanındadır. Cari bakiyesi alırken <code>cha_cari_cins = 0</code> koşulu unutulmamalıdır.</p>
+<p class="not">Stoklu faturada mal satırları <code>STOK_HAREKETLERI</code> tablosundadır; başlık ile satır <code>sth_fat_uid = cha_Guid</code> ile bağlanır.</p>
+<p>Birincil anahtar: <code>cha_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>cha_Guid</code></td><td>Kaydın anahtarı (v16 ve sonrası); v15&#x27;te yerine <code>cha_RECno</code> bulunur</td><td>uniqueidentifier</td></tr>
+<tr><td><code>cha_firmano</code></td><td>Firma numarası</td><td>int</td></tr>
+<tr><td><code>cha_subeno</code></td><td>Şube numarası</td><td>int</td></tr>
+<tr><td><code>cha_evrak_tip</code></td><td>Evrakın türü: 0 alış faturası, 1 tahsilat makbuzu, 63 satış faturası, 64 tediye makbuzu gibi</td><td>tinyint</td></tr>
+<tr><td><code>cha_evrakno_seri</code></td><td>Evrak serisi</td><td>nvarchar</td></tr>
+<tr><td><code>cha_evrakno_sira</code></td><td>Evrak sıra numarası</td><td>int</td></tr>
+<tr><td><code>cha_satir_no</code></td><td>Evraktaki satır numarası; 0&#x27;dan başlar</td><td>int</td></tr>
+<tr><td><code>cha_tarihi</code></td><td>Hareket tarihi</td><td>datetime</td></tr>
+<tr><td><code>cha_tip</code></td><td>0 borç, 1 alacak</td><td>tinyint</td></tr>
+<tr><td><code>cha_cinsi</code></td><td>Hareketin cinsi: 0 nakit, 1 müşteri çeki, 5 dekont, 6 toptan fatura gibi</td><td>tinyint</td></tr>
+<tr><td><code>cha_normal_Iade</code></td><td>0 normal, 1 iade</td><td>tinyint</td></tr>
+<tr><td><code>cha_tpoz</code></td><td>0 açık (carinin hesabına işlenen), 1 kapalı (peşin, karşı hesaba işlenen)</td><td>tinyint</td></tr>
+<tr><td><code>cha_ticaret_turu</code></td><td>Yurt içi, ihraç kayıtlı veya yurt dışı ticaret ayrımı</td><td>tinyint</td></tr>
+<tr><td><code>cha_belge_no</code></td><td>Kağıt belge ya da e-belge numarası</td><td>nvarchar</td></tr>
+<tr><td><code>cha_belge_tarih</code></td><td>Belge tarihi</td><td>datetime</td></tr>
+<tr><td><code>cha_aciklama</code></td><td>Açıklama</td><td>nvarchar</td></tr>
+<tr><td><code>cha_satici_kodu</code></td><td>Satıcı (temsilci) kodu</td><td>nvarchar</td></tr>
+<tr><td><code>cha_EXIMkodu</code></td><td>İthalat veya ihracat dosya kodu</td><td>nvarchar</td></tr>
+<tr><td><code>cha_projekodu</code></td><td>Proje kodu</td><td>nvarchar</td></tr>
+<tr><td><code>cha_yat_tes_kodu</code></td><td>Yatırım teşvik belgesi kodu</td><td>nvarchar</td></tr>
+<tr><td><code>cha_cari_cins</code></td><td>cha_kod alanının neyin kodu olduğu: 0 cari, 2 banka, 3 hizmet, 4 kasa, 5 gider gibi</td><td>tinyint</td></tr>
+<tr><td><code>cha_kod</code></td><td>Hareketin işlendiği hesabın kodu; türünü cha_cari_cins belirler</td><td>nvarchar</td></tr>
+<tr><td><code>cha_ciro_cari_kodu</code></td><td>Kapalı faturada veya çek cirosunda asıl carinin kodu</td><td>nvarchar</td></tr>
+<tr><td><code>cha_d_cins</code></td><td>Hareketin döviz cinsi</td><td>tinyint</td></tr>
+<tr><td><code>cha_d_kur</code></td><td>Hareket dövizinin ana dövize çevrim kuru</td><td>float</td></tr>
+<tr><td><code>cha_altd_kur</code></td><td>Alternatif döviz kuru</td><td>float</td></tr>
+<tr><td><code>cha_grupno</code></td><td>Carinin hangi döviz hesabına işlendiği</td><td>tinyint</td></tr>
+<tr><td><code>cha_srmrkkodu</code></td><td>Sorumluluk merkezi kodu</td><td>nvarchar</td></tr>
+<tr><td><code>cha_kasa_hizmet</code></td><td>Karşı hesabın cinsi; kodları cha_cari_cins ile aynıdır</td><td>tinyint</td></tr>
+<tr><td><code>cha_kasa_hizkod</code></td><td>Karşı hesabın kodu (kasa, banka, hizmet, masraf)</td><td>nvarchar</td></tr>
+<tr><td><code>cha_karsidcinsi</code></td><td>Karşı hesabın döviz cinsi</td><td>tinyint</td></tr>
+<tr><td><code>cha_karsid_kur</code></td><td>Karşı hesabın döviz kuru</td><td>float</td></tr>
+<tr><td><code>cha_karsidgrupno</code></td><td>Karşı hesabın döviz grubu numarası</td><td>tinyint</td></tr>
+<tr><td><code>cha_karsisrmrkkodu</code></td><td>Karşı hesabın sorumluluk merkezi</td><td>nvarchar</td></tr>
+<tr><td><code>cha_miktari</code></td><td>Hizmet faturasında miktar</td><td>float</td></tr>
+<tr><td><code>cha_meblag</code></td><td>Hareketin toplam tutarı, hareket dövizi cinsinden</td><td>float</td></tr>
+<tr><td><code>cha_aratoplam</code></td><td>İskonto ve vergi öncesi ara toplam</td><td>float</td></tr>
+<tr><td><code>cha_vade</code></td><td>Vade: YYYYMMDD biçiminde tarih ya da eksi işaretli gün sayısı</td><td>int</td></tr>
+<tr><td><code>cha_Vade_Farki_Yuz</code></td><td>Vade farkı yüzdesi</td><td>float</td></tr>
+<tr><td><code>cha_ft_iskonto1</code></td><td>1. fatura iskontosunun tutarı</td><td>float</td></tr>
+<tr><td><code>cha_ft_iskonto2</code></td><td>2. fatura iskontosunun tutarı</td><td>float</td></tr>
+<tr><td><code>cha_ft_iskonto3</code></td><td>3. fatura iskontosunun tutarı</td><td>float</td></tr>
+<tr><td><code>cha_ft_iskonto4</code></td><td>4. fatura iskontosunun tutarı</td><td>float</td></tr>
+<tr><td><code>cha_ft_iskonto5</code></td><td>5. fatura iskontosunun tutarı</td><td>float</td></tr>
+<tr><td><code>cha_ft_iskonto6</code></td><td>6. fatura iskontosunun tutarı</td><td>float</td></tr>
+<tr><td><code>cha_ft_masraf1</code></td><td>1. fatura masrafının tutarı</td><td>float</td></tr>
+<tr><td><code>cha_ft_masraf2</code></td><td>2. fatura masrafının tutarı</td><td>float</td></tr>
+<tr><td><code>cha_ft_masraf3</code></td><td>3. fatura masrafının tutarı</td><td>float</td></tr>
+<tr><td><code>cha_ft_masraf4</code></td><td>4. fatura masrafının tutarı</td><td>float</td></tr>
+<tr><td><code>cha_yuvarlama</code></td><td>Yuvarlama tutarı</td><td>float</td></tr>
+<tr><td><code>cha_stopaj</code></td><td>Stopaj tutarı</td><td>float</td></tr>
+<tr><td><code>cha_savsandesfonu</code></td><td>Savunma sanayii destekleme fonu tutarı</td><td>float</td></tr>
+<tr><td><code>cha_avansmak_damgapul</code></td><td>Avans makbuzu damga pulu tutarı</td><td>float</td></tr>
+<tr><td><code>cha_vergipntr</code></td><td>Hizmet hareketinde verginin sıra numarası</td><td>tinyint</td></tr>
+<tr><td><code>cha_vergi1</code></td><td>1. vergi sırasına düşen KDV tutarı</td><td>float</td></tr>
+<tr><td><code>cha_vergi2</code></td><td>2. vergi sırasına düşen KDV tutarı</td><td>float</td></tr>
+<tr><td><code>cha_vergi3</code></td><td>3. vergi sırasına düşen KDV tutarı</td><td>float</td></tr>
+<tr><td><code>cha_vergi4</code></td><td>4. vergi sırasına düşen KDV tutarı</td><td>float</td></tr>
+<tr><td><code>cha_vergi5</code></td><td>5. vergi sırasına düşen KDV tutarı</td><td>float</td></tr>
+<tr><td><code>cha_vergi6</code></td><td>6. vergi sırasına düşen KDV tutarı</td><td>float</td></tr>
+<tr><td><code>cha_vergi7</code></td><td>7. vergi sırasına düşen KDV tutarı</td><td>float</td></tr>
+<tr><td><code>cha_vergi8</code></td><td>8. vergi sırasına düşen KDV tutarı</td><td>float</td></tr>
+<tr><td><code>cha_vergi9</code></td><td>9. vergi sırasına düşen KDV tutarı</td><td>float</td></tr>
+<tr><td><code>cha_vergi10</code></td><td>10. vergi sırasına düşen KDV tutarı</td><td>float</td></tr>
+<tr><td><code>cha_vergisiz_fl</code></td><td>KDV uygulanmıyorsa 1</td><td>bit</td></tr>
+<tr><td><code>cha_otvtutari</code></td><td>ÖTV tutarı</td><td>float</td></tr>
+<tr><td><code>cha_oivtutari</code></td><td>Özel iletişim vergisi tutarı</td><td>float</td></tr>
+<tr><td><code>cha_fis_tarih</code></td><td>Aktarıldığı muhasebe fişinin tarihi</td><td>datetime</td></tr>
+<tr><td><code>cha_fis_sirano</code></td><td>Aktarıldığı muhasebe fişinin sıra numarası; 0 ise aktarılmamıştır</td><td>int</td></tr>
+<tr><td><code>cha_trefno</code></td><td>Çek, senet, havale veya kart işleminin referans numarası</td><td>nvarchar</td></tr>
+<tr><td><code>cha_sntck_poz</code></td><td>İşlem sonrasında çek veya senedin pozisyonu</td><td>tinyint</td></tr>
+<tr><td><code>cha_reftarihi</code></td><td>Referans tarihi</td><td>datetime</td></tr>
+<tr><td><code>cha_istisnakodu</code></td><td>KDV istisna kodu</td><td>tinyint</td></tr>
+<tr><td><code>cha_pos_hareketi</code></td><td>Hareketin satış noktasından gelip gelmediği</td><td>tinyint</td></tr>
+<tr><td><code>cha_e_islem_turu</code></td><td>e-belge işlem türü</td><td>tinyint</td></tr>
+<tr><td><code>cha_fatura_belge_turu</code></td><td>Fatura belgesinin türü</td><td>tinyint</td></tr>
+<tr><td><code>cha_tevkifat_toplam</code></td><td>Toplam tevkifat tutarı</td><td>float</td></tr>
+<tr><td><code>cha_ebelge_cinsi</code></td><td>e-belgenin cinsi</td><td>tinyint</td></tr>
+<tr><td><code>cha_uuid</code></td><td>e-belgenin tekil kimliği (ETTN)</td><td>nvarchar</td></tr>
+<tr><td><code>cha_sip_uid</code></td><td>Bağlı siparişin anahtarı (v16 ve sonrası)</td><td>uniqueidentifier</td></tr>
+<tr><td><code>cha_sip_recid_recno</code></td><td>Bağlı siparişin numarası (yalnızca v15)</td><td>int</td></tr>
+<tr><td><code>cha_RECno</code></td><td>Kaydın satır numarası (yalnızca v15)</td><td>int</td></tr>
+<tr><td><code>cha_RECid_DBCno</code></td><td>Kaydın açıldığı veritabanının numarası (yalnızca v15)</td><td>smallint</td></tr>
+<tr><td><code>cha_RECid_RECno</code></td><td>Kaydın açıldığı veritabanındaki satır numarası (yalnızca v15)</td><td>int</td></tr>
+<tr><td><code>cha_sip_recid_dbcno</code></td><td>Bağlı siparişin veritabanı numarası (yalnızca v15)</td><td>smallint</td></tr>
+<tr><td><code>cha_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
+<tr><td><code>cha_create_user</code></td><td>Kaydı açan kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>cha_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>
+<tr><td><code>cha_lastup_user</code></td><td>Son değiştiren kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>cha_lastup_date</code></td><td>Son değişiklik tarihi ve saati</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>cha_kod</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = cha_kod ve cha_cari_cins = 0</td></tr>
+<tr><td><code>cha_kod</code></td><td><a href="BANKALAR.html"><code>BANKALAR</code></a></td><td>ban_kod = cha_kod ve cha_cari_cins = 2</td></tr>
+<tr><td><code>cha_kod</code></td><td><a href="HIZMET_HESAPLARI.html"><code>HIZMET_HESAPLARI</code></a></td><td>hiz_kod = cha_kod ve cha_cari_cins = 3</td></tr>
+<tr><td><code>cha_kod</code></td><td><a href="KASALAR.html"><code>KASALAR</code></a></td><td>kas_kod = cha_kod ve cha_cari_cins = 4</td></tr>
+<tr><td><code>cha_kasa_hizkod</code></td><td><a href="KASALAR.html"><code>KASALAR</code></a></td><td>kas_kod = cha_kasa_hizkod ve cha_kasa_hizmet = 4</td></tr>
+<tr><td><code>cha_kasa_hizkod</code></td><td><a href="BANKALAR.html"><code>BANKALAR</code></a></td><td>ban_kod = cha_kasa_hizkod ve cha_kasa_hizmet = 2</td></tr>
+<tr><td><code>cha_satici_kodu</code></td><td><a href="CARI_PERSONEL_TANIMLARI.html"><code>CARI_PERSONEL_TANIMLARI</code></a></td><td>cari_per_kod = cha_satici_kodu</td></tr>
+<tr><td><code>cha_trefno</code></td><td><a href="ODEME_EMIRLERI.html"><code>ODEME_EMIRLERI</code></a></td><td>sck_refno = cha_trefno</td></tr>
+<tr><td><code>cha_srmrkkodu</code></td><td><a href="SORUMLULUK_MERKEZLERI.html"><code>SORUMLULUK_MERKEZLERI</code></a></td><td>som_kod = cha_srmrkkodu</td></tr>
+<tr><td><code>cha_projekodu</code></td><td><a href="PROJELER.html"><code>PROJELER</code></a></td><td>pro_kodu = cha_projekodu</td></tr>
+<tr><td><code>cha_ciro_cari_kodu</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = cha_ciro_cari_kodu</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="CARI_HESAP_HAREKETLERI_EK.html"><code>CARI_HESAP_HAREKETLERI_EK</code></a>, <a href="CARI_HAREKET_BORC_ALACAK_ESLEME.html"><code>CARI_HAREKET_BORC_ALACAK_ESLEME</code></a>, <a href="STOK_HAREKETLERI.html"><code>STOK_HAREKETLERI</code></a></p>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/02-cari-hareketler.md#cari_hesap_hareketleri">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

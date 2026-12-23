@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CARI_HAREKET_BORC_ALACAK_ESLEME tablosu: Borç hareketleriyle onları kapatan alacak hareketlerinin eşleştirilmesi | Mikro ERP</title>
+<meta name="description" content="Mikro ERP CARI_HAREKET_BORC_ALACAK_ESLEME tablosu: Borç hareketleriyle onları kapatan alacak hareketlerinin eşleştirilmesi. 11 alanın Türkçe açıklaması ve tipi: chk_Guid, chk_Borc_uid, chk_Alc_uid, chk_Tutar, chk_OrjBorcTutar, chk_OrjAlacakTutar.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/CARI_HAREKET_BORC_ALACAK_ESLEME.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CARI_HAREKET_BORC_ALACAK_ESLEME", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/CARI_HAREKET_BORC_ALACAK_ESLEME.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m1">Cari Hareketler ve Ödeme</a></nav>
+<h1><code>CARI_HAREKET_BORC_ALACAK_ESLEME</code> tablosu</h1>
+<p>Borç hareketleriyle onları kapatan alacak hareketlerinin eşleştirilmesi. Mikro ERP veritabanında, Cari Hareketler ve Ödeme modülünde yer alır.</p>
+<p>Birincil anahtar: <code>chk_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>chk_Guid</code></td><td>Kaydın anahtarı (v16 ve sonrası); v15&#x27;te yerine <code>chk_RECno</code> bulunur</td><td>uniqueidentifier</td></tr>
+<tr><td><code>chk_Borc_uid</code></td><td>Eşleştirilen borç hareketinin anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>chk_Alc_uid</code></td><td>Eşleştirilen alacak hareketinin anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>chk_Tutar</code></td><td>Eşleştirilen tutar</td><td>float</td></tr>
+<tr><td><code>chk_OrjBorcTutar</code></td><td>Borç hareketinin dövizi cinsinden tutar</td><td>float</td></tr>
+<tr><td><code>chk_OrjAlacakTutar</code></td><td>Alacak hareketinin dövizi cinsinden tutar</td><td>float</td></tr>
+<tr><td><code>chk_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
+<tr><td><code>chk_create_user</code></td><td>Kaydı açan kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>chk_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>
+<tr><td><code>chk_lastup_user</code></td><td>Son değiştiren kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>chk_lastup_date</code></td><td>Son değişiklik tarihi ve saati</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>chk_Borc_uid</code></td><td><a href="CARI_HESAP_HAREKETLERI.html"><code>CARI_HESAP_HAREKETLERI</code></a></td><td>cha_Guid = chk_Borc_uid</td></tr>
+<tr><td><code>chk_Alc_uid</code></td><td><a href="CARI_HESAP_HAREKETLERI.html"><code>CARI_HESAP_HAREKETLERI</code></a></td><td>cha_Guid = chk_Alc_uid</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/02-cari-hareketler.md#cari_hareket_borc_alacak_esleme">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>
