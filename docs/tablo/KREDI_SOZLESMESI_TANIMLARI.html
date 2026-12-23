@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>KREDI_SOZLESMESI_TANIMLARI tablosu: Banka kredisi sözleşmeleri | Mikro ERP</title>
-<meta name="description" content="Mikro ERP KREDI_SOZLESMESI_TANIMLARI tablosu: Banka kredisi sözleşmeleri. 4 alanın Türkçe açıklaması ve tipi: krsoz_kodu, krsoz_sozbankakodu, krsoz_kreditutari, krsoz_iptal.">
+<meta name="description" content="Mikro ERP KREDI_SOZLESMESI_TANIMLARI tablosu: Banka kredisi sözleşmeleri. 28 alanın Türkçe açıklaması ve tipi: krsoz_kodu, krsoz_sozbankakodu, krsoz_kreditutari, krsoz_aciklama, krsoz_firmano, krsoz_subeno.">
 <link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/KREDI_SOZLESMESI_TANIMLARI.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/KREDI_SOZLESMESI_TANIMLARI.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/KREDI_SOZLESMESI_TANIMLARI.html">
@@ -22,6 +22,30 @@
 <tr><td><code>krsoz_kodu</code></td><td>Sözleşme kodu</td><td>nvarchar</td></tr>
 <tr><td><code>krsoz_sozbankakodu</code></td><td>Kredinin alındığı banka</td><td>nvarchar</td></tr>
 <tr><td><code>krsoz_kreditutari</code></td><td>Kredi tutarı</td><td>float</td></tr>
+<tr><td><code>krsoz_aciklama</code></td><td>Sözleşmenin açıklaması</td><td>nvarchar</td></tr>
+<tr><td><code>krsoz_firmano</code></td><td>Firma numarası</td><td>int</td></tr>
+<tr><td><code>krsoz_subeno</code></td><td>Şube numarası</td><td>int</td></tr>
+<tr><td><code>krsoz_dovizcinsi</code></td><td>Kredinin döviz cinsi</td><td>tinyint</td></tr>
+<tr><td><code>krsoz_tipi</code></td><td>Kredi tipi *</td><td>tinyint</td></tr>
+<tr><td><code>krsoz_kullanimtarihi</code></td><td>Kredinin kullanım tarihi</td><td>datetime</td></tr>
+<tr><td><code>krsoz_kapanistarihi</code></td><td>Kredinin kapanış tarihi</td><td>datetime</td></tr>
+<tr><td><code>krsoz_taksitsayisi</code></td><td>Taksit sayısı</td><td>smallint</td></tr>
+<tr><td><code>krsoz_taksitaraligi</code></td><td>Taksitler arasındaki süre</td><td>smallint</td></tr>
+<tr><td><code>krsoz_taksittipi</code></td><td>Taksit tipi *</td><td>tinyint</td></tr>
+<tr><td><code>krsoz_faiztipi</code></td><td>Faiz tipi *</td><td>tinyint</td></tr>
+<tr><td><code>krsoz_faizorani</code></td><td>Faiz oranı</td><td>float</td></tr>
+<tr><td><code>krsoz_faiztutari</code></td><td>Toplam faiz tutarı</td><td>float</td></tr>
+<tr><td><code>krsoz_bmsvorani</code></td><td>BSMV oranı</td><td>float</td></tr>
+<tr><td><code>krsoz_kkdforani</code></td><td>KKDF oranı</td><td>float</td></tr>
+<tr><td><code>krsoz_alinanucret</code></td><td>Bankanın aldığı ücret</td><td>float</td></tr>
+<tr><td><code>krsoz_anaparamuhkodu</code></td><td>Anapara hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>krsoz_uvanaparamuhkodu</code></td><td>Uzun vadeli anapara hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>krsoz_faizmuhkodu</code></td><td>Faiz gideri hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>krsoz_bsmvmuhkodu</code></td><td>BSMV hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>krsoz_kkdfmuhkodu</code></td><td>KKDF hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>krsoz_ucretmuhkodu</code></td><td>Banka ücreti hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>krsoz_ftgecerliliktarihi1 … krsoz_ftgecerliliktarihi20</code></td><td>Değişken faizde oranların geçerlilik tarihleri</td><td>datetime</td></tr>
+<tr><td><code>krsoz_ftfaizorani1 … krsoz_ftfaizorani20</code></td><td>Değişken faizde bu tarihlerin faiz oranları</td><td>float</td></tr>
 <tr><td><code>krsoz_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>

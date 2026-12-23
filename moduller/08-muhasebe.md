@@ -1,14 +1,16 @@
 # Muhasebe Modülü
 
-[← Ana sayfa](../README.md) · 5 tablo
+[← Ana sayfa](../README.md) · 7 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
 | [`MUHASEBE_HESAP_PLANI`](#muhasebe_hesap_plani) | Hesap planı | 20 |
 | [`MUHASEBE_FISLERI`](#muhasebe_fisleri) | Muhasebe fişlerinin satırları; ayrı bir başlık tablosu yoktur | 33 |
 | [`MUHASEBE_FIS_DETAYLARI`](#muhasebe_fis_detaylari) | Muhasebe fişi satırlarının e-defter ve belge ayrıntıları | 17 |
-| [`SORUMLULUK_MERKEZLERI`](#sorumluluk_merkezleri) | Sorumluluk (maliyet) merkezleri | 3 |
+| [`SORUMLULUK_MERKEZLERI`](#sorumluluk_merkezleri) | Sorumluluk (maliyet) merkezleri | 7 |
 | [`PROJELER`](#projeler) | Proje kartları | 19 |
+| [`MUHASEBE_HESAP_GRUPLARI`](#muhasebe_hesap_gruplari) | Muhasebe hesap grupları | 8 |
+| [`MUHASEBE_FIS_GRUBU_TANIMLARI`](#muhasebe_fis_grubu_tanimlari) | Muhasebe fişi grupları | 8 |
 
 ## MUHASEBE_HESAP_PLANI
 
@@ -75,7 +77,7 @@ Muhasebe fişlerinin satırları; ayrı bir başlık tablosu yoktur
 | `fis_tic_belgeno` | nvarchar |  | Fişi oluşturan evrakın belge numarası |
 | `fis_tic_belgetarihi` | datetime |  | Fişi oluşturan evrakın belge tarihi |
 | `fis_yevmiye_no` | int |  | Yevmiye numarası |
-| `fis_katagori` | tinyint |  | Fişin kategorisi |
+| `fis_katagori` | smallint |  | Fişin kategorisi |
 | `fis_evrak_DBCno` | smallint |  | Fişi oluşturan evrakın veritabanı numarası |
 | `fis_fmahsup_tipi` | tinyint |  | Mahsup fişinin alt türü |
 | `fis_grupkodu` | nvarchar |  | Fiş grubu kodu |
@@ -138,6 +140,10 @@ Sorumluluk (maliyet) merkezleri
 | `som_Guid` | uniqueidentifier |  | Kaydın anahtarı (v16 ve sonrası); v15'te yerine `som_RECno` bulunur |
 | `som_kod` | nvarchar |  | Sorumluluk merkezi kodu |
 | `som_isim` | nvarchar |  | Sorumluluk merkezi adı |
+| `som_tipi` | tinyint |  | Sorumluluk merkezinin tipi * |
+| `som_DagAnahKodu` | nvarchar |  | Dağıtım anahtarı kodu |
+| `som_MuhArtikeli` | nvarchar |  | Muhasebe hesap koduna eklenen artikel |
+| `som_satis_fiyat_liste_no` | int |  | Kullanılacak satış fiyat listesi |
 
 ## PROJELER
 
@@ -175,3 +181,41 @@ Proje kartları
 |---|---|---|
 | `pro_musterikodu` | [`CARI_HESAPLAR`](01-cari-hesaplar.md#cari_hesaplar) | cari_kod = pro_musterikodu |
 | `pro_sormerkodu` | [`SORUMLULUK_MERKEZLERI`](#sorumluluk_merkezleri) | som_kod = pro_sormerkodu |
+
+## MUHASEBE_HESAP_GRUPLARI
+
+Muhasebe hesap grupları
+
+**Birincil anahtar:** `mhg_Guid`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `mhg_Guid` | uniqueidentifier |  | Kaydın anahtarı (v16 ve sonrası) |
+| `mhg_kodu` | nvarchar |  | Hesap grubu kodu |
+| `mhg_aciklama` | nvarchar |  | Hesap grubunun açıklaması |
+| `mhg_iptal` | bit |  | Kayıt iptal edildiyse 1 |
+| `mhg_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
+| `mhg_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
+| `mhg_lastup_user` | smallint |  | Son değiştiren kullanıcının numarası |
+| `mhg_lastup_date` | datetime |  | Son değişiklik tarihi ve saati |
+
+## MUHASEBE_FIS_GRUBU_TANIMLARI
+
+Muhasebe fişi grupları
+
+**Birincil anahtar:** `mfg_Guid`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `mfg_Guid` | uniqueidentifier |  | Kaydın anahtarı (v16 ve sonrası) |
+| `mfg_kodu` | nvarchar |  | Fiş grubu kodu |
+| `mfg_aciklama` | nvarchar |  | Fiş grubunun açıklaması |
+| `mfg_iptal` | bit |  | Kayıt iptal edildiyse 1 |
+| `mfg_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
+| `mfg_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
+| `mfg_lastup_user` | smallint |  | Son değiştiren kullanıcının numarası |
+| `mfg_lastup_date` | datetime |  | Son değişiklik tarihi ve saati |

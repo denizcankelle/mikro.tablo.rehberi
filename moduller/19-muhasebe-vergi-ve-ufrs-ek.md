@@ -1,6 +1,6 @@
 # Muhasebe, Vergi ve UFRS Ek Tabloları Modülü
 
-[← Ana sayfa](../README.md) · 37 tablo
+[← Ana sayfa](../README.md) · 32 tablo
 
 Bu tabloların yalnızca adı herkese açık bir listede görüldü; açıklamaları adlarına bakılarak yazıldı ve `*` ile işaretlendi. Alanları [şema sorgusuyla](../dogrulama/README.md) kendi veritabanınızdan alabilirsiniz.
 
@@ -24,14 +24,9 @@ Bu tabloların yalnızca adı herkese açık bir listede görüldü; açıklamal
 | [`FAYDALI_OMUR_KODLARI`](#faydali_omur_kodlari) | Demirbaş faydalı ömür kodları * | - |
 | [`ATIK_MUHASEBE_GRUPLARI`](#atik_muhasebe_gruplari) | Atık muhasebe grupları * | - |
 | [`ICRA_DAIRELERI`](#icra_daireleri) | İcra daireleri * | - |
-| [`FIRMA_TEMSILCILERI`](#firma_temsilcileri) | Firma temsilcileri * | - |
-| [`FIRMA_MALIYIL_BILGILERI`](#firma_maliyil_bilgileri) | Firmanın mali yıl bilgileri * | - |
-| [`FIRMA_MALIYIL_BEYANNAME_PARAMETRELERI`](#firma_maliyil_beyanname_parametreleri) | Mali yılın beyanname parametreleri * | - |
 | [`FIRMA_MALIYIL_ISLETME_TANIMLARI`](#firma_maliyil_isletme_tanimlari) | Mali yılın işletme defteri tanımları * | - |
-| [`FIRMA_MALIYIL_URETIM_PARAMETRELERI`](#firma_maliyil_uretim_parametreleri) | Mali yılın üretim parametreleri * | - |
 | [`ISLETME_HAREKET_DETAYI`](#isletme_hareket_detayi) | İşletme defteri hareketlerinin ayrıntıları * | - |
 | [`IHRACAAT_KREDILERI`](#ihracaat_kredileri) | İhracat kredileri * | - |
-| [`FINANSAL_SOZLESME_TAKSITLERI`](#finansal_sozlesme_taksitleri) | Finansal sözleşme taksitleri * | - |
 | [`HIZMET_ALIS_SOZLESMELERI`](#hizmet_alis_sozlesmeleri) | Hizmet alış sözleşmeleri * | - |
 | [`YATIRIM_TESVIK_DETAYLARI`](#yatirim_tesvik_detaylari) | Yatırım teşvik belgesi ayrıntıları * | - |
 | [`TASARRUF_TESVIK_OZETLERI`](#tasarruf_tesvik_ozetleri) | Tasarruf teşvik özetleri * | - |
@@ -116,25 +111,9 @@ Atık muhasebe grupları *
 
 İcra daireleri *
 
-## FIRMA_TEMSILCILERI
-
-Firma temsilcileri *
-
-## FIRMA_MALIYIL_BILGILERI
-
-Firmanın mali yıl bilgileri *
-
-## FIRMA_MALIYIL_BEYANNAME_PARAMETRELERI
-
-Mali yılın beyanname parametreleri *
-
 ## FIRMA_MALIYIL_ISLETME_TANIMLARI
 
 Mali yılın işletme defteri tanımları *
-
-## FIRMA_MALIYIL_URETIM_PARAMETRELERI
-
-Mali yılın üretim parametreleri *
 
 ## ISLETME_HAREKET_DETAYI
 
@@ -143,10 +122,6 @@ Mali yılın üretim parametreleri *
 ## IHRACAAT_KREDILERI
 
 İhracat kredileri *
-
-## FINANSAL_SOZLESME_TAKSITLERI
-
-Finansal sözleşme taksitleri *
 
 ## HIZMET_ALIS_SOZLESMELERI
 

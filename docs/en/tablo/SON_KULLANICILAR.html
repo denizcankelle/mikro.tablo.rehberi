@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SON_KULLANICILAR table: End users of the product | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table SON_KULLANICILAR: End users of the product. Descriptions and types of its 27 fields: tuk_Guid, tuk_kodu, tuk_ismi, tuk_Adr1_Cadde, tuk_Adr1_mahalle, tuk_Adr1_Sokak.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/SON_KULLANICILAR.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/SON_KULLANICILAR.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/SON_KULLANICILAR.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SON_KULLANICILAR", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/SON_KULLANICILAR.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m11">Foreign Trade, Service and Maintenance</a></nav>
+<h1><code>SON_KULLANICILAR</code> table</h1>
+<p>End users of the product. Part of the Foreign Trade, Service and Maintenance module in the Mikro ERP database.</p>
+<p class="not">The second address and phone have the same fields, starting with <code>tuk_Adr2_</code> and <code>tuk_Tel2_</code>.</p>
+<p>Primary key: <code>tuk_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>tuk_Guid</code></td><td>Record key (v16 and later)</td><td>uniqueidentifier</td></tr>
+<tr><td><code>tuk_kodu</code></td><td>End user code</td><td>nvarchar</td></tr>
+<tr><td><code>tuk_ismi</code></td><td>End user name</td><td>nvarchar</td></tr>
+<tr><td><code>tuk_Adr1_Cadde</code></td><td>Street of the first address</td><td>nvarchar</td></tr>
+<tr><td><code>tuk_Adr1_mahalle</code></td><td>Neighborhood of the first address</td><td>nvarchar</td></tr>
+<tr><td><code>tuk_Adr1_Sokak</code></td><td>Side street of the first address</td><td>nvarchar</td></tr>
+<tr><td><code>tuk_Adr1_Postakodu</code></td><td>Postal code of the first address</td><td>nvarchar</td></tr>
+<tr><td><code>tuk_Adr1_Ilce</code></td><td>District of the first address</td><td>nvarchar</td></tr>
+<tr><td><code>tuk_Adr1_Il</code></td><td>Province of the first address</td><td>nvarchar</td></tr>
+<tr><td><code>tuk_Adr1_Ulke</code></td><td>Country of the first address</td><td>nvarchar</td></tr>
+<tr><td><code>tuk_Tel1_Ulkekod</code></td><td>Country code of the first phone</td><td>nvarchar</td></tr>
+<tr><td><code>tuk_Tel1_Bolgekod</code></td><td>Area code of the first phone</td><td>nvarchar</td></tr>
+<tr><td><code>tuk_Tel1_TelNo1</code></td><td>First telephone number</td><td>nvarchar</td></tr>
+<tr><td><code>tuk_yetkili1 … tuk_yetkili2</code></td><td>Contact persons</td><td>nvarchar</td></tr>
+<tr><td><code>tuk_ceptel1 … tuk_ceptel2</code></td><td>Mobile phones</td><td>nvarchar</td></tr>
+<tr><td><code>tuk_email1 … tuk_email2</code></td><td>Email addresses</td><td>nvarchar</td></tr>
+<tr><td><code>tuk_GrpKodu</code></td><td>Group code</td><td>nvarchar</td></tr>
+<tr><td><code>tuk_MuhKodu</code></td><td>G/L account</td><td>nvarchar</td></tr>
+<tr><td><code>tuk_cari_kodu</code></td><td>Account the end user is linked to</td><td>nvarchar</td></tr>
+<tr><td><code>tuk_sektor_kodu</code></td><td>Sector code</td><td>nvarchar</td></tr>
+<tr><td><code>tuk_bolge_kodu</code></td><td>Region code</td><td>nvarchar</td></tr>
+<tr><td><code>tuk_kilitli_flg</code></td><td>1 if the record is locked</td><td>bit</td></tr>
+<tr><td><code>tuk_iptal</code></td><td>1 if the record is canceled</td><td>bit</td></tr>
+<tr><td><code>tuk_create_user</code></td><td>Number of the user who created the record</td><td>smallint</td></tr>
+<tr><td><code>tuk_create_date</code></td><td>Date and time the record was created</td><td>datetime</td></tr>
+<tr><td><code>tuk_lastup_user</code></td><td>Number of the user who last changed the record</td><td>smallint</td></tr>
+<tr><td><code>tuk_lastup_date</code></td><td>Date and time of the last change</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>tuk_cari_kodu</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = tuk_cari_kodu</td></tr>
+<tr><td><code>tuk_bolge_kodu</code></td><td><a href="CARI_HESAP_BOLGELERI.html"><code>CARI_HESAP_BOLGELERI</code></a></td><td>bol_kod = tuk_bolge_kodu</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="STOK_SERINO_TANIMLARI.html"><code>STOK_SERINO_TANIMLARI</code></a></p>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/12-dis-ticaret-ve-servis.md#son_kullanicilar">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/SON_KULLANICILAR.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

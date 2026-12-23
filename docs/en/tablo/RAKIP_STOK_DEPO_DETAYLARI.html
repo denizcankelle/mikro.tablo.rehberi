@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RAKIP_STOK_DEPO_DETAYLARI table: Details of competitor items by warehouse | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table RAKIP_STOK_DEPO_DETAYLARI: Details of competitor items by warehouse. Descriptions and types of its 14 fields: rsdp_Guid, rsdp_depo_kod, rsdp_depo_no, rsdp_kar_orani, rsdp_satisfiat, rsdp_fiat_doviz.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/RAKIP_STOK_DEPO_DETAYLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/RAKIP_STOK_DEPO_DETAYLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/RAKIP_STOK_DEPO_DETAYLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "RAKIP_STOK_DEPO_DETAYLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/RAKIP_STOK_DEPO_DETAYLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m2">Stock Cards</a></nav>
+<h1><code>RAKIP_STOK_DEPO_DETAYLARI</code> table</h1>
+<p>Details of competitor items by warehouse. Part of the Stock Cards module in the Mikro ERP database.</p>
+<p>Primary key: <code>rsdp_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>rsdp_Guid</code></td><td>Record key (v16 and later)</td><td>uniqueidentifier</td></tr>
+<tr><td><code>rsdp_depo_kod</code></td><td>Code of the competitor item *</td><td>nvarchar</td></tr>
+<tr><td><code>rsdp_depo_no</code></td><td>Warehouse number</td><td>int</td></tr>
+<tr><td><code>rsdp_kar_orani</code></td><td>Profit margin</td><td>float</td></tr>
+<tr><td><code>rsdp_satisfiat</code></td><td>Sales price in the warehouse</td><td>float</td></tr>
+<tr><td><code>rsdp_fiat_doviz</code></td><td>Currency of the price</td><td>tinyint</td></tr>
+<tr><td><code>rsdp_fiat_opno</code></td><td>Payment plan number of the price</td><td>int</td></tr>
+<tr><td><code>rsdp_fiat_isk_kod</code></td><td>Discount code applied to the price</td><td>nvarchar</td></tr>
+<tr><td><code>rsdp_kdvdahil</code></td><td>1 if the price includes VAT</td><td>bit</td></tr>
+<tr><td><code>rsdp_iptal</code></td><td>1 if the record is canceled</td><td>bit</td></tr>
+<tr><td><code>rsdp_create_user</code></td><td>Number of the user who created the record</td><td>smallint</td></tr>
+<tr><td><code>rsdp_create_date</code></td><td>Date and time the record was created</td><td>datetime</td></tr>
+<tr><td><code>rsdp_lastup_user</code></td><td>Number of the user who last changed the record</td><td>smallint</td></tr>
+<tr><td><code>rsdp_lastup_date</code></td><td>Date and time of the last change</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>rsdp_depo_no</code></td><td><a href="DEPOLAR.html"><code>DEPOLAR</code></a></td><td>dep_no = rsdp_depo_no</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/03-stok-kartlari.md#rakip_stok_depo_detaylari">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/RAKIP_STOK_DEPO_DETAYLARI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

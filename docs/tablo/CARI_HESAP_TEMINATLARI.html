@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CARI_HESAP_TEMINATLARI tablosu: Carilerden alınan veya verilen teminatlar | Mikro ERP</title>
-<meta name="description" content="Mikro ERP CARI_HESAP_TEMINATLARI tablosu: Carilerden alınan veya verilen teminatlar. 4 alanın Türkçe açıklaması ve tipi: ct_carikodu, ct_tutari, ct_vade, ct_iptal.">
+<meta name="description" content="Mikro ERP CARI_HESAP_TEMINATLARI tablosu: Carilerden alınan veya verilen teminatlar. 11 alanın Türkçe açıklaması ve tipi: ct_carikodu, ct_tutari, ct_vade, ct_DovizCinsi, ct_icerigi, ct_GirisTarihi.">
 <link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/CARI_HESAP_TEMINATLARI.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/CARI_HESAP_TEMINATLARI.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/CARI_HESAP_TEMINATLARI.html">
@@ -22,6 +22,13 @@
 <tr><td><code>ct_carikodu</code></td><td>Teminatın ait olduğu cari</td><td>nvarchar</td></tr>
 <tr><td><code>ct_tutari</code></td><td>Teminat tutarı</td><td>float</td></tr>
 <tr><td><code>ct_vade</code></td><td>Teminatın geçerlilik bitişi</td><td>datetime</td></tr>
+<tr><td><code>ct_DovizCinsi</code></td><td>Teminatın döviz cinsi</td><td>tinyint</td></tr>
+<tr><td><code>ct_icerigi</code></td><td>Teminatın türü *</td><td>tinyint</td></tr>
+<tr><td><code>ct_GirisTarihi</code></td><td>Teminatın giriş tarihi</td><td>datetime</td></tr>
+<tr><td><code>ct_GecerliFirma</code></td><td>Teminatın geçerli olduğu firma</td><td>int</td></tr>
+<tr><td><code>ct_srmrkkodu</code></td><td>Sorumluluk merkezi kodu</td><td>nvarchar</td></tr>
+<tr><td><code>ct_bgevrakno_seri</code></td><td>Bağlı evrakın serisi</td><td>nvarchar</td></tr>
+<tr><td><code>ct_bgevrakno_sira</code></td><td>Bağlı evrakın sıra numarası</td><td>int</td></tr>
 <tr><td><code>ct_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>

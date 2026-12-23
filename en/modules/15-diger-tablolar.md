@@ -1,42 +1,30 @@
 # Other Tables Without Field Lists
 
-[← Home](../README.md) · [Türkçe](../../moduller/15-diger-tablolar.md) · 98 tables
+[← Home](../README.md) · [Türkçe](../../moduller/15-diger-tablolar.md) · 81 tables
 
 | Table | Description |
 |---|---|
 | [`ODEME_LISTESI`](#odeme_listesi) | Prepared payment lists |
 | [`ODEME_TANIMLARI`](#odeme_tanimlari) | Payment type definitions |
 | [`ODEME_EMRI_ACILISLARI`](#odeme_emri_acilislari) | Opening checks and promissory notes entered at the start of use |
-| [`CARI_HESAP_SOZLESMELERI`](#cari_hesap_sozlesmeleri) | Contracts made with accounts |
-| [`CARI_HESAP_TASIT_PLAKALARI`](#cari_hesap_tasit_plakalari) | Vehicle license plates of accounts |
-| [`CARI_MUSTAHSIL_TANIMLARI`](#cari_mustahsil_tanimlari) | Additional information for producer (müstahsil) accounts |
 | [`CARI_HAREKETLER_SATIS_MALIYETLERI`](#cari_hareketler_satis_maliyetleri) | Cost of sales allocated to account transactions |
 | [`STOK_BIRIMLERI`](#stok_birimleri) | Unit name definitions |
-| [`STOK_ALTERNATIFLERI`](#stok_alternatifleri) | Items that can substitute for another item |
-| [`STOK_PRIM_TANIMLARI`](#stok_prim_tanimlari) | Sales commission definitions |
 | [`BARKOD_ETIKET_TANIMLARI`](#barkod_etiket_tanimlari) | Barcode label designs |
-| [`ASORTI_TANIMLARI`](#asorti_tanimlari) | Assortment (color and size distribution) definitions |
 | [`RAF_ADRESLERI`](#raf_adresleri) | Shelf addresses within the warehouse |
 | [`KONSINYE_HAREKETLERI`](#konsinye_hareketleri) | Movements of goods given and received on consignment |
 | [`STOK_REZERVASYONLARI`](#stok_rezervasyonlari) | Stock reserved for orders |
 | [`TAMAMLAYICI_STOKLAR`](#tamamlayici_stoklar) | Items suggested together with another item |
-| [`RAKIP_STOKLAR`](#rakip_stoklar) | Monitored competitor products |
 | [`PROMOSYON_TANIMLARI`](#promosyon_tanimlari) | Promotion definitions |
 | [`SIPARIS_ESLEME`](#siparis_esleme) | Matching of orders with each other and with other records |
 | [`SIPARISLER_OZET`](#siparisler_ozet) | Order totals summarized by period |
 | [`TEKLIF_TANIMLARI`](#teklif_tanimlari) | Definitions for quotation headers |
 | [`KAPAMA_NEDENLERI_TANIMLARI`](#kapama_nedenleri_tanimlari) | Reasons for closing orders and quotations |
-| [`TESLIM_TURLERI`](#teslim_turleri) | Delivery terms definitions |
-| [`KREDI_KARTLARI`](#kredi_kartlari) | Credit card records |
 | [`FIRMA_KREDI_KARTI_TANIMLARI`](#firma_kredi_karti_tanimlari) | The company's own credit cards |
 | [`BUTCELENEN_NAKIT_AKIS`](#butcelenen_nakit_akis) | Cash flow budget |
 | [`NAKIT_AKIS_TABLOSU`](#nakit_akis_tablosu) | Cash flow statement definition |
-| [`FINANSAL_SOZLESMELER`](#finansal_sozlesmeler) | Finance leases and similar contracts |
 | [`YEREL_BANKA_KODLARI`](#yerel_banka_kodlari) | Bank and branch codes |
 | [`HESAP_OZETI_ISLEM_KODLARI`](#hesap_ozeti_islem_kodlari) | Transaction codes used when importing bank statements |
 | [`MUHASEBE_FISLERI_OZET`](#muhasebe_fisleri_ozet) | Accounting slip totals summarized by period |
-| [`MUHASEBE_HESAP_GRUPLARI`](#muhasebe_hesap_gruplari) | G/L account groups |
-| [`MUHASEBE_FIS_GRUBU_TANIMLARI`](#muhasebe_fis_grubu_tanimlari) | Accounting slip groups |
 | [`MALI_TABLOLAR`](#mali_tablolar) | Definitions of financial statements such as the balance sheet and income statement |
 | [`ENFLASYON_ENDEKSLERI`](#enflasyon_endeksleri) | Indices used for inflation adjustment |
 | [`E_DEFTER_HAREKETLERI`](#e_defter_hareketleri) | E-ledger submission records |
@@ -59,18 +47,13 @@
 | [`HIZMET_MASRAF_TIPLERI`](#hizmet_masraf_tipleri) | Service and expense type definitions |
 | [`HIZMET_MASRAF_GRUPLARI`](#hizmet_masraf_gruplari) | Service and expense groups |
 | [`HIZMET_SATIS_SOZLESMELERI`](#hizmet_satis_sozlesmeleri) | Service sales contracts |
-| [`DONEMLERE_YAYILAN_HIZMETLER`](#donemlere_yayilan_hizmetler) | Income and expenses spread over future periods |
 | [`DAGITIM_ANAHTARI_TANIMLARI`](#dagitim_anahtari_tanimlari) | Expense allocation keys |
-| [`DEMIRBAS_GRUPLARI`](#demirbas_gruplari) | Fixed asset groups |
-| [`DEMIRBAS_MALIYIL_TANIMLARI`](#demirbas_maliyil_tanimlari) | Value and depreciation of fixed assets by fiscal year |
 | [`ZIMMET_YERLERI`](#zimmet_yerleri) | Locations of fixed assets assigned to custody |
 | [`E_FATURA_ISLEMLERI`](#e_fatura_islemleri) | Records of e-invoice sending and receiving operations |
 | [`E_FATURA_TANIMLARI`](#e_fatura_tanimlari) | Company settings for e-invoice use |
 | [`GTIP_TANIMLARI`](#gtip_tanimlari) | Customs tariff (GTIP) number definitions |
-| [`ITHALAT_MUHASEBE_GRUPLARI`](#ithalat_muhasebe_gruplari) | Import accounting groups |
 | [`YATIRIM_TESVIKLERI`](#yatirim_tesvikleri) | Investment incentive certificates |
 | [`DIIB_TANIMLARI`](#diib_tanimlari) | Inward processing permits |
-| [`SON_KULLANICILAR`](#son_kullanicilar) | End users of the product |
 | [`SERVIS_HAREKETLERI`](#servis_hareketleri) | Technical service records |
 | [`SERVIS_ISEMIRLERI`](#servis_isemirleri) | Technical service work orders |
 | [`ZIYARET_HAREKETLERI`](#ziyaret_hareketleri) | Customer visit records |
@@ -115,18 +98,6 @@ Payment type definitions
 
 Opening checks and promissory notes entered at the start of use
 
-## CARI_HESAP_SOZLESMELERI
-
-Contracts made with accounts
-
-## CARI_HESAP_TASIT_PLAKALARI
-
-Vehicle license plates of accounts
-
-## CARI_MUSTAHSIL_TANIMLARI
-
-Additional information for producer (müstahsil) accounts
-
 ## CARI_HAREKETLER_SATIS_MALIYETLERI
 
 Cost of sales allocated to account transactions
@@ -135,21 +106,9 @@ Cost of sales allocated to account transactions
 
 Unit name definitions
 
-## STOK_ALTERNATIFLERI
-
-Items that can substitute for another item
-
-## STOK_PRIM_TANIMLARI
-
-Sales commission definitions
-
 ## BARKOD_ETIKET_TANIMLARI
 
 Barcode label designs
-
-## ASORTI_TANIMLARI
-
-Assortment (color and size distribution) definitions
 
 ## RAF_ADRESLERI
 
@@ -166,10 +125,6 @@ Stock reserved for orders
 ## TAMAMLAYICI_STOKLAR
 
 Items suggested together with another item
-
-## RAKIP_STOKLAR
-
-Monitored competitor products
 
 ## PROMOSYON_TANIMLARI
 
@@ -191,14 +146,6 @@ Definitions for quotation headers
 
 Reasons for closing orders and quotations
 
-## TESLIM_TURLERI
-
-Delivery terms definitions
-
-## KREDI_KARTLARI
-
-Credit card records
-
 ## FIRMA_KREDI_KARTI_TANIMLARI
 
 The company's own credit cards
@@ -211,10 +158,6 @@ Cash flow budget
 
 Cash flow statement definition
 
-## FINANSAL_SOZLESMELER
-
-Finance leases and similar contracts
-
 ## YEREL_BANKA_KODLARI
 
 Bank and branch codes
@@ -226,14 +169,6 @@ Transaction codes used when importing bank statements
 ## MUHASEBE_FISLERI_OZET
 
 Accounting slip totals summarized by period
-
-## MUHASEBE_HESAP_GRUPLARI
-
-G/L account groups
-
-## MUHASEBE_FIS_GRUBU_TANIMLARI
-
-Accounting slip groups
 
 ## MALI_TABLOLAR
 
@@ -323,21 +258,9 @@ Service and expense groups
 
 Service sales contracts
 
-## DONEMLERE_YAYILAN_HIZMETLER
-
-Income and expenses spread over future periods
-
 ## DAGITIM_ANAHTARI_TANIMLARI
 
 Expense allocation keys
-
-## DEMIRBAS_GRUPLARI
-
-Fixed asset groups
-
-## DEMIRBAS_MALIYIL_TANIMLARI
-
-Value and depreciation of fixed assets by fiscal year
 
 ## ZIMMET_YERLERI
 
@@ -355,10 +278,6 @@ Company settings for e-invoice use
 
 Customs tariff (GTIP) number definitions
 
-## ITHALAT_MUHASEBE_GRUPLARI
-
-Import accounting groups
-
 ## YATIRIM_TESVIKLERI
 
 Investment incentive certificates
@@ -366,10 +285,6 @@ Investment incentive certificates
 ## DIIB_TANIMLARI
 
 Inward processing permits
-
-## SON_KULLANICILAR
-
-End users of the product
 
 ## SERVIS_HAREKETLERI
 

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>STOK_HAREKETLERI_EK tablosu: Stok hareketinin ek bilgileri; ana kayda anahtarla bağlanır | Mikro ERP</title>
-<meta name="description" content="Mikro ERP STOK_HAREKETLERI_EK tablosu: Stok hareketinin ek bilgileri; ana kayda anahtarla bağlanır. 7 alanın Türkçe açıklaması ve tipi: sthek_Guid, sthek_related_uid, sthek_iptal, sthek_create_user, sthek_create_date, sthek_lastup_user.">
+<meta name="description" content="Mikro ERP STOK_HAREKETLERI_EK tablosu: Stok hareketinin ek bilgileri; ana kayda anahtarla bağlanır. 18 alanın Türkçe açıklaması ve tipi: sthek_Guid, sthek_related_uid, sth_iade_evrak_seri, sth_iade_evrak_sira, sth_fiyfark_esas_evrak_seri, sth_fiyfark_esas_evrak_sira.">
 <link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/STOK_HAREKETLERI_EK.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/STOK_HAREKETLERI_EK.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/STOK_HAREKETLERI_EK.html">
@@ -22,6 +22,17 @@
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>sthek_Guid</code></td><td>Kaydın anahtarı (v16 ve sonrası); v15&#x27;te yerine <code>sthek_RECno</code> bulunur</td><td>uniqueidentifier</td></tr>
 <tr><td><code>sthek_related_uid</code></td><td>Ait olduğu stok hareketinin anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>sth_iade_evrak_seri</code></td><td>İade edilen evrakın serisi</td><td>nvarchar</td></tr>
+<tr><td><code>sth_iade_evrak_sira</code></td><td>İade edilen evrakın sıra numarası</td><td>int</td></tr>
+<tr><td><code>sth_fiyfark_esas_evrak_seri</code></td><td>Fiyat farkı faturasının ait olduğu evrakın serisi</td><td>nvarchar</td></tr>
+<tr><td><code>sth_fiyfark_esas_evrak_sira</code></td><td>Fiyat farkı faturasının ait olduğu evrakın sıra numarası</td><td>int</td></tr>
+<tr><td><code>sth_fiyfark_esas_satir_no</code></td><td>Fiyat farkı faturasının ait olduğu evrak satırı</td><td>int</td></tr>
+<tr><td><code>sth_istisna</code></td><td>KDV istisna kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sth_otv_tevkifat_tutari</code></td><td>ÖTV tevkifatı tutarı</td><td>float</td></tr>
+<tr><td><code>sth_mensey_ulke_kodu</code></td><td>Menşe ülkenin kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sth_vardiya_tarihi</code></td><td>Vardiya tarihi</td><td>datetime</td></tr>
+<tr><td><code>sth_vardiya_no</code></td><td>Vardiya numarası</td><td>tinyint</td></tr>
+<tr><td><code>sth_hks_kunye_no</code></td><td>Hal kayıt sistemi künye numarası</td><td>nvarchar</td></tr>
 <tr><td><code>sthek_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
 <tr><td><code>sthek_create_user</code></td><td>Kaydı açan kullanıcının numarası</td><td>smallint</td></tr>
 <tr><td><code>sthek_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>

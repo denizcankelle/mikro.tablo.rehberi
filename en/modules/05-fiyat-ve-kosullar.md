@@ -1,6 +1,6 @@
 # Prices and Commercial Terms
 
-[← Home](../README.md) · [Türkçe](../../moduller/05-fiyat-ve-kosullar.md) · 7 tables
+[← Home](../README.md) · [Türkçe](../../moduller/05-fiyat-ve-kosullar.md) · 8 tables
 
 | Table | Description |
 |---|---|
@@ -11,6 +11,7 @@
 | [`SATINALMA_SARTLARI`](#satinalma_sartlari) | Purchase prices and discounts agreed with vendors |
 | [`SATIS_SARTLARI`](#satis_sartlari) | Sales prices and discounts agreed with customers |
 | [`PROMOSYON_HAREKETLERI`](#promosyon_hareketleri) | Promotions applied on documents |
+| [`STOK_PRIM_TANIMLARI`](#stok_prim_tanimlari) | Sales commission definitions |
 
 ## STOK_SATIS_FIYAT_LISTELERI
 
@@ -71,6 +72,14 @@ Sales price list definitions
 | `sfl_sontarih` | datetime |  | End date of the list |
 | `sfl_odepluygulama` | tinyint |  | How the payment plan is applied |
 | `sfl_odeplformul` | nvarchar |  | Payment plan formula |
+| `sfl_sabit_odeme_plani` | int |  | Fixed payment plan of the list |
+| `sfl_doviz_uygulama` | tinyint |  | How the currency is applied * |
+| `sfl_sabit_doviz` | tinyint |  | Fixed currency of the list |
+| `sfl_sabit_kur` | float |  | Fixed exchange rate of the list |
+| `sfl_iskonto_uygulama` | tinyint |  | How the discount is applied * |
+| `sfl_sabit_iskonto` | nvarchar |  | Fixed discount code of the list |
+| `sfl_otvdahil` | bit |  | 1 if the price includes special consumption tax |
+| `sfl_oivdahil` | bit |  | 1 if the price includes special communication tax |
 | `sfl_iptal` | bit |  | 1 if the record is canceled |
 | `sfl_create_user` | smallint |  | Number of the user who created the record |
 | `sfl_create_date` | datetime |  | Date and time the record was created |
@@ -203,6 +212,8 @@ Purchase prices and discounts agreed with vendors
 
 Sales prices and discounts agreed with customers
 
+> Discount fields go from 1 to 6 and expense fields from 1 to 4 with the same name, such as `sat_det_isk_yuzde2`.
+
 **Fields**
 
 | Field | Type | Length | Description |
@@ -212,9 +223,24 @@ Sales prices and discounts agreed with customers
 | `sat_basla_tarih` | datetime |  | Start date of the terms |
 | `sat_bitis_tarih` | datetime |  | End date of the terms |
 | `sat_brut_fiyat` | float |  | Unit price before discounts |
-| `sat_doviz_cinsi` | - |  | Currency |
+| `sat_doviz_cinsi` | tinyint |  | Currency |
 | `sat_odeme_plan` | int |  | Payment plan number |
 | `sat_depo_no` | int |  | Warehouse it applies to |
+| `sat_evrakno_seri` | nvarchar |  | Series of the sales terms document |
+| `sat_evrakno_sira` | int |  | Sequence number of the sales terms document |
+| `sat_satirno` | int |  | Document line number |
+| `sat_evrak_tarih` | datetime |  | Document date |
+| `sat_belgeno` | nvarchar |  | Document number |
+| `sat_belge_tarih` | datetime |  | Document date |
+| `sat_asgari_miktar` | float |  | Minimum quantity for the terms to apply |
+| `sat_teslimat_sure` | smallint |  | Delivery time |
+| `sat_fiyat_liste_no` | int |  | Price list number |
+| `sat_det_isk_acik1` | nvarchar |  | Description of discount 1 |
+| `sat_det_isk_uyg1` | tinyint |  | How discount 1 is applied * |
+| `sat_det_isk_yuzde1` | float |  | Percentage of discount 1 |
+| `sat_det_isk_miktar1` | float |  | Amount or quantity of discount 1 * |
+| `sat_det_mas_acik1` | nvarchar |  | Description of expense 1 |
+| `sat_det_mas_yuzde1` | float |  | Percentage of expense 1 |
 
 **Related tables**
 
@@ -236,3 +262,30 @@ Promotions applied on documents
 | `prh_sth_evraktip` | tinyint |  | Type of the document the promotion was applied to |
 | `prh_sth_evrakno_seri` | nvarchar |  | Series of the document the promotion was applied to |
 | `prh_sth_evrakno_sira` | int |  | Sequence number of the document the promotion was applied to |
+
+## STOK_PRIM_TANIMLARI
+
+Sales commission definitions
+
+**Primary key:** `prim_Guid`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `prim_Guid` | uniqueidentifier |  | Record key (v16 and later) |
+| `prim_kod` | nvarchar |  | Code of the commission definition |
+| `prim_adi` | nvarchar |  | Name of the commission definition |
+| `prim_satirno` | int |  | Line number in the definition |
+| `prim_yuzdesi` | float |  | Commission percentage |
+| `prim_min_isk` | float |  | Lowest discount for which the line applies |
+| `prim_max_isk` | float |  | Highest discount for which the line applies |
+| `prim_min_vade_sapma` | int |  | Lowest due date deviation for which the line applies |
+| `prim_max_vade_sapma` | int |  | Highest due date deviation for which the line applies |
+| `prim_hesap_sekli` | tinyint |  | How the commission is calculated * |
+| `prim_odemeye_bagli` | bit |  | 1 if the commission depends on collection |
+| `prim_iptal` | bit |  | 1 if the record is canceled |
+| `prim_create_user` | smallint |  | Number of the user who created the record |
+| `prim_create_date` | datetime |  | Date and time the record was created |
+| `prim_lastup_user` | smallint |  | Number of the user who last changed the record |
+| `prim_lastup_date` | datetime |  | Date and time of the last change |

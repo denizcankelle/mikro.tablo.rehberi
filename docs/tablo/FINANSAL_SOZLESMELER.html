@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FINANSAL_SOZLESMELER tablosu: Finansal kiralama ve benzeri sözleşmeler | Mikro ERP</title>
+<meta name="description" content="Mikro ERP FINANSAL_SOZLESMELER tablosu: Finansal kiralama ve benzeri sözleşmeler. 18 alanın Türkçe açıklaması ve tipi: FS_Guid, FS_firmano, FS_subeno, FS_sozkodu, FS_sozaciklama, FS_sozcarikodu.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/FINANSAL_SOZLESMELER.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/FINANSAL_SOZLESMELER.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/FINANSAL_SOZLESMELER.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FINANSAL_SOZLESMELER", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/FINANSAL_SOZLESMELER.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m6">Kasa, Banka ve Kredi</a></nav>
+<h1><code>FINANSAL_SOZLESMELER</code> tablosu</h1>
+<p>Finansal kiralama ve benzeri sözleşmeler. Mikro ERP veritabanında, Kasa, Banka ve Kredi modülünde yer alır.</p>
+<p>Birincil anahtar: <code>FS_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>FS_Guid</code></td><td>Kaydın anahtarı (v16 ve sonrası)</td><td>uniqueidentifier</td></tr>
+<tr><td><code>FS_firmano</code></td><td>Firma numarası</td><td>int</td></tr>
+<tr><td><code>FS_subeno</code></td><td>Şube numarası</td><td>int</td></tr>
+<tr><td><code>FS_sozkodu</code></td><td>Sözleşme kodu</td><td>nvarchar</td></tr>
+<tr><td><code>FS_sozaciklama</code></td><td>Sözleşmenin açıklaması</td><td>nvarchar</td></tr>
+<tr><td><code>FS_sozcarikodu</code></td><td>Leasing şirketinin cari kodu</td><td>nvarchar</td></tr>
+<tr><td><code>FS_KVertfingidkodu</code></td><td>Kısa vadeli ertelenmiş finansman gideri hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>FS_UVertfingidkodu</code></td><td>Uzun vadeli ertelenmiş finansman gideri hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>FS_finasmangidkodu</code></td><td>Finansman gideri hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>FS_KVfinkiraborckodu</code></td><td>Kısa vadeli finansal kiralama borcu hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>FS_UVfinkiraborckodu</code></td><td>Uzun vadeli finansal kiralama borcu hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>FS_TaksitSayisi</code></td><td>Taksit sayısı</td><td>smallint</td></tr>
+<tr><td><code>FS_dovizcinsi</code></td><td>Sözleşmenin döviz cinsi</td><td>tinyint</td></tr>
+<tr><td><code>FS_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
+<tr><td><code>FS_create_user</code></td><td>Kaydı açan kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>FS_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>
+<tr><td><code>FS_lastup_user</code></td><td>Son değiştiren kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>FS_lastup_date</code></td><td>Son değişiklik tarihi ve saati</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>FS_sozcarikodu</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = FS_sozcarikodu</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="FINANSAL_SOZLESME_TAKSITLERI.html"><code>FINANSAL_SOZLESME_TAKSITLERI</code></a></p>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/07-kasa-ve-banka.md#finansal_sozlesmeler">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/FINANSAL_SOZLESMELER.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,14 +1,11 @@
 # Human Resources and Training
 
-[← Home](../README.md) · [Türkçe](../../moduller/16-insan-kaynaklari-ve-egitim.md) · 61 tables
+[← Home](../README.md) · [Türkçe](../../moduller/16-insan-kaynaklari-ve-egitim.md) · 58 tables
 
 | Table | Description |
 |---|---|
-| [`PERSONEL_BOLUM_TANIMLARI`](#personel_bolum_tanimlari) | Employee departments * |
-| [`PERSONEL_BOLGELERI`](#personel_bolgeleri) | Regions where employees work * |
 | [`PERSONEL_CALISMA_TANIMLARI`](#personel_calisma_tanimlari) | Employee working arrangements * |
 | [`PERSONEL_IS_GRUP_TANIMLARI`](#personel_is_grup_tanimlari) | Employee work groups * |
-| [`PERSONEL_MUHASEBE_GRUPLARI`](#personel_muhasebe_gruplari) | Employee accounting groups * |
 | [`PERSONEL_EKKAZANC_TANIMLARI`](#personel_ekkazanc_tanimlari) | Additional earning types * |
 | [`PERSONEL_SOSYALYARDIM_TANIMLARI`](#personel_sosyalyardim_tanimlari) | Social benefit types * |
 | [`PERSONEL_SSK_TANIMLARI`](#personel_ssk_tanimlari) | Social security definitions for employees * |
@@ -53,7 +50,7 @@
 | [`PERSONEL_EGITIM_SINAVLARI`](#personel_egitim_sinavlari) | Exams linked to trainings * |
 | [`PERSONEL_EGITIM_YERI_TANIMLARI`](#personel_egitim_yeri_tanimlari) | Training locations * |
 | [`PERSONEL_EGITMENLERI`](#personel_egitmenleri) | Instructors * |
-| [`PERSONEL_ALINAN_EGITIMLER`](#personel_alinan_egitimler) | Trainings taken by employees * |
+| [`PERSONEL_ALINAN_EGITIMLER`](#personel_alinan_egitimler) | Trainings taken by employees |
 | [`PERSONEL_SINAV_TANIMLARI`](#personel_sinav_tanimlari) | Exam definitions * |
 | [`PERSONEL_SINAV_GRUPLARI`](#personel_sinav_gruplari) | Exam groups * |
 | [`PERSONEL_SINAV_LISTESI`](#personel_sinav_listesi) | Exam list * |
@@ -66,14 +63,6 @@
 | [`EGITIM_KONU_TANIMLARI`](#egitim_konu_tanimlari) | Training topics * |
 | [`EGITIM_DEVAM_KONTROL`](#egitim_devam_kontrol) | Training attendance records * |
 
-## PERSONEL_BOLUM_TANIMLARI
-
-Employee departments *
-
-## PERSONEL_BOLGELERI
-
-Regions where employees work *
-
 ## PERSONEL_CALISMA_TANIMLARI
 
 Employee working arrangements *
@@ -81,10 +70,6 @@ Employee working arrangements *
 ## PERSONEL_IS_GRUP_TANIMLARI
 
 Employee work groups *
-
-## PERSONEL_MUHASEBE_GRUPLARI
-
-Employee accounting groups *
 
 ## PERSONEL_EKKAZANC_TANIMLARI
 
@@ -264,7 +249,44 @@ Instructors *
 
 ## PERSONEL_ALINAN_EGITIMLER
 
-Trainings taken by employees *
+Trainings taken by employees
+
+**Primary key:** `aeg_Guid`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `aeg_Guid` | uniqueidentifier |  | Record key (v16 and later) |
+| `aeg_firmano` | int |  | Company number |
+| `aeg_subeno` | int |  | Branch number |
+| `aeg_tarih` | datetime |  | Document date |
+| `aeg_evrakno_seri` | nvarchar |  | Document series |
+| `aeg_evrakno_sira` | int |  | Document sequence number |
+| `aeg_satirno` | int |  | Document line number |
+| `aeg_egitim_kodu` | nvarchar |  | Code of the training taken |
+| `aeg_egitim_grup_kodu` | nvarchar |  | Training group code |
+| `aeg_egitim_alt_grup_kodu` | nvarchar |  | Training subgroup code |
+| `aeg_per_kodu` | nvarchar |  | Employee who took the training |
+| `aeg_durumu` | tinyint |  | Training status * |
+| `aeg_bastar` | datetime |  | Training start date |
+| `aeg_bitistar` | datetime |  | Training end date |
+| `aeg_butce` | float |  | Training budget |
+| `aeg_sinav_puan` | float |  | Exam score |
+| `aeg_Onay_puan1 … aeg_Onay_puan3` | float |  | Scores given by the approvers * |
+| `aeg_aciklama1 … aeg_aciklama3` | nvarchar |  | Notes |
+| `aeg_bagli_talep_uid` | uniqueidentifier |  | Record of the training request it is linked to |
+| `aeg_iptal` | bit |  | 1 if the record is canceled |
+| `aeg_create_user` | smallint |  | Number of the user who created the record |
+| `aeg_create_date` | datetime |  | Date and time the record was created |
+| `aeg_lastup_user` | smallint |  | Number of the user who last changed the record |
+| `aeg_lastup_date` | datetime |  | Date and time of the last change |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `aeg_per_kodu` | [`PERSONELLER`](13-personel.md#personeller) | per_kod = aeg_per_kodu |
 
 ## PERSONEL_SINAV_TANIMLARI
 

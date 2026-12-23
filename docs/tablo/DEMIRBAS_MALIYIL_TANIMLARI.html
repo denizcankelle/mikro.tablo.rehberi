@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DEMIRBAS_MALIYIL_TANIMLARI tablosu: Demirbaşın mali yıla göre değer ve amortisman bilgileri | Mikro ERP</title>
+<meta name="description" content="Mikro ERP DEMIRBAS_MALIYIL_TANIMLARI tablosu: Demirbaşın mali yıla göre değer ve amortisman bilgileri. 20 alanın Türkçe açıklaması ve tipi: amy_Guid, amy_kod, amy_maliyil, amy_dvr_miktar, amy_dvr_birikmis_amortisman, amy_dvr_birikmis_amortisman_alt.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/DEMIRBAS_MALIYIL_TANIMLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/DEMIRBAS_MALIYIL_TANIMLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/DEMIRBAS_MALIYIL_TANIMLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "DEMIRBAS_MALIYIL_TANIMLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/DEMIRBAS_MALIYIL_TANIMLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m9">Hizmet, Masraf ve Demirbaş</a></nav>
+<h1><code>DEMIRBAS_MALIYIL_TANIMLARI</code> tablosu</h1>
+<p>Demirbaşın mali yıla göre değer ve amortisman bilgileri. Mikro ERP veritabanında, Hizmet, Masraf ve Demirbaş modülünde yer alır.</p>
+<p class="not"><code>_ufrs</code> ile biten alanlar aynı değerin UFRS&#x27;ye göre olanıdır.</p>
+<p>Birincil anahtar: <code>amy_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>amy_Guid</code></td><td>Kaydın anahtarı (v16 ve sonrası)</td><td>uniqueidentifier</td></tr>
+<tr><td><code>amy_kod</code></td><td>Demirbaş kodu</td><td>nvarchar</td></tr>
+<tr><td><code>amy_maliyil</code></td><td>Mali yıl</td><td>int</td></tr>
+<tr><td><code>amy_dvr_miktar</code></td><td>Yıla devreden miktar</td><td>float</td></tr>
+<tr><td><code>amy_dvr_birikmis_amortisman</code></td><td>Devreden birikmiş amortisman, ana para birimiyle</td><td>float</td></tr>
+<tr><td><code>amy_dvr_birikmis_amortisman_alt</code></td><td>Devreden birikmiş amortisman, alternatif para birimiyle</td><td>float</td></tr>
+<tr><td><code>amy_dvr_birikmis_amortisman_orj</code></td><td>Devreden birikmiş amortisman, demirbaşın kendi para birimiyle</td><td>float</td></tr>
+<tr><td><code>amy_dvr_bil_ak_dgr</code></td><td>Devreden bilanço aktif değeri, ana para birimiyle</td><td>float</td></tr>
+<tr><td><code>amy_dvr_bil_ak_dgr_alt</code></td><td>Devreden bilanço aktif değeri, alternatif para birimiyle</td><td>float</td></tr>
+<tr><td><code>amy_dvr_bil_ak_dgr_orj</code></td><td>Devreden bilanço aktif değeri, demirbaşın kendi para birimiyle</td><td>float</td></tr>
+<tr><td><code>amy_dvr_ydf</code></td><td>Devreden yeniden değerleme fonu, ana para birimiyle</td><td>float</td></tr>
+<tr><td><code>amy_dvr_hsplanmamis_amort</code></td><td>Devreden hesaplanmamış amortisman, ana para birimiyle</td><td>float</td></tr>
+<tr><td><code>amy_yeniden_dgrlm_yok_fl1 … amy_yeniden_dgrlm_yok_fl12</code></td><td>Ay ay: o dönem yeniden değerleme yapılmayacaksa 1</td><td>bit</td></tr>
+<tr><td><code>amy_satilan_miktar1 … amy_satilan_miktar12</code></td><td>Ay ay satılan miktar</td><td>float</td></tr>
+<tr><td><code>amy_amortisman_hesaplanmasin_fl1 … amy_amortisman_hesaplanmasin_fl12</code></td><td>Ay ay: o dönem amortisman hesaplanmayacaksa 1</td><td>bit</td></tr>
+<tr><td><code>amy_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
+<tr><td><code>amy_create_user</code></td><td>Kaydı açan kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>amy_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>
+<tr><td><code>amy_lastup_user</code></td><td>Son değiştiren kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>amy_lastup_date</code></td><td>Son değişiklik tarihi ve saati</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>amy_kod</code></td><td><a href="DEMIRBASLAR.html"><code>DEMIRBASLAR</code></a></td><td>dem_kod = amy_kod</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/10-hizmet-masraf-demirbas.md#demirbas_maliyil_tanimlari">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/DEMIRBAS_MALIYIL_TANIMLARI.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

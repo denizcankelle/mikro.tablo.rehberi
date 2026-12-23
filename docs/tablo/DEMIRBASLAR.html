@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DEMIRBASLAR tablosu: Demirbaş kartları | Mikro ERP</title>
-<meta name="description" content="Mikro ERP DEMIRBASLAR tablosu: Demirbaş kartları. 2 alanın Türkçe açıklaması ve tipi: dem_kod, dem_isim.">
+<meta name="description" content="Mikro ERP DEMIRBASLAR tablosu: Demirbaş kartları. 32 alanın Türkçe açıklaması ve tipi: dem_kod, dem_isim, dem_aciklama, dem_firmano, dem_subeno, dem_grupkodu.">
 <link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/DEMIRBASLAR.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/DEMIRBASLAR.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/DEMIRBASLAR.html">
@@ -21,7 +21,46 @@
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>dem_kod</code></td><td>Demirbaş kodu</td><td>nvarchar</td></tr>
 <tr><td><code>dem_isim</code></td><td>Demirbaş adı</td><td>nvarchar</td></tr>
+<tr><td><code>dem_aciklama</code></td><td>Açıklama</td><td>nvarchar</td></tr>
+<tr><td><code>dem_firmano</code></td><td>Firma numarası</td><td>int</td></tr>
+<tr><td><code>dem_subeno</code></td><td>Şube numarası</td><td>int</td></tr>
+<tr><td><code>dem_grupkodu</code></td><td>Demirbaş grubu kodu</td><td>nvarchar</td></tr>
+<tr><td><code>dem_miktar</code></td><td>Miktar</td><td>float</td></tr>
+<tr><td><code>dem_birim</code></td><td>Birim adı</td><td>nvarchar</td></tr>
+<tr><td><code>dem_doviz_cinsi</code></td><td>Alış tutarının döviz cinsi</td><td>tinyint</td></tr>
+<tr><td><code>dem_tutar</code></td><td>Alış tutarı, ana para birimiyle</td><td>float</td></tr>
+<tr><td><code>dem_tutar_alternatif</code></td><td>Alış tutarı, alternatif para birimiyle</td><td>float</td></tr>
+<tr><td><code>dem_tutar_orjinal</code></td><td>Alış tutarı, belgenin para birimiyle</td><td>float</td></tr>
+<tr><td><code>dem_fatura_tarihi</code></td><td>Alış faturasının tarihi</td><td>datetime</td></tr>
+<tr><td><code>dem_fatura_seri</code></td><td>Alış faturasının serisi</td><td>nvarchar</td></tr>
+<tr><td><code>dem_fatura_sira</code></td><td>Alış faturasının sıra numarası</td><td>int</td></tr>
+<tr><td><code>dem_amortip</code></td><td>Amortisman yöntemi *</td><td>tinyint</td></tr>
+<tr><td><code>dem_amortoran</code></td><td>Amortisman oranı</td><td>float</td></tr>
+<tr><td><code>dem_faydaliOmur_kodu</code></td><td>Faydalı ömür kodu</td><td>nvarchar</td></tr>
+<tr><td><code>dem_kistas_fl</code></td><td>Kıst amortisman uygulanıyorsa 1</td><td>bit</td></tr>
+<tr><td><code>dem_muh_kodu</code></td><td>Demirbaşın muhasebe hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>dem_birik_amort_muh</code></td><td>Birikmiş amortisman hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>dem_amorgider_muhkod</code></td><td>Amortisman gideri hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>dem_satis_kar_muhkod</code></td><td>Demirbaş satış kârı hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>dem_satis_zarar_muhk</code></td><td>Demirbaş satış zararı hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>dem_amort_masraf_kodu</code></td><td>Amortismanın masraf kodu</td><td>nvarchar</td></tr>
+<tr><td><code>dem_zimmetyeri</code></td><td>Demirbaşın bulunduğu yer</td><td>nvarchar</td></tr>
+<tr><td><code>dem_zimmetcaripers</code></td><td>Demirbaşın zimmetli olduğu kişi</td><td>nvarchar</td></tr>
+<tr><td><code>dem_SrmmMrkKodu</code></td><td>Sorumluluk merkezi kodu</td><td>nvarchar</td></tr>
+<tr><td><code>dem_ProjeKodu</code></td><td>Proje kodu</td><td>nvarchar</td></tr>
+<tr><td><code>dem_aracplaka</code></td><td>Demirbaş araçsa plakası</td><td>nvarchar</td></tr>
+<tr><td><code>dem_ufrstutar</code></td><td>UFRS&#x27;ye göre tutar</td><td>float</td></tr>
+<tr><td><code>dem_ufrsamortoran</code></td><td>UFRS&#x27;ye göre amortisman oranı</td><td>float</td></tr>
 </tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>dem_grupkodu</code></td><td><a href="DEMIRBAS_GRUPLARI.html"><code>DEMIRBAS_GRUPLARI</code></a></td><td>grp_kod = dem_grupkodu</td></tr>
+<tr><td><code>dem_SrmmMrkKodu</code></td><td><a href="SORUMLULUK_MERKEZLERI.html"><code>SORUMLULUK_MERKEZLERI</code></a></td><td>som_kod = dem_SrmmMrkKodu</td></tr>
+<tr><td><code>dem_ProjeKodu</code></td><td><a href="PROJELER.html"><code>PROJELER</code></a></td><td>pro_kodu = dem_ProjeKodu</td></tr>
+<tr><td><code>dem_muh_kodu</code></td><td><a href="MUHASEBE_HESAP_PLANI.html"><code>MUHASEBE_HESAP_PLANI</code></a></td><td>muh_hesap_kod = dem_muh_kodu</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="DEMIRBAS_MALIYIL_TANIMLARI.html"><code>DEMIRBAS_MALIYIL_TANIMLARI</code></a></p>
 <p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/10-hizmet-masraf-demirbas.md#demirbaslar">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>

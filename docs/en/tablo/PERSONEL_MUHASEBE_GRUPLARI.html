@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PERSONEL_MUHASEBE_GRUPLARI table: Employee accounting groups | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table PERSONEL_MUHASEBE_GRUPLARI: Employee accounting groups. Descriptions and types of its 21 fields: pmg_Guid, pmg_kodu, pmg_adi, pmg_alcnetkod, pmg_alcgvkodu, pmg_alcdvkodu.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/PERSONEL_MUHASEBE_GRUPLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/PERSONEL_MUHASEBE_GRUPLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/PERSONEL_MUHASEBE_GRUPLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PERSONEL_MUHASEBE_GRUPLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/PERSONEL_MUHASEBE_GRUPLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m12">Personnel and Payroll</a></nav>
+<h1><code>PERSONEL_MUHASEBE_GRUPLARI</code> table</h1>
+<p>Employee accounting groups. Part of the Personnel and Payroll module in the Mikro ERP database.</p>
+<p class="not">The table has 316 fields; the main ones with the accounts of the payroll slip are listed. The same name ending with <code>cns</code> holds the account type and with <code>grupno</code> the group number *.</p>
+<p>Primary key: <code>pmg_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>pmg_Guid</code></td><td>Record key (v16 and later)</td><td>uniqueidentifier</td></tr>
+<tr><td><code>pmg_kodu</code></td><td>Employee accounting group code</td><td>nvarchar</td></tr>
+<tr><td><code>pmg_adi</code></td><td>Employee accounting group name</td><td>nvarchar</td></tr>
+<tr><td><code>pmg_alcnetkod</code></td><td>Credit account of the net wage payable</td><td>nvarchar</td></tr>
+<tr><td><code>pmg_alcgvkodu</code></td><td>Credit account of income tax</td><td>nvarchar</td></tr>
+<tr><td><code>pmg_alcdvkodu</code></td><td>Credit account of stamp duty</td><td>nvarchar</td></tr>
+<tr><td><code>pmg_alcsskpaykod</code></td><td>Credit account of the employee social security share</td><td>nvarchar</td></tr>
+<tr><td><code>pmg_alcsskisvhkod</code></td><td>Credit account of the employer social security share *</td><td>nvarchar</td></tr>
+<tr><td><code>pmg_alcissigperpkod</code></td><td>Credit account of the employee unemployment insurance share</td><td>nvarchar</td></tr>
+<tr><td><code>pmg_alcissigisvpkod</code></td><td>Credit account of the employer unemployment insurance share</td><td>nvarchar</td></tr>
+<tr><td><code>pmg_brcnorkaz1kod … pmg_brcnorkaz6kod</code></td><td>Debit accounts of normal earnings</td><td>nvarchar</td></tr>
+<tr><td><code>pmg_brcekkaz1kod … pmg_brcekkaz11kod</code></td><td>Debit accounts of additional earnings</td><td>nvarchar</td></tr>
+<tr><td><code>pmg_brcsosyrd1kod … pmg_brcsosyrd32kod</code></td><td>Debit accounts of social benefits</td><td>nvarchar</td></tr>
+<tr><td><code>pmg_brcsskisvgdkod</code></td><td>Employer social security expense account</td><td>nvarchar</td></tr>
+<tr><td><code>pmg_brcissigisvgkod</code></td><td>Employer unemployment insurance expense account</td><td>nvarchar</td></tr>
+<tr><td><code>pmg_ozelalacakkod1 … pmg_ozelalacakkod24</code></td><td>Credit accounts of special deductions *</td><td>nvarchar</td></tr>
+<tr><td><code>pmg_iptal</code></td><td>1 if the record is canceled</td><td>bit</td></tr>
+<tr><td><code>pmg_create_user</code></td><td>Number of the user who created the record</td><td>smallint</td></tr>
+<tr><td><code>pmg_create_date</code></td><td>Date and time the record was created</td><td>datetime</td></tr>
+<tr><td><code>pmg_lastup_user</code></td><td>Number of the user who last changed the record</td><td>smallint</td></tr>
+<tr><td><code>pmg_lastup_date</code></td><td>Date and time of the last change</td><td>datetime</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/13-personel.md#personel_muhasebe_gruplari">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PERSONEL_MUHASEBE_GRUPLARI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CIHAZ_HAREKETLERI table: Links serial-numbered items to stock movements | Mikro ERP</title>
-<meta name="description" content="Mikro ERP table CIHAZ_HAREKETLERI: Links serial-numbered items to stock movements. Descriptions and types of its 2 fields: ChHar_SeriNo, ChHar_master_uid.">
+<meta name="description" content="Mikro ERP table CIHAZ_HAREKETLERI: Links serial-numbered items to stock movements. Descriptions and types of its 5 fields: ChHar_SeriNo, ChHar_master_uid, ChHar_StokKodu, ChHar_master_tablo, ChHar_rezerve_fl.">
 <link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/CIHAZ_HAREKETLERI.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/CIHAZ_HAREKETLERI.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/CIHAZ_HAREKETLERI.html">
@@ -21,10 +21,14 @@
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>ChHar_SeriNo</code></td><td>Serial number</td><td>nvarchar</td></tr>
 <tr><td><code>ChHar_master_uid</code></td><td>Key of the stock movement it belongs to</td><td>uniqueidentifier</td></tr>
+<tr><td><code>ChHar_StokKodu</code></td><td>Stock code of the device</td><td>nvarchar</td></tr>
+<tr><td><code>ChHar_master_tablo</code></td><td>Table of the linked transaction *</td><td>tinyint</td></tr>
+<tr><td><code>ChHar_rezerve_fl</code></td><td>1 if the serial number is reserved</td><td>bit</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>ChHar_master_uid</code></td><td><a href="STOK_HAREKETLERI.html"><code>STOK_HAREKETLERI</code></a></td><td>sth_Guid = ChHar_master_uid</td></tr>
+<tr><td><code>ChHar_StokKodu</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = ChHar_StokKodu</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/12-dis-ticaret-ve-servis.md#cihaz_hareketleri">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

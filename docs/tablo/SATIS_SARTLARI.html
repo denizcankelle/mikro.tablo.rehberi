@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SATIS_SARTLARI tablosu: Müşterilerle anlaşılan satış fiyatı ve iskontolar | Mikro ERP</title>
-<meta name="description" content="Mikro ERP SATIS_SARTLARI tablosu: Müşterilerle anlaşılan satış fiyatı ve iskontolar. 8 alanın Türkçe açıklaması ve tipi: sat_stok_kod, sat_cari_kod, sat_basla_tarih, sat_bitis_tarih, sat_brut_fiyat, sat_doviz_cinsi.">
+<meta name="description" content="Mikro ERP SATIS_SARTLARI tablosu: Müşterilerle anlaşılan satış fiyatı ve iskontolar. 23 alanın Türkçe açıklaması ve tipi: sat_stok_kod, sat_cari_kod, sat_basla_tarih, sat_bitis_tarih, sat_brut_fiyat, sat_doviz_cinsi.">
 <link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/SATIS_SARTLARI.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/SATIS_SARTLARI.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/SATIS_SARTLARI.html">
@@ -17,6 +17,7 @@
 <nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m4">Fiyat ve Ticari Koşullar</a></nav>
 <h1><code>SATIS_SARTLARI</code> tablosu</h1>
 <p>Müşterilerle anlaşılan satış fiyatı ve iskontolar. Mikro ERP veritabanında, Fiyat ve Ticari Koşullar modülünde yer alır.</p>
+<p class="not">İskonto alanları 1&#x27;den 6&#x27;ya, masraf alanları 1&#x27;den 4&#x27;e kadar aynı adla sürer: <code>sat_det_isk_yuzde2</code> gibi.</p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>sat_stok_kod</code></td><td>Stok kodu</td><td>nvarchar</td></tr>
@@ -24,9 +25,24 @@
 <tr><td><code>sat_basla_tarih</code></td><td>Şartın başlangıç tarihi</td><td>datetime</td></tr>
 <tr><td><code>sat_bitis_tarih</code></td><td>Şartın bitiş tarihi</td><td>datetime</td></tr>
 <tr><td><code>sat_brut_fiyat</code></td><td>İskontosuz birim fiyat</td><td>float</td></tr>
-<tr><td><code>sat_doviz_cinsi</code></td><td>Döviz cinsi</td><td>-</td></tr>
+<tr><td><code>sat_doviz_cinsi</code></td><td>Döviz cinsi</td><td>tinyint</td></tr>
 <tr><td><code>sat_odeme_plan</code></td><td>Ödeme planı numarası</td><td>int</td></tr>
 <tr><td><code>sat_depo_no</code></td><td>Geçerli olduğu depo</td><td>int</td></tr>
+<tr><td><code>sat_evrakno_seri</code></td><td>Satış şartı evrakının serisi</td><td>nvarchar</td></tr>
+<tr><td><code>sat_evrakno_sira</code></td><td>Satış şartı evrakının sıra numarası</td><td>int</td></tr>
+<tr><td><code>sat_satirno</code></td><td>Evrak satır numarası</td><td>int</td></tr>
+<tr><td><code>sat_evrak_tarih</code></td><td>Evrak tarihi</td><td>datetime</td></tr>
+<tr><td><code>sat_belgeno</code></td><td>Belge numarası</td><td>nvarchar</td></tr>
+<tr><td><code>sat_belge_tarih</code></td><td>Belge tarihi</td><td>datetime</td></tr>
+<tr><td><code>sat_asgari_miktar</code></td><td>Şartın geçerli olduğu en az miktar</td><td>float</td></tr>
+<tr><td><code>sat_teslimat_sure</code></td><td>Teslimat süresi</td><td>smallint</td></tr>
+<tr><td><code>sat_fiyat_liste_no</code></td><td>Fiyat listesi numarası</td><td>int</td></tr>
+<tr><td><code>sat_det_isk_acik1</code></td><td>1. iskontonun açıklaması</td><td>nvarchar</td></tr>
+<tr><td><code>sat_det_isk_uyg1</code></td><td>1. iskontonun uygulama şekli *</td><td>tinyint</td></tr>
+<tr><td><code>sat_det_isk_yuzde1</code></td><td>1. iskontonun yüzdesi</td><td>float</td></tr>
+<tr><td><code>sat_det_isk_miktar1</code></td><td>1. iskontonun tutarı veya miktarı *</td><td>float</td></tr>
+<tr><td><code>sat_det_mas_acik1</code></td><td>1. masrafın açıklaması</td><td>nvarchar</td></tr>
+<tr><td><code>sat_det_mas_yuzde1</code></td><td>1. masrafın yüzdesi</td><td>float</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

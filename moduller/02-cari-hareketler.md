@@ -324,8 +324,8 @@ Borç hareketleriyle onları kapatan alacak hareketlerinin eşleştirilmesi
 | `sck_odul_katkisi_tutari` | float |  | Kart işleminde ödül katkısı tutarı |
 | `sck_servis_komisyon_tutari` | float |  | Kart işleminde komisyon tutarı |
 | `sck_kredi_karti_tipi` | tinyint |  | Kredi kartının türü |
-| `sck_taksit_sayisi` | tinyint |  | Toplam taksit sayısı |
-| `sck_kacinci_taksit` | tinyint |  | Kaçıncı taksit olduğu |
+| `sck_taksit_sayisi` | smallint |  | Toplam taksit sayısı |
+| `sck_kacinci_taksit` | smallint |  | Kaçıncı taksit olduğu |
 | `sck_uye_isyeri_no` | nvarchar |  | Üye iş yeri numarası |
 | `sck_kredi_karti_no` | nvarchar |  | Kart numarası; raporlara alınmamalıdır |
 | `sck_provizyon_kodu` | nvarchar |  | Provizyon kodu |
@@ -333,8 +333,8 @@ Borç hareketleriyle onları kapatan alacak hareketlerinin eşleştirilmesi
 | `sck_special1` | nvarchar |  | Birinci özel alan; entegrasyonlar işaret koymak için kullanır |
 | `sck_special2` | nvarchar |  | İkinci özel alan |
 | `sck_special3` | nvarchar |  | Üçüncü özel alan |
-| `sck_masraf1_isleme` | bit |  | Birinci masrafın işlenip işlenmediği |
-| `sck_masraf2_isleme` | bit |  | İkinci masrafın işlenip işlenmediği |
+| `sck_masraf1_isleme` | tinyint |  | Birinci masrafın işlenip işlenmediği |
+| `sck_masraf2_isleme` | tinyint |  | İkinci masrafın işlenip işlenmediği |
 | `sck_erken_odeme_faiz_tutari` | float |  | Kart işleminde erken ödeme faizi tutarı |
 | `sck_odul_katkisi_tutari_islendi_fl` | bit |  | Ödül katkısı işlendiyse 1 |
 | `sck_servis_komisyon_tutari_islendi_fl` | bit |  | Komisyon işlendiyse 1 |

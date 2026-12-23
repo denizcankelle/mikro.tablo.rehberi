@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>KREDI_SOZLESMESI_TAKSIT_TANIMLARI table: Installments of loan agreements | Mikro ERP</title>
-<meta name="description" content="Mikro ERP table KREDI_SOZLESMESI_TAKSIT_TANIMLARI: Installments of loan agreements. Descriptions and types of its 7 fields: krsoztaksit_sozkodu, krsoztaksit_vade, krsoztaksit_anapara, krsoztaksit_faiz, krsoztaksit_bsmv, krsoztaksit_kalananapara.">
+<meta name="description" content="Mikro ERP table KREDI_SOZLESMESI_TAKSIT_TANIMLARI: Installments of loan agreements. Descriptions and types of its 15 fields: krsoztaksit_sozkodu, krsoztaksit_vade, krsoztaksit_anapara, krsoztaksit_faiz, krsoztaksit_bsmv, krsoztaksit_kalananapara.">
 <link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/KREDI_SOZLESMESI_TAKSIT_TANIMLARI.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/KREDI_SOZLESMESI_TAKSIT_TANIMLARI.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/KREDI_SOZLESMESI_TAKSIT_TANIMLARI.html">
@@ -26,6 +26,14 @@
 <tr><td><code>krsoztaksit_bsmv</code></td><td>Banking and insurance transactions tax (BSMV) amount</td><td>float</td></tr>
 <tr><td><code>krsoztaksit_kalananapara</code></td><td>Remaining principal</td><td>float</td></tr>
 <tr><td><code>krsoztaksit_faizorani</code></td><td>Interest rate</td><td>float</td></tr>
+<tr><td><code>krsoztaksit_taksitno</code></td><td>Installment number</td><td>smallint</td></tr>
+<tr><td><code>krsoztaksit_taksit</code></td><td>Installment amount</td><td>float</td></tr>
+<tr><td><code>krsoztaksit_kkdf</code></td><td>KKDF amount</td><td>float</td></tr>
+<tr><td><code>krsoztaksit_odemeevrakseri</code></td><td>Series of the payment document</td><td>nvarchar</td></tr>
+<tr><td><code>krsoztaksit_odemeevraksira</code></td><td>Sequence number of the payment document</td><td>int</td></tr>
+<tr><td><code>krsoztaksit_odenen_ana</code></td><td>Amount paid, in the main currency</td><td>float</td></tr>
+<tr><td><code>krsoztaksit_odenen_alt</code></td><td>Amount paid, in the alternative currency</td><td>float</td></tr>
+<tr><td><code>krsoztaksit_odenen_orj</code></td><td>Amount paid, in the loan currency</td><td>float</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>

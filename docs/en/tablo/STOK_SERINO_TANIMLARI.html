@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>STOK_SERINO_TANIMLARI table: Cards of items and devices tracked by serial number | Mikro ERP</title>
-<meta name="description" content="Mikro ERP table STOK_SERINO_TANIMLARI: Cards of items and devices tracked by serial number. Descriptions and types of its 4 fields: chz_stok_kodu, chz_st_tarih, chz_st_cari_kodu, chz_st_evr_seri.">
+<meta name="description" content="Mikro ERP table STOK_SERINO_TANIMLARI: Cards of items and devices tracked by serial number. Descriptions and types of its 22 fields: chz_stok_kodu, chz_st_tarih, chz_st_cari_kodu, chz_st_evr_seri, chz_serino, chz_grup_kodu.">
 <link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/STOK_SERINO_TANIMLARI.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/STOK_SERINO_TANIMLARI.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/STOK_SERINO_TANIMLARI.html">
@@ -23,10 +23,30 @@
 <tr><td><code>chz_st_tarih</code></td><td>Sale date</td><td>datetime</td></tr>
 <tr><td><code>chz_st_cari_kodu</code></td><td>Account it was sold to</td><td>nvarchar</td></tr>
 <tr><td><code>chz_st_evr_seri</code></td><td>Series of the sales document</td><td>nvarchar</td></tr>
+<tr><td><code>chz_serino</code></td><td>Serial number</td><td>nvarchar</td></tr>
+<tr><td><code>chz_grup_kodu</code></td><td>Device group code</td><td>nvarchar</td></tr>
+<tr><td><code>chz_Tuktckodu</code></td><td>End user of the device</td><td>nvarchar</td></tr>
+<tr><td><code>chz_GrnBasTarihi</code></td><td>Warranty start date</td><td>datetime</td></tr>
+<tr><td><code>chz_GrnBitTarihi</code></td><td>Warranty end date</td><td>datetime</td></tr>
+<tr><td><code>chz_aciklama1 … chz_aciklama3</code></td><td>Notes</td><td>nvarchar</td></tr>
+<tr><td><code>chz_al_tarih</code></td><td>Purchase date</td><td>datetime</td></tr>
+<tr><td><code>chz_al_evr_seri</code></td><td>Series of the purchase document</td><td>nvarchar</td></tr>
+<tr><td><code>chz_al_evr_sira</code></td><td>Sequence number of the purchase document</td><td>int</td></tr>
+<tr><td><code>chz_al_cari_kodu</code></td><td>Account the device was bought from</td><td>nvarchar</td></tr>
+<tr><td><code>chz_st_evr_sira</code></td><td>Sequence number of the sales document</td><td>int</td></tr>
+<tr><td><code>chz_al_fiati_ana</code></td><td>Purchase price, in the main currency</td><td>float</td></tr>
+<tr><td><code>chz_st_fiati_ana</code></td><td>Sales price, in the main currency</td><td>float</td></tr>
+<tr><td><code>chz_model_yili</code></td><td>Model year</td><td>nvarchar</td></tr>
+<tr><td><code>chz_demirbas_kodu</code></td><td>Fixed asset code if the device is used as an asset</td><td>nvarchar</td></tr>
+<tr><td><code>chz_musteri_garanti_baslangic</code></td><td>Start of the warranty given to the customer</td><td>datetime</td></tr>
+<tr><td><code>chz_musteri_garanti_bitis</code></td><td>End of the warranty given to the customer</td><td>datetime</td></tr>
+<tr><td><code>chz_bakim_tarihi</code></td><td>Maintenance date</td><td>datetime</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>chz_stok_kodu</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = chz_stok_kodu</td></tr>
+<tr><td><code>chz_al_cari_kodu</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = chz_al_cari_kodu</td></tr>
+<tr><td><code>chz_Tuktckodu</code></td><td><a href="SON_KULLANICILAR.html"><code>SON_KULLANICILAR</code></a></td><td>tuk_kodu = chz_Tuktckodu</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/03-stok-kartlari.md#stok_serino_tanimlari">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

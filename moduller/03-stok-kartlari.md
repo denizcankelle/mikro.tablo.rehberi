@@ -1,6 +1,6 @@
 # Stok Kartları Modülü
 
-[← Ana sayfa](../README.md) · 20 tablo
+[← Ana sayfa](../README.md) · 24 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
@@ -8,7 +8,7 @@
 | [`BARKOD_TANIMLARI`](#barkod_tanimlari) | Stokların barkodları; bir stokun birden çok barkodu olabilir | 22 |
 | [`STOK_ANA_GRUPLARI`](#stok_ana_gruplari) | Stok ana grup tanımları | 8 |
 | [`STOK_ALT_GRUPLARI`](#stok_alt_gruplari) | Stok alt grup tanımları | 9 |
-| [`STOK_KATEGORILERI`](#stok_kategorileri) | Stok kategori tanımları | 3 |
+| [`STOK_KATEGORILERI`](#stok_kategorileri) | Stok kategori tanımları | 4 |
 | [`STOK_MARKALARI`](#stok_markalari) | Marka tanımları | 8 |
 | [`STOK_URETICILERI`](#stok_ureticileri) | Üretici tanımları | 8 |
 | [`STOK_REYONLARI`](#stok_reyonlari) | Reyon tanımları | 8 |
@@ -17,13 +17,17 @@
 | [`STOK_MODEL_TANIMLARI`](#stok_model_tanimlari) | Model tanımları | 8 |
 | [`STOK_YILSEZON_TANIMLARI`](#stok_yilsezon_tanimlari) | Yıl ve sezon tanımları | 8 |
 | [`STOK_ANAHAMMADDELERI`](#stok_anahammaddeleri) | Ana hammadde tanımları | 8 |
-| [`STOK_RENK_TANIMLARI`](#stok_renk_tanimlari) | Renk kartelası tanımları; bir tanımda birden çok renk kırılımı bulunur | 2 |
-| [`STOK_BEDEN_TANIMLARI`](#stok_beden_tanimlari) | Beden seti tanımları; bir tanımda birden çok beden kırılımı bulunur | 2 |
+| [`STOK_RENK_TANIMLARI`](#stok_renk_tanimlari) | Renk kartelası tanımları; bir tanımda birden çok renk kırılımı bulunur | 4 |
+| [`STOK_BEDEN_TANIMLARI`](#stok_beden_tanimlari) | Beden seti tanımları; bir tanımda birden çok beden kırılımı bulunur | 4 |
 | [`STOK_MUHASEBE_GRUPLARI`](#stok_muhasebe_gruplari) | Stok muhasebe grupları; hesap kodlarını tek yerden vermeye yarar | 19 |
 | [`STOK_PAKET_TANIMLARI`](#stok_paket_tanimlari) | Birlikte satılan ürünlerden oluşan paketler | 13 |
 | [`STOK_KALITE_KONTROL_TANIMLARI`](#stok_kalite_kontrol_tanimlari) | Kalite kontrol ölçütü tanımları | 8 |
-| [`STOK_SERINO_TANIMLARI`](#stok_serino_tanimlari) | Seri numarasıyla izlenen ürün ve cihazların kartları | 4 |
-| [`PARTILOT`](#partilot) | Parti ve lot kartları | 6 |
+| [`STOK_SERINO_TANIMLARI`](#stok_serino_tanimlari) | Seri numarasıyla izlenen ürün ve cihazların kartları | 22 |
+| [`PARTILOT`](#partilot) | Parti ve lot kartları | 16 |
+| [`STOK_ALTERNATIFLERI`](#stok_alternatifleri) | Bir stokun yerine kullanılabilecek stoklar | 8 |
+| [`ASORTI_TANIMLARI`](#asorti_tanimlari) | Asorti (renk ve beden dağılımı) tanımları | 10 |
+| [`RAKIP_STOKLAR`](#rakip_stoklar) | İzlenen rakip ürünler | 27 |
+| [`RAKIP_STOK_DEPO_DETAYLARI`](#rakip_stok_depo_detaylari) | Rakip ürünlerin depo bazında ayrıntıları | 14 |
 
 ## STOKLAR
 
@@ -321,6 +325,7 @@ Stok kategori tanımları
 | `ktg_Guid` | uniqueidentifier |  | Kaydın anahtarı (v16 ve sonrası); v15'te yerine `ktg_RECno` bulunur |
 | `ktg_kod` | nvarchar |  | Kategori kodu |
 | `ktg_isim` | nvarchar |  | Kategori adı |
+| `ktg_aciklama` | nvarchar |  | Kategorinin açıklaması |
 
 ## STOK_MARKALARI
 
@@ -484,6 +489,8 @@ Renk kartelası tanımları; bir tanımda birden çok renk kırılımı bulunur
 |---|---|---|---|
 | `rnk_kodu` | nvarchar |  | Renk tanımının kodu |
 | `rnk_kirilim_1` | nvarchar |  | Birinci rengin adı |
+| `rnk_ismi` | nvarchar |  | Renk kartelasının adı |
+| `rnk_kirilim_2 … rnk_kirilim_60` | nvarchar |  | 2. ile 60. rengin adı |
 
 > Kırılım alanları numarayla `rnk_kirilim_60` alanına kadar devam eder. Stok kartındaki `sto_renk_kodu` hangi satırın kullanılacağını gösterir.
 
@@ -497,6 +504,8 @@ Beden seti tanımları; bir tanımda birden çok beden kırılımı bulunur
 |---|---|---|---|
 | `bdn_kodu` | nvarchar |  | Beden tanımının kodu |
 | `bdn_kirilim_1` | nvarchar |  | Birinci bedenin adı |
+| `bdn_ismi` | nvarchar |  | Beden setinin adı |
+| `bdn_kirilim_2 … bdn_kirilim_40` | nvarchar |  | 2. ile 40. bedenin adı |
 
 > Kırılım alanları numarayla `bdn_kirilim_40` alanına kadar devam eder. Stok kartındaki `sto_beden_kodu` hangi satırın kullanılacağını gösterir.
 
@@ -585,12 +594,32 @@ Seri numarasıyla izlenen ürün ve cihazların kartları
 | `chz_st_tarih` | datetime |  | Satış tarihi |
 | `chz_st_cari_kodu` | nvarchar |  | Satıldığı cari |
 | `chz_st_evr_seri` | nvarchar |  | Satış evrakının serisi |
+| `chz_serino` | nvarchar |  | Seri numarası |
+| `chz_grup_kodu` | nvarchar |  | Cihaz grubu kodu |
+| `chz_Tuktckodu` | nvarchar |  | Cihazın son kullanıcısı |
+| `chz_GrnBasTarihi` | datetime |  | Garantinin başlangıç tarihi |
+| `chz_GrnBitTarihi` | datetime |  | Garantinin bitiş tarihi |
+| `chz_aciklama1 … chz_aciklama3` | nvarchar |  | Açıklamalar |
+| `chz_al_tarih` | datetime |  | Alış tarihi |
+| `chz_al_evr_seri` | nvarchar |  | Alış evrakının serisi |
+| `chz_al_evr_sira` | int |  | Alış evrakının sıra numarası |
+| `chz_al_cari_kodu` | nvarchar |  | Cihazın alındığı cari |
+| `chz_st_evr_sira` | int |  | Satış evrakının sıra numarası |
+| `chz_al_fiati_ana` | float |  | Alış fiyatı, ana para birimiyle |
+| `chz_st_fiati_ana` | float |  | Satış fiyatı, ana para birimiyle |
+| `chz_model_yili` | nvarchar |  | Model yılı |
+| `chz_demirbas_kodu` | nvarchar |  | Demirbaş olarak kullanılıyorsa demirbaş kodu |
+| `chz_musteri_garanti_baslangic` | datetime |  | Müşteriye verilen garantinin başlangıcı |
+| `chz_musteri_garanti_bitis` | datetime |  | Müşteriye verilen garantinin bitişi |
+| `chz_bakim_tarihi` | datetime |  | Bakım tarihi |
 
 **İlişkiler**
 
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `chz_stok_kodu` | [`STOKLAR`](#stoklar) | sto_kod = chz_stok_kodu |
+| `chz_al_cari_kodu` | [`CARI_HESAPLAR`](01-cari-hesaplar.md#cari_hesaplar) | cari_kod = chz_al_cari_kodu |
+| `chz_Tuktckodu` | [`SON_KULLANICILAR`](12-dis-ticaret-ve-servis.md#son_kullanicilar) | tuk_kodu = chz_Tuktckodu |
 
 ## PARTILOT
 
@@ -606,6 +635,16 @@ Parti ve lot kartları
 | `pl_aciklama` | nvarchar |  | Açıklama |
 | `pl_uretim_tar` | datetime |  | Üretim tarihi |
 | `pl_kod5` | nvarchar |  | Beşinci özel kod |
+| `pl_son_kullanim_tar` | datetime |  | Son kullanma tarihi |
+| `pl_DaraliKilo` | float |  | Daralı ağırlık |
+| `pl_SafiKilo` | float |  | Safi ağırlık |
+| `pl_En` | float |  | En |
+| `pl_Boy` | float |  | Boy |
+| `pl_Yukseklik` | float |  | Yükseklik |
+| `pl_OzgulAgirlik` | float |  | Özgül ağırlık |
+| `pl_kod1 … pl_kod10` | nvarchar |  | Serbest kullanılan kodlar |
+| `pl_olckalkdeg_deg1 … pl_olckalkdeg_deg10` | float |  | Kalite ölçüm değerleri |
+| `pl_olckalkdeg_aciklama1 … pl_olckalkdeg_aciklama10` | nvarchar |  | Kalite ölçümlerinin açıklamaları |
 
 **İlişkiler**
 
@@ -614,3 +653,134 @@ Parti ve lot kartları
 | `pl_stokkodu` | [`STOKLAR`](#stoklar) | sto_kod = pl_stokkodu |
 
 > Parti ve lot birlikte bir kaydı tanımlar. Harekete `sth_parti_kodu` ve `sth_lot_no` ile bağlanır.
+
+## STOK_ALTERNATIFLERI
+
+Bir stokun yerine kullanılabilecek stoklar
+
+**Birincil anahtar:** `sa_Guid`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `sa_Guid` | uniqueidentifier |  | Kaydın anahtarı (v16 ve sonrası) |
+| `sa_kod` | nvarchar |  | Ürünün stok kodu |
+| `sa_alternatifkod` | nvarchar |  | Yerine kullanılabilecek ürünün stok kodu |
+| `sa_iptal` | bit |  | Kayıt iptal edildiyse 1 |
+| `sa_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
+| `sa_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
+| `sa_lastup_user` | smallint |  | Son değiştiren kullanıcının numarası |
+| `sa_lastup_date` | datetime |  | Son değişiklik tarihi ve saati |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `sa_kod` | [`STOKLAR`](#stoklar) | sto_kod = sa_kod |
+| `sa_alternatifkod` | [`STOKLAR`](#stoklar) | sto_kod = sa_alternatifkod |
+
+## ASORTI_TANIMLARI
+
+Asorti (renk ve beden dağılımı) tanımları
+
+**Birincil anahtar:** `Asorti_Guid`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `Asorti_Guid` | uniqueidentifier |  | Kaydın anahtarı (v16 ve sonrası) |
+| `Asorti_StokKodu` | nvarchar |  | Asortinin ait olduğu stok |
+| `Asorti_TanimKodu` | nvarchar |  | Asorti tanımının kodu |
+| `Asorti_BedenNo` | smallint |  | Renk ve beden kırılımının numarası * |
+| `Asorti_Miktar` | float |  | Asorti içindeki miktar |
+| `Asorti_iptal` | bit |  | Kayıt iptal edildiyse 1 |
+| `Asorti_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
+| `Asorti_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
+| `Asorti_lastup_user` | smallint |  | Son değiştiren kullanıcının numarası |
+| `Asorti_lastup_date` | datetime |  | Son değişiklik tarihi ve saati |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `Asorti_StokKodu` | [`STOKLAR`](#stoklar) | sto_kod = Asorti_StokKodu |
+
+## RAKIP_STOKLAR
+
+İzlenen rakip ürünler
+
+**Birincil anahtar:** `raks_Guid`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `raks_Guid` | uniqueidentifier |  | Kaydın anahtarı (v16 ve sonrası) |
+| `raks_kod` | nvarchar |  | Rakip ürünün kodu |
+| `raks_isim` | nvarchar |  | Rakip ürünün adı |
+| `raks_sat_cari_kod` | nvarchar |  | Ürünü satan cari |
+| `raks_cins` | tinyint |  | Ürünün cinsi * |
+| `raks_doviz_cinsi` | tinyint |  | Ürünün döviz cinsi |
+| `raks_birim1_ad` | nvarchar |  | 1. birimin adı |
+| `raks_birim1_katsayi` | float |  | 1. birimin katsayısı |
+| `raks_birim1_agirlik` | float |  | 1. birimin ağırlığı |
+| `raks_birim1_en` | float |  | 1. birimin eni |
+| `raks_birim1_boy` | float |  | 1. birimin boyu |
+| `raks_birim1_yuksekli` | float |  | 1. birimin yüksekliği |
+| `raks_birim1_dara` | float |  | 1. birimin darası |
+| `raks_karorani` | float |  | Kâr oranı |
+| `raks_reyon_kodu` | nvarchar |  | Reyon kodu |
+| `raks_ambalaj_kodu` | nvarchar |  | Ambalaj kodu |
+| `raks_biz_stok_kodu` | nvarchar |  | Bizdeki karşılığı olan stok |
+| `raks_satisfiat` | float |  | Rakibin satış fiyatı |
+| `raks_fiat_doviz` | tinyint |  | Fiyatın döviz cinsi |
+| `raks_fiat_opno` | int |  | Fiyatın ödeme planı numarası |
+| `raks_fiat_iskonto` | nvarchar |  | Fiyata uygulanan iskonto kodu |
+| `raks_kdvdahil` | bit |  | Fiyat KDV dahilse 1 |
+| `raks_iptal` | bit |  | Kayıt iptal edildiyse 1 |
+| `raks_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
+| `raks_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
+| `raks_lastup_user` | smallint |  | Son değiştiren kullanıcının numarası |
+| `raks_lastup_date` | datetime |  | Son değişiklik tarihi ve saati |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `raks_biz_stok_kodu` | [`STOKLAR`](#stoklar) | sto_kod = raks_biz_stok_kodu |
+| `raks_sat_cari_kod` | [`CARI_HESAPLAR`](01-cari-hesaplar.md#cari_hesaplar) | cari_kod = raks_sat_cari_kod |
+
+> 2, 3 ve 4 numaralı birimler için aynı alanlar vardır: `raks_birim2_ad`, `raks_birim2_katsayi` gibi.
+
+## RAKIP_STOK_DEPO_DETAYLARI
+
+Rakip ürünlerin depo bazında ayrıntıları
+
+**Birincil anahtar:** `rsdp_Guid`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `rsdp_Guid` | uniqueidentifier |  | Kaydın anahtarı (v16 ve sonrası) |
+| `rsdp_depo_kod` | nvarchar |  | Rakip ürünün kodu * |
+| `rsdp_depo_no` | int |  | Depo numarası |
+| `rsdp_kar_orani` | float |  | Kâr oranı |
+| `rsdp_satisfiat` | float |  | Depodaki satış fiyatı |
+| `rsdp_fiat_doviz` | tinyint |  | Fiyatın döviz cinsi |
+| `rsdp_fiat_opno` | int |  | Fiyatın ödeme planı numarası |
+| `rsdp_fiat_isk_kod` | nvarchar |  | Fiyata uygulanan iskonto kodu |
+| `rsdp_kdvdahil` | bit |  | Fiyat KDV dahilse 1 |
+| `rsdp_iptal` | bit |  | Kayıt iptal edildiyse 1 |
+| `rsdp_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
+| `rsdp_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
+| `rsdp_lastup_user` | smallint |  | Son değiştiren kullanıcının numarası |
+| `rsdp_lastup_date` | datetime |  | Son değişiklik tarihi ve saati |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `rsdp_depo_no` | [`DEPOLAR`](04-stok-hareketleri-ve-depo.md#depolar) | dep_no = rsdp_depo_no |

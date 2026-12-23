@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FIRMA_MALIYIL_BEYANNAME_PARAMETRELERI table: Tax return parameters of the fiscal year | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table FIRMA_MALIYIL_BEYANNAME_PARAMETRELERI: Tax return parameters of the fiscal year. Descriptions and types of its 18 fields: fmyb_Guid, fmyb_sirano, fmyb_maliyil, fmyb_kdv_hesap_sekli, fmyb_kdv_normal_matrah_vergi1 … fmyb_kdv_normal_matrah_vergi4, fmyb_kdv_tevk_matrah_vergi1 … fmyb_kdv_tevk_matrah_vergi4.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/FIRMA_MALIYIL_BEYANNAME_PARAMETRELERI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/FIRMA_MALIYIL_BEYANNAME_PARAMETRELERI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/FIRMA_MALIYIL_BEYANNAME_PARAMETRELERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FIRMA_MALIYIL_BEYANNAME_PARAMETRELERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/FIRMA_MALIYIL_BEYANNAME_PARAMETRELERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m13">Companies, Users and General Definitions</a></nav>
+<h1><code>FIRMA_MALIYIL_BEYANNAME_PARAMETRELERI</code> table</h1>
+<p>Tax return parameters of the fiscal year. Part of the Companies, Users and General Definitions module in the Mikro ERP database.</p>
+<p class="not">The table has 239 fields. Exemption lines go from 1 to 10 in the same form.</p>
+<p>Primary key: <code>fmyb_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>fmyb_Guid</code></td><td>Record key (v16 and later)</td><td>uniqueidentifier</td></tr>
+<tr><td><code>fmyb_sirano</code></td><td>Company number</td><td>int</td></tr>
+<tr><td><code>fmyb_maliyil</code></td><td>Fiscal year</td><td>int</td></tr>
+<tr><td><code>fmyb_kdv_hesap_sekli</code></td><td>How VAT is calculated *</td><td>tinyint</td></tr>
+<tr><td><code>fmyb_kdv_normal_matrah_vergi1 … fmyb_kdv_normal_matrah_vergi4</code></td><td>VAT rate numbers of the normal tax base lines</td><td>tinyint</td></tr>
+<tr><td><code>fmyb_kdv_tevk_matrah_vergi1 … fmyb_kdv_tevk_matrah_vergi4</code></td><td>VAT rate numbers of the withholding tax base lines</td><td>tinyint</td></tr>
+<tr><td><code>fmyb_kdv_isl_tev_hesap_kodu1 … fmyb_kdv_isl_tev_hesap_kodu4</code></td><td>Accounts of transactions with withholding</td><td>nvarchar</td></tr>
+<tr><td><code>fmyb_kdv_kismi_ist_matheskod1</code></td><td>Tax base account of partial exemption line 1</td><td>nvarchar</td></tr>
+<tr><td><code>fmyb_kdv_kismi_ist_yukkdvkod1</code></td><td>Incurred VAT account of partial exemption line 1</td><td>nvarchar</td></tr>
+<tr><td><code>fmyb_kdv_tam_ist_matheskod1</code></td><td>Tax base account of full exemption line 1</td><td>nvarchar</td></tr>
+<tr><td><code>fmyb_kdv_tam_ist_yukkdvkod1</code></td><td>Incurred VAT account of full exemption line 1</td><td>nvarchar</td></tr>
+<tr><td><code>fmyb_kdv_diger_ist_matheskod1</code></td><td>Tax base account of other exemption line 1</td><td>nvarchar</td></tr>
+<tr><td><code>fmyb_kdv_diger_ist_yukkdvkod1</code></td><td>Incurred VAT account of other exemption line 1</td><td>nvarchar</td></tr>
+<tr><td><code>fmyb_iptal</code></td><td>1 if the record is canceled</td><td>bit</td></tr>
+<tr><td><code>fmyb_create_user</code></td><td>Number of the user who created the record</td><td>smallint</td></tr>
+<tr><td><code>fmyb_create_date</code></td><td>Date and time the record was created</td><td>datetime</td></tr>
+<tr><td><code>fmyb_lastup_user</code></td><td>Number of the user who last changed the record</td><td>smallint</td></tr>
+<tr><td><code>fmyb_lastup_date</code></td><td>Date and time of the last change</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>fmyb_sirano</code></td><td><a href="FIRMALAR.html"><code>FIRMALAR</code></a></td><td>fir_sirano = fmyb_sirano</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/14-genel-tanimlar.md#firma_maliyil_beyanname_parametreleri">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/FIRMA_MALIYIL_BEYANNAME_PARAMETRELERI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,11 +1,11 @@
 # Üretim Modülü
 
-[← Ana sayfa](../README.md) · 11 tablo
+[← Ana sayfa](../README.md) · 12 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`ISEMIRLERI`](#isemirleri) | İş emri kartları | 17 |
-| [`URETIM_MALZEME_PLANLAMA`](#uretim_malzeme_planlama) | İş emrinin üreteceği ürünler ile tüketeceği malzemeler | 10 |
+| [`ISEMIRLERI`](#isemirleri) | İş emri kartları | 26 |
+| [`URETIM_MALZEME_PLANLAMA`](#uretim_malzeme_planlama) | İş emrinin üreteceği ürünler ile tüketeceği malzemeler | 19 |
 | [`ISEMRI_MALZEME_DURUMLARI`](#isemri_malzeme_durumlari) | İş emri malzemelerinin planlanan, sevk edilen ve tüketilen miktarları | 2 |
 | [`URETIM_ROTA_PLANLARI`](#uretim_rota_planlari) | İş emrinin operasyon (rota) planı | 15 |
 | [`URETIM_OPERASYON_HAREKETLERI`](#uretim_operasyon_hareketleri) | Operasyonlarda gerçekleşen çalışma ve üretim kayıtları | 14 |
@@ -15,6 +15,7 @@
 | [`URUN_ROTALARI`](#urun_rotalari) | Ürünlerin operasyon sırası (rota) tanımları | 11 |
 | [`URETIM_GECIKME_NEDENLERI`](#uretim_gecikme_nedenleri) | Üretimde duruş ve gecikme nedenlerinin tanımları | 3 |
 | [`URETIM_OPERASYON_GECIKMELERI`](#uretim_operasyon_gecikmeleri) | Operasyon kayıtlarındaki duruş ve gecikmeler | 4 |
+| [`STOK_SARF_RECETELERI`](#stok_sarf_receteleri) | Stok sarf reçeteleri | 20 |
 
 ## ISEMIRLERI
 
@@ -41,6 +42,15 @@
 | `is_SorumlulukMerkezi` | nvarchar |  | Sorumluluk merkezi kodu |
 | `is_Onceligi` | tinyint |  | Öncelik |
 | `is_emri_tipi` | - |  | İş emrinin türü |
+| `is_firmano` | int |  | Firma numarası |
+| `is_subeno` | int |  | Şube numarası |
+| `is_Fason_Fl` | bit |  | İş emri fason ise 1 |
+| `is_Emri_AktiflesmeTarihi` | datetime |  | İş emrinin aktif olduğu tarih |
+| `is_SipSatirno` | int |  | Bağlı sipariş satırının numarası |
+| `is_Aciklama` | nvarchar |  | Açıklama |
+| `is_Onayli_fl` | bit |  | İş emri onaylıysa 1 |
+| `is_OnaylayanKulNo` | smallint |  | Onaylayan kullanıcının numarası |
+| `is_KaynakPlanlamaTerminTarihi` | datetime |  | Kaynak planlamadaki termin tarihi |
 | `is_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
 | `is_lastup_date` | datetime |  | Son değişiklik tarihi ve saati |
 
@@ -70,6 +80,15 @@
 | `upl_urstokkod` | nvarchar |  | Tüketim satırında üretilen ürünün kodu |
 | `upl_uret_miktar` | float |  | Üretilen veya tüketilen miktar * |
 | `upl_aciklama` | nvarchar |  | Açıklama |
+| `upl_har_tarih` | datetime |  | Hareket tarihi |
+| `upl_depno` | int |  | Depo numarası |
+| `upl_parti_kod` | nvarchar |  | Parti kodu |
+| `upl_lotno` | int |  | Lot numarası |
+| `upl_safhano` | smallint |  | Rota safha numarası |
+| `upl_sarfmiktari` | float |  | Sarf edilen miktar |
+| `upl_rezervasyon_miktari` | float |  | Ayrılan miktar |
+| `upl_rezerveden_teslim_edilen` | float |  | Ayrılan miktardan teslim edilen |
+| `upl_fasoncukod` | nvarchar |  | Fasoncunun cari kodu |
 | `upl_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
 
 **İlişkiler**
@@ -78,6 +97,8 @@
 |---|---|---|
 | `upl_isemri` | [`ISEMIRLERI`](#isemirleri) | is_Kod = upl_isemri |
 | `upl_kodu` | [`STOKLAR`](03-stok-kartlari.md#stoklar) | sto_kod = upl_kodu |
+| `upl_depno` | [`DEPOLAR`](04-stok-hareketleri-ve-depo.md#depolar) | dep_no = upl_depno |
+| `upl_fasoncukod` | [`CARI_HESAPLAR`](01-cari-hesaplar.md#cari_hesaplar) | cari_kod = upl_fasoncukod |
 
 ## ISEMRI_MALZEME_DURUMLARI
 
@@ -212,10 +233,10 @@ Operasyonlarda gerçekleşen çalışma ve üretim kayıtları
 | `rec_tuketim_kod` | nvarchar |  | Tüketilen stokun kodu |
 | `rec_tuketim_birim` | tinyint |  | Tüketilen stokun birim sırası |
 | `rec_tuketim_miktar` | float |  | Tüketim miktarı |
-| `rec_uretim_tuketim` | - |  | Satırın yönü (üretim veya tüketim) |
+| `rec_uretim_tuketim` | tinyint |  | Satırın yönü (üretim veya tüketim) |
 | `rec_depono` | int |  | Depo numarası |
 | `rec_aciklama` | nvarchar |  | Açıklama |
-| `rec_safha_no` | int |  | Malzemenin tüketildiği üretim safhası |
+| `rec_safha_no` | smallint |  | Malzemenin tüketildiği üretim safhası |
 | `rec_fireyuzde` | float |  | Fire yüzdesi |
 | `rec_baslama_tarihi` | datetime |  | Reçete satırının geçerlilik başlangıcı |
 | `rec_bitis_tarihi` | datetime |  | Reçete satırının geçerlilik bitişi |
@@ -298,3 +319,42 @@ Operasyon kayıtlarındaki duruş ve gecikmeler
 |---|---|---|
 | `opg_OpTamam_uid` | [`URETIM_OPERASYON_HAREKETLERI`](#uretim_operasyon_hareketleri) | OpT_Guid = opg_OpTamam_uid |
 | `opg_GecikmeKodu` | [`URETIM_GECIKME_NEDENLERI`](#uretim_gecikme_nedenleri) | GckNdn_kod = opg_GecikmeKodu |
+
+## STOK_SARF_RECETELERI
+
+Stok sarf reçeteleri
+
+**Birincil anahtar:** `sr_Guid`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `sr_Guid` | uniqueidentifier |  | Kaydın anahtarı (v16 ve sonrası) |
+| `sr_anakod` | nvarchar |  | Reçetenin ait olduğu ana stok |
+| `sr_tarih` | datetime |  | Reçete tarihi |
+| `sr_aciklama` | nvarchar |  | Reçetenin açıklaması |
+| `sr_recetecinsi` | tinyint |  | Reçetenin cinsi * |
+| `sr_anabirim` | tinyint |  | Ana stokun birim numarası |
+| `sr_anamiktar` | float |  | Reçetenin yazıldığı ana miktar |
+| `sr_parti_miktari` | float |  | Parti miktarı |
+| `sr_satirno` | int |  | Satır numarası |
+| `sr_tuketim_kod` | nvarchar |  | Tüketilen stok |
+| `sr_tuketim_miktar` | float |  | Tüketilen miktar |
+| `sr_tuketim_birim` | tinyint |  | Tüketilen stokun birim numarası |
+| `sr_depono` | int |  | Tüketimin yapılacağı depo |
+| `sr_fireyuzde` | float |  | Fire yüzdesi |
+| `sr_satir_acik` | nvarchar |  | Satır açıklaması |
+| `sr_iptal` | bit |  | Kayıt iptal edildiyse 1 |
+| `sr_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
+| `sr_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
+| `sr_lastup_user` | smallint |  | Son değiştiren kullanıcının numarası |
+| `sr_lastup_date` | datetime |  | Son değişiklik tarihi ve saati |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `sr_anakod` | [`STOKLAR`](03-stok-kartlari.md#stoklar) | sto_kod = sr_anakod |
+| `sr_tuketim_kod` | [`STOKLAR`](03-stok-kartlari.md#stoklar) | sto_kod = sr_tuketim_kod |
+| `sr_depono` | [`DEPOLAR`](04-stok-hareketleri-ve-depo.md#depolar) | dep_no = sr_depono |

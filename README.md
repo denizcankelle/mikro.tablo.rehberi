@@ -2,7 +2,7 @@
 
 # Mikro Tablo Rehberi
 
-Mikro ERP'nin (Jump, Fly, v15, v16 ve v17) SQL Server veritabanı için modüllere ayrılmış Türkçe başvuru kaynağı. 102 tablo ve 2.098 alan; anahtarları, tipleri, açıklamaları ve ilişkileriyle burada. Ayrıca 292 tablonun adı ve ne işe yaradığı da listelenir.
+Mikro ERP'nin (Jump, Fly, v15, v16 ve v17) SQL Server veritabanı için modüllere ayrılmış Türkçe başvuru kaynağı. 132 tablo ve 2.816 alan; anahtarları, tipleri, açıklamaları ve ilişkileriyle burada. Ayrıca 262 tablonun adı ve ne işe yaradığı da listelenir.
 
 > **Not:** Açıklamalar yapay zekâ yardımıyla hazırlanmıştır. Bu proje Mikro Yazılım'ın resmî dokümanı değildir ve hata içerebilir. Tablolar sürüme ve kuruluma göre değişir; kullanmadan önce kendi sisteminizde kontrol edin.
 
@@ -12,26 +12,26 @@ Mikro ERP'nin (Jump, Fly, v15, v16 ve v17) SQL Server veritabanı için modülle
 
 | Modül | Tablo sayısı |
 |---|---|
-| [Cari Hesaplar](moduller/01-cari-hesaplar.md) | 8 |
+| [Cari Hesaplar](moduller/01-cari-hesaplar.md) | 11 |
 | [Cari Hareketler ve Ödeme](moduller/02-cari-hareketler.md) | 7 |
-| [Stok Kartları](moduller/03-stok-kartlari.md) | 20 |
-| [Stok Hareketleri ve Depo](moduller/04-stok-hareketleri-ve-depo.md) | 9 |
-| [Fiyat ve Ticari Koşullar](moduller/05-fiyat-ve-kosullar.md) | 7 |
-| [Sipariş ve Teklif](moduller/06-siparis-ve-teklif.md) | 6 |
-| [Kasa, Banka ve Kredi](moduller/07-kasa-ve-banka.md) | 4 |
-| [Muhasebe](moduller/08-muhasebe.md) | 5 |
-| [Üretim](moduller/09-uretim.md) | 11 |
-| [Hizmet, Masraf ve Demirbaş](moduller/10-hizmet-masraf-demirbas.md) | 3 |
+| [Stok Kartları](moduller/03-stok-kartlari.md) | 24 |
+| [Stok Hareketleri ve Depo](moduller/04-stok-hareketleri-ve-depo.md) | 10 |
+| [Fiyat ve Ticari Koşullar](moduller/05-fiyat-ve-kosullar.md) | 8 |
+| [Sipariş ve Teklif](moduller/06-siparis-ve-teklif.md) | 7 |
+| [Kasa, Banka ve Kredi](moduller/07-kasa-ve-banka.md) | 7 |
+| [Muhasebe](moduller/08-muhasebe.md) | 7 |
+| [Üretim](moduller/09-uretim.md) | 12 |
+| [Hizmet, Masraf ve Demirbaş](moduller/10-hizmet-masraf-demirbas.md) | 6 |
 | [E-Belge](moduller/11-e-belge.md) | 2 |
-| [Dış Ticaret, Servis ve Bakım](moduller/12-dis-ticaret-ve-servis.md) | 3 |
-| [Personel ve Bordro](moduller/13-personel.md) | 6 |
-| [Firma, Kullanıcı ve Genel Tanımlar](moduller/14-genel-tanimlar.md) | 11 |
-| [Alan Listesi Olmayan Diğer Tablolar](moduller/15-diger-tablolar.md) | 98 |
-| [İnsan Kaynakları ve Eğitim](moduller/16-insan-kaynaklari-ve-egitim.md) | 61 |
+| [Dış Ticaret, Servis ve Bakım](moduller/12-dis-ticaret-ve-servis.md) | 6 |
+| [Personel ve Bordro](moduller/13-personel.md) | 9 |
+| [Firma, Kullanıcı ve Genel Tanımlar](moduller/14-genel-tanimlar.md) | 15 |
+| [Alan Listesi Olmayan Diğer Tablolar](moduller/15-diger-tablolar.md) | 81 |
+| [İnsan Kaynakları ve Eğitim](moduller/16-insan-kaynaklari-ve-egitim.md) | 58 |
 | [Kira, AVM ve Akaryakıt İstasyonu](moduller/17-kira-avm-ve-istasyon.md) | 28 |
-| [Üretim, Bakım ve Servis Ek Tabloları](moduller/18-uretim-bakim-ve-servis-ek.md) | 29 |
-| [Muhasebe, Vergi ve UFRS Ek Tabloları](moduller/19-muhasebe-vergi-ve-ufrs-ek.md) | 37 |
-| [Satış, Stok ve Sistem Ek Tabloları](moduller/20-satis-stok-ve-sistem-ek.md) | 39 |
+| [Üretim, Bakım ve Servis Ek Tabloları](moduller/18-uretim-bakim-ve-servis-ek.md) | 27 |
+| [Muhasebe, Vergi ve UFRS Ek Tabloları](moduller/19-muhasebe-vergi-ve-ufrs-ek.md) | 32 |
+| [Satış, Stok ve Sistem Ek Tabloları](moduller/20-satis-stok-ve-sistem-ek.md) | 37 |
 
 Her tabloda öne çıkan alanlar bulunur, alanların tamamı değil. Kendi veritabanınızın tam listesini [şema sorgusuyla](dogrulama/README.md) alabilirsiniz.
 
@@ -52,8 +52,8 @@ Birden çok ERP programında arama ve tablo karşılıkları: [ERP Tablo Rehberi
 ## Okuma notları
 
 - Sonunda `*` olan alanların anlamı, `-` olan tipler açık kaynaklarda doğrulanamadı. Kullanmadan önce kendi veritabanınızda kontrol edin.
-- Bütün alan adları en az bir herkese açık kaynakta denetlendi. Alanların yaklaşık %45'i açık lisanslı projelerde, kalanı lisansı belirtilmemiş herkese açık projelerde görüldü.
-- Tipler SQL Server tipidir. Bir kısmı alanın adından ve benzer alanlardan çıkarıldı. Uzunluk yazılmadı; metin alanlarının uzunluğu sürüme göre değişir.
+- Bütün alan adları en az bir herkese açık kaynakta denetlendi. Alanların yaklaşık üçte biri açık lisanslı projelerde, kalanı lisansı belirtilmemiş herkese açık projelerde görüldü.
+- Tipler SQL Server tipidir. 1.500 kadarı herkese açık bir projedeki veri modeliyle karşılaştırıldı; kalanların bir kısmı alanın adından ve benzer alanlardan çıkarıldı. Uzunluk yazılmadı; metin alanlarının uzunluğu sürüme göre değişir.
 - Alan adları v16 ve sonrasına göredir. v15'te `Guid` ve `_uid` alanları yerine numara alanları bulunur; [sürüm farklarına](mikro/surum-farklari.md) bakın.
 - Alan adlarında büyük ve küçük harf karışıktır (`cha_normal_Iade` gibi). SQL Server'ın olağan kurulumunda bu fark sorun olmaz.
 - Örnek sorgular yalnızca okuma yapar.

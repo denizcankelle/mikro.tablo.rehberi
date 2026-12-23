@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BEDEN_HAREKETLERI tablosu: Beden ve renk kırılımlı stok hareketleri | Mikro ERP</title>
+<meta name="description" content="Mikro ERP BEDEN_HAREKETLERI tablosu: Beden ve renk kırılımlı stok hareketleri. 15 alanın Türkçe açıklaması ve tipi: BdnHar_Guid, BdnHar_Tipi, BdnHar_Har_uid, BdnHar_BedenNo, BdnHar_HarGor, BdnHar_KnsIsGor.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/BEDEN_HAREKETLERI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/BEDEN_HAREKETLERI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/BEDEN_HAREKETLERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "BEDEN_HAREKETLERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/BEDEN_HAREKETLERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m3">Stok Hareketleri ve Depo</a></nav>
+<h1><code>BEDEN_HAREKETLERI</code> tablosu</h1>
+<p>Beden ve renk kırılımlı stok hareketleri. Mikro ERP veritabanında, Stok Hareketleri ve Depo modülünde yer alır.</p>
+<p class="not">Renkli ve bedenli stoklarda hareketin miktarı bu tabloda renk ve bedene bölünür. Bir hareket satırının birden çok kaydı olur; hareket miktarını bu tabloyla bağlayıp toplamayın.</p>
+<p>Birincil anahtar: <code>BdnHar_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>BdnHar_Guid</code></td><td>Kaydın anahtarı (v16 ve sonrası)</td><td>uniqueidentifier</td></tr>
+<tr><td><code>BdnHar_Tipi</code></td><td>Satırın hangi harekete ait olduğu; sipariş, stok hareketi gibi *</td><td>tinyint</td></tr>
+<tr><td><code>BdnHar_Har_uid</code></td><td>Bağlı olduğu hareketin <code>Guid</code> değeri</td><td>uniqueidentifier</td></tr>
+<tr><td><code>BdnHar_BedenNo</code></td><td>Renk ve beden kırılımının numarası</td><td>smallint</td></tr>
+<tr><td><code>BdnHar_HarGor</code></td><td>Hareketteki miktar</td><td>float</td></tr>
+<tr><td><code>BdnHar_KnsIsGor</code></td><td>Konsinyeden işlem gören miktar *</td><td>float</td></tr>
+<tr><td><code>BdnHar_KnsFat</code></td><td>Konsinyeden faturalanan miktar *</td><td>float</td></tr>
+<tr><td><code>BdnHar_TesMik</code></td><td>Teslim edilen miktar</td><td>float</td></tr>
+<tr><td><code>BdnHar_rezervasyon_miktari</code></td><td>Ayrılan miktar</td><td>float</td></tr>
+<tr><td><code>BdnHar_rezerveden_teslim_edilen</code></td><td>Ayrılan miktardan teslim edilen</td><td>float</td></tr>
+<tr><td><code>BdnHar_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
+<tr><td><code>BdnHar_create_user</code></td><td>Kaydı açan kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>BdnHar_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>
+<tr><td><code>BdnHar_lastup_user</code></td><td>Son değiştiren kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>BdnHar_lastup_date</code></td><td>Son değişiklik tarihi ve saati</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BdnHar_Har_uid</code></td><td><a href="STOK_HAREKETLERI.html"><code>STOK_HAREKETLERI</code></a></td><td>sth_Guid = BdnHar_Har_uid</td></tr>
+<tr><td><code>BdnHar_Har_uid</code></td><td><a href="SIPARISLER.html"><code>SIPARISLER</code></a></td><td>sip_Guid = BdnHar_Har_uid</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/04-stok-hareketleri-ve-depo.md#beden_hareketleri">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/BEDEN_HAREKETLERI.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

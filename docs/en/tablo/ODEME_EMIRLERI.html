@@ -65,8 +65,8 @@
 <tr><td><code>sck_odul_katkisi_tutari</code></td><td>Reward contribution amount on a card transaction</td><td>float</td></tr>
 <tr><td><code>sck_servis_komisyon_tutari</code></td><td>Commission amount on a card transaction</td><td>float</td></tr>
 <tr><td><code>sck_kredi_karti_tipi</code></td><td>Type of credit card</td><td>tinyint</td></tr>
-<tr><td><code>sck_taksit_sayisi</code></td><td>Total number of installments</td><td>tinyint</td></tr>
-<tr><td><code>sck_kacinci_taksit</code></td><td>Installment number</td><td>tinyint</td></tr>
+<tr><td><code>sck_taksit_sayisi</code></td><td>Total number of installments</td><td>smallint</td></tr>
+<tr><td><code>sck_kacinci_taksit</code></td><td>Installment number</td><td>smallint</td></tr>
 <tr><td><code>sck_uye_isyeri_no</code></td><td>Merchant number</td><td>nvarchar</td></tr>
 <tr><td><code>sck_kredi_karti_no</code></td><td>Card number; must not be included in reports</td><td>nvarchar</td></tr>
 <tr><td><code>sck_provizyon_kodu</code></td><td>Authorization code</td><td>nvarchar</td></tr>
@@ -74,8 +74,8 @@
 <tr><td><code>sck_special1</code></td><td>First custom field; integrations use it to leave a marker</td><td>nvarchar</td></tr>
 <tr><td><code>sck_special2</code></td><td>Second custom field</td><td>nvarchar</td></tr>
 <tr><td><code>sck_special3</code></td><td>Third custom field</td><td>nvarchar</td></tr>
-<tr><td><code>sck_masraf1_isleme</code></td><td>Whether the first expense was posted</td><td>bit</td></tr>
-<tr><td><code>sck_masraf2_isleme</code></td><td>Whether the second expense was posted</td><td>bit</td></tr>
+<tr><td><code>sck_masraf1_isleme</code></td><td>Whether the first expense was posted</td><td>tinyint</td></tr>
+<tr><td><code>sck_masraf2_isleme</code></td><td>Whether the second expense was posted</td><td>tinyint</td></tr>
 <tr><td><code>sck_erken_odeme_faiz_tutari</code></td><td>Early payment interest amount on a card transaction</td><td>float</td></tr>
 <tr><td><code>sck_odul_katkisi_tutari_islendi_fl</code></td><td>1 if the reward contribution was posted</td><td>bit</td></tr>
 <tr><td><code>sck_servis_komisyon_tutari_islendi_fl</code></td><td>1 if the commission was posted</td><td>bit</td></tr>

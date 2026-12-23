@@ -1,6 +1,6 @@
 # Customer/Vendor Accounts
 
-[← Home](../README.md) · [Türkçe](../../moduller/01-cari-hesaplar.md) · 8 tables
+[← Home](../README.md) · [Türkçe](../../moduller/01-cari-hesaplar.md) · 11 tables
 
 | Table | Description |
 |---|---|
@@ -12,6 +12,9 @@
 | [`CARI_HESAP_BOLGELERI`](#cari_hesap_bolgeleri) | Account region definitions |
 | [`CARI_HESAP_TEMINATLARI`](#cari_hesap_teminatlari) | Collateral received from or given to accounts |
 | [`ADAY_CARI_HESAPLAR`](#aday_cari_hesaplar) | Prospects that do not have an account card yet |
+| [`CARI_HESAP_SOZLESMELERI`](#cari_hesap_sozlesmeleri) | Contracts made with accounts |
+| [`CARI_HESAP_TASIT_PLAKALARI`](#cari_hesap_tasit_plakalari) | Vehicle license plates of accounts |
+| [`CARI_MUSTAHSIL_TANIMLARI`](#cari_mustahsil_tanimlari) | Additional information for producer (müstahsil) accounts |
 
 ## CARI_HESAPLAR
 
@@ -137,7 +140,7 @@ Customer/vendor account cards: customers, vendors and other accounts
 | `cari_etiket_bas_fl` | bit |  | 1 if an address label will be printed |
 | `cari_Detay_incele_flg` | bit |  | Whether the account is tracked in detail * |
 | `cari_POS_ongpesyuzde` | float |  | Expected down payment percentage for installment sales |
-| `cari_POS_ongtaksayi` | - |  | Expected number of installments for installment sales |
+| `cari_POS_ongtaksayi` | float |  | Expected number of installments for installment sales |
 | `cari_POS_ongIskOran` | float |  | Expected discount rate at the point of sale |
 | `cari_KabEdFCekTutar` | float |  | Maximum accepted amount of company checks |
 | `cari_hal_caritip` | tinyint |  | Type of the account in wholesale produce market (hal) transactions |
@@ -269,6 +272,12 @@ Contact persons of accounts and their contact details
 | `mye_unvan` | tinyint |  | Title, stored as a code * |
 | `mye_tc_kimlikno` | nvarchar |  | Turkish national ID number; personal data |
 | `mye_dogum_yeri` | nvarchar |  | Place of birth |
+| `mye_hitap` | tinyint |  | Form of address * |
+| `mye_vergi_dairesi` | nvarchar |  | Tax office |
+| `mye_vergi_kimlikno` | nvarchar |  | Tax ID number |
+| `mye_mutabakat_yetkilisi_fl` | bit |  | 1 if the person handles reconciliations |
+| `mye_sosyal_linkedin` | nvarchar |  | LinkedIn address |
+| `mye_sosyal_webadresi` | nvarchar |  | Web address |
 | `mye_iptal` | bit |  | 1 if the record is canceled |
 | `mye_create_user` | smallint |  | Number of the user who created the record |
 | `mye_create_date` | datetime |  | Date and time the record was created |
@@ -354,6 +363,7 @@ Account group definitions
 |---|---|---|---|
 | `crg_kod` | nvarchar |  | Group code |
 | `crg_isim` | nvarchar |  | Group name |
+| `crg_muhasebe_kodu` | nvarchar |  | G/L code of the group |
 | `crg_iptal` | bit |  | 1 if the record is canceled |
 | `crg_create_user` | smallint |  | Number of the user who created the record |
 | `crg_create_date` | datetime |  | Date and time the record was created |
@@ -382,6 +392,13 @@ Collateral received from or given to accounts
 | `ct_carikodu` | nvarchar |  | Account the collateral belongs to |
 | `ct_tutari` | float |  | Collateral amount |
 | `ct_vade` | datetime |  | Expiry date of the collateral |
+| `ct_DovizCinsi` | tinyint |  | Currency of the collateral |
+| `ct_icerigi` | tinyint |  | Kind of collateral * |
+| `ct_GirisTarihi` | datetime |  | Date the collateral was received |
+| `ct_GecerliFirma` | int |  | Company the collateral is valid for |
+| `ct_srmrkkodu` | nvarchar |  | Responsibility center code |
+| `ct_bgevrakno_seri` | nvarchar |  | Series of the linked document |
+| `ct_bgevrakno_sira` | int |  | Sequence number of the linked document |
 | `ct_iptal` | bit |  | 1 if the record is canceled |
 
 **Related tables**
@@ -439,3 +456,109 @@ Prospects that do not have an account card yet
 | `adaycr_temsilci_kodu` | [`CARI_PERSONEL_TANIMLARI`](#cari_personel_tanimlari) | cari_per_kod = adaycr_temsilci_kodu |
 | `adaycr_grup_kodu` | [`CARI_HESAP_GRUPLARI`](#cari_hesap_gruplari) | crg_kod = adaycr_grup_kodu |
 | `adaycr_bolge_kodu` | [`CARI_HESAP_BOLGELERI`](#cari_hesap_bolgeleri) | bol_kod = adaycr_bolge_kodu |
+
+## CARI_HESAP_SOZLESMELERI
+
+Contracts made with accounts
+
+**Primary key:** `csoz_Guid`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `csoz_Guid` | uniqueidentifier |  | Record key (v16 and later) |
+| `csoz_sozlesmekodu` | nvarchar |  | Agreement code |
+| `csoz_sozlesmeaciklamasi` | nvarchar |  | Agreement description |
+| `csoz_baglicarikod` | nvarchar |  | Account the contract belongs to |
+| `csoz_sozlesmebaslamatarihi` | datetime |  | Agreement start date |
+| `csoz_sozlesmebitistarihi` | datetime |  | Agreement end date |
+| `csoz_sozlesmeuygulama` | tinyint |  | How the contract is applied * |
+| `csoz_iptal` | bit |  | 1 if the record is canceled |
+| `csoz_create_user` | smallint |  | Number of the user who created the record |
+| `csoz_create_date` | datetime |  | Date and time the record was created |
+| `csoz_lastup_user` | smallint |  | Number of the user who last changed the record |
+| `csoz_lastup_date` | datetime |  | Date and time of the last change |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `csoz_baglicarikod` | [`CARI_HESAPLAR`](#cari_hesaplar) | cari_kod = csoz_baglicarikod |
+
+## CARI_HESAP_TASIT_PLAKALARI
+
+Vehicle license plates of accounts
+
+**Primary key:** `plk_Guid`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `plk_Guid` | uniqueidentifier |  | Record key (v16 and later) |
+| `plk_kod` | nvarchar |  | License plate |
+| `plk_arac` | nvarchar |  | Vehicle description |
+| `plk_musterikodu` | nvarchar |  | Account that owns the vehicle |
+| `plk_iptal` | bit |  | 1 if the record is canceled |
+| `plk_create_user` | smallint |  | Number of the user who created the record |
+| `plk_create_date` | datetime |  | Date and time the record was created |
+| `plk_lastup_user` | smallint |  | Number of the user who last changed the record |
+| `plk_lastup_date` | datetime |  | Date and time of the last change |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `plk_musterikodu` | [`CARI_HESAPLAR`](#cari_hesaplar) | cari_kod = plk_musterikodu |
+
+## CARI_MUSTAHSIL_TANIMLARI
+
+Additional information for producer (müstahsil) accounts
+
+> ID and insurance data is personal data; put it in a report only when needed.
+
+**Primary key:** `Cm_Guid`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `Cm_Guid` | uniqueidentifier |  | Record key (v16 and later) |
+| `Cm_carikodu` | nvarchar |  | Account code of the producer |
+| `Cm_Bagkurlu` | bit |  | 1 if the producer is insured with Bag-Kur (social security for the self-employed) |
+| `Cm_BagkurBasTar` | datetime |  | Bag-Kur start date |
+| `Cm_BagkurBitTar` | datetime |  | Bag-Kur end date |
+| `Cm_BagkurNo` | nvarchar |  | Bag-Kur number |
+| `Cm_BabaAdi` | nvarchar |  | Father's name |
+| `Cm_DogumYer` | nvarchar |  | Place of birth |
+| `Cm_DogumTar` | datetime |  | Date of birth |
+| `Cm_SosGuvDurumu` | nvarchar |  | Social security status |
+| `Cm_Donum` | float |  | Size of the cultivated land in decares * |
+| `Cm_CuzdanNo` | nvarchar |  | Number of the producer's booklet * |
+| `Cm_FabrikaKodu` | nvarchar |  | Factory code |
+| `Cm_FabrikaAdi` | nvarchar |  | Factory name |
+| `Cm_RuhsatNo` | nvarchar |  | Permit number |
+| `Cm_BelgeNo` | nvarchar |  | Document number |
+| `Cm_GecerlilikTarihi` | datetime |  | Date until which the document is valid |
+| `Cm_ZiraatOdasi` | nvarchar |  | Chamber of agriculture of the producer |
+| `Cm_TCKimlikNo` | nvarchar |  | Turkish national ID number |
+| `Cm_Kooperatif` | nvarchar |  | Cooperative the producer belongs to |
+| `Cm_UrunBirligi` | nvarchar |  | Producers' union the producer belongs to |
+| `Cm_HastaliktanAriBelgesi` | bit |  | 1 if the producer has a disease-free farm certificate |
+| `Cm_ABSertifikasi` | bit |  | 1 if the producer has an EU certificate |
+| `Cm_DamizlikPrimi` | bit |  | 1 if the producer gets the breeding stock premium |
+| `Cm_TesvikAliyor` | bit |  | 1 if the producer gets incentives |
+| `Cm_MuafiyetBaslangic` | datetime |  | Start date of the exemption |
+| `Cm_MuafiyetBitis` | datetime |  | End date of the exemption |
+| `Cm_iptal` | bit |  | 1 if the record is canceled |
+| `Cm_create_user` | smallint |  | Number of the user who created the record |
+| `Cm_create_date` | datetime |  | Date and time the record was created |
+| `Cm_lastup_user` | smallint |  | Number of the user who last changed the record |
+| `Cm_lastup_date` | datetime |  | Date and time of the last change |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `Cm_carikodu` | [`CARI_HESAPLAR`](#cari_hesaplar) | cari_kod = Cm_carikodu |

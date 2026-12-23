@@ -1,6 +1,6 @@
 # Satış, Stok ve Sistem Ek Tabloları Modülü
 
-[← Ana sayfa](../README.md) · 39 tablo
+[← Ana sayfa](../README.md) · 37 tablo
 
 Bu tabloların yalnızca adı herkese açık bir listede görüldü; açıklamaları adlarına bakılarak yazıldı ve `*` ile işaretlendi. Alanları [şema sorgusuyla](../dogrulama/README.md) kendi veritabanınızdan alabilirsiniz.
 
@@ -10,9 +10,7 @@ Bu tabloların yalnızca adı herkese açık bir listede görüldü; açıklamal
 | [`STOK_CARI_KAMPANYA_TANIMLARI`](#stok_cari_kampanya_tanimlari) | Stok ve cari kampanyaları * | - |
 | [`STOK_HAREKET_MALIYET_DETAYLARI`](#stok_hareket_maliyet_detaylari) | Stok hareketlerinin maliyet ayrıntıları * | - |
 | [`STOK_HAREKETLERINE_MALIYET_YANSITMA`](#stok_hareketlerine_maliyet_yansitma) | Stok hareketlerine yansıtılan maliyetler * | - |
-| [`RAKIP_STOK_DEPO_DETAYLARI`](#rakip_stok_depo_detaylari) | Rakip ürünlerin depo bazında ayrıntıları * | - |
 | [`ASORTI_TANIM_KODLARI`](#asorti_tanim_kodlari) | Asorti kodları * | - |
-| [`BEDEN_HAREKETLERI`](#beden_hareketleri) | Beden ve renk kırılımlı stok hareketleri * | - |
 | [`KONSINYE_HAREKETLERI_OZET`](#konsinye_hareketleri_ozet) | Konsinye hareketlerinin özetleri * | - |
 | [`CIRO_PRIMLERI`](#ciro_primleri) | Ciro primleri * | - |
 | [`PROFORMA_FIYAT_DEGISIKLIKLERI`](#proforma_fiyat_degisiklikleri) | Proformalardaki fiyat değişiklikleri * | - |
@@ -62,17 +60,9 @@ Stok hareketlerinin maliyet ayrıntıları *
 
 Stok hareketlerine yansıtılan maliyetler *
 
-## RAKIP_STOK_DEPO_DETAYLARI
-
-Rakip ürünlerin depo bazında ayrıntıları *
-
 ## ASORTI_TANIM_KODLARI
 
 Asorti kodları *
-
-## BEDEN_HAREKETLERI
-
-Beden ve renk kırılımlı stok hareketleri *
 
 ## KONSINYE_HAREKETLERI_OZET
 

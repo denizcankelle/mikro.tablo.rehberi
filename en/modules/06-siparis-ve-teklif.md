@@ -1,6 +1,6 @@
 # Orders and Quotations
 
-[← Home](../README.md) · [Türkçe](../../moduller/06-siparis-ve-teklif.md) · 6 tables
+[← Home](../README.md) · [Türkçe](../../moduller/06-siparis-ve-teklif.md) · 7 tables
 
 | Table | Description |
 |---|---|
@@ -10,6 +10,7 @@
 | [`SATINALMA_TALEPLERI`](#satinalma_talepleri) | Purchase requisitions of departments |
 | [`IADE_TALEPLERI`](#iade_talepleri) | Customers' return requests |
 | [`EVRAK_ACIKLAMALARI`](#evrak_aciklamalari) | Description lines at the foot of documents and delivery details |
+| [`TESLIM_TURLERI`](#teslim_turleri) | Delivery terms definitions |
 
 ## SIPARISLER
 
@@ -61,7 +62,7 @@ Lines of sales and purchase orders; there is no separate header table
 | `sip_aciklama` | nvarchar |  | Description |
 | `sip_aciklama2` | nvarchar |  | Second description |
 | `sip_depono` | int |  | Warehouse number |
-| `sip_OnaylayanKulNo` | int |  | Number of the approving user; 0 means not approved |
+| `sip_OnaylayanKulNo` | smallint |  | Number of the approving user; 0 means not approved |
 | `sip_vergisiz_fl` | bit |  | 1 if VAT is not applied |
 | `sip_kapat_fl` | bit |  | 1 if the order is closed; the remaining quantity is no longer expected |
 | `sip_promosyon_fl` | bit |  | 1 if it is a promotion line |
@@ -433,3 +434,22 @@ Description lines at the foot of documents and delivery details
 | `egk_create_date` | datetime |  | Date and time the record was created |
 | `egk_lastup_user` | smallint |  | Number of the user who last changed the record |
 | `egk_lastup_date` | datetime |  | Date and time of the last change |
+
+## TESLIM_TURLERI
+
+Delivery terms definitions
+
+**Primary key:** `tslt_Guid`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `tslt_Guid` | uniqueidentifier |  | Record key (v16 and later) |
+| `tslt_kod` | nvarchar |  | Delivery type code |
+| `tslt_ismi` | nvarchar |  | Delivery type name |
+| `tslt_iptal` | bit |  | 1 if the record is canceled |
+| `tslt_create_user` | smallint |  | Number of the user who created the record |
+| `tslt_create_date` | datetime |  | Date and time the record was created |
+| `tslt_lastup_user` | smallint |  | Number of the user who last changed the record |
+| `tslt_lastup_date` | datetime |  | Date and time of the last change |

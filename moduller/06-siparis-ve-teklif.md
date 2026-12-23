@@ -1,6 +1,6 @@
 # Sipariş ve Teklif Modülü
 
-[← Ana sayfa](../README.md) · 6 tablo
+[← Ana sayfa](../README.md) · 7 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
@@ -10,6 +10,7 @@
 | [`SATINALMA_TALEPLERI`](#satinalma_talepleri) | Bölümlerin satın alma talepleri | 34 |
 | [`IADE_TALEPLERI`](#iade_talepleri) | Müşterilerin iade talepleri | 28 |
 | [`EVRAK_ACIKLAMALARI`](#evrak_aciklamalari) | Evrakların altındaki açıklama satırları ile teslim bilgileri | 28 |
+| [`TESLIM_TURLERI`](#teslim_turleri) | Teslim şekli tanımları | 8 |
 
 ## SIPARISLER
 
@@ -59,7 +60,7 @@ Alınan ve verilen siparişlerin satırları; ayrı bir başlık tablosu yoktur
 | `sip_aciklama` | nvarchar |  | Açıklama |
 | `sip_aciklama2` | nvarchar |  | İkinci açıklama |
 | `sip_depono` | int |  | Depo numarası |
-| `sip_OnaylayanKulNo` | int |  | Onaylayan kullanıcının numarası; 0 ise onaylanmamıştır |
+| `sip_OnaylayanKulNo` | smallint |  | Onaylayan kullanıcının numarası; 0 ise onaylanmamıştır |
 | `sip_vergisiz_fl` | bit |  | KDV uygulanmıyorsa 1 |
 | `sip_kapat_fl` | bit |  | Sipariş kapatıldıysa 1; kalan miktar artık beklenmez |
 | `sip_promosyon_fl` | bit |  | Promosyon satırıysa 1 |
@@ -433,3 +434,22 @@ Evrakların altındaki açıklama satırları ile teslim bilgileri
 | `egk_lastup_date` | datetime |  | Son değişiklik tarihi ve saati |
 
 > Hangi evrakın açıklaması olduğu tablo numarası, tip, seri ve sıra birlikte eşleştirilerek bulunur. Örneğin stok hareketi için `egk_dosyano = 16`, cari hareket için 51, sipariş için 21 kullanılır.
+
+## TESLIM_TURLERI
+
+Teslim şekli tanımları
+
+**Birincil anahtar:** `tslt_Guid`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `tslt_Guid` | uniqueidentifier |  | Kaydın anahtarı (v16 ve sonrası) |
+| `tslt_kod` | nvarchar |  | Teslim türü kodu |
+| `tslt_ismi` | nvarchar |  | Teslim türünün adı |
+| `tslt_iptal` | bit |  | Kayıt iptal edildiyse 1 |
+| `tslt_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
+| `tslt_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
+| `tslt_lastup_user` | smallint |  | Son değiştiren kullanıcının numarası |
+| `tslt_lastup_date` | datetime |  | Son değişiklik tarihi ve saati |

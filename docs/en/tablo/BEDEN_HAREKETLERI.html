@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BEDEN_HAREKETLERI table: Stock transactions by size and color | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table BEDEN_HAREKETLERI: Stock transactions by size and color. Descriptions and types of its 15 fields: BdnHar_Guid, BdnHar_Tipi, BdnHar_Har_uid, BdnHar_BedenNo, BdnHar_HarGor, BdnHar_KnsIsGor.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/BEDEN_HAREKETLERI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/BEDEN_HAREKETLERI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/BEDEN_HAREKETLERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "BEDEN_HAREKETLERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/BEDEN_HAREKETLERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m3">Stock Movements and Warehouses</a></nav>
+<h1><code>BEDEN_HAREKETLERI</code> table</h1>
+<p>Stock transactions by size and color. Part of the Stock Movements and Warehouses module in the Mikro ERP database.</p>
+<p class="not">For items with colors and sizes, this table splits the quantity of a transaction by color and size. One transaction line has several rows here; do not sum the transaction quantity after joining this table.</p>
+<p>Primary key: <code>BdnHar_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>BdnHar_Guid</code></td><td>Record key (v16 and later)</td><td>uniqueidentifier</td></tr>
+<tr><td><code>BdnHar_Tipi</code></td><td>Which kind of transaction the row belongs to, such as an order or a stock movement *</td><td>tinyint</td></tr>
+<tr><td><code>BdnHar_Har_uid</code></td><td><code>Guid</code> of the transaction it belongs to</td><td>uniqueidentifier</td></tr>
+<tr><td><code>BdnHar_BedenNo</code></td><td>Number of the color and size combination</td><td>smallint</td></tr>
+<tr><td><code>BdnHar_HarGor</code></td><td>Quantity in the transaction</td><td>float</td></tr>
+<tr><td><code>BdnHar_KnsIsGor</code></td><td>Quantity processed from consignment *</td><td>float</td></tr>
+<tr><td><code>BdnHar_KnsFat</code></td><td>Quantity invoiced from consignment *</td><td>float</td></tr>
+<tr><td><code>BdnHar_TesMik</code></td><td>Quantity delivered</td><td>float</td></tr>
+<tr><td><code>BdnHar_rezervasyon_miktari</code></td><td>Reserved quantity</td><td>float</td></tr>
+<tr><td><code>BdnHar_rezerveden_teslim_edilen</code></td><td>Quantity delivered from the reservation</td><td>float</td></tr>
+<tr><td><code>BdnHar_iptal</code></td><td>1 if the record is canceled</td><td>bit</td></tr>
+<tr><td><code>BdnHar_create_user</code></td><td>Number of the user who created the record</td><td>smallint</td></tr>
+<tr><td><code>BdnHar_create_date</code></td><td>Date and time the record was created</td><td>datetime</td></tr>
+<tr><td><code>BdnHar_lastup_user</code></td><td>Number of the user who last changed the record</td><td>smallint</td></tr>
+<tr><td><code>BdnHar_lastup_date</code></td><td>Date and time of the last change</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BdnHar_Har_uid</code></td><td><a href="STOK_HAREKETLERI.html"><code>STOK_HAREKETLERI</code></a></td><td>sth_Guid = BdnHar_Har_uid</td></tr>
+<tr><td><code>BdnHar_Har_uid</code></td><td><a href="SIPARISLER.html"><code>SIPARISLER</code></a></td><td>sip_Guid = BdnHar_Har_uid</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/04-stok-hareketleri-ve-depo.md#beden_hareketleri">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/BEDEN_HAREKETLERI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

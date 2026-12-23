@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DONEMLERE_YAYILAN_HIZMETLER table: Income and expenses spread over future periods | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table DONEMLERE_YAYILAN_HIZMETLER: Income and expenses spread over future periods. Descriptions and types of its 30 fields: dyh_Guid, dyh_kodu, dyh_ismi, dyh_aciklama, dyh_tipi, dyh_firmano.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/DONEMLERE_YAYILAN_HIZMETLER.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/DONEMLERE_YAYILAN_HIZMETLER.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/DONEMLERE_YAYILAN_HIZMETLER.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "DONEMLERE_YAYILAN_HIZMETLER", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/DONEMLERE_YAYILAN_HIZMETLER.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m9">Services, Expenses and Fixed Assets</a></nav>
+<h1><code>DONEMLERE_YAYILAN_HIZMETLER</code> table</h1>
+<p>Income and expenses spread over future periods. Part of the Services, Expenses and Fixed Assets module in the Mikro ERP database.</p>
+<p>Primary key: <code>dyh_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>dyh_Guid</code></td><td>Record key (v16 and later)</td><td>uniqueidentifier</td></tr>
+<tr><td><code>dyh_kodu</code></td><td>Record code</td><td>nvarchar</td></tr>
+<tr><td><code>dyh_ismi</code></td><td>Record name</td><td>nvarchar</td></tr>
+<tr><td><code>dyh_aciklama</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>dyh_tipi</code></td><td>Record type; expense or income *</td><td>tinyint</td></tr>
+<tr><td><code>dyh_firmano</code></td><td>Company number</td><td>int</td></tr>
+<tr><td><code>dyh_subeno</code></td><td>Branch number</td><td>int</td></tr>
+<tr><td><code>dyh_tipkod</code></td><td>Type code</td><td>nvarchar</td></tr>
+<tr><td><code>dyh_sinifkod</code></td><td>Class code</td><td>nvarchar</td></tr>
+<tr><td><code>dyh_grupkod</code></td><td>Group code</td><td>nvarchar</td></tr>
+<tr><td><code>dyh_carikodu</code></td><td>Related account</td><td>nvarchar</td></tr>
+<tr><td><code>dyh_belgeno</code></td><td>Document number</td><td>nvarchar</td></tr>
+<tr><td><code>dyh_baslangictarihi</code></td><td>Date the spread starts</td><td>datetime</td></tr>
+<tr><td><code>dyh_bitistarihi</code></td><td>Date the spread ends</td><td>datetime</td></tr>
+<tr><td><code>dyh_dovizcinsi</code></td><td>Currency of the amount</td><td>tinyint</td></tr>
+<tr><td><code>dyh_tutari</code></td><td>Total amount to spread over the periods</td><td>float</td></tr>
+<tr><td><code>dyh_kdvpntr</code></td><td>Sequence number of the VAT rate</td><td>tinyint</td></tr>
+<tr><td><code>dyh_stopajfonpntr</code></td><td>Sequence number of the withholding tax rate</td><td>tinyint</td></tr>
+<tr><td><code>dyh_muhkod1 … dyh_muhkod2</code></td><td>G/L accounts</td><td>nvarchar</td></tr>
+<tr><td><code>dyh_hizmetmasrafkodu</code></td><td>Service or expense code</td><td>nvarchar</td></tr>
+<tr><td><code>dyh_dagitimanahtarkodu</code></td><td>Distribution key code</td><td>nvarchar</td></tr>
+<tr><td><code>dyh_projekodu</code></td><td>Project code</td><td>nvarchar</td></tr>
+<tr><td><code>dyh_srmmrkkodu</code></td><td>Responsibility center code</td><td>nvarchar</td></tr>
+<tr><td><code>dyh_hesaplamatipi</code></td><td>How the amount is distributed over the periods *</td><td>tinyint</td></tr>
+<tr><td><code>dyh_ufrs_tutari</code></td><td>Amount under IFRS</td><td>float</td></tr>
+<tr><td><code>dyh_iptal</code></td><td>1 if the record is canceled</td><td>bit</td></tr>
+<tr><td><code>dyh_create_user</code></td><td>Number of the user who created the record</td><td>smallint</td></tr>
+<tr><td><code>dyh_create_date</code></td><td>Date and time the record was created</td><td>datetime</td></tr>
+<tr><td><code>dyh_lastup_user</code></td><td>Number of the user who last changed the record</td><td>smallint</td></tr>
+<tr><td><code>dyh_lastup_date</code></td><td>Date and time of the last change</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>dyh_carikodu</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = dyh_carikodu</td></tr>
+<tr><td><code>dyh_projekodu</code></td><td><a href="PROJELER.html"><code>PROJELER</code></a></td><td>pro_kodu = dyh_projekodu</td></tr>
+<tr><td><code>dyh_srmmrkkodu</code></td><td><a href="SORUMLULUK_MERKEZLERI.html"><code>SORUMLULUK_MERKEZLERI</code></a></td><td>som_kod = dyh_srmmrkkodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/10-hizmet-masraf-demirbas.md#donemlere_yayilan_hizmetler">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/DONEMLERE_YAYILAN_HIZMETLER.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

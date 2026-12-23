@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CARI_MUSTAHSIL_TANIMLARI tablosu: Müstahsil (üretici) carilerin ek bilgileri | Mikro ERP</title>
+<meta name="description" content="Mikro ERP CARI_MUSTAHSIL_TANIMLARI tablosu: Müstahsil (üretici) carilerin ek bilgileri. 32 alanın Türkçe açıklaması ve tipi: Cm_Guid, Cm_carikodu, Cm_Bagkurlu, Cm_BagkurBasTar, Cm_BagkurBitTar, Cm_BagkurNo.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/CARI_MUSTAHSIL_TANIMLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/CARI_MUSTAHSIL_TANIMLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/CARI_MUSTAHSIL_TANIMLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CARI_MUSTAHSIL_TANIMLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/CARI_MUSTAHSIL_TANIMLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m0">Cari Hesaplar</a></nav>
+<h1><code>CARI_MUSTAHSIL_TANIMLARI</code> tablosu</h1>
+<p>Müstahsil (üretici) carilerin ek bilgileri. Mikro ERP veritabanında, Cari Hesaplar modülünde yer alır.</p>
+<p class="not">Kimlik ve sigorta bilgileri kişisel veridir; rapora yalnızca gerekliyse alın.</p>
+<p>Birincil anahtar: <code>Cm_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Cm_Guid</code></td><td>Kaydın anahtarı (v16 ve sonrası)</td><td>uniqueidentifier</td></tr>
+<tr><td><code>Cm_carikodu</code></td><td>Müstahsilin cari kodu</td><td>nvarchar</td></tr>
+<tr><td><code>Cm_Bagkurlu</code></td><td>Müstahsil Bağ-Kur&#x27;luysa 1</td><td>bit</td></tr>
+<tr><td><code>Cm_BagkurBasTar</code></td><td>Bağ-Kur başlangıç tarihi</td><td>datetime</td></tr>
+<tr><td><code>Cm_BagkurBitTar</code></td><td>Bağ-Kur bitiş tarihi</td><td>datetime</td></tr>
+<tr><td><code>Cm_BagkurNo</code></td><td>Bağ-Kur numarası</td><td>nvarchar</td></tr>
+<tr><td><code>Cm_BabaAdi</code></td><td>Baba adı</td><td>nvarchar</td></tr>
+<tr><td><code>Cm_DogumYer</code></td><td>Doğum yeri</td><td>nvarchar</td></tr>
+<tr><td><code>Cm_DogumTar</code></td><td>Doğum tarihi</td><td>datetime</td></tr>
+<tr><td><code>Cm_SosGuvDurumu</code></td><td>Sosyal güvenlik durumu</td><td>nvarchar</td></tr>
+<tr><td><code>Cm_Donum</code></td><td>Ekili arazinin dönüm olarak büyüklüğü *</td><td>float</td></tr>
+<tr><td><code>Cm_CuzdanNo</code></td><td>Müstahsil cüzdanının numarası *</td><td>nvarchar</td></tr>
+<tr><td><code>Cm_FabrikaKodu</code></td><td>Fabrika kodu</td><td>nvarchar</td></tr>
+<tr><td><code>Cm_FabrikaAdi</code></td><td>Fabrika adı</td><td>nvarchar</td></tr>
+<tr><td><code>Cm_RuhsatNo</code></td><td>Ruhsat numarası</td><td>nvarchar</td></tr>
+<tr><td><code>Cm_BelgeNo</code></td><td>Belge numarası</td><td>nvarchar</td></tr>
+<tr><td><code>Cm_GecerlilikTarihi</code></td><td>Belgenin geçerlilik tarihi</td><td>datetime</td></tr>
+<tr><td><code>Cm_ZiraatOdasi</code></td><td>Bağlı olduğu ziraat odası</td><td>nvarchar</td></tr>
+<tr><td><code>Cm_TCKimlikNo</code></td><td>T.C. kimlik numarası</td><td>nvarchar</td></tr>
+<tr><td><code>Cm_Kooperatif</code></td><td>Üyesi olduğu kooperatif</td><td>nvarchar</td></tr>
+<tr><td><code>Cm_UrunBirligi</code></td><td>Üyesi olduğu ürün birliği</td><td>nvarchar</td></tr>
+<tr><td><code>Cm_HastaliktanAriBelgesi</code></td><td>Hastalıktan ari işletme belgesi varsa 1</td><td>bit</td></tr>
+<tr><td><code>Cm_ABSertifikasi</code></td><td>AB sertifikası varsa 1</td><td>bit</td></tr>
+<tr><td><code>Cm_DamizlikPrimi</code></td><td>Damızlık primi alıyorsa 1</td><td>bit</td></tr>
+<tr><td><code>Cm_TesvikAliyor</code></td><td>Teşvik alıyorsa 1</td><td>bit</td></tr>
+<tr><td><code>Cm_MuafiyetBaslangic</code></td><td>Muafiyetin başlangıç tarihi</td><td>datetime</td></tr>
+<tr><td><code>Cm_MuafiyetBitis</code></td><td>Muafiyetin bitiş tarihi</td><td>datetime</td></tr>
+<tr><td><code>Cm_iptal</code></td><td>Kayıt iptal edildiyse 1</td><td>bit</td></tr>
+<tr><td><code>Cm_create_user</code></td><td>Kaydı açan kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>Cm_create_date</code></td><td>Kaydın açıldığı tarih ve saat</td><td>datetime</td></tr>
+<tr><td><code>Cm_lastup_user</code></td><td>Son değiştiren kullanıcının numarası</td><td>smallint</td></tr>
+<tr><td><code>Cm_lastup_date</code></td><td>Son değişiklik tarihi ve saati</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Cm_carikodu</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = Cm_carikodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/01-cari-hesaplar.md#cari_mustahsil_tanimlari">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/CARI_MUSTAHSIL_TANIMLARI.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -27,7 +27,7 @@
 <tr><td><code>per_soyadi</code></td><td>Soyadı</td><td>nvarchar</td></tr>
 <tr><td><code>per_giris_tar</code></td><td>İşe giriş tarihi</td><td>datetime</td></tr>
 <tr><td><code>per_cikis_tar</code></td><td>İşten çıkış tarihi</td><td>datetime</td></tr>
-<tr><td><code>per_cikis_neden</code></td><td>İşten çıkış nedeni</td><td>-</td></tr>
+<tr><td><code>per_cikis_neden</code></td><td>İşten çıkış nedeni</td><td>nvarchar</td></tr>
 <tr><td><code>per_ucret</code></td><td>Ücret</td><td>float</td></tr>
 <tr><td><code>per_ucr_tip</code></td><td>Ücretin türü (saatlik, günlük, aylık)</td><td>tinyint</td></tr>
 <tr><td><code>per_kim_gorev</code></td><td>Görevi</td><td>nvarchar</td></tr>
@@ -43,7 +43,7 @@
 <tr><td><code>per_ucr_hesapno</code></td><td>Ücretin yattığı hesap numarası</td><td>nvarchar</td></tr>
 <tr><td><code>per_sicil_no</code></td><td>Sicil numarası</td><td>nvarchar</td></tr>
 <tr><td><code>per_tip</code></td><td>Personelin türü</td><td>tinyint</td></tr>
-<tr><td><code>per_kim_gorev_kod</code></td><td>Görev kodu</td><td>-</td></tr>
+<tr><td><code>per_kim_gorev_kod</code></td><td>Görev kodu</td><td>tinyint</td></tr>
 <tr><td><code>per_is_grup_kodu</code></td><td>İş grubu kodu</td><td>nvarchar</td></tr>
 <tr><td><code>Per_Muh_Grup_Kodu</code></td><td>Muhasebe grubu kodu</td><td>nvarchar</td></tr>
 <tr><td><code>per_calisma_kodu</code></td><td>Çalışma şekli tanımının kodu</td><td>nvarchar</td></tr>
@@ -76,7 +76,7 @@
 <tr><td><code>per_dept_kod</code></td><td><a href="DEPARTMANLAR.html"><code>DEPARTMANLAR</code></a></td><td>pdp_kodu = per_dept_kod</td></tr>
 </tbody></table>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="PERSONEL_IZINLERI.html"><code>PERSONEL_IZINLERI</code></a>, <a href="PERSONEL_IZIN_TALEPLERI.html"><code>PERSONEL_IZIN_TALEPLERI</code></a>, <a href="PERSONEL_TAHAKKUKLARI.html"><code>PERSONEL_TAHAKKUKLARI</code></a>, <a href="PERSONEL_TAHAKKUK_OZETLERI.html"><code>PERSONEL_TAHAKKUK_OZETLERI</code></a></p>
+<p><a href="PERSONEL_IZINLERI.html"><code>PERSONEL_IZINLERI</code></a>, <a href="PERSONEL_IZIN_TALEPLERI.html"><code>PERSONEL_IZIN_TALEPLERI</code></a>, <a href="PERSONEL_TAHAKKUKLARI.html"><code>PERSONEL_TAHAKKUKLARI</code></a>, <a href="PERSONEL_TAHAKKUK_OZETLERI.html"><code>PERSONEL_TAHAKKUK_OZETLERI</code></a>, <a href="PERSONEL_ALINAN_EGITIMLER.html"><code>PERSONEL_ALINAN_EGITIMLER</code></a></p>
 <p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/13-personel.md#personeller">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>

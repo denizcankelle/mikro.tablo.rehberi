@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CARI_HESAP_YETKILILERI table: Contact persons of accounts and their contact details | Mikro ERP</title>
-<meta name="description" content="Mikro ERP table CARI_HESAP_YETKILILERI: Contact persons of accounts and their contact details. Descriptions and types of its 21 fields: mye_Guid, mye_cari_kod, mye_adres_no, mye_isim, mye_soyisim, mye_dogum_tarihi.">
+<meta name="description" content="Mikro ERP table CARI_HESAP_YETKILILERI: Contact persons of accounts and their contact details. Descriptions and types of its 27 fields: mye_Guid, mye_cari_kod, mye_adres_no, mye_isim, mye_soyisim, mye_dogum_tarihi.">
 <link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/CARI_HESAP_YETKILILERI.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/CARI_HESAP_YETKILILERI.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/CARI_HESAP_YETKILILERI.html">
@@ -36,6 +36,12 @@
 <tr><td><code>mye_unvan</code></td><td>Title, stored as a code *</td><td>tinyint</td></tr>
 <tr><td><code>mye_tc_kimlikno</code></td><td>Turkish national ID number; personal data</td><td>nvarchar</td></tr>
 <tr><td><code>mye_dogum_yeri</code></td><td>Place of birth</td><td>nvarchar</td></tr>
+<tr><td><code>mye_hitap</code></td><td>Form of address *</td><td>tinyint</td></tr>
+<tr><td><code>mye_vergi_dairesi</code></td><td>Tax office</td><td>nvarchar</td></tr>
+<tr><td><code>mye_vergi_kimlikno</code></td><td>Tax ID number</td><td>nvarchar</td></tr>
+<tr><td><code>mye_mutabakat_yetkilisi_fl</code></td><td>1 if the person handles reconciliations</td><td>bit</td></tr>
+<tr><td><code>mye_sosyal_linkedin</code></td><td>LinkedIn address</td><td>nvarchar</td></tr>
+<tr><td><code>mye_sosyal_webadresi</code></td><td>Web address</td><td>nvarchar</td></tr>
 <tr><td><code>mye_iptal</code></td><td>1 if the record is canceled</td><td>bit</td></tr>
 <tr><td><code>mye_create_user</code></td><td>Number of the user who created the record</td><td>smallint</td></tr>
 <tr><td><code>mye_create_date</code></td><td>Date and time the record was created</td><td>datetime</td></tr>

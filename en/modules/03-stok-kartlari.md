@@ -1,6 +1,6 @@
 # Stock Cards
 
-[← Home](../README.md) · [Türkçe](../../moduller/03-stok-kartlari.md) · 20 tables
+[← Home](../README.md) · [Türkçe](../../moduller/03-stok-kartlari.md) · 24 tables
 
 | Table | Description |
 |---|---|
@@ -24,6 +24,10 @@
 | [`STOK_KALITE_KONTROL_TANIMLARI`](#stok_kalite_kontrol_tanimlari) | Quality control criteria definitions |
 | [`STOK_SERINO_TANIMLARI`](#stok_serino_tanimlari) | Cards of items and devices tracked by serial number |
 | [`PARTILOT`](#partilot) | Batch and lot cards |
+| [`STOK_ALTERNATIFLERI`](#stok_alternatifleri) | Items that can substitute for another item |
+| [`ASORTI_TANIMLARI`](#asorti_tanimlari) | Assortment (color and size distribution) definitions |
+| [`RAKIP_STOKLAR`](#rakip_stoklar) | Monitored competitor products |
+| [`RAKIP_STOK_DEPO_DETAYLARI`](#rakip_stok_depo_detaylari) | Details of competitor items by warehouse |
 
 ## STOKLAR
 
@@ -321,6 +325,7 @@ Stock category definitions
 | `ktg_Guid` | uniqueidentifier |  | Record key (v16 and later); in v15 it is `ktg_RECno` instead |
 | `ktg_kod` | nvarchar |  | Category code |
 | `ktg_isim` | nvarchar |  | Category name |
+| `ktg_aciklama` | nvarchar |  | Category description |
 
 ## STOK_MARKALARI
 
@@ -486,6 +491,8 @@ Color chart definitions; one definition holds several colors
 |---|---|---|---|
 | `rnk_kodu` | nvarchar |  | Code of the color definition |
 | `rnk_kirilim_1` | nvarchar |  | Name of the first color |
+| `rnk_ismi` | nvarchar |  | Color chart name |
+| `rnk_kirilim_2 … rnk_kirilim_60` | nvarchar |  | Names of colors 2 to 60 |
 
 ## STOK_BEDEN_TANIMLARI
 
@@ -499,6 +506,8 @@ Size set definitions; one definition holds several sizes
 |---|---|---|---|
 | `bdn_kodu` | nvarchar |  | Code of the size definition |
 | `bdn_kirilim_1` | nvarchar |  | Name of the first size |
+| `bdn_ismi` | nvarchar |  | Size set name |
+| `bdn_kirilim_2 … bdn_kirilim_40` | nvarchar |  | Names of sizes 2 to 40 |
 
 ## STOK_MUHASEBE_GRUPLARI
 
@@ -585,12 +594,32 @@ Cards of items and devices tracked by serial number
 | `chz_st_tarih` | datetime |  | Sale date |
 | `chz_st_cari_kodu` | nvarchar |  | Account it was sold to |
 | `chz_st_evr_seri` | nvarchar |  | Series of the sales document |
+| `chz_serino` | nvarchar |  | Serial number |
+| `chz_grup_kodu` | nvarchar |  | Device group code |
+| `chz_Tuktckodu` | nvarchar |  | End user of the device |
+| `chz_GrnBasTarihi` | datetime |  | Warranty start date |
+| `chz_GrnBitTarihi` | datetime |  | Warranty end date |
+| `chz_aciklama1 … chz_aciklama3` | nvarchar |  | Notes |
+| `chz_al_tarih` | datetime |  | Purchase date |
+| `chz_al_evr_seri` | nvarchar |  | Series of the purchase document |
+| `chz_al_evr_sira` | int |  | Sequence number of the purchase document |
+| `chz_al_cari_kodu` | nvarchar |  | Account the device was bought from |
+| `chz_st_evr_sira` | int |  | Sequence number of the sales document |
+| `chz_al_fiati_ana` | float |  | Purchase price, in the main currency |
+| `chz_st_fiati_ana` | float |  | Sales price, in the main currency |
+| `chz_model_yili` | nvarchar |  | Model year |
+| `chz_demirbas_kodu` | nvarchar |  | Fixed asset code if the device is used as an asset |
+| `chz_musteri_garanti_baslangic` | datetime |  | Start of the warranty given to the customer |
+| `chz_musteri_garanti_bitis` | datetime |  | End of the warranty given to the customer |
+| `chz_bakim_tarihi` | datetime |  | Maintenance date |
 
 **Related tables**
 
 | Field | Table | Condition |
 |---|---|---|
 | `chz_stok_kodu` | [`STOKLAR`](#stoklar) | sto_kod = chz_stok_kodu |
+| `chz_al_cari_kodu` | [`CARI_HESAPLAR`](01-cari-hesaplar.md#cari_hesaplar) | cari_kod = chz_al_cari_kodu |
+| `chz_Tuktckodu` | [`SON_KULLANICILAR`](12-dis-ticaret-ve-servis.md#son_kullanicilar) | tuk_kodu = chz_Tuktckodu |
 
 ## PARTILOT
 
@@ -608,9 +637,150 @@ Batch and lot cards
 | `pl_aciklama` | nvarchar |  | Description |
 | `pl_uretim_tar` | datetime |  | Production date |
 | `pl_kod5` | nvarchar |  | Fifth custom code |
+| `pl_son_kullanim_tar` | datetime |  | Expiry date |
+| `pl_DaraliKilo` | float |  | Gross weight |
+| `pl_SafiKilo` | float |  | Net weight |
+| `pl_En` | float |  | Width |
+| `pl_Boy` | float |  | Length |
+| `pl_Yukseklik` | float |  | Height |
+| `pl_OzgulAgirlik` | float |  | Specific weight |
+| `pl_kod1 … pl_kod10` | nvarchar |  | Free-use codes |
+| `pl_olckalkdeg_deg1 … pl_olckalkdeg_deg10` | float |  | Quality measurement values |
+| `pl_olckalkdeg_aciklama1 … pl_olckalkdeg_aciklama10` | nvarchar |  | Descriptions of the quality measurements |
 
 **Related tables**
 
 | Field | Table | Condition |
 |---|---|---|
 | `pl_stokkodu` | [`STOKLAR`](#stoklar) | sto_kod = pl_stokkodu |
+
+## STOK_ALTERNATIFLERI
+
+Items that can substitute for another item
+
+**Primary key:** `sa_Guid`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `sa_Guid` | uniqueidentifier |  | Record key (v16 and later) |
+| `sa_kod` | nvarchar |  | Stock code of the item |
+| `sa_alternatifkod` | nvarchar |  | Stock code of the item that can replace it |
+| `sa_iptal` | bit |  | 1 if the record is canceled |
+| `sa_create_user` | smallint |  | Number of the user who created the record |
+| `sa_create_date` | datetime |  | Date and time the record was created |
+| `sa_lastup_user` | smallint |  | Number of the user who last changed the record |
+| `sa_lastup_date` | datetime |  | Date and time of the last change |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `sa_kod` | [`STOKLAR`](#stoklar) | sto_kod = sa_kod |
+| `sa_alternatifkod` | [`STOKLAR`](#stoklar) | sto_kod = sa_alternatifkod |
+
+## ASORTI_TANIMLARI
+
+Assortment (color and size distribution) definitions
+
+**Primary key:** `Asorti_Guid`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `Asorti_Guid` | uniqueidentifier |  | Record key (v16 and later) |
+| `Asorti_StokKodu` | nvarchar |  | Item the assortment belongs to |
+| `Asorti_TanimKodu` | nvarchar |  | Code of the assortment definition |
+| `Asorti_BedenNo` | smallint |  | Number of the color and size combination * |
+| `Asorti_Miktar` | float |  | Quantity in the assortment |
+| `Asorti_iptal` | bit |  | 1 if the record is canceled |
+| `Asorti_create_user` | smallint |  | Number of the user who created the record |
+| `Asorti_create_date` | datetime |  | Date and time the record was created |
+| `Asorti_lastup_user` | smallint |  | Number of the user who last changed the record |
+| `Asorti_lastup_date` | datetime |  | Date and time of the last change |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `Asorti_StokKodu` | [`STOKLAR`](#stoklar) | sto_kod = Asorti_StokKodu |
+
+## RAKIP_STOKLAR
+
+Monitored competitor products
+
+> Units 2, 3 and 4 have the same fields, such as `raks_birim2_ad` and `raks_birim2_katsayi`.
+
+**Primary key:** `raks_Guid`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `raks_Guid` | uniqueidentifier |  | Record key (v16 and later) |
+| `raks_kod` | nvarchar |  | Code of the competitor item |
+| `raks_isim` | nvarchar |  | Name of the competitor item |
+| `raks_sat_cari_kod` | nvarchar |  | Account that sells the item |
+| `raks_cins` | tinyint |  | Item type * |
+| `raks_doviz_cinsi` | tinyint |  | Item currency |
+| `raks_birim1_ad` | nvarchar |  | Name of unit 1 |
+| `raks_birim1_katsayi` | float |  | Conversion factor of unit 1 |
+| `raks_birim1_agirlik` | float |  | Weight of unit 1 |
+| `raks_birim1_en` | float |  | Width of unit 1 |
+| `raks_birim1_boy` | float |  | Length of unit 1 |
+| `raks_birim1_yuksekli` | float |  | Height of unit 1 |
+| `raks_birim1_dara` | float |  | Tare weight of unit 1 |
+| `raks_karorani` | float |  | Profit margin |
+| `raks_reyon_kodu` | nvarchar |  | Department code |
+| `raks_ambalaj_kodu` | nvarchar |  | Packaging code |
+| `raks_biz_stok_kodu` | nvarchar |  | Our own item that corresponds to it |
+| `raks_satisfiat` | float |  | Competitor's sales price |
+| `raks_fiat_doviz` | tinyint |  | Currency of the price |
+| `raks_fiat_opno` | int |  | Payment plan number of the price |
+| `raks_fiat_iskonto` | nvarchar |  | Discount code applied to the price |
+| `raks_kdvdahil` | bit |  | 1 if the price includes VAT |
+| `raks_iptal` | bit |  | 1 if the record is canceled |
+| `raks_create_user` | smallint |  | Number of the user who created the record |
+| `raks_create_date` | datetime |  | Date and time the record was created |
+| `raks_lastup_user` | smallint |  | Number of the user who last changed the record |
+| `raks_lastup_date` | datetime |  | Date and time of the last change |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `raks_biz_stok_kodu` | [`STOKLAR`](#stoklar) | sto_kod = raks_biz_stok_kodu |
+| `raks_sat_cari_kod` | [`CARI_HESAPLAR`](01-cari-hesaplar.md#cari_hesaplar) | cari_kod = raks_sat_cari_kod |
+
+## RAKIP_STOK_DEPO_DETAYLARI
+
+Details of competitor items by warehouse
+
+**Primary key:** `rsdp_Guid`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `rsdp_Guid` | uniqueidentifier |  | Record key (v16 and later) |
+| `rsdp_depo_kod` | nvarchar |  | Code of the competitor item * |
+| `rsdp_depo_no` | int |  | Warehouse number |
+| `rsdp_kar_orani` | float |  | Profit margin |
+| `rsdp_satisfiat` | float |  | Sales price in the warehouse |
+| `rsdp_fiat_doviz` | tinyint |  | Currency of the price |
+| `rsdp_fiat_opno` | int |  | Payment plan number of the price |
+| `rsdp_fiat_isk_kod` | nvarchar |  | Discount code applied to the price |
+| `rsdp_kdvdahil` | bit |  | 1 if the price includes VAT |
+| `rsdp_iptal` | bit |  | 1 if the record is canceled |
+| `rsdp_create_user` | smallint |  | Number of the user who created the record |
+| `rsdp_create_date` | datetime |  | Date and time the record was created |
+| `rsdp_lastup_user` | smallint |  | Number of the user who last changed the record |
+| `rsdp_lastup_date` | datetime |  | Date and time of the last change |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `rsdp_depo_no` | [`DEPOLAR`](04-stok-hareketleri-ve-depo.md#depolar) | dep_no = rsdp_depo_no |

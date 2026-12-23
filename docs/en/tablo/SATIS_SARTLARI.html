@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SATIS_SARTLARI table: Sales prices and discounts agreed with customers | Mikro ERP</title>
-<meta name="description" content="Mikro ERP table SATIS_SARTLARI: Sales prices and discounts agreed with customers. Descriptions and types of its 8 fields: sat_stok_kod, sat_cari_kod, sat_basla_tarih, sat_bitis_tarih, sat_brut_fiyat, sat_doviz_cinsi.">
+<meta name="description" content="Mikro ERP table SATIS_SARTLARI: Sales prices and discounts agreed with customers. Descriptions and types of its 23 fields: sat_stok_kod, sat_cari_kod, sat_basla_tarih, sat_bitis_tarih, sat_brut_fiyat, sat_doviz_cinsi.">
 <link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/SATIS_SARTLARI.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/SATIS_SARTLARI.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/SATIS_SARTLARI.html">
@@ -17,6 +17,7 @@
 <nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m4">Prices and Commercial Terms</a></nav>
 <h1><code>SATIS_SARTLARI</code> table</h1>
 <p>Sales prices and discounts agreed with customers. Part of the Prices and Commercial Terms module in the Mikro ERP database.</p>
+<p class="not">Discount fields go from 1 to 6 and expense fields from 1 to 4 with the same name, such as <code>sat_det_isk_yuzde2</code>.</p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>sat_stok_kod</code></td><td>Stock code</td><td>nvarchar</td></tr>
@@ -24,9 +25,24 @@
 <tr><td><code>sat_basla_tarih</code></td><td>Start date of the terms</td><td>datetime</td></tr>
 <tr><td><code>sat_bitis_tarih</code></td><td>End date of the terms</td><td>datetime</td></tr>
 <tr><td><code>sat_brut_fiyat</code></td><td>Unit price before discounts</td><td>float</td></tr>
-<tr><td><code>sat_doviz_cinsi</code></td><td>Currency</td><td>-</td></tr>
+<tr><td><code>sat_doviz_cinsi</code></td><td>Currency</td><td>tinyint</td></tr>
 <tr><td><code>sat_odeme_plan</code></td><td>Payment plan number</td><td>int</td></tr>
 <tr><td><code>sat_depo_no</code></td><td>Warehouse it applies to</td><td>int</td></tr>
+<tr><td><code>sat_evrakno_seri</code></td><td>Series of the sales terms document</td><td>nvarchar</td></tr>
+<tr><td><code>sat_evrakno_sira</code></td><td>Sequence number of the sales terms document</td><td>int</td></tr>
+<tr><td><code>sat_satirno</code></td><td>Document line number</td><td>int</td></tr>
+<tr><td><code>sat_evrak_tarih</code></td><td>Document date</td><td>datetime</td></tr>
+<tr><td><code>sat_belgeno</code></td><td>Document number</td><td>nvarchar</td></tr>
+<tr><td><code>sat_belge_tarih</code></td><td>Document date</td><td>datetime</td></tr>
+<tr><td><code>sat_asgari_miktar</code></td><td>Minimum quantity for the terms to apply</td><td>float</td></tr>
+<tr><td><code>sat_teslimat_sure</code></td><td>Delivery time</td><td>smallint</td></tr>
+<tr><td><code>sat_fiyat_liste_no</code></td><td>Price list number</td><td>int</td></tr>
+<tr><td><code>sat_det_isk_acik1</code></td><td>Description of discount 1</td><td>nvarchar</td></tr>
+<tr><td><code>sat_det_isk_uyg1</code></td><td>How discount 1 is applied *</td><td>tinyint</td></tr>
+<tr><td><code>sat_det_isk_yuzde1</code></td><td>Percentage of discount 1</td><td>float</td></tr>
+<tr><td><code>sat_det_isk_miktar1</code></td><td>Amount or quantity of discount 1 *</td><td>float</td></tr>
+<tr><td><code>sat_det_mas_acik1</code></td><td>Description of expense 1</td><td>nvarchar</td></tr>
+<tr><td><code>sat_det_mas_yuzde1</code></td><td>Percentage of expense 1</td><td>float</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>

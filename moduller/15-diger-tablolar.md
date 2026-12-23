@@ -1,6 +1,6 @@
 # Alan Listesi Olmayan Diğer Tablolar Modülü
 
-[← Ana sayfa](../README.md) · 98 tablo
+[← Ana sayfa](../README.md) · 81 tablo
 
 Bu tabloların adı açık kaynaklarla denetlendi, alan listeleri ise yeterince doğrulanamadığı için yazılmadı. Alanları [şema sorgusuyla](../dogrulama/README.md) kendi veritabanınızdan alabilirsiniz.
 
@@ -9,36 +9,24 @@ Bu tabloların adı açık kaynaklarla denetlendi, alan listeleri ise yeterince 
 | [`ODEME_LISTESI`](#odeme_listesi) | Hazırlanan ödeme listeleri | - |
 | [`ODEME_TANIMLARI`](#odeme_tanimlari) | Ödeme türü tanımları | - |
 | [`ODEME_EMRI_ACILISLARI`](#odeme_emri_acilislari) | Devir sırasında girilen açılış çek ve senetleri | - |
-| [`CARI_HESAP_SOZLESMELERI`](#cari_hesap_sozlesmeleri) | Carilerle yapılan sözleşmeler | - |
-| [`CARI_HESAP_TASIT_PLAKALARI`](#cari_hesap_tasit_plakalari) | Carilere ait araç plakaları | - |
-| [`CARI_MUSTAHSIL_TANIMLARI`](#cari_mustahsil_tanimlari) | Müstahsil (üretici) carilerin ek bilgileri | - |
 | [`CARI_HAREKETLER_SATIS_MALIYETLERI`](#cari_hareketler_satis_maliyetleri) | Cari hareketlerine düşen satış maliyetleri | - |
 | [`STOK_BIRIMLERI`](#stok_birimleri) | Birim adı tanımları | - |
-| [`STOK_ALTERNATIFLERI`](#stok_alternatifleri) | Bir stokun yerine kullanılabilecek stoklar | - |
-| [`STOK_PRIM_TANIMLARI`](#stok_prim_tanimlari) | Satış primi tanımları | - |
 | [`BARKOD_ETIKET_TANIMLARI`](#barkod_etiket_tanimlari) | Barkod etiketi tasarımları | - |
-| [`ASORTI_TANIMLARI`](#asorti_tanimlari) | Asorti (renk ve beden dağılımı) tanımları | - |
 | [`RAF_ADRESLERI`](#raf_adresleri) | Depo içindeki raf adresleri | - |
 | [`KONSINYE_HAREKETLERI`](#konsinye_hareketleri) | Konsinye verilen ve alınan malların hareketleri | - |
 | [`STOK_REZERVASYONLARI`](#stok_rezervasyonlari) | Sipariş için ayrılan stoklar | - |
 | [`TAMAMLAYICI_STOKLAR`](#tamamlayici_stoklar) | Bir ürünle birlikte önerilen ürünler | - |
-| [`RAKIP_STOKLAR`](#rakip_stoklar) | İzlenen rakip ürünler | - |
 | [`PROMOSYON_TANIMLARI`](#promosyon_tanimlari) | Promosyon tanımları | - |
 | [`SIPARIS_ESLEME`](#siparis_esleme) | Siparişlerin birbirine ve başka kayıtlara eşlenmesi | - |
 | [`SIPARISLER_OZET`](#siparisler_ozet) | Siparişlerin döneme göre özet toplamları | - |
 | [`TEKLIF_TANIMLARI`](#teklif_tanimlari) | Teklif başlığına ait tanımlar | - |
 | [`KAPAMA_NEDENLERI_TANIMLARI`](#kapama_nedenleri_tanimlari) | Sipariş ve teklif kapatma nedenleri | - |
-| [`TESLIM_TURLERI`](#teslim_turleri) | Teslim şekli tanımları | - |
-| [`KREDI_KARTLARI`](#kredi_kartlari) | Kredi kartı kayıtları | - |
 | [`FIRMA_KREDI_KARTI_TANIMLARI`](#firma_kredi_karti_tanimlari) | Firmanın kendi kredi kartları | - |
 | [`BUTCELENEN_NAKIT_AKIS`](#butcelenen_nakit_akis) | Nakit akış bütçesi | - |
 | [`NAKIT_AKIS_TABLOSU`](#nakit_akis_tablosu) | Nakit akış tablosu tanımı | - |
-| [`FINANSAL_SOZLESMELER`](#finansal_sozlesmeler) | Finansal kiralama ve benzeri sözleşmeler | - |
 | [`YEREL_BANKA_KODLARI`](#yerel_banka_kodlari) | Banka ve şube kodları | - |
 | [`HESAP_OZETI_ISLEM_KODLARI`](#hesap_ozeti_islem_kodlari) | Banka hesap özeti aktarımında kullanılan işlem kodları | - |
 | [`MUHASEBE_FISLERI_OZET`](#muhasebe_fisleri_ozet) | Muhasebe fişlerinin döneme göre özet toplamları | - |
-| [`MUHASEBE_HESAP_GRUPLARI`](#muhasebe_hesap_gruplari) | Muhasebe hesap grupları | - |
-| [`MUHASEBE_FIS_GRUBU_TANIMLARI`](#muhasebe_fis_grubu_tanimlari) | Muhasebe fişi grupları | - |
 | [`MALI_TABLOLAR`](#mali_tablolar) | Bilanço ve gelir tablosu gibi mali tabloların tanımları | - |
 | [`ENFLASYON_ENDEKSLERI`](#enflasyon_endeksleri) | Enflasyon düzeltmesinde kullanılan endeksler | - |
 | [`E_DEFTER_HAREKETLERI`](#e_defter_hareketleri) | e-defter gönderim kayıtları | - |
@@ -61,18 +49,13 @@ Bu tabloların adı açık kaynaklarla denetlendi, alan listeleri ise yeterince 
 | [`HIZMET_MASRAF_TIPLERI`](#hizmet_masraf_tipleri) | Hizmet ve masraf tipi tanımları | - |
 | [`HIZMET_MASRAF_GRUPLARI`](#hizmet_masraf_gruplari) | Hizmet ve masraf grupları | - |
 | [`HIZMET_SATIS_SOZLESMELERI`](#hizmet_satis_sozlesmeleri) | Hizmet satış sözleşmeleri | - |
-| [`DONEMLERE_YAYILAN_HIZMETLER`](#donemlere_yayilan_hizmetler) | Gelecek dönemlere yayılan gelir ve giderler | - |
 | [`DAGITIM_ANAHTARI_TANIMLARI`](#dagitim_anahtari_tanimlari) | Gider dağıtım anahtarları | - |
-| [`DEMIRBAS_GRUPLARI`](#demirbas_gruplari) | Demirbaş grupları | - |
-| [`DEMIRBAS_MALIYIL_TANIMLARI`](#demirbas_maliyil_tanimlari) | Demirbaşın mali yıla göre değer ve amortisman bilgileri | - |
 | [`ZIMMET_YERLERI`](#zimmet_yerleri) | Demirbaş zimmet yerleri | - |
 | [`E_FATURA_ISLEMLERI`](#e_fatura_islemleri) | e-fatura gönderim ve alım işlemlerinin kayıtları | - |
 | [`E_FATURA_TANIMLARI`](#e_fatura_tanimlari) | e-fatura kullanımına ilişkin firma tanımları | - |
 | [`GTIP_TANIMLARI`](#gtip_tanimlari) | Gümrük tarife istatistik pozisyonu tanımları | - |
-| [`ITHALAT_MUHASEBE_GRUPLARI`](#ithalat_muhasebe_gruplari) | İthalat muhasebe grupları | - |
 | [`YATIRIM_TESVIKLERI`](#yatirim_tesvikleri) | Yatırım teşvik belgeleri | - |
 | [`DIIB_TANIMLARI`](#diib_tanimlari) | Dahilde işleme izin belgeleri | - |
-| [`SON_KULLANICILAR`](#son_kullanicilar) | Ürünün son kullanıcıları | - |
 | [`SERVIS_HAREKETLERI`](#servis_hareketleri) | Teknik servis hareketleri | - |
 | [`SERVIS_ISEMIRLERI`](#servis_isemirleri) | Teknik servis iş emirleri | - |
 | [`ZIYARET_HAREKETLERI`](#ziyaret_hareketleri) | Müşteri ziyaret kayıtları | - |
@@ -117,18 +100,6 @@ Hazırlanan ödeme listeleri
 
 Devir sırasında girilen açılış çek ve senetleri
 
-## CARI_HESAP_SOZLESMELERI
-
-Carilerle yapılan sözleşmeler
-
-## CARI_HESAP_TASIT_PLAKALARI
-
-Carilere ait araç plakaları
-
-## CARI_MUSTAHSIL_TANIMLARI
-
-Müstahsil (üretici) carilerin ek bilgileri
-
 ## CARI_HAREKETLER_SATIS_MALIYETLERI
 
 Cari hareketlerine düşen satış maliyetleri
@@ -137,21 +108,9 @@ Cari hareketlerine düşen satış maliyetleri
 
 Birim adı tanımları
 
-## STOK_ALTERNATIFLERI
-
-Bir stokun yerine kullanılabilecek stoklar
-
-## STOK_PRIM_TANIMLARI
-
-Satış primi tanımları
-
 ## BARKOD_ETIKET_TANIMLARI
 
 Barkod etiketi tasarımları
-
-## ASORTI_TANIMLARI
-
-Asorti (renk ve beden dağılımı) tanımları
 
 ## RAF_ADRESLERI
 
@@ -168,10 +127,6 @@ Sipariş için ayrılan stoklar
 ## TAMAMLAYICI_STOKLAR
 
 Bir ürünle birlikte önerilen ürünler
-
-## RAKIP_STOKLAR
-
-İzlenen rakip ürünler
 
 ## PROMOSYON_TANIMLARI
 
@@ -193,14 +148,6 @@ Teklif başlığına ait tanımlar
 
 Sipariş ve teklif kapatma nedenleri
 
-## TESLIM_TURLERI
-
-Teslim şekli tanımları
-
-## KREDI_KARTLARI
-
-Kredi kartı kayıtları
-
 ## FIRMA_KREDI_KARTI_TANIMLARI
 
 Firmanın kendi kredi kartları
@@ -213,10 +160,6 @@ Nakit akış bütçesi
 
 Nakit akış tablosu tanımı
 
-## FINANSAL_SOZLESMELER
-
-Finansal kiralama ve benzeri sözleşmeler
-
 ## YEREL_BANKA_KODLARI
 
 Banka ve şube kodları
@@ -228,14 +171,6 @@ Banka hesap özeti aktarımında kullanılan işlem kodları
 ## MUHASEBE_FISLERI_OZET
 
 Muhasebe fişlerinin döneme göre özet toplamları
-
-## MUHASEBE_HESAP_GRUPLARI
-
-Muhasebe hesap grupları
-
-## MUHASEBE_FIS_GRUBU_TANIMLARI
-
-Muhasebe fişi grupları
 
 ## MALI_TABLOLAR
 
@@ -325,21 +260,9 @@ Hizmet ve masraf grupları
 
 Hizmet satış sözleşmeleri
 
-## DONEMLERE_YAYILAN_HIZMETLER
-
-Gelecek dönemlere yayılan gelir ve giderler
-
 ## DAGITIM_ANAHTARI_TANIMLARI
 
 Gider dağıtım anahtarları
-
-## DEMIRBAS_GRUPLARI
-
-Demirbaş grupları
-
-## DEMIRBAS_MALIYIL_TANIMLARI
-
-Demirbaşın mali yıla göre değer ve amortisman bilgileri
 
 ## ZIMMET_YERLERI
 
@@ -357,10 +280,6 @@ e-fatura kullanımına ilişkin firma tanımları
 
 Gümrük tarife istatistik pozisyonu tanımları
 
-## ITHALAT_MUHASEBE_GRUPLARI
-
-İthalat muhasebe grupları
-
 ## YATIRIM_TESVIKLERI
 
 Yatırım teşvik belgeleri
@@ -368,10 +287,6 @@ Yatırım teşvik belgeleri
 ## DIIB_TANIMLARI
 
 Dahilde işleme izin belgeleri
-
-## SON_KULLANICILAR
-
-Ürünün son kullanıcıları
 
 ## SERVIS_HAREKETLERI
 

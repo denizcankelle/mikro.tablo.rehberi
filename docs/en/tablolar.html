@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mikro ERP tables: list of 102 tables with descriptions</title>
-<meta name="description" content="List of 102 Mikro ERP database tables with English descriptions, grouped by module.">
+<title>Mikro ERP tables: list of 132 tables with descriptions</title>
+<meta name="description" content="List of 132 Mikro ERP database tables with English descriptions, grouped by module.">
 <link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html">
@@ -15,8 +15,8 @@
 <main>
 <nav><a href="./">Mikro Table Guide</a></nav>
 <h1>Mikro ERP tables</h1>
-<p>102 tables with field lists, grouped by module. Open a table to see its fields with English descriptions.</p>
-<p><a href="#m0">Customer/Vendor Accounts</a>, <a href="#m1">Account Transactions and Payments</a>, <a href="#m2">Stock Cards</a>, <a href="#m3">Stock Movements and Warehouses</a>, <a href="#m4">Prices and Commercial Terms</a>, <a href="#m5">Orders and Quotations</a>, <a href="#m6">Cash, Bank and Loans</a>, <a href="#m7">Accounting</a>, <a href="#m8">Production</a>, <a href="#m9">Services, Expenses and Fixed Assets</a>, <a href="#m10">E-Documents</a>, <a href="#m11">Foreign Trade, Service and Maintenance</a>, <a href="#m12">Personnel and Payroll</a>, <a href="#m13">Companies, Users and General Definitions</a></p>
+<p>132 tables with field lists, grouped by module. Open a table to see its fields with English descriptions.</p>
+<p><a href="#m0">Customer/Vendor Accounts</a>, <a href="#m1">Account Transactions and Payments</a>, <a href="#m2">Stock Cards</a>, <a href="#m3">Stock Movements and Warehouses</a>, <a href="#m4">Prices and Commercial Terms</a>, <a href="#m5">Orders and Quotations</a>, <a href="#m6">Cash, Bank and Loans</a>, <a href="#m7">Accounting</a>, <a href="#m8">Production</a>, <a href="#m9">Services, Expenses and Fixed Assets</a>, <a href="#m10">E-Documents</a>, <a href="#m11">Foreign Trade, Service and Maintenance</a>, <a href="#m12">Personnel and Payroll</a>, <a href="#m13">Companies, Users and General Definitions</a>, <a href="#m15">Human Resources and Training</a></p>
 <h2 id="m0">Customer/Vendor Accounts</h2>
 <table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
 <tr><td><a href="tablo/CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>Customer/vendor account cards: customers, vendors and other accounts</td></tr>
@@ -27,6 +27,9 @@
 <tr><td><a href="tablo/CARI_HESAP_BOLGELERI.html"><code>CARI_HESAP_BOLGELERI</code></a></td><td>Account region definitions</td></tr>
 <tr><td><a href="tablo/CARI_HESAP_TEMINATLARI.html"><code>CARI_HESAP_TEMINATLARI</code></a></td><td>Collateral received from or given to accounts</td></tr>
 <tr><td><a href="tablo/ADAY_CARI_HESAPLAR.html"><code>ADAY_CARI_HESAPLAR</code></a></td><td>Prospects that do not have an account card yet</td></tr>
+<tr><td><a href="tablo/CARI_HESAP_SOZLESMELERI.html"><code>CARI_HESAP_SOZLESMELERI</code></a></td><td>Contracts made with accounts</td></tr>
+<tr><td><a href="tablo/CARI_HESAP_TASIT_PLAKALARI.html"><code>CARI_HESAP_TASIT_PLAKALARI</code></a></td><td>Vehicle license plates of accounts</td></tr>
+<tr><td><a href="tablo/CARI_MUSTAHSIL_TANIMLARI.html"><code>CARI_MUSTAHSIL_TANIMLARI</code></a></td><td>Additional information for producer (müstahsil) accounts</td></tr>
 </tbody></table>
 <h2 id="m1">Account Transactions and Payments</h2>
 <table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
@@ -60,6 +63,10 @@
 <tr><td><a href="tablo/STOK_KALITE_KONTROL_TANIMLARI.html"><code>STOK_KALITE_KONTROL_TANIMLARI</code></a></td><td>Quality control criteria definitions</td></tr>
 <tr><td><a href="tablo/STOK_SERINO_TANIMLARI.html"><code>STOK_SERINO_TANIMLARI</code></a></td><td>Cards of items and devices tracked by serial number</td></tr>
 <tr><td><a href="tablo/PARTILOT.html"><code>PARTILOT</code></a></td><td>Batch and lot cards</td></tr>
+<tr><td><a href="tablo/STOK_ALTERNATIFLERI.html"><code>STOK_ALTERNATIFLERI</code></a></td><td>Items that can substitute for another item</td></tr>
+<tr><td><a href="tablo/ASORTI_TANIMLARI.html"><code>ASORTI_TANIMLARI</code></a></td><td>Assortment (color and size distribution) definitions</td></tr>
+<tr><td><a href="tablo/RAKIP_STOKLAR.html"><code>RAKIP_STOKLAR</code></a></td><td>Monitored competitor products</td></tr>
+<tr><td><a href="tablo/RAKIP_STOK_DEPO_DETAYLARI.html"><code>RAKIP_STOK_DEPO_DETAYLARI</code></a></td><td>Details of competitor items by warehouse</td></tr>
 </tbody></table>
 <h2 id="m3">Stock Movements and Warehouses</h2>
 <table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
@@ -72,6 +79,7 @@
 <tr><td><a href="tablo/DEPOLAR_ARASI_SIPARISLER.html"><code>DEPOLAR_ARASI_SIPARISLER</code></a></td><td>Goods requested by warehouses from one another</td></tr>
 <tr><td><a href="tablo/SAYIM_SONUCLARI.html"><code>SAYIM_SONUCLARI</code></a></td><td>Lines of warehouse stock count slips</td></tr>
 <tr><td><a href="tablo/STOK_HAREKETTEN_ELDEKI_MIKTAR_VIEW.html"><code>STOK_HAREKETTEN_ELDEKI_MIKTAR_VIEW</code></a></td><td>Ready-made view that calculates quantity on hand from stock movements (not a table)</td></tr>
+<tr><td><a href="tablo/BEDEN_HAREKETLERI.html"><code>BEDEN_HAREKETLERI</code></a></td><td>Stock transactions by size and color</td></tr>
 </tbody></table>
 <h2 id="m4">Prices and Commercial Terms</h2>
 <table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
@@ -82,6 +90,7 @@
 <tr><td><a href="tablo/SATINALMA_SARTLARI.html"><code>SATINALMA_SARTLARI</code></a></td><td>Purchase prices and discounts agreed with vendors</td></tr>
 <tr><td><a href="tablo/SATIS_SARTLARI.html"><code>SATIS_SARTLARI</code></a></td><td>Sales prices and discounts agreed with customers</td></tr>
 <tr><td><a href="tablo/PROMOSYON_HAREKETLERI.html"><code>PROMOSYON_HAREKETLERI</code></a></td><td>Promotions applied on documents</td></tr>
+<tr><td><a href="tablo/STOK_PRIM_TANIMLARI.html"><code>STOK_PRIM_TANIMLARI</code></a></td><td>Sales commission definitions</td></tr>
 </tbody></table>
 <h2 id="m5">Orders and Quotations</h2>
 <table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
@@ -91,6 +100,7 @@
 <tr><td><a href="tablo/SATINALMA_TALEPLERI.html"><code>SATINALMA_TALEPLERI</code></a></td><td>Purchase requisitions of departments</td></tr>
 <tr><td><a href="tablo/IADE_TALEPLERI.html"><code>IADE_TALEPLERI</code></a></td><td>Customers&#x27; return requests</td></tr>
 <tr><td><a href="tablo/EVRAK_ACIKLAMALARI.html"><code>EVRAK_ACIKLAMALARI</code></a></td><td>Description lines at the foot of documents and delivery details</td></tr>
+<tr><td><a href="tablo/TESLIM_TURLERI.html"><code>TESLIM_TURLERI</code></a></td><td>Delivery terms definitions</td></tr>
 </tbody></table>
 <h2 id="m6">Cash, Bank and Loans</h2>
 <table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
@@ -98,6 +108,9 @@
 <tr><td><a href="tablo/BANKALAR.html"><code>BANKALAR</code></a></td><td>Bank account cards</td></tr>
 <tr><td><a href="tablo/KREDI_SOZLESMESI_TANIMLARI.html"><code>KREDI_SOZLESMESI_TANIMLARI</code></a></td><td>Bank loan agreements</td></tr>
 <tr><td><a href="tablo/KREDI_SOZLESMESI_TAKSIT_TANIMLARI.html"><code>KREDI_SOZLESMESI_TAKSIT_TANIMLARI</code></a></td><td>Installments of loan agreements</td></tr>
+<tr><td><a href="tablo/KREDI_KARTLARI.html"><code>KREDI_KARTLARI</code></a></td><td>Credit card records</td></tr>
+<tr><td><a href="tablo/FINANSAL_SOZLESMELER.html"><code>FINANSAL_SOZLESMELER</code></a></td><td>Finance leases and similar contracts</td></tr>
+<tr><td><a href="tablo/FINANSAL_SOZLESME_TAKSITLERI.html"><code>FINANSAL_SOZLESME_TAKSITLERI</code></a></td><td>Installments of financial contracts</td></tr>
 </tbody></table>
 <h2 id="m7">Accounting</h2>
 <table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
@@ -106,6 +119,8 @@
 <tr><td><a href="tablo/MUHASEBE_FIS_DETAYLARI.html"><code>MUHASEBE_FIS_DETAYLARI</code></a></td><td>E-ledger and document details of accounting slip lines</td></tr>
 <tr><td><a href="tablo/SORUMLULUK_MERKEZLERI.html"><code>SORUMLULUK_MERKEZLERI</code></a></td><td>Responsibility (cost) centers</td></tr>
 <tr><td><a href="tablo/PROJELER.html"><code>PROJELER</code></a></td><td>Project cards</td></tr>
+<tr><td><a href="tablo/MUHASEBE_HESAP_GRUPLARI.html"><code>MUHASEBE_HESAP_GRUPLARI</code></a></td><td>G/L account groups</td></tr>
+<tr><td><a href="tablo/MUHASEBE_FIS_GRUBU_TANIMLARI.html"><code>MUHASEBE_FIS_GRUBU_TANIMLARI</code></a></td><td>Accounting slip groups</td></tr>
 </tbody></table>
 <h2 id="m8">Production</h2>
 <table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
@@ -120,12 +135,16 @@
 <tr><td><a href="tablo/URUN_ROTALARI.html"><code>URUN_ROTALARI</code></a></td><td>Operation sequence (routing) definitions of products</td></tr>
 <tr><td><a href="tablo/URETIM_GECIKME_NEDENLERI.html"><code>URETIM_GECIKME_NEDENLERI</code></a></td><td>Definitions of downtime and delay reasons in production</td></tr>
 <tr><td><a href="tablo/URETIM_OPERASYON_GECIKMELERI.html"><code>URETIM_OPERASYON_GECIKMELERI</code></a></td><td>Downtime and delays on operation records</td></tr>
+<tr><td><a href="tablo/STOK_SARF_RECETELERI.html"><code>STOK_SARF_RECETELERI</code></a></td><td>Consumption recipes of items</td></tr>
 </tbody></table>
 <h2 id="m9">Services, Expenses and Fixed Assets</h2>
 <table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
 <tr><td><a href="tablo/HIZMET_HESAPLARI.html"><code>HIZMET_HESAPLARI</code></a></td><td>Cards of services bought and sold</td></tr>
 <tr><td><a href="tablo/MASRAF_HESAPLARI.html"><code>MASRAF_HESAPLARI</code></a></td><td>Expense cards</td></tr>
 <tr><td><a href="tablo/DEMIRBASLAR.html"><code>DEMIRBASLAR</code></a></td><td>Fixed asset cards</td></tr>
+<tr><td><a href="tablo/DONEMLERE_YAYILAN_HIZMETLER.html"><code>DONEMLERE_YAYILAN_HIZMETLER</code></a></td><td>Income and expenses spread over future periods</td></tr>
+<tr><td><a href="tablo/DEMIRBAS_GRUPLARI.html"><code>DEMIRBAS_GRUPLARI</code></a></td><td>Fixed asset groups</td></tr>
+<tr><td><a href="tablo/DEMIRBAS_MALIYIL_TANIMLARI.html"><code>DEMIRBAS_MALIYIL_TANIMLARI</code></a></td><td>Value and depreciation of fixed assets by fiscal year</td></tr>
 </tbody></table>
 <h2 id="m10">E-Documents</h2>
 <table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
@@ -137,6 +156,9 @@
 <tr><td><a href="tablo/ITHALAT_DOSYALARI.html"><code>ITHALAT_DOSYALARI</code></a></td><td>Import files</td></tr>
 <tr><td><a href="tablo/IHRACAT_DOSYALARI.html"><code>IHRACAT_DOSYALARI</code></a></td><td>Export files</td></tr>
 <tr><td><a href="tablo/CIHAZ_HAREKETLERI.html"><code>CIHAZ_HAREKETLERI</code></a></td><td>Links serial-numbered items to stock movements</td></tr>
+<tr><td><a href="tablo/ITHALAT_MUHASEBE_GRUPLARI.html"><code>ITHALAT_MUHASEBE_GRUPLARI</code></a></td><td>Import accounting groups</td></tr>
+<tr><td><a href="tablo/SON_KULLANICILAR.html"><code>SON_KULLANICILAR</code></a></td><td>End users of the product</td></tr>
+<tr><td><a href="tablo/CIHAZ_SORUNLARI.html"><code>CIHAZ_SORUNLARI</code></a></td><td>Device problems in service</td></tr>
 </tbody></table>
 <h2 id="m12">Personnel and Payroll</h2>
 <table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
@@ -146,6 +168,9 @@
 <tr><td><a href="tablo/PERSONEL_IZIN_TALEPLERI.html"><code>PERSONEL_IZIN_TALEPLERI</code></a></td><td>Employees&#x27; leave requests</td></tr>
 <tr><td><a href="tablo/PERSONEL_TAHAKKUKLARI.html"><code>PERSONEL_TAHAKKUKLARI</code></a></td><td>Monthly payroll results</td></tr>
 <tr><td><a href="tablo/PERSONEL_TAHAKKUK_OZETLERI.html"><code>PERSONEL_TAHAKKUK_OZETLERI</code></a></td><td>Annual payroll summary and carried-over leave of employees</td></tr>
+<tr><td><a href="tablo/PERSONEL_BOLGELERI.html"><code>PERSONEL_BOLGELERI</code></a></td><td>Regions where employees work</td></tr>
+<tr><td><a href="tablo/PERSONEL_BOLUM_TANIMLARI.html"><code>PERSONEL_BOLUM_TANIMLARI</code></a></td><td>Employee departments</td></tr>
+<tr><td><a href="tablo/PERSONEL_MUHASEBE_GRUPLARI.html"><code>PERSONEL_MUHASEBE_GRUPLARI</code></a></td><td>Employee accounting groups</td></tr>
 </tbody></table>
 <h2 id="m13">Companies, Users and General Definitions</h2>
 <table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
@@ -160,6 +185,14 @@
 <tr><td><a href="tablo/STOK_HAREKETLERI_USER.html"><code>STOK_HAREKETLERI_USER</code></a></td><td>User-defined fields of the stock movement</td></tr>
 <tr><td><a href="tablo/VERI_TABANI_PARAMETRELERI.html"><code>VERI_TABANI_PARAMETRELERI</code></a></td><td>Program settings specific to the company database; stored in binary form</td></tr>
 <tr><td><a href="tablo/EVRAK_GENEL_PARAMETRELERI.html"><code>EVRAK_GENEL_PARAMETRELERI</code></a></td><td>Settings of the document screens</td></tr>
+<tr><td><a href="tablo/FIRMA_TEMSILCILERI.html"><code>FIRMA_TEMSILCILERI</code></a></td><td>Company representatives</td></tr>
+<tr><td><a href="tablo/FIRMA_MALIYIL_BILGILERI.html"><code>FIRMA_MALIYIL_BILGILERI</code></a></td><td>Fiscal year information of the company</td></tr>
+<tr><td><a href="tablo/FIRMA_MALIYIL_URETIM_PARAMETRELERI.html"><code>FIRMA_MALIYIL_URETIM_PARAMETRELERI</code></a></td><td>Production parameters of the fiscal year</td></tr>
+<tr><td><a href="tablo/FIRMA_MALIYIL_BEYANNAME_PARAMETRELERI.html"><code>FIRMA_MALIYIL_BEYANNAME_PARAMETRELERI</code></a></td><td>Tax return parameters of the fiscal year</td></tr>
+</tbody></table>
+<h2 id="m15">Human Resources and Training</h2>
+<table><thead><tr><th>Table</th><th>Description</th></tr></thead><tbody>
+<tr><td><a href="tablo/PERSONEL_ALINAN_EGITIMLER.html"><code>PERSONEL_ALINAN_EGITIMLER</code></a></td><td>Trainings taken by employees</td></tr>
 </tbody></table>
 <footer>
 <p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>

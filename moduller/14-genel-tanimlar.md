@@ -1,6 +1,6 @@
 # Firma, Kullanıcı ve Genel Tanımlar Modülü
 
-[← Ana sayfa](../README.md) · 11 tablo
+[← Ana sayfa](../README.md) · 15 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
@@ -15,6 +15,10 @@
 | [`STOK_HAREKETLERI_USER`](#stok_hareketleri_user) | Stok hareketinin kullanıcı tanımlı alanları | 1 |
 | [`VERI_TABANI_PARAMETRELERI`](#veri_tabani_parametreleri) | Firma veritabanına özel program ayarları; ikili (binary) olarak saklanır | 4 |
 | [`EVRAK_GENEL_PARAMETRELERI`](#evrak_genel_parametreleri) | Evrak ekranlarının ayarları | 1 |
+| [`FIRMA_TEMSILCILERI`](#firma_temsilcileri) | Firma temsilcileri | 26 |
+| [`FIRMA_MALIYIL_BILGILERI`](#firma_maliyil_bilgileri) | Firmanın mali yıl bilgileri | 31 |
+| [`FIRMA_MALIYIL_URETIM_PARAMETRELERI`](#firma_maliyil_uretim_parametreleri) | Mali yılın üretim parametreleri | 25 |
+| [`FIRMA_MALIYIL_BEYANNAME_PARAMETRELERI`](#firma_maliyil_beyanname_parametreleri) | Mali yılın beyanname parametreleri | 18 |
 
 ## FIRMALAR
 
@@ -100,7 +104,7 @@ Program kullanıcıları
 | `User_LongName` | nvarchar |  | Uzun adı |
 | `User_EMail` | nvarchar |  | E-posta adresi |
 | `User_Ceptel` | nvarchar |  | Cep telefonu |
-| `User_pasif` | - |  | Kullanımdan kaldırılıp kaldırılmadığı |
+| `User_pasif` | bit |  | Kullanımdan kaldırılıp kaldırılmadığı |
 | `User_iptal` | bit |  | Kayıt iptal edildiyse 1 |
 | `User_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
 | `User_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
@@ -242,3 +246,179 @@ Evrak ekranlarının ayarları
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `egp_program_no` | int |  | Ayarın ait olduğu program (menü) numarası |
+
+## FIRMA_TEMSILCILERI
+
+Firma temsilcileri
+
+**Birincil anahtar:** `tms_Guid`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `tms_Guid` | uniqueidentifier |  | Kaydın anahtarı (v16 ve sonrası) |
+| `tms_Bag_Firma_No` | int |  | Bağlı olduğu firma numarası |
+| `tms_Kodu` | nvarchar |  | Temsilci kodu |
+| `tms_Adi` | nvarchar |  | Temsilcinin adı |
+| `tms_Soyadi` | nvarchar |  | Temsilcinin soyadı |
+| `tms_Sifat` | tinyint |  | Temsilcinin sıfatı * |
+| `tms_VDaire` | nvarchar |  | Vergi dairesi |
+| `tms_VKimlikNo` | nvarchar |  | Vergi kimlik numarası |
+| `tms_TcKimlikNo` | nvarchar |  | T.C. kimlik numarası |
+| `tms_Hisse` | float |  | Ortaklık hissesi |
+| `tms_TicOdaSicilNo` | nvarchar |  | Ticaret odası sicil numarası |
+| `tms_Uyruk` | nvarchar |  | Uyruk |
+| `tms_Email` | nvarchar |  | E-posta adresi |
+| `tms_IsCadde` | nvarchar |  | İş adresinin caddesi |
+| `tms_IsIlce` | nvarchar |  | İş adresinin ilçesi |
+| `tms_IsIl` | nvarchar |  | İş adresinin ili |
+| `tms_IsPosta_Kodu` | nvarchar |  | İş adresinin posta kodu |
+| `tms_IsTelNo1 … tms_IsTelNo2` | nvarchar |  | İş telefonları |
+| `tms_sozlesme_tarihi` | datetime |  | Sözleşme tarihi |
+| `tms_sozlesme_no` | nvarchar |  | Sözleşme numarası |
+| `tms_sozlesme_aciklama` | nvarchar |  | Sözleşmenin açıklaması |
+| `tms_iptal` | bit |  | Kayıt iptal edildiyse 1 |
+| `tms_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
+| `tms_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
+| `tms_lastup_user` | smallint |  | Son değiştiren kullanıcının numarası |
+| `tms_lastup_date` | datetime |  | Son değişiklik tarihi ve saati |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `tms_Bag_Firma_No` | [`FIRMALAR`](#firmalar) | fir_sirano = tms_Bag_Firma_No |
+
+> Ev adresi ve nüfus bilgisi alanları da vardır (`tms_Ikm…`, `tms_nuf_…`); kişisel veridir.
+
+## FIRMA_MALIYIL_BILGILERI
+
+Firmanın mali yıl bilgileri
+
+**Birincil anahtar:** `fmy_Guid`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `fmy_Guid` | uniqueidentifier |  | Kaydın anahtarı (v16 ve sonrası) |
+| `fmy_sirano` | int |  | Firma sıra numarası |
+| `fmy_maliyil` | int |  | Mali yıl |
+| `fmy_yevmiye_tarih` | datetime |  | Son yevmiye tarihi * |
+| `fmy_evrak_ilk_tarih` | datetime |  | Evrak girilebilecek ilk tarih |
+| `fmy_evrak_son_tarih` | datetime |  | Evrak girilebilecek son tarih |
+| `fmy_faiz_orani1 … fmy_faiz_orani12` | float |  | Ay ay faiz oranları |
+| `fmy_firma_muh_kodu` | nvarchar |  | Firmanın muhasebe hesabı * |
+| `fmy_stopaj_orani` | float |  | Stopaj oranı |
+| `fmy_kdv_orani` | float |  | KDV oranı |
+| `fmy_satistevkifatmuhkodu` | nvarchar |  | Satış KDV tevkifatı hesabı |
+| `fmy_alistevkifatmuhkodu` | nvarchar |  | Alış KDV tevkifatı hesabı |
+| `fmy_karyuvarlamamuhkodu` | nvarchar |  | Yuvarlama kârı hesabı |
+| `fmy_zararyuvarlamamuhkodu` | nvarchar |  | Yuvarlama zararı hesabı |
+| `fmy_otvmuhkodu` | nvarchar |  | ÖTV hesabı |
+| `fmy_oivmuhkodu` | nvarchar |  | ÖİV hesabı |
+| `fmy_damgapulumuhkodu` | nvarchar |  | Damga pulu hesabı |
+| `fmy_yansitma_hesaplari1 … fmy_yansitma_hesaplari14` | nvarchar |  | Yansıtma hesapları |
+| `fmy_alis_irs_mal_bed_muhkodu` | nvarchar |  | Faturası gelmemiş alış irsaliyelerinin mal bedeli hesabı |
+| `fmy_satis_irs_mal_bed_muhkodu` | nvarchar |  | Faturası kesilmemiş satış irsaliyelerinin mal bedeli hesabı |
+| `fmy_alacaksenedireeskontmuhkodu` | nvarchar |  | Alacak senedi reeskont hesabı |
+| `fmy_borcsenedireeskontmuhkodu` | nvarchar |  | Borç senedi reeskont hesabı |
+| `fmy_arge_gider_hesapkodu` | nvarchar |  | AR-GE gider hesabı |
+| `fmy_pazarlama_gider_hesapkodu` | nvarchar |  | Pazarlama gider hesabı |
+| `fmy_yonetim_gider_hesapkodu` | nvarchar |  | Genel yönetim gider hesabı |
+| `fmy_finansman_gider_hesapkodu` | nvarchar |  | Finansman gider hesabı |
+| `fmy_iptal` | bit |  | Kayıt iptal edildiyse 1 |
+| `fmy_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
+| `fmy_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
+| `fmy_lastup_user` | smallint |  | Son değiştiren kullanıcının numarası |
+| `fmy_lastup_date` | datetime |  | Son değişiklik tarihi ve saati |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `fmy_sirano` | [`FIRMALAR`](#firmalar) | fir_sirano = fmy_sirano |
+
+> Tabloda 152 alan vardır; başlıca alanlar yazıldı. E-beyanname kullanıcı adı ve şifresi de bu tablodadır; tabloyu olduğu gibi dışa aktarmayın.
+
+## FIRMA_MALIYIL_URETIM_PARAMETRELERI
+
+Mali yılın üretim parametreleri
+
+**Birincil anahtar:** `fmu_Guid`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `fmu_Guid` | uniqueidentifier |  | Kaydın anahtarı (v16 ve sonrası) |
+| `fmu_sirano` | int |  | Firma sıra numarası |
+| `fmu_maliyil` | int |  | Mali yıl |
+| `fmu_dig_isim_1` | nvarchar |  | 1. direkt işçilik kaleminin adı * |
+| `fmu_dig_tutar_1_0 … fmu_dig_tutar_1_12` | float |  | 1. direkt işçilik kaleminin aylık tutarları; 0 devir * |
+| `fmu_dig_birikim_muhkodu_1` | nvarchar |  | 1. direkt işçilik kaleminin birikim hesabı * |
+| `fmu_gug_isim_1` | nvarchar |  | 1. genel üretim gideri kaleminin adı |
+| `fmu_gug_tutar_1_0 … fmu_gug_tutar_1_12` | float |  | 1. genel üretim gideri kaleminin aylık tutarları; 0 devir * |
+| `fmu_gug_birikim_muhkodu_1` | nvarchar |  | 1. genel üretim gideri kaleminin birikim hesabı |
+| `fmu_dfgeneluretimyansitmamuhkodu1 … fmu_dfgeneluretimyansitmamuhkodu5` | nvarchar |  | Genel üretim gideri yansıtma hesapları |
+| `fmu_dfdirektiscilikyansitmamuhkodu1 … fmu_dfdirektiscilikyansitmamuhkodu5` | nvarchar |  | Direkt işçilik yansıtma hesapları |
+| `fmu_dfstokbirikimmuhkodu` | nvarchar |  | Stok birikim hesabı |
+| `fmu_dfstokyansitmamuhkodu` | nvarchar |  | Stok yansıtma hesabı |
+| `fmu_dfhizmetbirikimmuhkodu` | nvarchar |  | Hizmet birikim hesabı |
+| `fmu_dfhizmetyansitmamuhkodu` | nvarchar |  | Hizmet yansıtma hesabı |
+| `fmu_dfyarimamulmuhkodu` | nvarchar |  | Yarı mamul hesabı |
+| `fmu_ilkmadde_gider_hesapkodu` | nvarchar |  | İlk madde ve malzeme gider hesabı |
+| `fmu_iscilik_gider_hesapkodu` | nvarchar |  | İşçilik gider hesabı |
+| `fmu_geneluretim_gider_hesapkodu` | nvarchar |  | Genel üretim gider hesabı |
+| `fmu_hizmeturetim_gider_hesapkodu` | nvarchar |  | Hizmet üretim gider hesabı |
+| `fmu_iptal` | bit |  | Kayıt iptal edildiyse 1 |
+| `fmu_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
+| `fmu_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
+| `fmu_lastup_user` | smallint |  | Son değiştiren kullanıcının numarası |
+| `fmu_lastup_date` | datetime |  | Son değişiklik tarihi ve saati |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `fmu_sirano` | [`FIRMALAR`](#firmalar) | fir_sirano = fmu_sirano |
+
+> Tabloda 317 alan vardır. 2 ile 5 arasındaki kalemlerin alanları aynı yapıdadır: `fmu_gug_isim_2`, `fmu_gug_tutar_2_0` gibi.
+
+## FIRMA_MALIYIL_BEYANNAME_PARAMETRELERI
+
+Mali yılın beyanname parametreleri
+
+**Birincil anahtar:** `fmyb_Guid`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `fmyb_Guid` | uniqueidentifier |  | Kaydın anahtarı (v16 ve sonrası) |
+| `fmyb_sirano` | int |  | Firma sıra numarası |
+| `fmyb_maliyil` | int |  | Mali yıl |
+| `fmyb_kdv_hesap_sekli` | tinyint |  | KDV'nin hesaplama şekli * |
+| `fmyb_kdv_normal_matrah_vergi1 … fmyb_kdv_normal_matrah_vergi4` | tinyint |  | Normal matrah satırlarının vergi oranı numaraları |
+| `fmyb_kdv_tevk_matrah_vergi1 … fmyb_kdv_tevk_matrah_vergi4` | tinyint |  | Tevkifatlı matrah satırlarının vergi oranı numaraları |
+| `fmyb_kdv_isl_tev_hesap_kodu1 … fmyb_kdv_isl_tev_hesap_kodu4` | nvarchar |  | Tevkifatlı işlemlerin hesapları |
+| `fmyb_kdv_kismi_ist_matheskod1` | nvarchar |  | 1. kısmi istisna satırının matrah hesabı |
+| `fmyb_kdv_kismi_ist_yukkdvkod1` | nvarchar |  | 1. kısmi istisna satırının yüklenilen KDV hesabı |
+| `fmyb_kdv_tam_ist_matheskod1` | nvarchar |  | 1. tam istisna satırının matrah hesabı |
+| `fmyb_kdv_tam_ist_yukkdvkod1` | nvarchar |  | 1. tam istisna satırının yüklenilen KDV hesabı |
+| `fmyb_kdv_diger_ist_matheskod1` | nvarchar |  | 1. diğer istisna satırının matrah hesabı |
+| `fmyb_kdv_diger_ist_yukkdvkod1` | nvarchar |  | 1. diğer istisna satırının yüklenilen KDV hesabı |
+| `fmyb_iptal` | bit |  | Kayıt iptal edildiyse 1 |
+| `fmyb_create_user` | smallint |  | Kaydı açan kullanıcının numarası |
+| `fmyb_create_date` | datetime |  | Kaydın açıldığı tarih ve saat |
+| `fmyb_lastup_user` | smallint |  | Son değiştiren kullanıcının numarası |
+| `fmyb_lastup_date` | datetime |  | Son değişiklik tarihi ve saati |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `fmyb_sirano` | [`FIRMALAR`](#firmalar) | fir_sirano = fmyb_sirano |
+
+> Tabloda 239 alan vardır. İstisna satırları 1'den 10'a kadar aynı yapıda sürer.

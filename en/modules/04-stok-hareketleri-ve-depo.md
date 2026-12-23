@@ -1,6 +1,6 @@
 # Stock Movements and Warehouses
 
-[← Home](../README.md) · [Türkçe](../../moduller/04-stok-hareketleri-ve-depo.md) · 9 tables
+[← Home](../README.md) · [Türkçe](../../moduller/04-stok-hareketleri-ve-depo.md) · 10 tables
 
 | Table | Description |
 |---|---|
@@ -13,6 +13,7 @@
 | [`DEPOLAR_ARASI_SIPARISLER`](#depolar_arasi_siparisler) | Goods requested by warehouses from one another |
 | [`SAYIM_SONUCLARI`](#sayim_sonuclari) | Lines of warehouse stock count slips |
 | [`STOK_HAREKETTEN_ELDEKI_MIKTAR_VIEW`](#stok_hareketten_eldeki_miktar_view) | Ready-made view that calculates quantity on hand from stock movements (not a table) |
+| [`BEDEN_HAREKETLERI`](#beden_hareketleri) | Stock transactions by size and color |
 
 ## STOK_HAREKETLERI
 
@@ -180,6 +181,17 @@ Additional information for stock movements; linked to the main record by key
 |---|---|---|---|
 | `sthek_Guid` | uniqueidentifier |  | Record key (v16 and later); in v15 it is `sthek_RECno` instead |
 | `sthek_related_uid` | uniqueidentifier |  | Key of the stock movement it belongs to |
+| `sth_iade_evrak_seri` | nvarchar |  | Series of the returned document |
+| `sth_iade_evrak_sira` | int |  | Sequence number of the returned document |
+| `sth_fiyfark_esas_evrak_seri` | nvarchar |  | Series of the document the price difference invoice refers to |
+| `sth_fiyfark_esas_evrak_sira` | int |  | Sequence number of the document the price difference invoice refers to |
+| `sth_fiyfark_esas_satir_no` | int |  | Document line the price difference invoice refers to |
+| `sth_istisna` | nvarchar |  | VAT exemption code |
+| `sth_otv_tevkifat_tutari` | float |  | Special consumption tax (OTV) withholding amount |
+| `sth_mensey_ulke_kodu` | nvarchar |  | Code of the country of origin |
+| `sth_vardiya_tarihi` | datetime |  | Shift date |
+| `sth_vardiya_no` | tinyint |  | Shift number |
+| `sth_hks_kunye_no` | nvarchar |  | Tag number in the wholesale market registration system |
 | `sthek_iptal` | bit |  | 1 if the record is canceled |
 | `sthek_create_user` | smallint |  | Number of the user who created the record |
 | `sthek_create_date` | datetime |  | Date and time the record was created |
@@ -327,6 +339,15 @@ Warehouse-specific settings of an item (minimum and maximum stock, shelf locatio
 | `sdp_sipsure` | smallint |  | Procurement lead time for this warehouse (days) |
 | `sdp_siparisGun1` | bit |  | 1 if orders can be placed on the first day of the week; the field repeats for each day |
 | `sdp_max_stok_belirleme_gun` | smallint |  | Number of days used to calculate the maximum stock |
+| `sdp_kar_orani` | float |  | Profit rate in the warehouse |
+| `sdp_ver_sipbirimpntr` | tinyint |  | Unit number to use in purchase orders |
+| `sdp_al_sipbirimpntr` | tinyint |  | Unit number to use in sales orders |
+| `sdp_siparisGun2 … sdp_siparisGun7` | bit |  | 1 if orders can be placed on the other days of the week |
+| `sdp_MalKabulGun1 … sdp_MalKabulGun7` | bit |  | 1 if goods are received on the given day of the week |
+| `sdp_IskontoYapilamaz` | bit |  | 1 if no discount is allowed in this warehouse |
+| `sdp_Pasif_fl` | bit |  | 1 if the item is inactive in this warehouse |
+| `sdp_eksiyedusebilir_fl` | bit |  | 1 if stock can go negative in this warehouse |
+| `sdp_UrunSorumlusuKodu` | nvarchar |  | Product manager in this warehouse |
 | `sdp_iptal` | bit |  | 1 if the record is canceled |
 | `sdp_create_user` | smallint |  | Number of the user who created the record |
 | `sdp_create_date` | datetime |  | Date and time the record was created |
@@ -463,3 +484,38 @@ Ready-made view that calculates quantity on hand from stock movements (not a tab
 | Field | Table | Condition |
 |---|---|---|
 | `sth_stok_kod` | [`STOKLAR`](03-stok-kartlari.md#stoklar) | sto_kod = sth_stok_kod |
+
+## BEDEN_HAREKETLERI
+
+Stock transactions by size and color
+
+> For items with colors and sizes, this table splits the quantity of a transaction by color and size. One transaction line has several rows here; do not sum the transaction quantity after joining this table.
+
+**Primary key:** `BdnHar_Guid`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `BdnHar_Guid` | uniqueidentifier |  | Record key (v16 and later) |
+| `BdnHar_Tipi` | tinyint |  | Which kind of transaction the row belongs to, such as an order or a stock movement * |
+| `BdnHar_Har_uid` | uniqueidentifier |  | `Guid` of the transaction it belongs to |
+| `BdnHar_BedenNo` | smallint |  | Number of the color and size combination |
+| `BdnHar_HarGor` | float |  | Quantity in the transaction |
+| `BdnHar_KnsIsGor` | float |  | Quantity processed from consignment * |
+| `BdnHar_KnsFat` | float |  | Quantity invoiced from consignment * |
+| `BdnHar_TesMik` | float |  | Quantity delivered |
+| `BdnHar_rezervasyon_miktari` | float |  | Reserved quantity |
+| `BdnHar_rezerveden_teslim_edilen` | float |  | Quantity delivered from the reservation |
+| `BdnHar_iptal` | bit |  | 1 if the record is canceled |
+| `BdnHar_create_user` | smallint |  | Number of the user who created the record |
+| `BdnHar_create_date` | datetime |  | Date and time the record was created |
+| `BdnHar_lastup_user` | smallint |  | Number of the user who last changed the record |
+| `BdnHar_lastup_date` | datetime |  | Date and time of the last change |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BdnHar_Har_uid` | [`STOK_HAREKETLERI`](#stok_hareketleri) | sth_Guid = BdnHar_Har_uid |
+| `BdnHar_Har_uid` | [`SIPARISLER`](06-siparis-ve-teklif.md#siparisler) | sip_Guid = BdnHar_Har_uid |

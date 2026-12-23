@@ -1,6 +1,6 @@
 # Additional Accounting, Tax and IFRS Tables
 
-[← Home](../README.md) · [Türkçe](../../moduller/19-muhasebe-vergi-ve-ufrs-ek.md) · 37 tables
+[← Home](../README.md) · [Türkçe](../../moduller/19-muhasebe-vergi-ve-ufrs-ek.md) · 32 tables
 
 | Table | Description |
 |---|---|
@@ -22,14 +22,9 @@
 | [`FAYDALI_OMUR_KODLARI`](#faydali_omur_kodlari) | Useful life codes of fixed assets * |
 | [`ATIK_MUHASEBE_GRUPLARI`](#atik_muhasebe_gruplari) | Waste accounting groups * |
 | [`ICRA_DAIRELERI`](#icra_daireleri) | Enforcement offices * |
-| [`FIRMA_TEMSILCILERI`](#firma_temsilcileri) | Company representatives * |
-| [`FIRMA_MALIYIL_BILGILERI`](#firma_maliyil_bilgileri) | Fiscal year information of the company * |
-| [`FIRMA_MALIYIL_BEYANNAME_PARAMETRELERI`](#firma_maliyil_beyanname_parametreleri) | Tax return parameters of the fiscal year * |
 | [`FIRMA_MALIYIL_ISLETME_TANIMLARI`](#firma_maliyil_isletme_tanimlari) | Business ledger definitions of the fiscal year * |
-| [`FIRMA_MALIYIL_URETIM_PARAMETRELERI`](#firma_maliyil_uretim_parametreleri) | Production parameters of the fiscal year * |
 | [`ISLETME_HAREKET_DETAYI`](#isletme_hareket_detayi) | Details of business ledger transactions * |
 | [`IHRACAAT_KREDILERI`](#ihracaat_kredileri) | Export loans * |
-| [`FINANSAL_SOZLESME_TAKSITLERI`](#finansal_sozlesme_taksitleri) | Installments of financial contracts * |
 | [`HIZMET_ALIS_SOZLESMELERI`](#hizmet_alis_sozlesmeleri) | Service purchase contracts * |
 | [`YATIRIM_TESVIK_DETAYLARI`](#yatirim_tesvik_detaylari) | Investment incentive certificate details * |
 | [`TASARRUF_TESVIK_OZETLERI`](#tasarruf_tesvik_ozetleri) | Savings incentive summaries * |
@@ -114,25 +109,9 @@ Waste accounting groups *
 
 Enforcement offices *
 
-## FIRMA_TEMSILCILERI
-
-Company representatives *
-
-## FIRMA_MALIYIL_BILGILERI
-
-Fiscal year information of the company *
-
-## FIRMA_MALIYIL_BEYANNAME_PARAMETRELERI
-
-Tax return parameters of the fiscal year *
-
 ## FIRMA_MALIYIL_ISLETME_TANIMLARI
 
 Business ledger definitions of the fiscal year *
-
-## FIRMA_MALIYIL_URETIM_PARAMETRELERI
-
-Production parameters of the fiscal year *
 
 ## ISLETME_HAREKET_DETAYI
 
@@ -141,10 +120,6 @@ Details of business ledger transactions *
 ## IHRACAAT_KREDILERI
 
 Export loans *
-
-## FINANSAL_SOZLESME_TAKSITLERI
-
-Installments of financial contracts *
 
 ## HIZMET_ALIS_SOZLESMELERI
 

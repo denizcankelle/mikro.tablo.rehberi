@@ -1,6 +1,6 @@
 # Companies, Users and General Definitions
 
-[← Home](../README.md) · [Türkçe](../../moduller/14-genel-tanimlar.md) · 11 tables
+[← Home](../README.md) · [Türkçe](../../moduller/14-genel-tanimlar.md) · 15 tables
 
 | Table | Description |
 |---|---|
@@ -15,6 +15,10 @@
 | [`STOK_HAREKETLERI_USER`](#stok_hareketleri_user) | User-defined fields of the stock movement |
 | [`VERI_TABANI_PARAMETRELERI`](#veri_tabani_parametreleri) | Program settings specific to the company database; stored in binary form |
 | [`EVRAK_GENEL_PARAMETRELERI`](#evrak_genel_parametreleri) | Settings of the document screens |
+| [`FIRMA_TEMSILCILERI`](#firma_temsilcileri) | Company representatives |
+| [`FIRMA_MALIYIL_BILGILERI`](#firma_maliyil_bilgileri) | Fiscal year information of the company |
+| [`FIRMA_MALIYIL_URETIM_PARAMETRELERI`](#firma_maliyil_uretim_parametreleri) | Production parameters of the fiscal year |
+| [`FIRMA_MALIYIL_BEYANNAME_PARAMETRELERI`](#firma_maliyil_beyanname_parametreleri) | Tax return parameters of the fiscal year |
 
 ## FIRMALAR
 
@@ -102,7 +106,7 @@ Program users
 | `User_LongName` | nvarchar |  | Full name |
 | `User_EMail` | nvarchar |  | E-mail address |
 | `User_Ceptel` | nvarchar |  | Mobile phone |
-| `User_pasif` | - |  | Whether it is no longer in use |
+| `User_pasif` | bit |  | Whether it is no longer in use |
 | `User_iptal` | bit |  | 1 if the record is canceled |
 | `User_create_user` | smallint |  | Number of the user who created the record |
 | `User_create_date` | datetime |  | Date and time the record was created |
@@ -242,3 +246,179 @@ Settings of the document screens
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `egp_program_no` | int |  | Number of the program (menu) the setting belongs to |
+
+## FIRMA_TEMSILCILERI
+
+Company representatives
+
+> The table also has home address and civil registry fields (`tms_Ikm…`, `tms_nuf_…`); they are personal data.
+
+**Primary key:** `tms_Guid`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `tms_Guid` | uniqueidentifier |  | Record key (v16 and later) |
+| `tms_Bag_Firma_No` | int |  | Number of the company |
+| `tms_Kodu` | nvarchar |  | Representative code |
+| `tms_Adi` | nvarchar |  | First name |
+| `tms_Soyadi` | nvarchar |  | Last name |
+| `tms_Sifat` | tinyint |  | Role of the representative * |
+| `tms_VDaire` | nvarchar |  | Tax office |
+| `tms_VKimlikNo` | nvarchar |  | Tax ID number |
+| `tms_TcKimlikNo` | nvarchar |  | Turkish national ID number |
+| `tms_Hisse` | float |  | Partnership share |
+| `tms_TicOdaSicilNo` | nvarchar |  | Chamber of commerce registration number |
+| `tms_Uyruk` | nvarchar |  | Nationality |
+| `tms_Email` | nvarchar |  | E-mail address |
+| `tms_IsCadde` | nvarchar |  | Street of the business address |
+| `tms_IsIlce` | nvarchar |  | District of the business address |
+| `tms_IsIl` | nvarchar |  | Province of the business address |
+| `tms_IsPosta_Kodu` | nvarchar |  | Postal code of the business address |
+| `tms_IsTelNo1 … tms_IsTelNo2` | nvarchar |  | Business phones |
+| `tms_sozlesme_tarihi` | datetime |  | Agreement date |
+| `tms_sozlesme_no` | nvarchar |  | Agreement number |
+| `tms_sozlesme_aciklama` | nvarchar |  | Agreement description |
+| `tms_iptal` | bit |  | 1 if the record is canceled |
+| `tms_create_user` | smallint |  | Number of the user who created the record |
+| `tms_create_date` | datetime |  | Date and time the record was created |
+| `tms_lastup_user` | smallint |  | Number of the user who last changed the record |
+| `tms_lastup_date` | datetime |  | Date and time of the last change |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `tms_Bag_Firma_No` | [`FIRMALAR`](#firmalar) | fir_sirano = tms_Bag_Firma_No |
+
+## FIRMA_MALIYIL_BILGILERI
+
+Fiscal year information of the company
+
+> The table has 152 fields; the main ones are listed. It also holds the user name and password for e-declarations; do not export the table as it is.
+
+**Primary key:** `fmy_Guid`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `fmy_Guid` | uniqueidentifier |  | Record key (v16 and later) |
+| `fmy_sirano` | int |  | Company number |
+| `fmy_maliyil` | int |  | Fiscal year |
+| `fmy_yevmiye_tarih` | datetime |  | Last journal date * |
+| `fmy_evrak_ilk_tarih` | datetime |  | First date on which documents can be entered |
+| `fmy_evrak_son_tarih` | datetime |  | Last date on which documents can be entered |
+| `fmy_faiz_orani1 … fmy_faiz_orani12` | float |  | Interest rates, month by month |
+| `fmy_firma_muh_kodu` | nvarchar |  | G/L account of the company * |
+| `fmy_stopaj_orani` | float |  | Withholding tax rate |
+| `fmy_kdv_orani` | float |  | VAT rate |
+| `fmy_satistevkifatmuhkodu` | nvarchar |  | Sales VAT withholding account |
+| `fmy_alistevkifatmuhkodu` | nvarchar |  | Purchase VAT withholding account |
+| `fmy_karyuvarlamamuhkodu` | nvarchar |  | Rounding gain account |
+| `fmy_zararyuvarlamamuhkodu` | nvarchar |  | Rounding loss account |
+| `fmy_otvmuhkodu` | nvarchar |  | Special consumption tax account |
+| `fmy_oivmuhkodu` | nvarchar |  | Special communication tax account |
+| `fmy_damgapulumuhkodu` | nvarchar |  | Stamp duty account |
+| `fmy_yansitma_hesaplari1 … fmy_yansitma_hesaplari14` | nvarchar |  | Expense reflection accounts |
+| `fmy_alis_irs_mal_bed_muhkodu` | nvarchar |  | Goods value account of purchase delivery notes not invoiced yet |
+| `fmy_satis_irs_mal_bed_muhkodu` | nvarchar |  | Goods value account of sales delivery notes not invoiced yet |
+| `fmy_alacaksenedireeskontmuhkodu` | nvarchar |  | Rediscount account of notes receivable |
+| `fmy_borcsenedireeskontmuhkodu` | nvarchar |  | Rediscount account of notes payable |
+| `fmy_arge_gider_hesapkodu` | nvarchar |  | R&D expense account |
+| `fmy_pazarlama_gider_hesapkodu` | nvarchar |  | Marketing expense account |
+| `fmy_yonetim_gider_hesapkodu` | nvarchar |  | General administration expense account |
+| `fmy_finansman_gider_hesapkodu` | nvarchar |  | Finance expense account |
+| `fmy_iptal` | bit |  | 1 if the record is canceled |
+| `fmy_create_user` | smallint |  | Number of the user who created the record |
+| `fmy_create_date` | datetime |  | Date and time the record was created |
+| `fmy_lastup_user` | smallint |  | Number of the user who last changed the record |
+| `fmy_lastup_date` | datetime |  | Date and time of the last change |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `fmy_sirano` | [`FIRMALAR`](#firmalar) | fir_sirano = fmy_sirano |
+
+## FIRMA_MALIYIL_URETIM_PARAMETRELERI
+
+Production parameters of the fiscal year
+
+> The table has 317 fields. Items 2 to 5 have fields of the same form, such as `fmu_gug_isim_2` and `fmu_gug_tutar_2_0`.
+
+**Primary key:** `fmu_Guid`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `fmu_Guid` | uniqueidentifier |  | Record key (v16 and later) |
+| `fmu_sirano` | int |  | Company number |
+| `fmu_maliyil` | int |  | Fiscal year |
+| `fmu_dig_isim_1` | nvarchar |  | Name of direct labor item 1 * |
+| `fmu_dig_tutar_1_0 … fmu_dig_tutar_1_12` | float |  | Monthly amounts of direct labor item 1; 0 is the balance brought forward * |
+| `fmu_dig_birikim_muhkodu_1` | nvarchar |  | Accumulation account of direct labor item 1 * |
+| `fmu_gug_isim_1` | nvarchar |  | Name of production overhead item 1 |
+| `fmu_gug_tutar_1_0 … fmu_gug_tutar_1_12` | float |  | Monthly amounts of production overhead item 1; 0 is the balance brought forward * |
+| `fmu_gug_birikim_muhkodu_1` | nvarchar |  | Accumulation account of production overhead item 1 |
+| `fmu_dfgeneluretimyansitmamuhkodu1 … fmu_dfgeneluretimyansitmamuhkodu5` | nvarchar |  | Production overhead reflection accounts |
+| `fmu_dfdirektiscilikyansitmamuhkodu1 … fmu_dfdirektiscilikyansitmamuhkodu5` | nvarchar |  | Direct labor reflection accounts |
+| `fmu_dfstokbirikimmuhkodu` | nvarchar |  | Stock accumulation account |
+| `fmu_dfstokyansitmamuhkodu` | nvarchar |  | Stock reflection account |
+| `fmu_dfhizmetbirikimmuhkodu` | nvarchar |  | Service accumulation account |
+| `fmu_dfhizmetyansitmamuhkodu` | nvarchar |  | Service reflection account |
+| `fmu_dfyarimamulmuhkodu` | nvarchar |  | Semi-finished goods account |
+| `fmu_ilkmadde_gider_hesapkodu` | nvarchar |  | Raw material expense account |
+| `fmu_iscilik_gider_hesapkodu` | nvarchar |  | Labor expense account |
+| `fmu_geneluretim_gider_hesapkodu` | nvarchar |  | Production overhead expense account |
+| `fmu_hizmeturetim_gider_hesapkodu` | nvarchar |  | Service production expense account |
+| `fmu_iptal` | bit |  | 1 if the record is canceled |
+| `fmu_create_user` | smallint |  | Number of the user who created the record |
+| `fmu_create_date` | datetime |  | Date and time the record was created |
+| `fmu_lastup_user` | smallint |  | Number of the user who last changed the record |
+| `fmu_lastup_date` | datetime |  | Date and time of the last change |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `fmu_sirano` | [`FIRMALAR`](#firmalar) | fir_sirano = fmu_sirano |
+
+## FIRMA_MALIYIL_BEYANNAME_PARAMETRELERI
+
+Tax return parameters of the fiscal year
+
+> The table has 239 fields. Exemption lines go from 1 to 10 in the same form.
+
+**Primary key:** `fmyb_Guid`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `fmyb_Guid` | uniqueidentifier |  | Record key (v16 and later) |
+| `fmyb_sirano` | int |  | Company number |
+| `fmyb_maliyil` | int |  | Fiscal year |
+| `fmyb_kdv_hesap_sekli` | tinyint |  | How VAT is calculated * |
+| `fmyb_kdv_normal_matrah_vergi1 … fmyb_kdv_normal_matrah_vergi4` | tinyint |  | VAT rate numbers of the normal tax base lines |
+| `fmyb_kdv_tevk_matrah_vergi1 … fmyb_kdv_tevk_matrah_vergi4` | tinyint |  | VAT rate numbers of the withholding tax base lines |
+| `fmyb_kdv_isl_tev_hesap_kodu1 … fmyb_kdv_isl_tev_hesap_kodu4` | nvarchar |  | Accounts of transactions with withholding |
+| `fmyb_kdv_kismi_ist_matheskod1` | nvarchar |  | Tax base account of partial exemption line 1 |
+| `fmyb_kdv_kismi_ist_yukkdvkod1` | nvarchar |  | Incurred VAT account of partial exemption line 1 |
+| `fmyb_kdv_tam_ist_matheskod1` | nvarchar |  | Tax base account of full exemption line 1 |
+| `fmyb_kdv_tam_ist_yukkdvkod1` | nvarchar |  | Incurred VAT account of full exemption line 1 |
+| `fmyb_kdv_diger_ist_matheskod1` | nvarchar |  | Tax base account of other exemption line 1 |
+| `fmyb_kdv_diger_ist_yukkdvkod1` | nvarchar |  | Incurred VAT account of other exemption line 1 |
+| `fmyb_iptal` | bit |  | 1 if the record is canceled |
+| `fmyb_create_user` | smallint |  | Number of the user who created the record |
+| `fmyb_create_date` | datetime |  | Date and time the record was created |
+| `fmyb_lastup_user` | smallint |  | Number of the user who last changed the record |
+| `fmyb_lastup_date` | datetime |  | Date and time of the last change |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `fmyb_sirano` | [`FIRMALAR`](#firmalar) | fir_sirano = fmyb_sirano |

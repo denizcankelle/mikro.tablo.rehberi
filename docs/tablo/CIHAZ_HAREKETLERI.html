@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CIHAZ_HAREKETLERI tablosu: Seri numaralı ürünlerin stok hareketleriyle bağı | Mikro ERP</title>
-<meta name="description" content="Mikro ERP CIHAZ_HAREKETLERI tablosu: Seri numaralı ürünlerin stok hareketleriyle bağı. 2 alanın Türkçe açıklaması ve tipi: ChHar_SeriNo, ChHar_master_uid.">
+<meta name="description" content="Mikro ERP CIHAZ_HAREKETLERI tablosu: Seri numaralı ürünlerin stok hareketleriyle bağı. 5 alanın Türkçe açıklaması ve tipi: ChHar_SeriNo, ChHar_master_uid, ChHar_StokKodu, ChHar_master_tablo, ChHar_rezerve_fl.">
 <link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/CIHAZ_HAREKETLERI.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/CIHAZ_HAREKETLERI.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/CIHAZ_HAREKETLERI.html">
@@ -21,10 +21,14 @@
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>ChHar_SeriNo</code></td><td>Seri numarası</td><td>nvarchar</td></tr>
 <tr><td><code>ChHar_master_uid</code></td><td>Ait olduğu stok hareketinin anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>ChHar_StokKodu</code></td><td>Cihazın stok kodu</td><td>nvarchar</td></tr>
+<tr><td><code>ChHar_master_tablo</code></td><td>Bağlı hareketin hangi tabloda olduğu *</td><td>tinyint</td></tr>
+<tr><td><code>ChHar_rezerve_fl</code></td><td>Seri numarası ayrılmışsa 1</td><td>bit</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>ChHar_master_uid</code></td><td><a href="STOK_HAREKETLERI.html"><code>STOK_HAREKETLERI</code></a></td><td>sth_Guid = ChHar_master_uid</td></tr>
+<tr><td><code>ChHar_StokKodu</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = ChHar_StokKodu</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/12-dis-ticaret-ve-servis.md#cihaz_hareketleri">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
