@@ -2,6 +2,12 @@
 
 Sürüm numarası: ilk sayı yapı değişince, ikinci sayı içerik eklenince, üçüncü sayı küçük düzeltmelerde artar.
 
+## 1.3.0 (2026-12-23)
+
+- 194 tablonun daha adı ve ne işe yaradığı eklendi, 5 yeni modülde toplandı: insan kaynakları ve eğitim; kira, AVM ve akaryakıt istasyonu; üretim, bakım ve servis; muhasebe, vergi ve UFRS; satış, stok ve sistem
+- Bu tabloların açıklaması adına bakılarak yazıldı ve `*` ile işaretlendi
+- Aramada kelimenin başından eşleşen sonuçlar öne alındı
+
 ## 1.2.0 (2026-12-23)
 
 - İngilizce sürüm eklendi: tablo ve alan açıklamaları, rehber sayfaları, 18 rapor ve arama sayfası

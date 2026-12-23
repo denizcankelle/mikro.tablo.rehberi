@@ -2,7 +2,7 @@
 
 # Mikro Tablo Rehberi
 
-Mikro ERP'nin (Jump, Fly, v15, v16 ve v17) SQL Server veritabanı için modüllere ayrılmış Türkçe başvuru kaynağı. 102 tablo ve 2.098 alan; anahtarları, tipleri, açıklamaları ve ilişkileriyle burada. Ayrıca 98 tablonun adı ve ne işe yaradığı da listelenir.
+Mikro ERP'nin (Jump, Fly, v15, v16 ve v17) SQL Server veritabanı için modüllere ayrılmış Türkçe başvuru kaynağı. 102 tablo ve 2.098 alan; anahtarları, tipleri, açıklamaları ve ilişkileriyle burada. Ayrıca 292 tablonun adı ve ne işe yaradığı da listelenir.
 
 > **Not:** Açıklamalar yapay zekâ yardımıyla hazırlanmıştır. Bu proje Mikro Yazılım'ın resmî dokümanı değildir ve hata içerebilir. Tablolar sürüme ve kuruluma göre değişir; kullanmadan önce kendi sisteminizde kontrol edin.
 
@@ -27,6 +27,11 @@ Mikro ERP'nin (Jump, Fly, v15, v16 ve v17) SQL Server veritabanı için modülle
 | [Personel ve Bordro](moduller/13-personel.md) | 6 |
 | [Firma, Kullanıcı ve Genel Tanımlar](moduller/14-genel-tanimlar.md) | 11 |
 | [Alan Listesi Olmayan Diğer Tablolar](moduller/15-diger-tablolar.md) | 98 |
+| [İnsan Kaynakları ve Eğitim](moduller/16-insan-kaynaklari-ve-egitim.md) | 61 |
+| [Kira, AVM ve Akaryakıt İstasyonu](moduller/17-kira-avm-ve-istasyon.md) | 28 |
+| [Üretim, Bakım ve Servis Ek Tabloları](moduller/18-uretim-bakim-ve-servis-ek.md) | 29 |
+| [Muhasebe, Vergi ve UFRS Ek Tabloları](moduller/19-muhasebe-vergi-ve-ufrs-ek.md) | 37 |
+| [Satış, Stok ve Sistem Ek Tabloları](moduller/20-satis-stok-ve-sistem-ek.md) | 39 |
 
 Her tabloda öne çıkan alanlar bulunur, alanların tamamı değil. Kendi veritabanınızın tam listesini [şema sorgusuyla](dogrulama/README.md) alabilirsiniz.
 

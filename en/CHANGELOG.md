@@ -2,6 +2,12 @@
 
 [← Home](README.md) · [Türkçe](../DEGISIKLIKLER.md)
 
+## 1.3.0 (2026-12-23)
+
+- 194 more tables listed by name and purpose in 5 new modules: human resources and training; rentals, shopping malls and fuel stations; production, maintenance and service; accounting, tax and IFRS; sales, inventory and system
+- The descriptions of these tables were written from their names and are marked `*`
+- Search now puts matches at the start of a word first
+
 ## 1.2.0 (2026-12-23)
 
 - English version added: table and field descriptions, guides, 18 reports and the search page
