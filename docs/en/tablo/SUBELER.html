@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SUBELER table: Branch definitions | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table SUBELER: Branch definitions. Descriptions and types of its 25 fields: Sube_Guid, Sube_no, Sube_adi, Sube_kodu, Sube_bag_firma, sube_Cadde.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/SUBELER.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/SUBELER.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/SUBELER.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SUBELER", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/SUBELER.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m13">Companies, Users and General Definitions</a></nav>
+<h1><code>SUBELER</code> table</h1>
+<p>Branch definitions. Part of the Companies, Users and General Definitions module in the Mikro ERP database.</p>
+<p>Primary key: <code>Sube_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Sube_Guid</code></td><td>Record key (v16 and later); in v15 it is <code>Sube_RECno</code> instead</td><td>uniqueidentifier</td></tr>
+<tr><td><code>Sube_no</code></td><td>Branch number</td><td>int</td></tr>
+<tr><td><code>Sube_adi</code></td><td>Branch name</td><td>nvarchar</td></tr>
+<tr><td><code>Sube_kodu</code></td><td>Branch code</td><td>nvarchar</td></tr>
+<tr><td><code>Sube_bag_firma</code></td><td>Number of the company it belongs to</td><td>int</td></tr>
+<tr><td><code>sube_Cadde</code></td><td>Street (cadde)</td><td>nvarchar</td></tr>
+<tr><td><code>sube_Sokak</code></td><td>Side street (sokak)</td><td>nvarchar</td></tr>
+<tr><td><code>sube_Ilce</code></td><td>District</td><td>nvarchar</td></tr>
+<tr><td><code>sube_Il</code></td><td>Province</td><td>nvarchar</td></tr>
+<tr><td><code>sube_Mahalle</code></td><td>Neighborhood</td><td>nvarchar</td></tr>
+<tr><td><code>sube_Semt</code></td><td>Quarter</td><td>nvarchar</td></tr>
+<tr><td><code>sube_Apt_No</code></td><td>Building number</td><td>nvarchar</td></tr>
+<tr><td><code>sube_Daire_No</code></td><td>Door number</td><td>nvarchar</td></tr>
+<tr><td><code>sube_Posta_Kodu</code></td><td>Postal code</td><td>nvarchar</td></tr>
+<tr><td><code>sube_Ulke</code></td><td>Country</td><td>nvarchar</td></tr>
+<tr><td><code>sube_TelNo1</code></td><td>First telephone number</td><td>nvarchar</td></tr>
+<tr><td><code>sube_TelNo2</code></td><td>Second telephone number</td><td>nvarchar</td></tr>
+<tr><td><code>sube_TelFaxno</code></td><td>Fax number</td><td>nvarchar</td></tr>
+<tr><td><code>sube_yetkili_email</code></td><td>E-mail address of the person in charge</td><td>nvarchar</td></tr>
+<tr><td><code>sube_muhgrupkodu</code></td><td>Accounting group code</td><td>nvarchar</td></tr>
+<tr><td><code>Sube_iptal</code></td><td>1 if the record is canceled</td><td>bit</td></tr>
+<tr><td><code>Sube_create_user</code></td><td>Number of the user who created the record</td><td>smallint</td></tr>
+<tr><td><code>Sube_create_date</code></td><td>Date and time the record was created</td><td>datetime</td></tr>
+<tr><td><code>Sube_lastup_user</code></td><td>Number of the user who last changed the record</td><td>smallint</td></tr>
+<tr><td><code>Sube_lastup_date</code></td><td>Date and time of the last change</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Sube_bag_firma</code></td><td><a href="FIRMALAR.html"><code>FIRMALAR</code></a></td><td>fir_sirano = Sube_bag_firma</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="DEPOLAR.html"><code>DEPOLAR</code></a></p>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/14-genel-tanimlar.md#subeler">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/SUBELER.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FIRMALAR table: Company definitions | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table FIRMALAR: Company definitions. Descriptions and types of its 15 fields: fir_Guid, fir_sirano, fir_unvan, fir_unvan2, fir_FVergiDaire, fir_FVergiNo.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/FIRMALAR.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/FIRMALAR.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/FIRMALAR.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FIRMALAR", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/FIRMALAR.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m13">Companies, Users and General Definitions</a></nav>
+<h1><code>FIRMALAR</code> table</h1>
+<p>Company definitions. Part of the Companies, Users and General Definitions module in the Mikro ERP database.</p>
+<p>Primary key: <code>fir_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>fir_Guid</code></td><td>Record key (v16 and later); in v15 it is <code>fir_RECno</code> instead</td><td>uniqueidentifier</td></tr>
+<tr><td><code>fir_sirano</code></td><td>Company number</td><td>int</td></tr>
+<tr><td><code>fir_unvan</code></td><td>Company name</td><td>nvarchar</td></tr>
+<tr><td><code>fir_unvan2</code></td><td>Second line of the company name</td><td>nvarchar</td></tr>
+<tr><td><code>fir_FVergiDaire</code></td><td>Tax office</td><td>nvarchar</td></tr>
+<tr><td><code>fir_FVergiNo</code></td><td>Tax number</td><td>nvarchar</td></tr>
+<tr><td><code>fir_web_sayfasi</code></td><td>Website</td><td>nvarchar</td></tr>
+<tr><td><code>fir_TicSicilNo</code></td><td>Trade registry number</td><td>nvarchar</td></tr>
+<tr><td><code>fir_KEP_adresi</code></td><td>Registered e-mail (KEP) address</td><td>nvarchar</td></tr>
+<tr><td><code>fir_nace_kodu</code></td><td>NACE activity code</td><td>nvarchar</td></tr>
+<tr><td><code>fir_iptal</code></td><td>1 if the record is canceled</td><td>bit</td></tr>
+<tr><td><code>fir_create_user</code></td><td>Number of the user who created the record</td><td>smallint</td></tr>
+<tr><td><code>fir_create_date</code></td><td>Date and time the record was created</td><td>datetime</td></tr>
+<tr><td><code>fir_lastup_user</code></td><td>Number of the user who last changed the record</td><td>smallint</td></tr>
+<tr><td><code>fir_lastup_date</code></td><td>Date and time of the last change</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="SUBELER.html"><code>SUBELER</code></a></p>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/14-genel-tanimlar.md#firmalar">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/FIRMALAR.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

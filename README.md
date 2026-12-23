@@ -1,3 +1,5 @@
+[English](en/README.md)
+
 # Mikro Tablo Rehberi
 
 Mikro ERP'nin (Jump, Fly, v15, v16 ve v17) SQL Server veritabanı için modüllere ayrılmış Türkçe başvuru kaynağı. 102 tablo ve 2.098 alan; anahtarları, tipleri, açıklamaları ve ilişkileriyle burada. Ayrıca 98 tablonun adı ve ne işe yaradığı da listelenir.
@@ -64,7 +66,7 @@ Bu projelerde geçmeyen adların varlığı, herkese açık başka projelerde ar
 
 ## Katkı
 
-Eksik veya hatalı bir açıklama görürseniz [düzeltme formunu](https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml) doldurun ya da Pull Request açın. Gerçek şirket verisi, şifre veya bağlantı bilgisi paylaşmayın; Mikro dokümanından metin kopyalamayın. Modül sayfalarını veya raporları değiştirdikten sonra `python arac/veri_uret.py`, `python arac/sayfa_uret.py` ve `python arac/denetle.py` komutlarını sırayla çalıştırın; aynı denetim GitHub'da da kendiliğinden yapılır. Değişikliği [DEGISIKLIKLER.md](DEGISIKLIKLER.md) dosyasına yazın.
+Eksik veya hatalı bir açıklama görürseniz [düzeltme formunu](https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml) doldurun ya da Pull Request açın. Gerçek şirket verisi, şifre veya bağlantı bilgisi paylaşmayın; Mikro dokümanından metin kopyalamayın. Modül sayfalarını veya raporları değiştirdikten sonra `python arac/veri_uret.py`, `python arac/en_uret.py`, `python arac/sayfa_uret.py` ve `python arac/denetle.py` komutlarını sırayla çalıştırın; aynı denetim GitHub'da da kendiliğinden yapılır. Değişikliği [DEGISIKLIKLER.md](DEGISIKLIKLER.md) dosyasına yazın.
 
 ## Lisans
 

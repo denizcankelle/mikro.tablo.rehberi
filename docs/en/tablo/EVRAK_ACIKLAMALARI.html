@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EVRAK_ACIKLAMALARI table: Description lines at the foot of documents and delivery details | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table EVRAK_ACIKLAMALARI: Description lines at the foot of documents and delivery details. Descriptions and types of its 28 fields: egk_Guid, egk_dosyano, egk_hareket_tip, egk_evr_tip, egk_evr_seri, egk_evr_sira.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/EVRAK_ACIKLAMALARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/EVRAK_ACIKLAMALARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/EVRAK_ACIKLAMALARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "EVRAK_ACIKLAMALARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/EVRAK_ACIKLAMALARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m5">Orders and Quotations</a></nav>
+<h1><code>EVRAK_ACIKLAMALARI</code> table</h1>
+<p>Description lines at the foot of documents and delivery details. Part of the Orders and Quotations module in the Mikro ERP database.</p>
+<p class="not">To find which document a description belongs to, match the table number, type, series and sequence together. For example <code>egk_dosyano = 16</code> is used for stock movements, 51 for account transactions and 21 for orders.</p>
+<p>Primary key: <code>egk_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>egk_Guid</code></td><td>Record key (v16 and later); in v15 it is <code>egk_RECno</code> instead</td><td>uniqueidentifier</td></tr>
+<tr><td><code>egk_dosyano</code></td><td>Number of the table the description belongs to</td><td>smallint</td></tr>
+<tr><td><code>egk_hareket_tip</code></td><td>Movement type of the document</td><td>tinyint</td></tr>
+<tr><td><code>egk_evr_tip</code></td><td>Document type</td><td>tinyint</td></tr>
+<tr><td><code>egk_evr_seri</code></td><td>Document series</td><td>nvarchar</td></tr>
+<tr><td><code>egk_evr_sira</code></td><td>Document sequence number</td><td>int</td></tr>
+<tr><td><code>egk_evr_ustkod</code></td><td>Parent code of the document</td><td>nvarchar</td></tr>
+<tr><td><code>egk_evr_doksayisi</code></td><td>How many times the document was printed</td><td>smallint</td></tr>
+<tr><td><code>egk_evracik1</code></td><td>Description line 1</td><td>nvarchar</td></tr>
+<tr><td><code>egk_evracik2</code></td><td>Description line 2</td><td>nvarchar</td></tr>
+<tr><td><code>egk_evracik3</code></td><td>Description line 3</td><td>nvarchar</td></tr>
+<tr><td><code>egk_evracik4</code></td><td>Description line 4</td><td>nvarchar</td></tr>
+<tr><td><code>egk_evracik5</code></td><td>Description line 5</td><td>nvarchar</td></tr>
+<tr><td><code>egk_evracik6</code></td><td>Description line 6</td><td>nvarchar</td></tr>
+<tr><td><code>egk_evracik7</code></td><td>Description line 7</td><td>nvarchar</td></tr>
+<tr><td><code>egk_evracik8</code></td><td>Description line 8</td><td>nvarchar</td></tr>
+<tr><td><code>egk_evracik9</code></td><td>Description line 9</td><td>nvarchar</td></tr>
+<tr><td><code>egk_evracik10</code></td><td>Description line 10</td><td>nvarchar</td></tr>
+<tr><td><code>egk_kargokodu</code></td><td>Code of the shipping carrier</td><td>nvarchar</td></tr>
+<tr><td><code>egk_kargono</code></td><td>Shipment tracking number</td><td>nvarchar</td></tr>
+<tr><td><code>egk_tesaltarihi</code></td><td>Date of receipt</td><td>datetime</td></tr>
+<tr><td><code>egk_tesalkisi</code></td><td>Person who received it</td><td>nvarchar</td></tr>
+<tr><td><code>egk_emailsayisi</code></td><td>How many times the document was e-mailed</td><td>smallint</td></tr>
+<tr><td><code>egk_iptal</code></td><td>1 if the record is canceled</td><td>bit</td></tr>
+<tr><td><code>egk_create_user</code></td><td>Number of the user who created the record</td><td>smallint</td></tr>
+<tr><td><code>egk_create_date</code></td><td>Date and time the record was created</td><td>datetime</td></tr>
+<tr><td><code>egk_lastup_user</code></td><td>Number of the user who last changed the record</td><td>smallint</td></tr>
+<tr><td><code>egk_lastup_date</code></td><td>Date and time of the last change</td><td>datetime</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/06-siparis-ve-teklif.md#evrak_aciklamalari">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/EVRAK_ACIKLAMALARI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

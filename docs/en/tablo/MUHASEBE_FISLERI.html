@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MUHASEBE_FISLERI table: Lines of accounting slips; there is no separate header table | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table MUHASEBE_FISLERI: Lines of accounting slips; there is no separate header table. Descriptions and types of its 33 fields: fis_Guid, fis_firmano, fis_subeno, fis_maliyil, fis_tarih, fis_sira_no.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/MUHASEBE_FISLERI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/MUHASEBE_FISLERI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/MUHASEBE_FISLERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "MUHASEBE_FISLERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/MUHASEBE_FISLERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m7">Accounting</a></nav>
+<h1><code>MUHASEBE_FISLERI</code> table</h1>
+<p>Lines of accounting slips; there is no separate header table. Part of the Accounting module in the Mikro ERP database.</p>
+<p class="not">There are no separate debit and credit fields. <code>fis_meblag0 &gt; 0</code> is debit, <code>fis_meblag0 &lt; 0</code> is credit; a balanced slip sums to zero.</p>
+<p class="not">A slip is identified by company, fiscal year, <code>fis_tarih</code>, <code>fis_tur</code> and <code>fis_sira_no</code> together.</p>
+<p>Primary key: <code>fis_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>fis_Guid</code></td><td>Record key (v16 and later); in v15 it is <code>fis_RECno</code> instead</td><td>uniqueidentifier</td></tr>
+<tr><td><code>fis_firmano</code></td><td>Company number</td><td>int</td></tr>
+<tr><td><code>fis_subeno</code></td><td>Branch number</td><td>int</td></tr>
+<tr><td><code>fis_maliyil</code></td><td>Fiscal year</td><td>int</td></tr>
+<tr><td><code>fis_tarih</code></td><td>Slip date</td><td>datetime</td></tr>
+<tr><td><code>fis_sira_no</code></td><td>Sequence number of the slip within the day</td><td>int</td></tr>
+<tr><td><code>fis_tur</code></td><td>0 journal, 1 cash receipt, 2 cash payment, 3 opening, 4 closing *</td><td>tinyint</td></tr>
+<tr><td><code>fis_hesap_kod</code></td><td>Account code</td><td>nvarchar</td></tr>
+<tr><td><code>fis_satir_no</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>fis_aciklama1</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>fis_meblag0</code></td><td>Amount in the main currency (TRY); positive is debit, negative is credit</td><td>float</td></tr>
+<tr><td><code>fis_meblag1</code></td><td>Amount in the alternative currency</td><td>float</td></tr>
+<tr><td><code>fis_meblag2</code></td><td>Amount in the account&#x27;s own currency</td><td>float</td></tr>
+<tr><td><code>fis_sorumluluk_kodu</code></td><td>Responsibility center code</td><td>nvarchar</td></tr>
+<tr><td><code>fis_proje_kodu</code></td><td>Project code</td><td>nvarchar</td></tr>
+<tr><td><code>fis_ticari_tip</code></td><td>Type of the commercial record that generated the slip</td><td>tinyint</td></tr>
+<tr><td><code>fis_ticari_uid</code></td><td>Key of the commercial record that generated the slip</td><td>uniqueidentifier</td></tr>
+<tr><td><code>fis_kurfarkifl</code></td><td>1 if it is an exchange difference line</td><td>bit</td></tr>
+<tr><td><code>fis_ticari_evraktip</code></td><td>Type of the document that generated the slip</td><td>tinyint</td></tr>
+<tr><td><code>fis_tic_evrak_seri</code></td><td>Series of the document that generated the slip</td><td>nvarchar</td></tr>
+<tr><td><code>fis_tic_evrak_sira</code></td><td>Sequence number of the document that generated the slip</td><td>int</td></tr>
+<tr><td><code>fis_tic_belgeno</code></td><td>Document number of the document that generated the slip</td><td>nvarchar</td></tr>
+<tr><td><code>fis_tic_belgetarihi</code></td><td>Document date of the document that generated the slip</td><td>datetime</td></tr>
+<tr><td><code>fis_yevmiye_no</code></td><td>Journal entry number</td><td>int</td></tr>
+<tr><td><code>fis_katagori</code></td><td>Slip category</td><td>tinyint</td></tr>
+<tr><td><code>fis_evrak_DBCno</code></td><td>Database number of the document that generated the slip</td><td>smallint</td></tr>
+<tr><td><code>fis_fmahsup_tipi</code></td><td>Subtype of the journal slip</td><td>tinyint</td></tr>
+<tr><td><code>fis_grupkodu</code></td><td>Slip group code</td><td>nvarchar</td></tr>
+<tr><td><code>fis_iptal</code></td><td>1 if the record is canceled</td><td>bit</td></tr>
+<tr><td><code>fis_create_user</code></td><td>Number of the user who created the record</td><td>smallint</td></tr>
+<tr><td><code>fis_create_date</code></td><td>Date and time the record was created</td><td>datetime</td></tr>
+<tr><td><code>fis_lastup_user</code></td><td>Number of the user who last changed the record</td><td>smallint</td></tr>
+<tr><td><code>fis_lastup_date</code></td><td>Date and time of the last change</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>fis_hesap_kod</code></td><td><a href="MUHASEBE_HESAP_PLANI.html"><code>MUHASEBE_HESAP_PLANI</code></a></td><td>muh_hesap_kod = fis_hesap_kod</td></tr>
+<tr><td><code>fis_sorumluluk_kodu</code></td><td><a href="SORUMLULUK_MERKEZLERI.html"><code>SORUMLULUK_MERKEZLERI</code></a></td><td>som_kod = fis_sorumluluk_kodu</td></tr>
+<tr><td><code>fis_proje_kodu</code></td><td><a href="PROJELER.html"><code>PROJELER</code></a></td><td>pro_kodu = fis_proje_kodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/08-muhasebe.md#muhasebe_fisleri">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/MUHASEBE_FISLERI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

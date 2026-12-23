@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CARI_HAREKET_ODEME_VADELERI table: Due dates of a document split into installments by its payment plan | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table CARI_HAREKET_ODEME_VADELERI: Due dates of a document split into installments by its payment plan. Descriptions and types of its 5 fields: cop_evrak_tip, cop_evrakno_seri, cop_evrakno_sira, cop_vade, cop_tutar.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/CARI_HAREKET_ODEME_VADELERI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/CARI_HAREKET_ODEME_VADELERI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/CARI_HAREKET_ODEME_VADELERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CARI_HAREKET_ODEME_VADELERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/CARI_HAREKET_ODEME_VADELERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m1">Account Transactions and Payments</a></nav>
+<h1><code>CARI_HAREKET_ODEME_VADELERI</code> table</h1>
+<p>Due dates of a document split into installments by its payment plan. Part of the Account Transactions and Payments module in the Mikro ERP database.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>cop_evrak_tip</code></td><td>Document type; same as cha_evrak_tip</td><td>tinyint</td></tr>
+<tr><td><code>cop_evrakno_seri</code></td><td>Document series</td><td>nvarchar</td></tr>
+<tr><td><code>cop_evrakno_sira</code></td><td>Document sequence number</td><td>int</td></tr>
+<tr><td><code>cop_vade</code></td><td>Installment due date</td><td>-</td></tr>
+<tr><td><code>cop_tutar</code></td><td>Installment amount</td><td>float</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>cop_evrakno_sira</code></td><td><a href="CARI_HESAP_HAREKETLERI.html"><code>CARI_HESAP_HAREKETLERI</code></a></td><td>cha_evrak_tip = cop_evrak_tip, cha_evrakno_seri = cop_evrakno_seri, cha_evrakno_sira = cop_evrakno_sira</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/02-cari-hareketler.md#cari_hareket_odeme_vadeleri">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/CARI_HAREKET_ODEME_VADELERI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>STOKLAR table: Stock cards: item names, units, tax, group and accounting information | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table STOKLAR: Stock cards: item names, units, tax, group and accounting information. Descriptions and types of its 165 fields: sto_Guid, sto_kod, sto_isim, sto_kisa_ismi, sto_yabanci_isim, sto_sat_cari_kod.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/STOKLAR.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/STOKLAR.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/STOKLAR.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "STOKLAR", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/STOKLAR.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m2">Stock Cards</a></nav>
+<h1><code>STOKLAR</code> table</h1>
+<p>Stock cards: item names, units, tax, group and accounting information. Part of the Stock Cards module in the Mikro ERP database.</p>
+<p class="not">Quantity on hand is not stored on the card; it is found by summing <code>STOK_HAREKETLERI</code>.</p>
+<p class="not">The VAT rate is not on the card; <code>sto_perakende_vergi</code> and <code>sto_toptan_vergi</code> hold the tax index. The program&#x27;s <code>fn_VergiYuzde</code> function returns the rate.</p>
+<p>Primary key: <code>sto_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>sto_Guid</code></td><td>Record key (v16 and later); in v15 it is <code>sto_RECno</code> instead</td><td>uniqueidentifier</td></tr>
+<tr><td><code>sto_kod</code></td><td>Stock code; movement, order, barcode and price tables link through this code</td><td>nvarchar</td></tr>
+<tr><td><code>sto_isim</code></td><td>Stock name</td><td>nvarchar</td></tr>
+<tr><td><code>sto_kisa_ismi</code></td><td>Short name</td><td>nvarchar</td></tr>
+<tr><td><code>sto_yabanci_isim</code></td><td>Name in a foreign language</td><td>nvarchar</td></tr>
+<tr><td><code>sto_sat_cari_kod</code></td><td>Account code of the main vendor of the item</td><td>nvarchar</td></tr>
+<tr><td><code>sto_cins</code></td><td>Kind of stock item (merchandise, raw material, finished product, etc.) *</td><td>tinyint</td></tr>
+<tr><td><code>sto_doviz_cinsi</code></td><td>Currency of the card</td><td>tinyint</td></tr>
+<tr><td><code>sto_detay_takip</code></td><td>Detail tracking: 0 none, 3 serial number; 1 and 2 are batch and lot tracking</td><td>tinyint</td></tr>
+<tr><td><code>sto_birim1_ad</code></td><td>Name of unit 1</td><td>nvarchar</td></tr>
+<tr><td><code>sto_birim2_ad</code></td><td>Name of unit 2</td><td>nvarchar</td></tr>
+<tr><td><code>sto_birim3_ad</code></td><td>Name of unit 3</td><td>nvarchar</td></tr>
+<tr><td><code>sto_birim4_ad</code></td><td>Name of unit 4</td><td>nvarchar</td></tr>
+<tr><td><code>sto_birim1_katsayi</code></td><td>Conversion factor of unit 1 to the base unit; its sign gives the direction of conversion</td><td>float</td></tr>
+<tr><td><code>sto_birim2_katsayi</code></td><td>Conversion factor of unit 2 to the base unit; its sign gives the direction of conversion</td><td>float</td></tr>
+<tr><td><code>sto_birim3_katsayi</code></td><td>Conversion factor of unit 3 to the base unit; its sign gives the direction of conversion</td><td>float</td></tr>
+<tr><td><code>sto_birim4_katsayi</code></td><td>Conversion factor of unit 4 to the base unit; its sign gives the direction of conversion</td><td>float</td></tr>
+<tr><td><code>sto_birim1_agirlik</code></td><td>Weight of unit 1</td><td>float</td></tr>
+<tr><td><code>sto_birim2_agirlik</code></td><td>Weight of unit 2</td><td>float</td></tr>
+<tr><td><code>sto_birim3_agirlik</code></td><td>Weight of unit 3</td><td>float</td></tr>
+<tr><td><code>sto_birim4_agirlik</code></td><td>Weight of unit 4</td><td>float</td></tr>
+<tr><td><code>sto_birim1_en</code></td><td>Width of the first unit</td><td>float</td></tr>
+<tr><td><code>sto_birim1_boy</code></td><td>Length of the first unit</td><td>float</td></tr>
+<tr><td><code>sto_birim1_yukseklik</code></td><td>Height of the first unit</td><td>float</td></tr>
+<tr><td><code>sto_birim1_dara</code></td><td>Tare of the first unit</td><td>float</td></tr>
+<tr><td><code>sto_muh_kod</code></td><td>Stock G/L account for purchases</td><td>nvarchar</td></tr>
+<tr><td><code>sto_muh_Iade_kod</code></td><td>G/L account for purchase returns</td><td>nvarchar</td></tr>
+<tr><td><code>sto_muh_sat_muh_kod</code></td><td>G/L account for domestic sales</td><td>nvarchar</td></tr>
+<tr><td><code>sto_muh_satIadmuhkod</code></td><td>G/L account for sales returns</td><td>nvarchar</td></tr>
+<tr><td><code>sto_muh_sat_isk_kod</code></td><td>G/L account for sales discounts</td><td>nvarchar</td></tr>
+<tr><td><code>sto_muh_aIiskmuhkod</code></td><td>G/L account for purchase discounts</td><td>nvarchar</td></tr>
+<tr><td><code>sto_muh_satmalmuhkod</code></td><td>G/L account for cost of goods sold</td><td>nvarchar</td></tr>
+<tr><td><code>sto_yurtdisi_satmuhk</code></td><td>G/L account for export sales</td><td>nvarchar</td></tr>
+<tr><td><code>sto_ilavemasmuhkod</code></td><td>G/L account for additional expenses</td><td>nvarchar</td></tr>
+<tr><td><code>sto_karorani</code></td><td>Profit margin</td><td>float</td></tr>
+<tr><td><code>sto_min_stok</code></td><td>Minimum stock quantity</td><td>float</td></tr>
+<tr><td><code>sto_siparis_stok</code></td><td>Reorder level</td><td>float</td></tr>
+<tr><td><code>sto_max_stok</code></td><td>Maximum stock quantity</td><td>float</td></tr>
+<tr><td><code>sto_ver_sip_birim</code></td><td>Index of the unit used on purchase orders</td><td>tinyint</td></tr>
+<tr><td><code>sto_al_sip_birim</code></td><td>Index of the unit used on sales orders</td><td>tinyint</td></tr>
+<tr><td><code>sto_siparis_sure</code></td><td>Procurement lead time (days)</td><td>smallint</td></tr>
+<tr><td><code>sto_perakende_vergi</code></td><td>Index of the tax applied to retail sales; not the rate itself</td><td>tinyint</td></tr>
+<tr><td><code>sto_toptan_vergi</code></td><td>Index of the tax applied to wholesale sales; not the rate itself</td><td>tinyint</td></tr>
+<tr><td><code>sto_yer_kod</code></td><td>Storage location (shelf) code in the warehouse</td><td>nvarchar</td></tr>
+<tr><td><code>sto_elk_etk_tipi</code></td><td>Electronic label type</td><td>tinyint</td></tr>
+<tr><td><code>sto_raf_etiketli</code></td><td>Whether there is a shelf label</td><td>tinyint</td></tr>
+<tr><td><code>sto_etiket_bas</code></td><td>Whether its label will be printed</td><td>tinyint</td></tr>
+<tr><td><code>sto_satis_dursun</code></td><td>Whether sales are suspended</td><td>tinyint</td></tr>
+<tr><td><code>sto_siparis_dursun</code></td><td>Whether ordering is suspended</td><td>tinyint</td></tr>
+<tr><td><code>sto_malkabul_dursun</code></td><td>Whether goods receipt is suspended</td><td>tinyint</td></tr>
+<tr><td><code>sto_iskon_yapilamaz</code></td><td>1 if no discount is allowed</td><td>bit</td></tr>
+<tr><td><code>sto_tasfiyede</code></td><td>1 if the item is being cleared out</td><td>bit</td></tr>
+<tr><td><code>sto_kategori_kodu</code></td><td>Category code</td><td>nvarchar</td></tr>
+<tr><td><code>sto_urun_sorkod</code></td><td>Code of the person responsible for the item</td><td>nvarchar</td></tr>
+<tr><td><code>sto_altgrup_kod</code></td><td>Subgroup code</td><td>nvarchar</td></tr>
+<tr><td><code>sto_anagrup_kod</code></td><td>Main group code</td><td>nvarchar</td></tr>
+<tr><td><code>sto_uretici_kodu</code></td><td>Manufacturer code</td><td>nvarchar</td></tr>
+<tr><td><code>sto_sektor_kodu</code></td><td>Sector code</td><td>nvarchar</td></tr>
+<tr><td><code>sto_reyon_kodu</code></td><td>Department code</td><td>nvarchar</td></tr>
+<tr><td><code>sto_muhgrup_kodu</code></td><td>Stock accounting group code</td><td>nvarchar</td></tr>
+<tr><td><code>sto_ambalaj_kodu</code></td><td>Packaging code</td><td>nvarchar</td></tr>
+<tr><td><code>sto_marka_kodu</code></td><td>Brand code</td><td>nvarchar</td></tr>
+<tr><td><code>sto_beden_kodu</code></td><td>Code of the size definition</td><td>nvarchar</td></tr>
+<tr><td><code>sto_renk_kodu</code></td><td>Code of the color definition</td><td>nvarchar</td></tr>
+<tr><td><code>sto_model_kodu</code></td><td>Model code</td><td>nvarchar</td></tr>
+<tr><td><code>sto_sezon_kodu</code></td><td>Year and season code</td><td>nvarchar</td></tr>
+<tr><td><code>sto_hammadde_kodu</code></td><td>Main raw material code</td><td>nvarchar</td></tr>
+<tr><td><code>sto_prim_kodu</code></td><td>Commission code</td><td>nvarchar</td></tr>
+<tr><td><code>sto_kalkon_kodu</code></td><td>Quality control code</td><td>nvarchar</td></tr>
+<tr><td><code>sto_paket_kodu</code></td><td>Package code</td><td>nvarchar</td></tr>
+<tr><td><code>sto_bedenli_takip</code></td><td>1 if tracked by size</td><td>bit</td></tr>
+<tr><td><code>sto_renkDetayli</code></td><td>1 if tracked by color</td><td>bit</td></tr>
+<tr><td><code>sto_miktarondalikli_fl</code></td><td>1 if decimal quantities are allowed</td><td>bit</td></tr>
+<tr><td><code>sto_pasif_fl</code></td><td>1 if the card is no longer in use</td><td>bit</td></tr>
+<tr><td><code>sto_eksiyedusebilir_fl</code></td><td>1 if stock may go negative</td><td>bit</td></tr>
+<tr><td><code>sto_GtipNo</code></td><td>Customs tariff (GTIP) number</td><td>nvarchar</td></tr>
+<tr><td><code>sto_puan</code></td><td>Points earned per sale</td><td>float</td></tr>
+<tr><td><code>sto_komisyon_hzmkodu</code></td><td>Code of the service the commission is posted to</td><td>nvarchar</td></tr>
+<tr><td><code>sto_komisyon_orani</code></td><td>Commission rate</td><td>float</td></tr>
+<tr><td><code>sto_otvuygulama</code></td><td>How special consumption tax (OTV) is applied</td><td>tinyint</td></tr>
+<tr><td><code>sto_otvtutar</code></td><td>Special consumption tax (OTV) amount or rate</td><td>float</td></tr>
+<tr><td><code>sto_otvliste</code></td><td>Special consumption tax (OTV) list</td><td>tinyint</td></tr>
+<tr><td><code>sto_garanti_sure</code></td><td>Warranty period</td><td>smallint</td></tr>
+<tr><td><code>sto_garanti_sure_tipi</code></td><td>Unit of the warranty period</td><td>tinyint</td></tr>
+<tr><td><code>sto_standartmaliyet</code></td><td>Standard cost</td><td>float</td></tr>
+<tr><td><code>sto_kasa_tarti_fl</code></td><td>1 if weighed at the checkout</td><td>bit</td></tr>
+<tr><td><code>sto_maxiskonto_orani</code></td><td>Highest discount rate allowed</td><td>float</td></tr>
+<tr><td><code>sto_oto_barkod_kod_yapisi</code></td><td>Code structure of automatically generated barcodes</td><td>nvarchar</td></tr>
+<tr><td><code>sto_Tevkifat_turu</code></td><td>Type of VAT withholding</td><td>tinyint</td></tr>
+<tr><td><code>sto_SKT_fl</code></td><td>1 if the expiry date is tracked</td><td>bit</td></tr>
+<tr><td><code>sto_RafOmru</code></td><td>Shelf life (days)</td><td>smallint</td></tr>
+<tr><td><code>sto_webe_gonderilecek_fl</code></td><td>1 if the item will be sent to the online store</td><td>bit</td></tr>
+<tr><td><code>sto_resim_url</code></td><td>Address of the item picture</td><td>nvarchar</td></tr>
+<tr><td><code>sto_RECno</code></td><td>Row number of the record (v15 only)</td><td>int</td></tr>
+<tr><td><code>sto_special1</code></td><td>First custom field; integrations use it to leave a marker</td><td>nvarchar</td></tr>
+<tr><td><code>sto_special2</code></td><td>Second custom field</td><td>nvarchar</td></tr>
+<tr><td><code>sto_special3</code></td><td>Third custom field</td><td>nvarchar</td></tr>
+<tr><td><code>sto_birim2_en</code></td><td>Width of unit 2</td><td>float</td></tr>
+<tr><td><code>sto_birim3_en</code></td><td>Width of unit 3</td><td>float</td></tr>
+<tr><td><code>sto_birim4_en</code></td><td>Width of unit 4</td><td>float</td></tr>
+<tr><td><code>sto_birim2_boy</code></td><td>Length of unit 2</td><td>float</td></tr>
+<tr><td><code>sto_birim3_boy</code></td><td>Length of unit 3</td><td>float</td></tr>
+<tr><td><code>sto_birim4_boy</code></td><td>Length of unit 4</td><td>float</td></tr>
+<tr><td><code>sto_birim2_yukseklik</code></td><td>Height of unit 2</td><td>float</td></tr>
+<tr><td><code>sto_birim3_yukseklik</code></td><td>Height of unit 3</td><td>float</td></tr>
+<tr><td><code>sto_birim4_yukseklik</code></td><td>Height of unit 4</td><td>float</td></tr>
+<tr><td><code>sto_birim2_dara</code></td><td>Tare of unit 2</td><td>float</td></tr>
+<tr><td><code>sto_birim3_dara</code></td><td>Tare of unit 3</td><td>float</td></tr>
+<tr><td><code>sto_birim4_dara</code></td><td>Tare of unit 4</td><td>float</td></tr>
+<tr><td><code>sto_yatirimtesmuhkod</code></td><td>G/L account for purchases with an investment incentive</td><td>nvarchar</td></tr>
+<tr><td><code>sto_depsatmuhkod</code></td><td>G/L account for inter-warehouse sales</td><td>nvarchar</td></tr>
+<tr><td><code>sto_depsatmalmuhkod</code></td><td>Cost account for inter-warehouse sales</td><td>nvarchar</td></tr>
+<tr><td><code>sto_bagortsatmuhkod</code></td><td>G/L account for sales to affiliates</td><td>nvarchar</td></tr>
+<tr><td><code>sto_bagortsatIadmuhkod</code></td><td>G/L account for sales returns from affiliates</td><td>nvarchar</td></tr>
+<tr><td><code>sto_bagortsatIskmuhkod</code></td><td>G/L account for discounts on sales to affiliates</td><td>nvarchar</td></tr>
+<tr><td><code>sto_bagortsatmalmuhkod</code></td><td>Cost account for sales to affiliates</td><td>nvarchar</td></tr>
+<tr><td><code>sto_satfiyfarkmuhkod</code></td><td>G/L account for sales price differences</td><td>nvarchar</td></tr>
+<tr><td><code>sto_yurtdisisatmalmuhkod</code></td><td>Cost account for export sales</td><td>nvarchar</td></tr>
+<tr><td><code>sto_sifirbedsatmalmuhkod</code></td><td>Cost account for free-of-charge sales</td><td>nvarchar</td></tr>
+<tr><td><code>sto_ufrsfark_kod</code></td><td>IFRS difference code of the stock account</td><td>nvarchar</td></tr>
+<tr><td><code>sto_iade_ufrsfark_kod</code></td><td>IFRS difference code for purchase returns</td><td>nvarchar</td></tr>
+<tr><td><code>sto_yurticisat_ufrsfark_kod</code></td><td>IFRS difference code for domestic sales</td><td>nvarchar</td></tr>
+<tr><td><code>sto_satiade_ufrsfark_kod</code></td><td>IFRS difference code for sales returns</td><td>nvarchar</td></tr>
+<tr><td><code>sto_satisk_ufrsfark_kod</code></td><td>IFRS difference code for sales discounts</td><td>nvarchar</td></tr>
+<tr><td><code>sto_alisk_ufrsfark_kod</code></td><td>IFRS difference code for purchase discounts</td><td>nvarchar</td></tr>
+<tr><td><code>sto_satmal_ufrsfark_kod</code></td><td>IFRS difference code for cost of goods sold</td><td>nvarchar</td></tr>
+<tr><td><code>sto_yurtdisisat_ufrsfark_kod</code></td><td>IFRS difference code for export sales</td><td>nvarchar</td></tr>
+<tr><td><code>sto_ilavemas_ufrsfark_kod</code></td><td>IFRS difference code for additional expenses</td><td>nvarchar</td></tr>
+<tr><td><code>sto_degerdusuklugu_ufrs_kod</code></td><td>IFRS code for inventory impairment</td><td>nvarchar</td></tr>
+<tr><td><code>sto_uretimmaliyet_ufrsfark_kod</code></td><td>IFRS difference code for production cost</td><td>nvarchar</td></tr>
+<tr><td><code>sto_uretimkapasite_ufrsfark_kod</code></td><td>IFRS difference code for idle production capacity</td><td>nvarchar</td></tr>
+<tr><td><code>sto_siparis_gun1</code></td><td>1 if orders can be placed on the first day of the week; the field repeats for each day up to 7</td><td>bit</td></tr>
+<tr><td><code>sto_malkabul_gun1</code></td><td>1 if goods can be received on the first day of the week; the field repeats for each day up to 7</td><td>bit</td></tr>
+<tr><td><code>sto_alt_grup_no</code></td><td>Subgroup number</td><td>smallint</td></tr>
+<tr><td><code>sto_pozisyonbayrak_kodu</code></td><td>Position flag code</td><td>nvarchar</td></tr>
+<tr><td><code>sto_mkod_artik</code></td><td>Accounting assignment code</td><td>nvarchar</td></tr>
+<tr><td><code>sto_prim_orani</code></td><td>Sales commission rate</td><td>float</td></tr>
+<tr><td><code>sto_otvbirimi</code></td><td>Index of the unit on which special consumption tax (OTV) is calculated</td><td>tinyint</td></tr>
+<tr><td><code>sto_otv_tevkifat_turu</code></td><td>Type of special consumption tax (OTV) withholding</td><td>tinyint</td></tr>
+<tr><td><code>sto_oivuygulama</code></td><td>How special communication tax (OIV) is applied</td><td>tinyint</td></tr>
+<tr><td><code>sto_oivtutar</code></td><td>Special communication tax (OIV) amount or rate</td><td>float</td></tr>
+<tr><td><code>sto_oivturu</code></td><td>Type of special communication tax (OIV)</td><td>tinyint</td></tr>
+<tr><td><code>sto_oivvergipntr</code></td><td>Index of the special communication tax (OIV)</td><td>tinyint</td></tr>
+<tr><td><code>sto_iplik_Ne_no</code></td><td>Yarn count (Ne)</td><td>float</td></tr>
+<tr><td><code>sto_kanban_kasa_miktari</code></td><td>Quantity in the kanban container</td><td>float</td></tr>
+<tr><td><code>sto_zraporu_stoku_fl</code></td><td>1 if it is the collective stock card used when posting Z reports</td><td>bit</td></tr>
+<tr><td><code>sto_detay_takibinde_depo_kontrolu_fl</code></td><td>1 if the warehouse is also checked in batch and serial tracking</td><td>bit</td></tr>
+<tr><td><code>sto_tamamlayici_kodu</code></td><td>Complementary item code</td><td>nvarchar</td></tr>
+<tr><td><code>sto_oto_barkod_acma_sekli</code></td><td>How a barcode is generated automatically when the card is created</td><td>tinyint</td></tr>
+<tr><td><code>sto_KasaIskontoOrani</code></td><td>Discount rate applied at the checkout</td><td>float</td></tr>
+<tr><td><code>sto_KasaIskontoTutari</code></td><td>Discount amount applied at the checkout</td><td>float</td></tr>
+<tr><td><code>sto_KasadaTaksitlenebilir_fl</code></td><td>1 if it can be sold in installments at the checkout</td><td>bit</td></tr>
+<tr><td><code>sto_gelirpayi</code></td><td>Revenue share rate</td><td>float</td></tr>
+<tr><td><code>sto_giderkodu</code></td><td>Related expense code</td><td>nvarchar</td></tr>
+<tr><td><code>sto_terazi_SKT</code></td><td>Shelf life sent to the scale (days)</td><td>smallint</td></tr>
+<tr><td><code>sto_halrusumyudesi</code></td><td>Wholesale produce market fee percentage</td><td>float</td></tr>
+<tr><td><code>sto_min_stok_belirleme_gun</code></td><td>Number of days used to calculate the minimum stock</td><td>smallint</td></tr>
+<tr><td><code>sto_sip_stok_belirleme_gun</code></td><td>Number of days used to calculate the reorder level</td><td>smallint</td></tr>
+<tr><td><code>sto_max_stok_belirleme_gun</code></td><td>Number of days used to calculate the maximum stock</td><td>smallint</td></tr>
+<tr><td><code>sto_sev_bel_opr_degerlendime_fl</code></td><td>1 if it is considered in shipping document operations *</td><td>bit</td></tr>
+<tr><td><code>sto_iptal</code></td><td>1 if the record is canceled</td><td>bit</td></tr>
+<tr><td><code>sto_create_user</code></td><td>Number of the user who created the record</td><td>smallint</td></tr>
+<tr><td><code>sto_create_date</code></td><td>Date and time the record was created</td><td>datetime</td></tr>
+<tr><td><code>sto_lastup_user</code></td><td>Number of the user who last changed the record</td><td>smallint</td></tr>
+<tr><td><code>sto_lastup_date</code></td><td>Date and time of the last change</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>sto_anagrup_kod</code></td><td><a href="STOK_ANA_GRUPLARI.html"><code>STOK_ANA_GRUPLARI</code></a></td><td>san_kod = sto_anagrup_kod</td></tr>
+<tr><td><code>sto_altgrup_kod</code></td><td><a href="STOK_ALT_GRUPLARI.html"><code>STOK_ALT_GRUPLARI</code></a></td><td>sta_kod = sto_altgrup_kod and sta_ana_grup_kod = sto_anagrup_kod</td></tr>
+<tr><td><code>sto_kategori_kodu</code></td><td><a href="STOK_KATEGORILERI.html"><code>STOK_KATEGORILERI</code></a></td><td>ktg_kod = sto_kategori_kodu</td></tr>
+<tr><td><code>sto_marka_kodu</code></td><td><a href="STOK_MARKALARI.html"><code>STOK_MARKALARI</code></a></td><td>mrk_kod = sto_marka_kodu</td></tr>
+<tr><td><code>sto_uretici_kodu</code></td><td><a href="STOK_URETICILERI.html"><code>STOK_URETICILERI</code></a></td><td>urt_kod = sto_uretici_kodu</td></tr>
+<tr><td><code>sto_reyon_kodu</code></td><td><a href="STOK_REYONLARI.html"><code>STOK_REYONLARI</code></a></td><td>ryn_kod = sto_reyon_kodu</td></tr>
+<tr><td><code>sto_sektor_kodu</code></td><td><a href="STOK_SEKTORLERI.html"><code>STOK_SEKTORLERI</code></a></td><td>sktr_kod = sto_sektor_kodu</td></tr>
+<tr><td><code>sto_ambalaj_kodu</code></td><td><a href="STOK_AMBALAJLARI.html"><code>STOK_AMBALAJLARI</code></a></td><td>amb_kod = sto_ambalaj_kodu</td></tr>
+<tr><td><code>sto_model_kodu</code></td><td><a href="STOK_MODEL_TANIMLARI.html"><code>STOK_MODEL_TANIMLARI</code></a></td><td>mdl_kodu = sto_model_kodu</td></tr>
+<tr><td><code>sto_sezon_kodu</code></td><td><a href="STOK_YILSEZON_TANIMLARI.html"><code>STOK_YILSEZON_TANIMLARI</code></a></td><td>ysn_kodu = sto_sezon_kodu</td></tr>
+<tr><td><code>sto_renk_kodu</code></td><td><a href="STOK_RENK_TANIMLARI.html"><code>STOK_RENK_TANIMLARI</code></a></td><td>rnk_kodu = sto_renk_kodu</td></tr>
+<tr><td><code>sto_beden_kodu</code></td><td><a href="STOK_BEDEN_TANIMLARI.html"><code>STOK_BEDEN_TANIMLARI</code></a></td><td>bdn_kodu = sto_beden_kodu</td></tr>
+<tr><td><code>sto_sat_cari_kod</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = sto_sat_cari_kod</td></tr>
+<tr><td><code>sto_muh_kod</code></td><td><a href="MUHASEBE_HESAP_PLANI.html"><code>MUHASEBE_HESAP_PLANI</code></a></td><td>muh_hesap_kod = sto_muh_kod</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="BARKOD_TANIMLARI.html"><code>BARKOD_TANIMLARI</code></a>, <a href="STOK_SERINO_TANIMLARI.html"><code>STOK_SERINO_TANIMLARI</code></a>, <a href="PARTILOT.html"><code>PARTILOT</code></a>, <a href="STOK_HAREKETLERI.html"><code>STOK_HAREKETLERI</code></a>, <a href="STOK_HAREKETLERI_OZET.html"><code>STOK_HAREKETLERI_OZET</code></a>, <a href="STOK_DEPO_DETAYLARI.html"><code>STOK_DEPO_DETAYLARI</code></a>, <a href="DEPOLAR_ARASI_SIPARISLER.html"><code>DEPOLAR_ARASI_SIPARISLER</code></a>, <a href="SAYIM_SONUCLARI.html"><code>SAYIM_SONUCLARI</code></a>, <a href="STOK_HAREKETTEN_ELDEKI_MIKTAR_VIEW.html"><code>STOK_HAREKETTEN_ELDEKI_MIKTAR_VIEW</code></a>, <a href="STOK_SATIS_FIYAT_LISTELERI.html"><code>STOK_SATIS_FIYAT_LISTELERI</code></a>, <a href="STOK_FIYAT_DEGISIKLIKLERI.html"><code>STOK_FIYAT_DEGISIKLIKLERI</code></a>, <a href="SATINALMA_SARTLARI.html"><code>SATINALMA_SARTLARI</code></a>, <a href="SATIS_SARTLARI.html"><code>SATIS_SARTLARI</code></a>, <a href="SIPARISLER.html"><code>SIPARISLER</code></a>, <a href="VERILEN_TEKLIFLER.html"><code>VERILEN_TEKLIFLER</code></a>, <a href="PROFORMA_SIPARISLER.html"><code>PROFORMA_SIPARISLER</code></a>, <a href="SATINALMA_TALEPLERI.html"><code>SATINALMA_TALEPLERI</code></a>, <a href="IADE_TALEPLERI.html"><code>IADE_TALEPLERI</code></a>, <a href="URETIM_MALZEME_PLANLAMA.html"><code>URETIM_MALZEME_PLANLAMA</code></a>, <a href="URETIM_ROTA_PLANLARI.html"><code>URETIM_ROTA_PLANLARI</code></a>, <a href="URETIM_OPERASYON_HAREKETLERI.html"><code>URETIM_OPERASYON_HAREKETLERI</code></a>, <a href="URUN_RECETELERI.html"><code>URUN_RECETELERI</code></a>, <a href="URUN_ROTALARI.html"><code>URUN_ROTALARI</code></a>, <a href="STOKLAR_USER.html"><code>STOKLAR_USER</code></a></p>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/03-stok-kartlari.md#stoklar">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/STOKLAR.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

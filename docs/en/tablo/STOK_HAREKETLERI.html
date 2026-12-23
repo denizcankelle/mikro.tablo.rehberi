@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>STOK_HAREKETLERI table: All stock receipt, issue and transfer lines: delivery notes, invoices, production, counts and warehouse slips | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table STOK_HAREKETLERI: All stock receipt, issue and transfer lines: delivery notes, invoices, production, counts and warehouse slips. Descriptions and types of its 121 fields: sth_Guid, sth_firmano, sth_subeno, sth_tarih, sth_tip, sth_cins.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/STOK_HAREKETLERI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/STOK_HAREKETLERI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/STOK_HAREKETLERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "STOK_HAREKETLERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/STOK_HAREKETLERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m3">Stock Movements and Warehouses</a></nav>
+<h1><code>STOK_HAREKETLERI</code> table</h1>
+<p>All stock receipt, issue and transfer lines: delivery notes, invoices, production, counts and warehouse slips. Part of the Stock Movements and Warehouses module in the Mikro ERP database.</p>
+<p class="not">A warehouse transfer is a single line (<code>sth_tip = 2</code>). When calculating quantities per warehouse, add the same line to the receiving warehouse and subtract it from the issuing one.</p>
+<p class="not">Both warehouse fields may be filled on receipt and issue lines; <code>sth_tip</code> determines which one applies.</p>
+<p class="not">Net amount is <code>sth_tutar</code> minus the six discounts plus the expenses. Value difference lines (<code>sth_cins = 9</code>) are not included in quantity calculations.</p>
+<p>Primary key: <code>sth_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>sth_Guid</code></td><td>Record key (v16 and later); in v15 it is <code>sth_RECno</code> instead</td><td>uniqueidentifier</td></tr>
+<tr><td><code>sth_firmano</code></td><td>Company number</td><td>int</td></tr>
+<tr><td><code>sth_subeno</code></td><td>Branch number</td><td>int</td></tr>
+<tr><td><code>sth_tarih</code></td><td>Transaction date</td><td>datetime</td></tr>
+<tr><td><code>sth_tip</code></td><td>0 receipt, 1 issue, 2 warehouse transfer</td><td>tinyint</td></tr>
+<tr><td><code>sth_cins</code></td><td>Movement kind: 0 wholesale, 1 retail, 2 foreign trade, 7 production, 10 stock count, etc.</td><td>tinyint</td></tr>
+<tr><td><code>sth_normal_iade</code></td><td>0 normal, 1 return</td><td>tinyint</td></tr>
+<tr><td><code>sth_evraktip</code></td><td>Document type: 1 outgoing delivery note, 3 incoming invoice, 4 outgoing invoice, 13 incoming delivery note, etc.</td><td>tinyint</td></tr>
+<tr><td><code>sth_evrakno_seri</code></td><td>Document series</td><td>nvarchar</td></tr>
+<tr><td><code>sth_evrakno_sira</code></td><td>Document sequence number</td><td>int</td></tr>
+<tr><td><code>sth_satirno</code></td><td>Line number within the document; starts at 0</td><td>int</td></tr>
+<tr><td><code>sth_belge_no</code></td><td>Delivery note or invoice number</td><td>nvarchar</td></tr>
+<tr><td><code>sth_belge_tarih</code></td><td>Document date</td><td>datetime</td></tr>
+<tr><td><code>sth_stok_kod</code></td><td>Stock code</td><td>nvarchar</td></tr>
+<tr><td><code>sth_isk_mas1</code></td><td>Calculation method of discount or expense 1</td><td>tinyint</td></tr>
+<tr><td><code>sth_isk_mas2</code></td><td>Calculation method of discount or expense 2</td><td>tinyint</td></tr>
+<tr><td><code>sth_isk_mas3</code></td><td>Calculation method of discount or expense 3</td><td>tinyint</td></tr>
+<tr><td><code>sth_isk_mas4</code></td><td>Calculation method of discount or expense 4</td><td>tinyint</td></tr>
+<tr><td><code>sth_isk_mas5</code></td><td>Calculation method of discount or expense 5</td><td>tinyint</td></tr>
+<tr><td><code>sth_isk_mas6</code></td><td>Calculation method of discount or expense 6</td><td>tinyint</td></tr>
+<tr><td><code>sth_isk_mas7</code></td><td>Calculation method of discount or expense 7</td><td>tinyint</td></tr>
+<tr><td><code>sth_isk_mas8</code></td><td>Calculation method of discount or expense 8</td><td>tinyint</td></tr>
+<tr><td><code>sth_isk_mas9</code></td><td>Calculation method of discount or expense 9</td><td>tinyint</td></tr>
+<tr><td><code>sth_isk_mas10</code></td><td>Calculation method of discount or expense 10</td><td>tinyint</td></tr>
+<tr><td><code>sth_sat_iskmas1</code></td><td>Whether the first discount was entered on the line or at document level *</td><td>bit</td></tr>
+<tr><td><code>sth_pos_satis</code></td><td>Type of movement coming from a point of sale</td><td>tinyint</td></tr>
+<tr><td><code>sth_promosyon_fl</code></td><td>1 if it is a promotion line</td><td>bit</td></tr>
+<tr><td><code>sth_cari_cinsi</code></td><td>Which kind of account sth_cari_kodu belongs to; 0 customer/vendor</td><td>tinyint</td></tr>
+<tr><td><code>sth_cari_kodu</code></td><td>Account code</td><td>nvarchar</td></tr>
+<tr><td><code>sth_cari_grup_no</code></td><td>Currency group of the account</td><td>tinyint</td></tr>
+<tr><td><code>sth_isemri_gider_kodu</code></td><td>Work order or expense code</td><td>nvarchar</td></tr>
+<tr><td><code>sth_plasiyer_kodu</code></td><td>Code of the sales representative</td><td>nvarchar</td></tr>
+<tr><td><code>sth_har_doviz_cinsi</code></td><td>Transaction currency</td><td>tinyint</td></tr>
+<tr><td><code>sth_har_doviz_kuru</code></td><td>Exchange rate of the movement currency</td><td>float</td></tr>
+<tr><td><code>sth_alt_doviz_kuru</code></td><td>Alternative currency exchange rate</td><td>float</td></tr>
+<tr><td><code>sth_stok_doviz_cinsi</code></td><td>Currency of the stock item</td><td>tinyint</td></tr>
+<tr><td><code>sth_stok_doviz_kuru</code></td><td>Exchange rate of the stock item&#x27;s currency</td><td>float</td></tr>
+<tr><td><code>sth_miktar</code></td><td>Quantity in the first unit</td><td>float</td></tr>
+<tr><td><code>sth_miktar2</code></td><td>Second quantity</td><td>float</td></tr>
+<tr><td><code>sth_birim_pntr</code></td><td>Index of the unit used on the document (1-4)</td><td>tinyint</td></tr>
+<tr><td><code>sth_tutar</code></td><td>Line amount before discounts, in the movement currency</td><td>float</td></tr>
+<tr><td><code>sth_iskonto1</code></td><td>Amount of discount 1</td><td>float</td></tr>
+<tr><td><code>sth_iskonto2</code></td><td>Amount of discount 2</td><td>float</td></tr>
+<tr><td><code>sth_iskonto3</code></td><td>Amount of discount 3</td><td>float</td></tr>
+<tr><td><code>sth_iskonto4</code></td><td>Amount of discount 4</td><td>float</td></tr>
+<tr><td><code>sth_iskonto5</code></td><td>Amount of discount 5</td><td>float</td></tr>
+<tr><td><code>sth_iskonto6</code></td><td>Amount of discount 6</td><td>float</td></tr>
+<tr><td><code>sth_masraf1</code></td><td>Amount of expense 1</td><td>float</td></tr>
+<tr><td><code>sth_masraf2</code></td><td>Amount of expense 2</td><td>float</td></tr>
+<tr><td><code>sth_masraf3</code></td><td>Amount of expense 3</td><td>float</td></tr>
+<tr><td><code>sth_masraf4</code></td><td>Amount of expense 4</td><td>float</td></tr>
+<tr><td><code>sth_vergi_pntr</code></td><td>Index of the tax applied</td><td>tinyint</td></tr>
+<tr><td><code>sth_vergi</code></td><td>VAT amount</td><td>float</td></tr>
+<tr><td><code>sth_masraf_vergi_pntr</code></td><td>Index of the tax applied to the expense</td><td>tinyint</td></tr>
+<tr><td><code>sth_masraf_vergi</code></td><td>VAT amount of the expense</td><td>float</td></tr>
+<tr><td><code>sth_netagirlik</code></td><td>Net weight</td><td>float</td></tr>
+<tr><td><code>sth_brutagirlik</code></td><td>Gross weight</td><td>float</td></tr>
+<tr><td><code>sth_odeme_op</code></td><td>Payment plan number or due date information</td><td>int</td></tr>
+<tr><td><code>sth_aciklama</code></td><td>Line description</td><td>nvarchar</td></tr>
+<tr><td><code>sth_sip_uid</code></td><td>Key of the order it fulfills (v16 and later)</td><td>uniqueidentifier</td></tr>
+<tr><td><code>sth_fat_uid</code></td><td>Key of the invoice (account transaction) it belongs to (v16 and later)</td><td>uniqueidentifier</td></tr>
+<tr><td><code>sth_kons_uid</code></td><td>Key of the related consignment movement (v16 and later)</td><td>uniqueidentifier</td></tr>
+<tr><td><code>sth_sip_recid_recno</code></td><td>Number of the order it fulfills (v15 only)</td><td>int</td></tr>
+<tr><td><code>sth_fat_recid_recno</code></td><td>Number of the invoice it belongs to (v15 only)</td><td>int</td></tr>
+<tr><td><code>sth_giris_depo_no</code></td><td>Warehouse the goods were received into</td><td>int</td></tr>
+<tr><td><code>sth_cikis_depo_no</code></td><td>Warehouse the goods were issued from</td><td>int</td></tr>
+<tr><td><code>sth_malkbl_sevk_tarihi</code></td><td>Goods receipt or shipping date</td><td>datetime</td></tr>
+<tr><td><code>sth_cari_srm_merkezi</code></td><td>Responsibility center on the account side</td><td>nvarchar</td></tr>
+<tr><td><code>sth_stok_srm_merkezi</code></td><td>Responsibility center on the stock side</td><td>nvarchar</td></tr>
+<tr><td><code>sth_fis_tarihi</code></td><td>Date of the accounting slip it was posted to</td><td>datetime</td></tr>
+<tr><td><code>sth_fis_sirano</code></td><td>Sequence number of the accounting slip it was posted to</td><td>int</td></tr>
+<tr><td><code>sth_vergisiz_fl</code></td><td>1 if VAT is not applied</td><td>bit</td></tr>
+<tr><td><code>sth_maliyet_ana</code></td><td>Cost in the main currency</td><td>float</td></tr>
+<tr><td><code>sth_maliyet_alternatif</code></td><td>Cost in the alternative currency</td><td>float</td></tr>
+<tr><td><code>sth_maliyet_orjinal</code></td><td>Cost in the stock item&#x27;s own currency</td><td>float</td></tr>
+<tr><td><code>sth_adres_no</code></td><td>Sequence number of the shipping address</td><td>int</td></tr>
+<tr><td><code>sth_parti_kodu</code></td><td>Batch code</td><td>nvarchar</td></tr>
+<tr><td><code>sth_lot_no</code></td><td>Lot number</td><td>int</td></tr>
+<tr><td><code>sth_proje_kodu</code></td><td>Project code</td><td>nvarchar</td></tr>
+<tr><td><code>sth_exim_kodu</code></td><td>Import or export file code</td><td>nvarchar</td></tr>
+<tr><td><code>sth_otv_pntr</code></td><td>Special consumption tax (OTV) index</td><td>tinyint</td></tr>
+<tr><td><code>sth_otv_vergi</code></td><td>VAT calculated on special consumption tax (OTV)</td><td>float</td></tr>
+<tr><td><code>sth_otvtutari</code></td><td>Special consumption tax (OTV) amount</td><td>float</td></tr>
+<tr><td><code>sth_oivtutari</code></td><td>Special communication tax (OIV) amount</td><td>float</td></tr>
+<tr><td><code>sth_disticaret_turu</code></td><td>Domestic, export-registered or foreign trade</td><td>tinyint</td></tr>
+<tr><td><code>sth_fiyat_liste_no</code></td><td>Number of the list the price came from</td><td>int</td></tr>
+<tr><td><code>sth_Tevkifat_turu</code></td><td>Type of VAT withholding</td><td>tinyint</td></tr>
+<tr><td><code>sth_nakliyedeposu</code></td><td>Warehouse where goods in transit are tracked</td><td>int</td></tr>
+<tr><td><code>sth_nakliyedurumu</code></td><td>Transport status</td><td>tinyint</td></tr>
+<tr><td><code>sth_taxfree_fl</code></td><td>1 if it is a tax-free sale</td><td>bit</td></tr>
+<tr><td><code>sth_ilave_edilecek_kdv</code></td><td>Additional VAT amount</td><td>float</td></tr>
+<tr><td><code>sth_RECno</code></td><td>Row number of the record (v15 only)</td><td>int</td></tr>
+<tr><td><code>sth_RECid_DBCno</code></td><td>Number of the database where the record was created (v15 only)</td><td>smallint</td></tr>
+<tr><td><code>sth_RECid_RECno</code></td><td>Row number in the database where the record was created (v15 only)</td><td>int</td></tr>
+<tr><td><code>sth_sip_recid_dbcno</code></td><td>Database number of the order it fulfills (v15 only)</td><td>smallint</td></tr>
+<tr><td><code>sth_fat_recid_dbcno</code></td><td>Database number of the invoice it belongs to (v15 only)</td><td>smallint</td></tr>
+<tr><td><code>sth_special1</code></td><td>First custom field; integrations use it to leave a marker</td><td>nvarchar</td></tr>
+<tr><td><code>sth_special2</code></td><td>Second custom field</td><td>nvarchar</td></tr>
+<tr><td><code>sth_special3</code></td><td>Third custom field</td><td>nvarchar</td></tr>
+<tr><td><code>sth_sat_iskmas2</code></td><td>Whether discount or expense 2 was entered on the line or at document level *</td><td>bit</td></tr>
+<tr><td><code>sth_sat_iskmas3</code></td><td>Whether discount or expense 3 was entered on the line or at document level *</td><td>bit</td></tr>
+<tr><td><code>sth_sat_iskmas4</code></td><td>Whether discount or expense 4 was entered on the line or at document level *</td><td>bit</td></tr>
+<tr><td><code>sth_sat_iskmas5</code></td><td>Whether discount or expense 5 was entered on the line or at document level *</td><td>bit</td></tr>
+<tr><td><code>sth_sat_iskmas6</code></td><td>Whether discount or expense 6 was entered on the line or at document level *</td><td>bit</td></tr>
+<tr><td><code>sth_sat_iskmas7</code></td><td>Whether discount or expense 7 was entered on the line or at document level *</td><td>bit</td></tr>
+<tr><td><code>sth_sat_iskmas8</code></td><td>Whether discount or expense 8 was entered on the line or at document level *</td><td>bit</td></tr>
+<tr><td><code>sth_sat_iskmas9</code></td><td>Whether discount or expense 9 was entered on the line or at document level *</td><td>bit</td></tr>
+<tr><td><code>sth_sat_iskmas10</code></td><td>Whether discount or expense 10 was entered on the line or at document level *</td><td>bit</td></tr>
+<tr><td><code>sth_otvvergisiz_fl</code></td><td>1 if special consumption tax (OTV) is not applied</td><td>bit</td></tr>
+<tr><td><code>sth_oiv_pntr</code></td><td>Index of the special communication tax (OIV)</td><td>tinyint</td></tr>
+<tr><td><code>sth_oiv_vergi</code></td><td>VAT on the special communication tax (OIV)</td><td>float</td></tr>
+<tr><td><code>sth_oivvergisiz_fl</code></td><td>1 if special communication tax (OIV) is not applied</td><td>bit</td></tr>
+<tr><td><code>sth_kons_recid_dbcno</code></td><td>Database number of the related consignment movement (v15 only)</td><td>smallint</td></tr>
+<tr><td><code>sth_kons_recid_recno</code></td><td>Number of the related consignment movement (v15 only)</td><td>int</td></tr>
+<tr><td><code>sth_yetkili_recid_dbcno</code></td><td>Database number of the account&#x27;s contact person (v15 only)</td><td>smallint</td></tr>
+<tr><td><code>sth_yetkili_recid_recno</code></td><td>Number of the account&#x27;s contact person (v15 only)</td><td>int</td></tr>
+<tr><td><code>sth_iptal</code></td><td>1 if the record is canceled</td><td>bit</td></tr>
+<tr><td><code>sth_create_user</code></td><td>Number of the user who created the record</td><td>smallint</td></tr>
+<tr><td><code>sth_create_date</code></td><td>Date and time the record was created</td><td>datetime</td></tr>
+<tr><td><code>sth_lastup_user</code></td><td>Number of the user who last changed the record</td><td>smallint</td></tr>
+<tr><td><code>sth_lastup_date</code></td><td>Date and time of the last change</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>sth_stok_kod</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = sth_stok_kod</td></tr>
+<tr><td><code>sth_cari_kodu</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = sth_cari_kodu and sth_cari_cinsi = 0</td></tr>
+<tr><td><code>sth_fat_uid</code></td><td><a href="CARI_HESAP_HAREKETLERI.html"><code>CARI_HESAP_HAREKETLERI</code></a></td><td>cha_Guid = sth_fat_uid</td></tr>
+<tr><td><code>sth_sip_uid</code></td><td><a href="SIPARISLER.html"><code>SIPARISLER</code></a></td><td>sip_Guid = sth_sip_uid</td></tr>
+<tr><td><code>sth_giris_depo_no</code></td><td><a href="DEPOLAR.html"><code>DEPOLAR</code></a></td><td>dep_no = sth_giris_depo_no</td></tr>
+<tr><td><code>sth_cikis_depo_no</code></td><td><a href="DEPOLAR.html"><code>DEPOLAR</code></a></td><td>dep_no = sth_cikis_depo_no</td></tr>
+<tr><td><code>sth_plasiyer_kodu</code></td><td><a href="CARI_PERSONEL_TANIMLARI.html"><code>CARI_PERSONEL_TANIMLARI</code></a></td><td>cari_per_kod = sth_plasiyer_kodu</td></tr>
+<tr><td><code>sth_isemri_gider_kodu</code></td><td><a href="ISEMIRLERI.html"><code>ISEMIRLERI</code></a></td><td>is_Kod = sth_isemri_gider_kodu</td></tr>
+<tr><td><code>sth_parti_kodu</code></td><td><a href="PARTILOT.html"><code>PARTILOT</code></a></td><td>pl_partikodu = sth_parti_kodu and pl_lotno = sth_lot_no</td></tr>
+<tr><td><code>sth_stok_srm_merkezi</code></td><td><a href="SORUMLULUK_MERKEZLERI.html"><code>SORUMLULUK_MERKEZLERI</code></a></td><td>som_kod = sth_stok_srm_merkezi</td></tr>
+<tr><td><code>sth_proje_kodu</code></td><td><a href="PROJELER.html"><code>PROJELER</code></a></td><td>pro_kodu = sth_proje_kodu</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="STOK_HAREKETLERI_EK.html"><code>STOK_HAREKETLERI_EK</code></a>, <a href="CIHAZ_HAREKETLERI.html"><code>CIHAZ_HAREKETLERI</code></a>, <a href="STOK_HAREKETLERI_USER.html"><code>STOK_HAREKETLERI_USER</code></a></p>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/04-stok-hareketleri-ve-depo.md#stok_hareketleri">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/STOK_HAREKETLERI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

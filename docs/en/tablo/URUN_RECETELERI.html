@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>URUN_RECETELERI table: Lines of product recipes (bills of materials) | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table URUN_RECETELERI: Lines of product recipes (bills of materials). Descriptions and types of its 20 fields: rec_Guid, rec_anakod, rec_anabirim, rec_anamiktar, rec_satirno, rec_tuketim_kod.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/URUN_RECETELERI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/URUN_RECETELERI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/URUN_RECETELERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "URUN_RECETELERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/URUN_RECETELERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m8">Production</a></nav>
+<h1><code>URUN_RECETELERI</code> table</h1>
+<p>Lines of product recipes (bills of materials). Part of the Production module in the Mikro ERP database.</p>
+<p class="not">The recipe of a semi-finished product is in the same table, with the semi-finished product&#x27;s code in <code>rec_anakod</code>. A multi-level bill of materials needs a recursive query.</p>
+<p>Primary key: <code>rec_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>rec_Guid</code></td><td>Record key (v16 and later); in v15 it is <code>rec_RECno</code> instead</td><td>uniqueidentifier</td></tr>
+<tr><td><code>rec_anakod</code></td><td>Stock code of the product being made</td><td>nvarchar</td></tr>
+<tr><td><code>rec_anabirim</code></td><td>Unit index of the product</td><td>tinyint</td></tr>
+<tr><td><code>rec_anamiktar</code></td><td>Product quantity the recipe is based on</td><td>float</td></tr>
+<tr><td><code>rec_satirno</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>rec_tuketim_kod</code></td><td>Code of the item consumed</td><td>nvarchar</td></tr>
+<tr><td><code>rec_tuketim_birim</code></td><td>Unit index of the item consumed</td><td>tinyint</td></tr>
+<tr><td><code>rec_tuketim_miktar</code></td><td>Consumption quantity</td><td>float</td></tr>
+<tr><td><code>rec_uretim_tuketim</code></td><td>Direction of the line (production or consumption)</td><td>-</td></tr>
+<tr><td><code>rec_depono</code></td><td>Warehouse number</td><td>int</td></tr>
+<tr><td><code>rec_aciklama</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>rec_safha_no</code></td><td>Production phase in which the material is consumed</td><td>int</td></tr>
+<tr><td><code>rec_fireyuzde</code></td><td>Scrap percentage</td><td>float</td></tr>
+<tr><td><code>rec_baslama_tarihi</code></td><td>Start of validity of the recipe line</td><td>datetime</td></tr>
+<tr><td><code>rec_bitis_tarihi</code></td><td>End of validity of the recipe line</td><td>datetime</td></tr>
+<tr><td><code>rec_iptal</code></td><td>1 if the record is canceled</td><td>bit</td></tr>
+<tr><td><code>rec_create_user</code></td><td>Number of the user who created the record</td><td>smallint</td></tr>
+<tr><td><code>rec_create_date</code></td><td>Date and time the record was created</td><td>datetime</td></tr>
+<tr><td><code>rec_lastup_user</code></td><td>Number of the user who last changed the record</td><td>smallint</td></tr>
+<tr><td><code>rec_lastup_date</code></td><td>Date and time of the last change</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>rec_anakod</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = rec_anakod</td></tr>
+<tr><td><code>rec_tuketim_kod</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = rec_tuketim_kod</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/09-uretim.md#urun_receteleri">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/URUN_RECETELERI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

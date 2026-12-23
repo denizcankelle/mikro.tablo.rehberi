@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BARKOD_TANIMLARI table: Barcodes of stock items; an item can have several barcodes | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table BARKOD_TANIMLARI: Barcodes of stock items; an item can have several barcodes. Descriptions and types of its 22 fields: bar_Guid, bar_kodu, bar_stokkodu, bar_partikodu, bar_lotno, bar_serino_veya_bagkodu.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/BARKOD_TANIMLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/BARKOD_TANIMLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/BARKOD_TANIMLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "BARKOD_TANIMLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/BARKOD_TANIMLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m2">Stock Cards</a></nav>
+<h1><code>BARKOD_TANIMLARI</code> table</h1>
+<p>Barcodes of stock items; an item can have several barcodes. Part of the Stock Cards module in the Mikro ERP database.</p>
+<p>Primary key: <code>bar_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>bar_Guid</code></td><td>Record key (v16 and later); in v15 it is <code>bar_RECno</code> instead</td><td>uniqueidentifier</td></tr>
+<tr><td><code>bar_kodu</code></td><td>Barcode</td><td>nvarchar</td></tr>
+<tr><td><code>bar_stokkodu</code></td><td>Stock item the barcode belongs to</td><td>nvarchar</td></tr>
+<tr><td><code>bar_partikodu</code></td><td>Batch code</td><td>nvarchar</td></tr>
+<tr><td><code>bar_lotno</code></td><td>Lot number</td><td>int</td></tr>
+<tr><td><code>bar_serino_veya_bagkodu</code></td><td>Serial number or bundle code</td><td>nvarchar</td></tr>
+<tr><td><code>bar_barkodtipi</code></td><td>Barcode type (EAN13, EAN8, etc.)</td><td>tinyint</td></tr>
+<tr><td><code>bar_icerigi</code></td><td>What the barcode identifies</td><td>tinyint</td></tr>
+<tr><td><code>bar_birimpntr</code></td><td>Index of the stock unit the barcode belongs to</td><td>tinyint</td></tr>
+<tr><td><code>bar_master</code></td><td>1 if it is the main barcode of the item</td><td>bit</td></tr>
+<tr><td><code>bar_bedenpntr</code></td><td>Size index</td><td>tinyint</td></tr>
+<tr><td><code>bar_renkpntr</code></td><td>Color index</td><td>tinyint</td></tr>
+<tr><td><code>bar_baglantitipi</code></td><td>Type of record the barcode is linked to</td><td>tinyint</td></tr>
+<tr><td><code>bar_asortitanimkodu</code></td><td>Code of the assortment definition</td><td>nvarchar</td></tr>
+<tr><td><code>bar_RECno</code></td><td>Row number of the record (v15 only)</td><td>int</td></tr>
+<tr><td><code>bar_harrecid_dbcno</code></td><td>Database number of the movement the barcode is linked to (v15 only)</td><td>smallint</td></tr>
+<tr><td><code>bar_harrecid_recno</code></td><td>Number of the movement the barcode is linked to (v15 only)</td><td>int</td></tr>
+<tr><td><code>bar_iptal</code></td><td>1 if the record is canceled</td><td>bit</td></tr>
+<tr><td><code>bar_create_user</code></td><td>Number of the user who created the record</td><td>smallint</td></tr>
+<tr><td><code>bar_create_date</code></td><td>Date and time the record was created</td><td>datetime</td></tr>
+<tr><td><code>bar_lastup_user</code></td><td>Number of the user who last changed the record</td><td>smallint</td></tr>
+<tr><td><code>bar_lastup_date</code></td><td>Date and time of the last change</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>bar_stokkodu</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = bar_stokkodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/03-stok-kartlari.md#barkod_tanimlari">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/BARKOD_TANIMLARI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

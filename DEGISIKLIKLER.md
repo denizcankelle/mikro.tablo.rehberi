@@ -2,6 +2,10 @@
 
 Sürüm numarası: ilk sayı yapı değişince, ikinci sayı içerik eklenince, üçüncü sayı küçük düzeltmelerde artar.
 
+## 1.2.0 (2026-12-23)
+
+- İngilizce sürüm eklendi: tablo ve alan açıklamaları, rehber sayfaları, 18 rapor ve arama sayfası
+
 ## 1.1.0 (2026-12-23)
 
 - Cari, stok, hareket, sipariş, çek ve senet, depo ve personel tablolarında 550'den fazla yeni alan eklendi; alan sayısı 2.098 oldu
