@@ -42,6 +42,7 @@ Each table shows its main fields, not all of them. You can get the full list of 
 - [Quick start: most used tables, field prefixes and code lists](guide/tables.md)
 - [Versions and databases](guide/versions.md): main and company databases, the key difference between v15 and v16, system fields
 - [Ready-made reports](reports/README.md): aging, balances and statement, stock, open orders, monthly sales, sales by representative, slow-moving stock, checks and notes, cash and bank, trial balance, work order progress, profitability, inventory turnover, purchasing performance, VAT check
+- How to: [Mikro: customer and vendor balance query](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/mikro-cari-bakiye.html), [Mikro: which table holds sales invoice lines?](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/mikro-satis-faturasi-satirlari.html), [Mikro: how is the stock quantity calculated?](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/mikro-stok-miktari.html)
 - [Table relationships](guide/relations.md)
 - [Common mistakes](guide/common-mistakes.md): cash invoices, the due date field, warehouse quantities, returns, the VAT index
 - [Checking against your own system](../dogrulama/README.md) (in Turkish)
