@@ -47,7 +47,9 @@ Each table shows its main fields, not all of them. You can get the full list of 
 - [Common mistakes](guide/common-mistakes.md): cash invoices, the due date field, warehouse quantities, returns, the VAT index
 - [Checking against your own system](../dogrulama/README.md) (in Turkish)
 
-Search and table equivalents across several ERP programs: [ERP Table Guide](https://denizcankelle.github.io/erp.tablo.rehberi/en/)
+Search and table equivalents across all programs: [ERP Table Guide](https://denizcankelle.github.io/erp.tablo.rehberi/en/)
+
+AI tools such as Claude can read table and field names straight from this guide: [AI connection (MCP)](https://github.com/denizcankelle/erp.tablo.rehberi/blob/main/mcp/README.md#english)
 
 ## Turkish terms
 

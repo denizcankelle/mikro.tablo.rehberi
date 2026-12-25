@@ -47,7 +47,9 @@ Her tabloda öne çıkan alanlar bulunur, alanların tamamı değil. Kendi verit
 - [Sık yapılan hatalar](mikro/sik-yapilan-hatalar.md): peşin fatura, vade alanı, depo miktarı, iade, KDV sırası
 - [Kendi sisteminizle doğrulama](dogrulama/README.md)
 
-Birden çok ERP programında arama ve tablo karşılıkları: [ERP Tablo Rehberi](https://denizcankelle.github.io/erp.tablo.rehberi/)
+Bütün programlarda birden arama ve tablo karşılıkları: [ERP Tablo Rehberi](https://denizcankelle.github.io/erp.tablo.rehberi/)
+
+Claude gibi yapay zekâ araçları tablo ve alan adlarını doğrudan bu rehberden okuyabilir: [yapay zekâ bağlantısı (MCP)](https://github.com/denizcankelle/erp.tablo.rehberi/blob/main/mcp/README.md)
 
 ## Okuma notları
 
