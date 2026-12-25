@@ -43,7 +43,7 @@ Her tabloda öne çıkan alanlar bulunur, alanların tamamı değil. Kendi verit
 - [Sürümler ve veritabanları](mikro/surum-farklari.md): ana veritabanı ile firma veritabanı, v15 ile v16 arasındaki anahtar farkı, sistem alanları
 - [Hazır raporlar](mikro/raporlar/README.md): yaşlandırma, cari bakiye ve ekstre, stok, açık siparişler, aylık satış, temsilci satışları, hareketsiz stok, çek ve senet, kasa ve banka, mizan, iş emri ilerlemesi, kârlılık, stok devir hızı, satınalma performansı, KDV kontrolü
 - Nasıl yapılır? [Mikro cari bakiye sorgusu](https://denizcankelle.github.io/erp.tablo.rehberi/nasil/mikro-cari-bakiye.html), [Mikro satış faturası satırları hangi tabloda?](https://denizcankelle.github.io/erp.tablo.rehberi/nasil/mikro-satis-faturasi-satirlari.html), [Mikro stok miktarı nasıl hesaplanır?](https://denizcankelle.github.io/erp.tablo.rehberi/nasil/mikro-stok-miktari.html)
-- [Tablo ilişki şeması](mikro/iliski-semasi.md)
+- [Tablo ilişki şeması](mikro/iliski-semasi.md) ([sitede görün](https://denizcankelle.github.io/erp.tablo.rehberi/sema/mikro.html))
 - [Sık yapılan hatalar](mikro/sik-yapilan-hatalar.md): peşin fatura, vade alanı, depo miktarı, iade, KDV sırası
 - [Kendi sisteminizle doğrulama](dogrulama/README.md)
 
