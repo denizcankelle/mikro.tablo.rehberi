@@ -17,6 +17,7 @@
 <nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m5">Orders and Quotations</a></nav>
 <h1><code>SIPARISLER</code> table</h1>
 <p>Lines of sales and purchase orders; there is no separate header table. Part of the Orders and Quotations module in the Mikro ERP database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 5</a></p>
 <p class="not">An order number is read from <code>sip_tip</code>, <code>sip_cins</code>, <code>sip_evrakno_seri</code> and <code>sip_evrakno_sira</code> together. The remaining quantity is <code>sip_miktar - sip_teslim_miktar</code>.</p>
 <p>Primary key: <code>sip_Guid</code></p>
 <h2>Fields</h2>
@@ -146,6 +147,8 @@
 <tr><td><code>sip_teklif_uid</code></td><td><a href="VERILEN_TEKLIFLER.html"><code>VERILEN_TEKLIFLER</code></a></td><td>tkl_Guid = sip_teklif_uid</td></tr>
 <tr><td><code>sip_projekodu</code></td><td><a href="PROJELER.html"><code>PROJELER</code></a></td><td>pro_kodu = sip_projekodu</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Open%20sales%20orders">Open sales orders</a></li><li><a href="../?g=sorgular&amp;q=Open%20purchase%20orders">Open purchase orders</a></li><li><a href="../?g=sorgular&amp;q=Items%20below%20minimum%20stock">Items below minimum stock</a></li><li><a href="../?g=sorgular&amp;q=Purchasing%20performance">Purchasing performance</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/mikro-acik-siparisler.html">Mikro ERP: open orders query</a></li></ul>
 <h2>Tables that refer to this table</h2>
 <p><a href="STOK_HAREKETLERI.html"><code>STOK_HAREKETLERI</code></a>, <a href="BEDEN_HAREKETLERI.html"><code>BEDEN_HAREKETLERI</code></a></p>
 <p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/06-siparis-ve-teklif.md#siparisler">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>

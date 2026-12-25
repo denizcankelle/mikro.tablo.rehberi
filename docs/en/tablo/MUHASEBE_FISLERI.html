@@ -17,6 +17,7 @@
 <nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m7">Accounting</a></nav>
 <h1><code>MUHASEBE_FISLERI</code> table</h1>
 <p>Lines of accounting slips; there is no separate header table. Part of the Accounting module in the Mikro ERP database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 1</a></p>
 <p class="not">There are no separate debit and credit fields. <code>fis_meblag0 &gt; 0</code> is debit, <code>fis_meblag0 &lt; 0</code> is credit; a balanced slip sums to zero.</p>
 <p class="not">A slip is identified by company, fiscal year, <code>fis_tarih</code>, <code>fis_tur</code> and <code>fis_sira_no</code> together.</p>
 <p>Primary key: <code>fis_Guid</code></p>
@@ -62,6 +63,8 @@
 <tr><td><code>fis_sorumluluk_kodu</code></td><td><a href="SORUMLULUK_MERKEZLERI.html"><code>SORUMLULUK_MERKEZLERI</code></a></td><td>som_kod = fis_sorumluluk_kodu</td></tr>
 <tr><td><code>fis_proje_kodu</code></td><td><a href="PROJELER.html"><code>PROJELER</code></a></td><td>pro_kodu = fis_proje_kodu</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Trial%20balance">Trial balance</a></li></ul>
 <p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/08-muhasebe.md#muhasebe_fisleri">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>

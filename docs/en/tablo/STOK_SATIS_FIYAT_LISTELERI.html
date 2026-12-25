@@ -17,6 +17,7 @@
 <nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m4">Prices and Commercial Terms</a></nav>
 <h1><code>STOK_SATIS_FIYAT_LISTELERI</code> table</h1>
 <p>Sales prices of items by list, warehouse, payment plan and unit. Part of the Prices and Commercial Terms module in the Mikro ERP database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 2</a></p>
 <p class="not">Whether the price includes VAT is not stored here but in <code>sfl_kdvdahil</code> on the list definition.</p>
 <p>Primary key: <code>sfiyat_Guid</code></p>
 <h2>Fields</h2>
@@ -46,6 +47,8 @@
 <tr><td><code>sfiyat_deposirano</code></td><td><a href="DEPOLAR.html"><code>DEPOLAR</code></a></td><td>dep_no = sfiyat_deposirano</td></tr>
 <tr><td><code>sfiyat_odemeplan</code></td><td><a href="ODEME_PLANLARI.html"><code>ODEME_PLANLARI</code></a></td><td>odp_no = sfiyat_odemeplan</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Last%20purchase%20and%20sales%20price">Last purchase and sales price</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/mikro-barkod-ve-satis-fiyati.html">Mikro ERP: find the item and sales price by barcode</a></li></ul>
 <p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/05-fiyat-ve-kosullar.md#stok_satis_fiyat_listeleri">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>

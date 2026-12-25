@@ -17,6 +17,7 @@
 <nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m4">Fiyat ve Ticari Koşullar</a></nav>
 <h1><code>STOK_SATIS_FIYAT_LISTELERI</code> tablosu</h1>
 <p>Stokların satış fiyatları: liste, depo, ödeme planı ve birim bazında. Mikro ERP veritabanında, Fiyat ve Ticari Koşullar modülünde yer alır.</p>
+<p><a href="#sorgular">Bu tabloyu kullanan 2 hazır sorgu var</a></p>
 <p class="not">Fiyatın KDV dahil olup olmadığı burada değil, liste tanımındaki <code>sfl_kdvdahil</code> alanında yazar.</p>
 <p>Birincil anahtar: <code>sfiyat_Guid</code></p>
 <h2>Alanlar</h2>
@@ -46,6 +47,8 @@
 <tr><td><code>sfiyat_deposirano</code></td><td><a href="DEPOLAR.html"><code>DEPOLAR</code></a></td><td>dep_no = sfiyat_deposirano</td></tr>
 <tr><td><code>sfiyat_odemeplan</code></td><td><a href="ODEME_PLANLARI.html"><code>ODEME_PLANLARI</code></a></td><td>odp_no = sfiyat_odemeplan</td></tr>
 </tbody></table>
+<h2 id="sorgular">Bu tabloyu kullanan hazır sorgular</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Son%20al%C4%B1%C5%9F%20ve%20sat%C4%B1%C5%9F%20fiyat%C4%B1">Son alış ve satış fiyatı</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/nasil/mikro-barkod-ve-satis-fiyati.html">Mikro ERP barkoddan stok ve satış fiyatı bulma sorgusu</a></li></ul>
 <p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/05-fiyat-ve-kosullar.md#stok_satis_fiyat_listeleri">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
