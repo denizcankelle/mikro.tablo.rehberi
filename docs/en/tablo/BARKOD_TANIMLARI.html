@@ -17,6 +17,7 @@
 <nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m2">Stock Cards</a></nav>
 <h1><code>BARKOD_TANIMLARI</code> table</h1>
 <p>Barcodes of stock items; an item can have several barcodes. Part of the Stock Cards module in the Mikro ERP database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 1</a></p>
 <p>Primary key: <code>bar_Guid</code></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -47,6 +48,8 @@
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>bar_stokkodu</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = bar_stokkodu</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/mikro-barkod-ve-satis-fiyati.html">Mikro ERP: find the item and sales price by barcode</a></li></ul>
 <p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/03-stok-kartlari.md#barkod_tanimlari">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>

@@ -1,0 +1,11 @@
+[
+["mikro-acik-siparisler", "Mikro ERP açık siparişler sorgusu", "Mikro ERP: open orders query", ["SIPARISLER", "CARI_HESAPLAR", "STOKLAR"]],
+["mikro-aylik-satis", "Mikro ERP aylık satış raporu sorgusu", "Mikro ERP: monthly sales query", ["STOK_HAREKETLERI"]],
+["mikro-barkod-ve-satis-fiyati", "Mikro ERP barkoddan stok ve satış fiyatı bulma sorgusu", "Mikro ERP: find the item and sales price by barcode", ["BARKOD_TANIMLARI", "STOKLAR", "STOK_SATIS_FIYAT_LISTELERI", "STOK_SATIS_FIYAT_LISTE_TANIMLARI"]],
+["mikro-cari-bakiye", "Mikro cari bakiye sorgusu", "Mikro: customer and vendor balance query", ["CARI_HESAP_HAREKETLERI", "CARI_HESAPLAR"]],
+["mikro-cek-senet-portfoyu", "Mikro ERP portföydeki çek ve senetler sorgusu", "Mikro ERP: checks and notes in the portfolio", ["ODEME_EMIRLERI", "CARI_HESAPLAR"]],
+["mikro-kasa-banka-bakiyesi", "Mikro ERP kasa ve banka bakiyesi sorgusu", "Mikro ERP: cash and bank balance query", ["CARI_HESAP_HAREKETLERI", "KASALAR", "BANKALAR"]],
+["mikro-satis-faturasi-satirlari", "Mikro satış faturası satırları hangi tabloda?", "Mikro: which table holds sales invoice lines?", ["STOK_HAREKETLERI", "STOKLAR", "CARI_HESAPLAR"]],
+["mikro-stok-miktari", "Mikro stok miktarı nasıl hesaplanır?", "Mikro: how is the stock quantity calculated?", ["STOK_HAREKETLERI", "STOKLAR"]],
+["mikro-vadesi-gecen-alacaklar", "Mikro ERP vadesi geçen alacaklar sorgusu", "Mikro ERP: overdue receivables query", ["CARI_HESAP_HAREKETLERI", "CARI_HESAPLAR"]]
+]

@@ -2,6 +2,11 @@
 
 [← Home](README.md) · [Türkçe](../DEGISIKLIKLER.md)
 
+## 1.5.1 (2026-12-25)
+
+- Table pages now list the ready queries and how-to questions that use the table
+- The home page links to the most used codes
+
 ## 1.5.0 (2026-12-23)
 
 - Field lists added for 30 tables, such as finance leases, fixed assets, color and size quantities, competitor items, end users, employee and fiscal year settings

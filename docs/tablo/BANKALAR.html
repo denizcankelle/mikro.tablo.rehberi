@@ -17,6 +17,7 @@
 <nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m6">Kasa, Banka ve Kredi</a></nav>
 <h1><code>BANKALAR</code> tablosu</h1>
 <p>Banka hesap kartları. Mikro ERP veritabanında, Kasa, Banka ve Kredi modülünde yer alır.</p>
+<p><a href="#sorgular">Bu tabloyu kullanan 2 hazır sorgu var</a></p>
 <p class="not">Banka hareketleri <code>CARI_HESAP_HAREKETLERI</code> tablosunda <code>cha_cari_cins = 2</code> veya <code>cha_kasa_hizmet = 2</code> koşuluyla bulunur.</p>
 <p>Birincil anahtar: <code>ban_Guid</code></p>
 <h2>Alanlar</h2>
@@ -62,6 +63,8 @@
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>ban_muh_kod</code></td><td><a href="MUHASEBE_HESAP_PLANI.html"><code>MUHASEBE_HESAP_PLANI</code></a></td><td>muh_hesap_kod = ban_muh_kod</td></tr>
 </tbody></table>
+<h2 id="sorgular">Bu tabloyu kullanan hazır sorgular</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Kasa%20ve%20banka%20bakiyeleri">Kasa ve banka bakiyeleri</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/nasil/mikro-kasa-banka-bakiyesi.html">Mikro ERP kasa ve banka bakiyesi sorgusu</a></li></ul>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="CARI_HESAP_HAREKETLERI.html"><code>CARI_HESAP_HAREKETLERI</code></a>, <a href="ODEME_EMIRLERI.html"><code>ODEME_EMIRLERI</code></a>, <a href="KREDI_SOZLESMESI_TANIMLARI.html"><code>KREDI_SOZLESMESI_TANIMLARI</code></a></p>
 <p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/07-kasa-ve-banka.md#bankalar">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>

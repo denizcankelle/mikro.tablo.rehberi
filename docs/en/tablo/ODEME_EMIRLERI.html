@@ -17,6 +17,7 @@
 <nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m1">Account Transactions and Payments</a></nav>
 <h1><code>ODEME_EMIRLERI</code> table</h1>
 <p>Checks, promissory notes, bank transfers, payment orders and credit card records. Part of the Account Transactions and Payments module in the Mikro ERP database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 3</a></p>
 <p class="not">Receipt, endorsement and collection of a check or promissory note can be followed in <code>CARI_HESAP_HAREKETLERI</code> with the same reference number (<code>cha_trefno</code>).</p>
 <p>Primary key: <code>sck_Guid</code></p>
 <h2>Fields</h2>
@@ -92,6 +93,8 @@
 <tr><td><code>sck_nerede_cari_kodu</code></td><td><a href="BANKALAR.html"><code>BANKALAR</code></a></td><td>ban_kod = sck_nerede_cari_kodu and sck_nerede_cari_cins = 2</td></tr>
 <tr><td><code>sck_nerede_cari_kodu</code></td><td><a href="KASALAR.html"><code>KASALAR</code></a></td><td>kas_kod = sck_nerede_cari_kodu and sck_nerede_cari_cins = 4</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Check%20and%20promissory%20note%20portfolio">Check and promissory note portfolio</a></li><li><a href="../?g=sorgular&amp;q=Company%20check%20payment%20schedule">Company check payment schedule</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/mikro-cek-senet-portfoyu.html">Mikro ERP: checks and notes in the portfolio</a></li></ul>
 <h2>Tables that refer to this table</h2>
 <p><a href="CARI_HESAP_HAREKETLERI.html"><code>CARI_HESAP_HAREKETLERI</code></a></p>
 <p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/02-cari-hareketler.md#odeme_emirleri">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>

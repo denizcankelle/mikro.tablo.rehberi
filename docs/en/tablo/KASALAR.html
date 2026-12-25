@@ -17,6 +17,7 @@
 <nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m6">Cash, Bank and Loans</a></nav>
 <h1><code>KASALAR</code> table</h1>
 <p>Cash accounts; besides cash, check, promissory note and card holdings are also kept here. Part of the Cash, Bank and Loans module in the Mikro ERP database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 2</a></p>
 <p class="not">Cash transactions are found in <code>CARI_HESAP_HAREKETLERI</code> with <code>cha_cari_cins = 4</code> or <code>cha_kasa_hizmet = 4</code>.</p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -36,6 +37,8 @@
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>kas_muh_kod</code></td><td><a href="MUHASEBE_HESAP_PLANI.html"><code>MUHASEBE_HESAP_PLANI</code></a></td><td>muh_hesap_kod = kas_muh_kod</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Cash%20and%20bank%20balances">Cash and bank balances</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/mikro-kasa-banka-bakiyesi.html">Mikro ERP: cash and bank balance query</a></li></ul>
 <h2>Tables that refer to this table</h2>
 <p><a href="CARI_HESAP_HAREKETLERI.html"><code>CARI_HESAP_HAREKETLERI</code></a>, <a href="ODEME_EMIRLERI.html"><code>ODEME_EMIRLERI</code></a></p>
 <p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/07-kasa-ve-banka.md#kasalar">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>

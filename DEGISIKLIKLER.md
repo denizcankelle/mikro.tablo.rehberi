@@ -2,6 +2,11 @@
 
 Sürüm numarası: ilk sayı yapı değişince, ikinci sayı içerik eklenince, üçüncü sayı küçük düzeltmelerde artar.
 
+## 1.5.1 (2026-12-25)
+
+- Tablo sayfalarında o tabloyu kullanan hazır sorgular ve "Nasıl yapılır?" soruları listeleniyor
+- Ana sayfaya en çok kullanılan kodların bağlantısı eklendi
+
 ## 1.5.0 (2026-12-23)
 
 - 30 tablonun alan listesi eklendi: finansal sözleşme, demirbaş, renk ve beden hareketleri, rakip ürünler, son kullanıcılar, personel ve mali yıl tanımları gibi

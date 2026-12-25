@@ -17,6 +17,7 @@
 <nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m1">Account Transactions and Payments</a></nav>
 <h1><code>CARI_HESAP_HAREKETLERI</code> table</h1>
 <p>All transactions of customer/vendor, cash, bank, service and expense accounts: invoice headers, receipts, payments, debit/credit memos, checks and promissory notes. Part of the Account Transactions and Payments module in the Mikro ERP database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 7</a></p>
 <p class="not">On a closed (paid at once) invoice <code>cha_kod</code> is a cash or bank code and the customer is in <code>cha_ciro_cari_kodu</code>. Do not forget the <code>cha_cari_cins = 0</code> condition when calculating a customer/vendor balance.</p>
 <p class="not">Item lines of a stock invoice are in <code>STOK_HAREKETLERI</code>; header and line are linked by <code>sth_fat_uid = cha_Guid</code>.</p>
 <p class="not">When summing a balance, leave out the main currency amount of rows with <code>cha_meblag_ana_doviz_icin_gecersiz_fl = 1</code> and the transaction currency amount of rows with <code>cha_meblag_orj_doviz_icin_gecersiz_fl = 1</code>.</p>
@@ -188,6 +189,8 @@
 <tr><td><code>cha_projekodu</code></td><td><a href="PROJELER.html"><code>PROJELER</code></a></td><td>pro_kodu = cha_projekodu</td></tr>
 <tr><td><code>cha_ciro_cari_kodu</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = cha_ciro_cari_kodu</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Receivables%20aging">Receivables aging</a></li><li><a href="../?g=sorgular&amp;q=Account%20balances">Account balances</a></li><li><a href="../?g=sorgular&amp;q=Cash%20and%20bank%20balances">Cash and bank balances</a></li><li><a href="../?g=sorgular&amp;q=Account%20statement">Account statement</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/mikro-cari-bakiye.html">Mikro: customer and vendor balance query</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/mikro-kasa-banka-bakiyesi.html">Mikro ERP: cash and bank balance query</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/mikro-vadesi-gecen-alacaklar.html">Mikro ERP: overdue receivables query</a></li></ul>
 <h2>Tables that refer to this table</h2>
 <p><a href="CARI_HESAP_HAREKETLERI_EK.html"><code>CARI_HESAP_HAREKETLERI_EK</code></a>, <a href="CARI_HAREKET_BORC_ALACAK_ESLEME.html"><code>CARI_HAREKET_BORC_ALACAK_ESLEME</code></a>, <a href="CARI_HAREKET_ODEME_VADELERI.html"><code>CARI_HAREKET_ODEME_VADELERI</code></a>, <a href="STOK_HAREKETLERI.html"><code>STOK_HAREKETLERI</code></a>, <a href="EBELGE_EVRAK_HAREKETLERI.html"><code>EBELGE_EVRAK_HAREKETLERI</code></a></p>
 <p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/02-cari-hareketler.md#cari_hesap_hareketleri">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
