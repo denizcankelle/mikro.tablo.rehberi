@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>YATIRIM_TESVIK_DETAYLARI table: Investment incentive certificate details | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table YATIRIM_TESVIK_DETAYLARI: Investment incentive certificate details. Descriptions and types of its 15 fields: YTD_Guid, YTD_YTKodu.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/YATIRIM_TESVIK_DETAYLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/YATIRIM_TESVIK_DETAYLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/YATIRIM_TESVIK_DETAYLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "YATIRIM_TESVIK_DETAYLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/YATIRIM_TESVIK_DETAYLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m18">Additional Accounting, Tax and IFRS Tables</a></nav>
+<h1><code>YATIRIM_TESVIK_DETAYLARI</code> table</h1>
+<p>Investment incentive certificate details. Part of the Additional Accounting, Tax and IFRS Tables module in the Mikro ERP database.</p>
+<p>Primary key: <code>YTD_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>YTD_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>YTD_YTKodu</code></td><td>Investment incentive certificate code</td><td>nvarchar</td></tr>
+<tr><td><code>YTD_SatirNo</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>YTD_Cinsi</code></td><td>Type</td><td>tinyint</td></tr>
+<tr><td><code>YTD_CinsKodu</code></td><td>Type code</td><td>nvarchar</td></tr>
+<tr><td><code>YTD_TeminCinsi</code></td><td>Supply type</td><td>tinyint</td></tr>
+<tr><td><code>YTD_Miktar</code></td><td>Quantity</td><td>float</td></tr>
+<tr><td><code>YTD_Tutari</code></td><td>Amount</td><td>float</td></tr>
+<tr><td><code>YTD_KDVTutari</code></td><td>VAT amount</td><td>float</td></tr>
+<tr><td><code>YTD_KDVIstKap_fl</code></td><td>1 if covered by the VAT exemption</td><td>bit</td></tr>
+<tr><td><code>YTD_MenseDoviz</code></td><td>Origin currency</td><td>tinyint</td></tr>
+<tr><td><code>YTD_MenseKuru</code></td><td>Origin rate</td><td>float</td></tr>
+<tr><td><code>YTD_FobKuru</code></td><td>Exchange rate of the FOB currency</td><td>float</td></tr>
+<tr><td><code>YTD_muhkodartikeli</code></td><td>Ledger code article</td><td>nvarchar</td></tr>
+<tr><td><code>YTD_faturalasmismiktar</code></td><td>Invoiced quantity</td><td>float</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>YTD_YTKodu</code></td><td><a href="YATIRIM_TESVIKLERI.html"><code>YATIRIM_TESVIKLERI</code></a></td><td>YTTS_kodu = YTD_YTKodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/19-muhasebe-vergi-ve-ufrs-ek.md#yatirim_tesvik_detaylari">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/YATIRIM_TESVIK_DETAYLARI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

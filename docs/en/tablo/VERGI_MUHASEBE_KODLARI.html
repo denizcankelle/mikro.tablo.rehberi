@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VERGI_MUHASEBE_KODLARI table: Ledger account codes of taxes | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table VERGI_MUHASEBE_KODLARI: Ledger account codes of taxes. Descriptions and types of its 12 fields: vmk_Guid, vmk_firmano, vmk_maliyil.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/VERGI_MUHASEBE_KODLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/VERGI_MUHASEBE_KODLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/VERGI_MUHASEBE_KODLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "VERGI_MUHASEBE_KODLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/VERGI_MUHASEBE_KODLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m18">Additional Accounting, Tax and IFRS Tables</a></nav>
+<h1><code>VERGI_MUHASEBE_KODLARI</code> table</h1>
+<p>Ledger account codes of taxes. Part of the Additional Accounting, Tax and IFRS Tables module in the Mikro ERP database.</p>
+<p>Primary key: <code>vmk_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>vmk_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>vmk_firmano</code></td><td>Company number</td><td>int</td></tr>
+<tr><td><code>vmk_maliyil</code></td><td>Fiscal year</td><td>int</td></tr>
+<tr><td><code>vmk_kayitID</code></td><td>Key of the blocked record</td><td>int</td></tr>
+<tr><td><code>vmk_hesaplanankdvmuhkodu</code></td><td>Ledger code of output VAT</td><td>nvarchar</td></tr>
+<tr><td><code>vmk_indirilenkdvmuhkodu</code></td><td>Ledger code of input VAT</td><td>nvarchar</td></tr>
+<tr><td><code>vmk_satisiadekdvmuhkodu</code></td><td>Ledger code of VAT on sales returns</td><td>nvarchar</td></tr>
+<tr><td><code>vmk_alisiadekdvmuhkodu</code></td><td>Ledger code of VAT on purchase returns</td><td>nvarchar</td></tr>
+<tr><td><code>vmk_indirilenkdvtevmuhkodu</code></td><td>Ledger code of input VAT with withholding</td><td>nvarchar</td></tr>
+<tr><td><code>vmk_odenecekkdvmuhkodu</code></td><td>Ledger code of VAT payable</td><td>nvarchar</td></tr>
+<tr><td><code>vmk_ilaveedilecekkdvmuhkodu</code></td><td>Ledger code of VAT to be added</td><td>nvarchar</td></tr>
+<tr><td><code>vmk_ihrackarskdvmuhkodu</code></td><td>Ledger code of VAT on export-registered sales</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>vmk_firmano</code></td><td><a href="FIRMALAR.html"><code>FIRMALAR</code></a></td><td>fir_sirano = vmk_firmano</td></tr>
+<tr><td><code>vmk_hesaplanankdvmuhkodu</code></td><td><a href="MUHASEBE_HESAP_PLANI.html"><code>MUHASEBE_HESAP_PLANI</code></a></td><td>muh_hesap_kod = vmk_hesaplanankdvmuhkodu</td></tr>
+<tr><td><code>vmk_indirilenkdvmuhkodu</code></td><td><a href="MUHASEBE_HESAP_PLANI.html"><code>MUHASEBE_HESAP_PLANI</code></a></td><td>muh_hesap_kod = vmk_indirilenkdvmuhkodu</td></tr>
+<tr><td><code>vmk_odenecekkdvmuhkodu</code></td><td><a href="MUHASEBE_HESAP_PLANI.html"><code>MUHASEBE_HESAP_PLANI</code></a></td><td>muh_hesap_kod = vmk_odenecekkdvmuhkodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/19-muhasebe-vergi-ve-ufrs-ek.md#vergi_muhasebe_kodlari">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/VERGI_MUHASEBE_KODLARI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

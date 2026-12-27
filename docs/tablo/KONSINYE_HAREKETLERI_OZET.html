@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KONSINYE_HAREKETLERI_OZET tablosu: Konsinye hareketlerinin özetleri | Mikro ERP</title>
+<meta name="description" content="Mikro ERP KONSINYE_HAREKETLERI_OZET tablosu: Konsinye hareketlerinin özetleri. 21 alanın Türkçe açıklaması ve tipi: kho_firmano, kho_subeno, kho_StokKodu.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/KONSINYE_HAREKETLERI_OZET.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/KONSINYE_HAREKETLERI_OZET.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/KONSINYE_HAREKETLERI_OZET.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "KONSINYE_HAREKETLERI_OZET", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/KONSINYE_HAREKETLERI_OZET.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m19">Satış, Stok ve Sistem Ek Tabloları</a></nav>
+<h1><code>KONSINYE_HAREKETLERI_OZET</code> tablosu</h1>
+<p>Konsinye hareketlerinin özetleri. Mikro ERP veritabanında, Satış, Stok ve Sistem Ek Tabloları modülünde yer alır.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>kho_firmano</code></td><td>Firma numarası</td><td>int</td></tr>
+<tr><td><code>kho_subeno</code></td><td>Şube numarası</td><td>int</td></tr>
+<tr><td><code>kho_StokKodu</code></td><td>Stok kodu</td><td>nvarchar</td></tr>
+<tr><td><code>kho_SrmMerkezi</code></td><td>Sorumluluk merkezi kodu</td><td>nvarchar</td></tr>
+<tr><td><code>kho_ProjeKodu</code></td><td>Proje kodu</td><td>nvarchar</td></tr>
+<tr><td><code>kho_Depo</code></td><td>Depo numarası</td><td>int</td></tr>
+<tr><td><code>kho_MaliYil</code></td><td>Mali yıl</td><td>int</td></tr>
+<tr><td><code>kho_Donem</code></td><td>Dönem</td><td>tinyint</td></tr>
+<tr><td><code>kho_HareketCins</code></td><td>Hareketin cinsi</td><td>tinyint</td></tr>
+<tr><td><code>kho_GirisNormal</code></td><td>Normal giriş miktarı</td><td>float</td></tr>
+<tr><td><code>kho_GirisIade</code></td><td>İade giriş miktarı</td><td>float</td></tr>
+<tr><td><code>kho_CikisNormal</code></td><td>Normal çıkış miktarı</td><td>float</td></tr>
+<tr><td><code>kho_CikisIade</code></td><td>İade çıkış miktarı</td><td>float</td></tr>
+<tr><td><code>kho_FaturalananGirisNormal</code></td><td>Faturalanan normal giriş miktarı</td><td>float</td></tr>
+<tr><td><code>kho_FaturalananGirisIade</code></td><td>Faturalanan iade giriş miktarı</td><td>float</td></tr>
+<tr><td><code>kho_FaturalananCikisNormal</code></td><td>Faturalanan normal çıkış miktarı</td><td>float</td></tr>
+<tr><td><code>kho_FaturalananCikisIade</code></td><td>Faturalanan iade çıkış miktarı</td><td>float</td></tr>
+<tr><td><code>kho_IslemGorenGirisNormal</code></td><td>İşlem gören normal giriş miktarı</td><td>float</td></tr>
+<tr><td><code>kho_IslemGorenGirisIade</code></td><td>İşlem gören iade giriş miktarı</td><td>float</td></tr>
+<tr><td><code>kho_IslemGorenCikisNormal</code></td><td>İşlem gören normal çıkış miktarı</td><td>float</td></tr>
+<tr><td><code>kho_IslemGorenCikisIade</code></td><td>İşlem gören iade çıkış miktarı</td><td>float</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>kho_firmano</code></td><td><a href="FIRMALAR.html"><code>FIRMALAR</code></a></td><td>fir_sirano = kho_firmano</td></tr>
+<tr><td><code>kho_StokKodu</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = kho_StokKodu</td></tr>
+<tr><td><code>kho_SrmMerkezi</code></td><td><a href="SORUMLULUK_MERKEZLERI.html"><code>SORUMLULUK_MERKEZLERI</code></a></td><td>som_kod = kho_SrmMerkezi</td></tr>
+<tr><td><code>kho_ProjeKodu</code></td><td><a href="PROJELER.html"><code>PROJELER</code></a></td><td>pro_kodu = kho_ProjeKodu</td></tr>
+<tr><td><code>kho_Depo</code></td><td><a href="DEPOLAR.html"><code>DEPOLAR</code></a></td><td>dep_no = kho_Depo</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/20-satis-stok-ve-sistem-ek.md#konsinye_hareketleri_ozet">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/KONSINYE_HAREKETLERI_OZET.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

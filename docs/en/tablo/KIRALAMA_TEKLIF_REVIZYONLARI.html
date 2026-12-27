@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KIRALAMA_TEKLIF_REVIZYONLARI table: Revisions of rental offers | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table KIRALAMA_TEKLIF_REVIZYONLARI: Revisions of rental offers. Descriptions and types of its 20 fields: ktrv_Guid, ktrv_firmano, ktrv_subeno.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/KIRALAMA_TEKLIF_REVIZYONLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/KIRALAMA_TEKLIF_REVIZYONLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/KIRALAMA_TEKLIF_REVIZYONLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "KIRALAMA_TEKLIF_REVIZYONLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/KIRALAMA_TEKLIF_REVIZYONLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m16">Rentals, Shopping Malls and Fuel Stations</a></nav>
+<h1><code>KIRALAMA_TEKLIF_REVIZYONLARI</code> table</h1>
+<p>Revisions of rental offers. Part of the Rentals, Shopping Malls and Fuel Stations module in the Mikro ERP database.</p>
+<p>Primary key: <code>ktrv_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ktrv_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>ktrv_firmano</code></td><td>Company number</td><td>int</td></tr>
+<tr><td><code>ktrv_subeno</code></td><td>Branch number</td><td>int</td></tr>
+<tr><td><code>ktrv_tarihi</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>ktrv_evrakno_seri</code></td><td>Document series</td><td>nvarchar</td></tr>
+<tr><td><code>ktrv_evrakno_sira</code></td><td>Document sequence number</td><td>int</td></tr>
+<tr><td><code>ktrv_revizyonno</code></td><td>Revision number</td><td>int</td></tr>
+<tr><td><code>ktrv_satirno</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>ktrv_hareket_tipi</code></td><td>Movement type</td><td>tinyint</td></tr>
+<tr><td><code>ktrv_hareket_kodu</code></td><td>Movement code</td><td>nvarchar</td></tr>
+<tr><td><code>ktrv_seri_no</code></td><td>Serial number</td><td>nvarchar</td></tr>
+<tr><td><code>ktrv_kiralama_suresi</code></td><td>Rental duration</td><td>int</td></tr>
+<tr><td><code>ktrv_miktari</code></td><td>Quantity</td><td>int</td></tr>
+<tr><td><code>ktrv_gunluk_liste_fiyati</code></td><td>Daily list price</td><td>float</td></tr>
+<tr><td><code>ktrv_haftalik_liste_fiyati</code></td><td>Weekly list price</td><td>float</td></tr>
+<tr><td><code>ktrv_aylik_liste_fiyati</code></td><td>Monthly list price</td><td>float</td></tr>
+<tr><td><code>ktrv_isktutari</code></td><td>Discount amount</td><td>float</td></tr>
+<tr><td><code>ktrv_tutar</code></td><td>Amount</td><td>float</td></tr>
+<tr><td><code>ktrv_satir_aciklama</code></td><td>Line description</td><td>nvarchar</td></tr>
+<tr><td><code>ktrv_ktlp_uid</code></td><td>Key of the rental request</td><td>uniqueidentifier</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ktrv_firmano</code></td><td><a href="FIRMALAR.html"><code>FIRMALAR</code></a></td><td>fir_sirano = ktrv_firmano</td></tr>
+<tr><td><code>ktrv_ktlp_uid</code></td><td><a href="KIRALAMA_TALEP_HAREKETLERI.html"><code>KIRALAMA_TALEP_HAREKETLERI</code></a></td><td>ktlp_Guid = ktrv_ktlp_uid</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/17-kira-avm-ve-istasyon.md#kiralama_teklif_revizyonlari">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/KIRALAMA_TEKLIF_REVIZYONLARI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

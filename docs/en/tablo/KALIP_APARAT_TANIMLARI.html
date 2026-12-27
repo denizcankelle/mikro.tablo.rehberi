@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KALIP_APARAT_TANIMLARI table: Mold and fixture cards | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table KALIP_APARAT_TANIMLARI: Mold and fixture cards. Descriptions and types of its 28 fields: klp_Guid, klp_kodu, klp_adi, klp_urunkodu.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/KALIP_APARAT_TANIMLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/KALIP_APARAT_TANIMLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/KALIP_APARAT_TANIMLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "KALIP_APARAT_TANIMLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/KALIP_APARAT_TANIMLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m14">Other Tables</a></nav>
+<h1><code>KALIP_APARAT_TANIMLARI</code> table</h1>
+<p>Mold and fixture cards. Part of the Other Tables module in the Mikro ERP database.</p>
+<p>Primary key: <code>klp_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>klp_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>klp_kodu</code></td><td>Code</td><td>nvarchar</td></tr>
+<tr><td><code>klp_adi</code></td><td>Name</td><td>nvarchar</td></tr>
+<tr><td><code>klp_urunkodu</code></td><td>Product code</td><td>nvarchar</td></tr>
+<tr><td><code>klp_uretim_miktari</code></td><td>Production quantity</td><td>float</td></tr>
+<tr><td><code>klp_aktif_fl</code></td><td>1 if active</td><td>bit</td></tr>
+<tr><td><code>klp_calisma_takvimkodu</code></td><td>Working calendar code</td><td>nvarchar</td></tr>
+<tr><td><code>klp_kurulum_vardiya_nosu1</code></td><td>1 if setup is possible in shift 1</td><td>bit</td></tr>
+<tr><td><code>klp_kurulum_vardiya_nosu2</code></td><td>1 if setup is possible in shift 2</td><td>bit</td></tr>
+<tr><td><code>klp_kurulum_vardiya_nosu3</code></td><td>1 if setup is possible in shift 3</td><td>bit</td></tr>
+<tr><td><code>klp_kurulum_vardiya_nosu4</code></td><td>1 if setup is possible in shift 4</td><td>bit</td></tr>
+<tr><td><code>klp_kurulum_suresi</code></td><td>Setup duration</td><td>int</td></tr>
+<tr><td><code>klp_kurulum_yetkilisi</code></td><td>Setup person in charge</td><td>nvarchar</td></tr>
+<tr><td><code>klp_bakim_yetkilisi</code></td><td>Maintenance person in charge</td><td>nvarchar</td></tr>
+<tr><td><code>klp_srmmrk_kodu</code></td><td>Responsibility center code</td><td>nvarchar</td></tr>
+<tr><td><code>klp_master_kalip_kodu</code></td><td>Master mould code</td><td>nvarchar</td></tr>
+<tr><td><code>klp_sabit_kiymet_kodu</code></td><td>Fixed asset code</td><td>nvarchar</td></tr>
+<tr><td><code>klp_bakim_periyodu</code></td><td>Maintenance period</td><td>smallint</td></tr>
+<tr><td><code>klp_son_bakim_tarihi</code></td><td>Last maintenance date</td><td>datetime</td></tr>
+<tr><td><code>klp_renk</code></td><td>Colour</td><td>int</td></tr>
+<tr><td><code>klp_yolluk_fire_katsayisi</code></td><td>Runner waste coefficient</td><td>float</td></tr>
+<tr><td><code>klp_goz_sayisi</code></td><td>Cavity count</td><td>smallint</td></tr>
+<tr><td><code>klp_imalatci_kodu</code></td><td>Manufacturer code</td><td>nvarchar</td></tr>
+<tr><td><code>klp_imal_tarihi</code></td><td>Production date</td><td>datetime</td></tr>
+<tr><td><code>klp_en</code></td><td>Width</td><td>int</td></tr>
+<tr><td><code>klp_boy</code></td><td>Length</td><td>int</td></tr>
+<tr><td><code>klp_yukseklik</code></td><td>Height</td><td>int</td></tr>
+<tr><td><code>klp_agirlik</code></td><td>Weight</td><td>float</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>klp_urunkodu</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = klp_urunkodu</td></tr>
+<tr><td><code>klp_calisma_takvimkodu</code></td><td><a href="TAKVIMLER.html"><code>TAKVIMLER</code></a></td><td>takvim_kodu = klp_calisma_takvimkodu</td></tr>
+<tr><td><code>klp_srmmrk_kodu</code></td><td><a href="SORUMLULUK_MERKEZLERI.html"><code>SORUMLULUK_MERKEZLERI</code></a></td><td>som_kod = klp_srmmrk_kodu</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="URUN_ROTA_DETAYLARI.html"><code>URUN_ROTA_DETAYLARI</code></a>, <a href="TEMEL_ROTALAR.html"><code>TEMEL_ROTALAR</code></a>, <a href="URETIM_OPERASYON_DETAYLARI.html"><code>URETIM_OPERASYON_DETAYLARI</code></a></p>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/15-diger-tablolar.md#kalip_aparat_tanimlari">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/KALIP_APARAT_TANIMLARI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

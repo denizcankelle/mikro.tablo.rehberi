@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FIRMA_MALIYIL_ISLETME_TANIMLARI table: Business ledger definitions of the fiscal year | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table FIRMA_MALIYIL_ISLETME_TANIMLARI: Business ledger definitions of the fiscal year. Descriptions and types of its 76 fields: fmit_Guid.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/FIRMA_MALIYIL_ISLETME_TANIMLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/FIRMA_MALIYIL_ISLETME_TANIMLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/FIRMA_MALIYIL_ISLETME_TANIMLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FIRMA_MALIYIL_ISLETME_TANIMLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/FIRMA_MALIYIL_ISLETME_TANIMLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m18">Additional Accounting, Tax and IFRS Tables</a></nav>
+<h1><code>FIRMA_MALIYIL_ISLETME_TANIMLARI</code> table</h1>
+<p>Business ledger definitions of the fiscal year. Part of the Additional Accounting, Tax and IFRS Tables module in the Mikro ERP database.</p>
+<p>Primary key: <code>fmit_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>fmit_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>fmit_firmasirano</code></td><td>Company number</td><td>int</td></tr>
+<tr><td><code>fmit_maliyil</code></td><td>Fiscal year</td><td>int</td></tr>
+<tr><td><code>fmit_isletme_devir_vergi</code></td><td>Tax carried forward</td><td>float</td></tr>
+<tr><td><code>fmit_isletme_devir_atik_vergi</code></td><td>Tax carried forward from idle assets</td><td>float</td></tr>
+<tr><td><code>fmit_isletme_atik_kdv_dokulmesin</code></td><td>1 if the VAT of idle assets is not listed</td><td>bit</td></tr>
+<tr><td><code>fmit_isletme_asgarikarhaddi</code></td><td>Minimum profit rate</td><td>float</td></tr>
+<tr><td><code>fmit_amortisman_demirbas</code></td><td>Depreciation account for fixtures</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_amortisman_makine</code></td><td>Depreciation account for machines</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_brut_ucret_imalat</code></td><td>Gross wage account, manufacturing</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_isveren_sgk_imalat</code></td><td>Employer social security account, manufacturing</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_isveren_iss_imalat</code></td><td>Employer unemployment insurance account, manufacturing</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_brut_ucret_pazarlama</code></td><td>Gross wage account, marketing</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_isveren_sgk_pazarlama</code></td><td>Employer social security account, marketing</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_isveren_iss_pazarlama</code></td><td>Employer unemployment insurance account, marketing</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_brut_ucret_genel</code></td><td>Gross wage account, general administration</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_isveren_sgk_genel</code></td><td>Employer social security account, general administration</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_isveren_iss_genel</code></td><td>Employer unemployment insurance account, general administration</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_demirbas_satis_kar</code></td><td>Gain on asset sales account</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_demirbas_satis_zarar</code></td><td>Loss on asset sales account</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_demirbas_satis_vergi</code></td><td>Fixed asset sales tax account</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_stok_alis_0</code></td><td>Item purchase account at tax rate 0</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_stok_alis_1</code></td><td>Item purchase account at tax rate 1</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_stok_alis_2</code></td><td>Item purchase account at tax rate 2</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_stok_alis_3</code></td><td>Item purchase account at tax rate 3</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_stok_alis_4</code></td><td>Item purchase account at tax rate 4</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_stok_alis_5</code></td><td>Item purchase account at tax rate 5</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_stok_alis_6</code></td><td>Item purchase account at tax rate 6</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_stok_alis_7</code></td><td>Item purchase account at tax rate 7</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_stok_alis_8</code></td><td>Item purchase account at tax rate 8</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_stok_alis_9</code></td><td>Item purchase account at tax rate 9</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_stok_alis_10</code></td><td>Item purchase account at tax rate 10</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_stok_satis_0</code></td><td>Item sales account at tax rate 0</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_stok_satis_1</code></td><td>Item sales account at tax rate 1</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_stok_satis_2</code></td><td>Item sales account at tax rate 2</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_stok_satis_3</code></td><td>Item sales account at tax rate 3</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_stok_satis_4</code></td><td>Item sales account at tax rate 4</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_stok_satis_5</code></td><td>Item sales account at tax rate 5</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_stok_satis_6</code></td><td>Item sales account at tax rate 6</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_stok_satis_7</code></td><td>Item sales account at tax rate 7</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_stok_satis_8</code></td><td>Item sales account at tax rate 8</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_stok_satis_9</code></td><td>Item sales account at tax rate 9</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_stok_satis_10</code></td><td>Item sales account at tax rate 10</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_masraf_alis_0</code></td><td>Expense account at tax rate 0</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_masraf_alis_1</code></td><td>Expense account at tax rate 1</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_masraf_alis_2</code></td><td>Expense account at tax rate 2</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_masraf_alis_3</code></td><td>Expense account at tax rate 3</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_masraf_alis_4</code></td><td>Expense account at tax rate 4</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_masraf_alis_5</code></td><td>Expense account at tax rate 5</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_masraf_alis_6</code></td><td>Expense account at tax rate 6</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_masraf_alis_7</code></td><td>Expense account at tax rate 7</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_masraf_alis_8</code></td><td>Expense account at tax rate 8</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_masraf_alis_9</code></td><td>Expense account at tax rate 9</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_masraf_alis_10</code></td><td>Expense account at tax rate 10</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_hizmet_satis_0</code></td><td>Service sales account at tax rate 0</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_hizmet_satis_1</code></td><td>Service sales account at tax rate 1</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_hizmet_satis_2</code></td><td>Service sales account at tax rate 2</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_hizmet_satis_3</code></td><td>Service sales account at tax rate 3</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_hizmet_satis_4</code></td><td>Service sales account at tax rate 4</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_hizmet_satis_5</code></td><td>Service sales account at tax rate 5</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_hizmet_satis_6</code></td><td>Service sales account at tax rate 6</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_hizmet_satis_7</code></td><td>Service sales account at tax rate 7</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_hizmet_satis_8</code></td><td>Service sales account at tax rate 8</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_hizmet_satis_9</code></td><td>Service sales account at tax rate 9</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_hizmet_satis_10</code></td><td>Service sales account at tax rate 10</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_gider_makbuzu_0</code></td><td>Expense receipt account at tax rate 0</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_gider_makbuzu_1</code></td><td>Expense receipt account at tax rate 1</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_gider_makbuzu_2</code></td><td>Expense receipt account at tax rate 2</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_gider_makbuzu_3</code></td><td>Expense receipt account at tax rate 3</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_gider_makbuzu_4</code></td><td>Expense receipt account at tax rate 4</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_gider_makbuzu_5</code></td><td>Expense receipt account at tax rate 5</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_gider_makbuzu_6</code></td><td>Expense receipt account at tax rate 6</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_gider_makbuzu_7</code></td><td>Expense receipt account at tax rate 7</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_gider_makbuzu_8</code></td><td>Expense receipt account at tax rate 8</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_gider_makbuzu_9</code></td><td>Expense receipt account at tax rate 9</td><td>nvarchar</td></tr>
+<tr><td><code>fmit_gider_makbuzu_10</code></td><td>Expense receipt account at tax rate 10</td><td>nvarchar</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/19-muhasebe-vergi-ve-ufrs-ek.md#firma_maliyil_isletme_tanimlari">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/FIRMA_MALIYIL_ISLETME_TANIMLARI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BAKIM_SOZLESME_HAREKETLERI table: Maintenance contracts | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table BAKIM_SOZLESME_HAREKETLERI: Maintenance contracts. Descriptions and types of its 23 fields: bsoz_Guid, bsoz_firmano, bsoz_subeno, bsoz_tarihi.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/BAKIM_SOZLESME_HAREKETLERI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/BAKIM_SOZLESME_HAREKETLERI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/BAKIM_SOZLESME_HAREKETLERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "BAKIM_SOZLESME_HAREKETLERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/BAKIM_SOZLESME_HAREKETLERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m14">Other Tables</a></nav>
+<h1><code>BAKIM_SOZLESME_HAREKETLERI</code> table</h1>
+<p>Maintenance contracts. Part of the Other Tables module in the Mikro ERP database.</p>
+<p>Primary key: <code>bsoz_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>bsoz_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>bsoz_firmano</code></td><td>Company number</td><td>int</td></tr>
+<tr><td><code>bsoz_subeno</code></td><td>Branch number</td><td>int</td></tr>
+<tr><td><code>bsoz_tarihi</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>bsoz_evrakno_seri</code></td><td>Document series</td><td>nvarchar</td></tr>
+<tr><td><code>bsoz_evrakno_sira</code></td><td>Document sequence number</td><td>int</td></tr>
+<tr><td><code>bsoz_satirno</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>bsoz_belgeno</code></td><td>Document number</td><td>nvarchar</td></tr>
+<tr><td><code>bsoz_belge_tarihi</code></td><td>Document date</td><td>datetime</td></tr>
+<tr><td><code>bsoz_cari_kodu</code></td><td>Account code</td><td>nvarchar</td></tr>
+<tr><td><code>bsoz_doviz_cinsi</code></td><td>Currency</td><td>tinyint</td></tr>
+<tr><td><code>bsoz_baslangic_tarihi</code></td><td>Start date</td><td>datetime</td></tr>
+<tr><td><code>bsoz_bitis_tarihi</code></td><td>End date</td><td>datetime</td></tr>
+<tr><td><code>bsoz_iscilik_bedeli</code></td><td>Labour price</td><td>float</td></tr>
+<tr><td><code>bsoz_km_yol_bedeli</code></td><td>Travel price per kilometre</td><td>float</td></tr>
+<tr><td><code>bsoz_kontrol_bedeli</code></td><td>Check price</td><td>float</td></tr>
+<tr><td><code>bsoz_aciklama</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>bsoz_stok_kodu</code></td><td>Stock code</td><td>nvarchar</td></tr>
+<tr><td><code>bsoz_seri_no</code></td><td>Serial number</td><td>nvarchar</td></tr>
+<tr><td><code>bsoz_bakim_recete_kodu</code></td><td>Maintenance recipe code</td><td>nvarchar</td></tr>
+<tr><td><code>bsoz_bakim_bedeli</code></td><td>Maintenance price</td><td>float</td></tr>
+<tr><td><code>bsoz_bakim_peryodu</code></td><td>Maintenance period</td><td>tinyint</td></tr>
+<tr><td><code>bsoz_bakim_tipi</code></td><td>Maintenance type</td><td>tinyint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>bsoz_firmano</code></td><td><a href="FIRMALAR.html"><code>FIRMALAR</code></a></td><td>fir_sirano = bsoz_firmano</td></tr>
+<tr><td><code>bsoz_cari_kodu</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = bsoz_cari_kodu</td></tr>
+<tr><td><code>bsoz_stok_kodu</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = bsoz_stok_kodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/15-diger-tablolar.md#bakim_sozlesme_hareketleri">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/BAKIM_SOZLESME_HAREKETLERI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

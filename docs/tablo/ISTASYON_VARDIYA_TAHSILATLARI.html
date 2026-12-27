@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ISTASYON_VARDIYA_TAHSILATLARI tablosu: Vardiya tahsilatları | Mikro ERP</title>
+<meta name="description" content="Mikro ERP ISTASYON_VARDIYA_TAHSILATLARI tablosu: Vardiya tahsilatları. 13 alanın Türkçe açıklaması ve tipi: vn_Guid, vn_firmano, vn_subeno.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/ISTASYON_VARDIYA_TAHSILATLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/ISTASYON_VARDIYA_TAHSILATLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/ISTASYON_VARDIYA_TAHSILATLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ISTASYON_VARDIYA_TAHSILATLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/ISTASYON_VARDIYA_TAHSILATLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m16">Kira, AVM ve Akaryakıt İstasyonu</a></nav>
+<h1><code>ISTASYON_VARDIYA_TAHSILATLARI</code> tablosu</h1>
+<p>Vardiya tahsilatları. Mikro ERP veritabanında, Kira, AVM ve Akaryakıt İstasyonu modülünde yer alır.</p>
+<p>Birincil anahtar: <code>vn_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>vn_Guid</code></td><td>Kaydın anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>vn_firmano</code></td><td>Firma numarası</td><td>int</td></tr>
+<tr><td><code>vn_subeno</code></td><td>Şube numarası</td><td>int</td></tr>
+<tr><td><code>vn_vardiyahesaptip</code></td><td>Vardiya hesabının tipi</td><td>tinyint</td></tr>
+<tr><td><code>vn_Tarihi</code></td><td>Tarih</td><td>datetime</td></tr>
+<tr><td><code>vn_Numarasi</code></td><td>Numara</td><td>tinyint</td></tr>
+<tr><td><code>vn_pers_kodu</code></td><td>Personel kodu</td><td>nvarchar</td></tr>
+<tr><td><code>vn_sira_no</code></td><td>Sıra numarası</td><td>int</td></tr>
+<tr><td><code>vn_kasa_banka_kodu</code></td><td>Kasa veya banka kodu</td><td>nvarchar</td></tr>
+<tr><td><code>vn_Tahsilat_sekli</code></td><td>Tahsilat şekli</td><td>tinyint</td></tr>
+<tr><td><code>vn_Tutar</code></td><td>Tutar</td><td>float</td></tr>
+<tr><td><code>vn_Musteri_Komisyon</code></td><td>Müşteri komisyonu</td><td>float</td></tr>
+<tr><td><code>vn_VadeTarihi</code></td><td>Vade tarihi</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>vn_firmano</code></td><td><a href="FIRMALAR.html"><code>FIRMALAR</code></a></td><td>fir_sirano = vn_firmano</td></tr>
+<tr><td><code>vn_pers_kodu</code></td><td><a href="PERSONELLER.html"><code>PERSONELLER</code></a></td><td>per_kod = vn_pers_kodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/17-kira-avm-ve-istasyon.md#istasyon_vardiya_tahsilatlari">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/ISTASYON_VARDIYA_TAHSILATLARI.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SERVIS_MALZEME_PLANLARI tablosu: Servis malzeme planları | Mikro ERP</title>
+<meta name="description" content="Mikro ERP SERVIS_MALZEME_PLANLARI tablosu: Servis malzeme planları. 12 alanın Türkçe açıklaması ve tipi: smpl_Guid, smpl_isemri_kodu, smpl_satirno.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/SERVIS_MALZEME_PLANLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/SERVIS_MALZEME_PLANLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/SERVIS_MALZEME_PLANLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SERVIS_MALZEME_PLANLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/SERVIS_MALZEME_PLANLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m17">Üretim, Bakım ve Servis Ek Tabloları</a></nav>
+<h1><code>SERVIS_MALZEME_PLANLARI</code> tablosu</h1>
+<p>Servis malzeme planları. Mikro ERP veritabanında, Üretim, Bakım ve Servis Ek Tabloları modülünde yer alır.</p>
+<p>Birincil anahtar: <code>smpl_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>smpl_Guid</code></td><td>Kaydın anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>smpl_isemri_kodu</code></td><td>İş emri kodu</td><td>nvarchar</td></tr>
+<tr><td><code>smpl_satirno</code></td><td>Satır numarası</td><td>int</td></tr>
+<tr><td><code>smpl_har_tarih</code></td><td>Hareket tarihi</td><td>datetime</td></tr>
+<tr><td><code>smpl_malzeme_kodu</code></td><td>Malzeme kodu</td><td>nvarchar</td></tr>
+<tr><td><code>smpl_miktar</code></td><td>Miktar</td><td>float</td></tr>
+<tr><td><code>smpl_tutar</code></td><td>Tutar</td><td>float</td></tr>
+<tr><td><code>smpl_iskonto</code></td><td>İskonto</td><td>float</td></tr>
+<tr><td><code>smpl_aciklama</code></td><td>Açıklama</td><td>nvarchar</td></tr>
+<tr><td><code>smpl_depono</code></td><td>Depo numarası</td><td>int</td></tr>
+<tr><td><code>smpl_garanti_dahili_fl</code></td><td>Garanti kapsamındaysa 1</td><td>bit</td></tr>
+<tr><td><code>smpl_onaylandi_fl</code></td><td>Onaylandıysa 1</td><td>bit</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>smpl_isemri_kodu</code></td><td><a href="SERVIS_ISEMIRLERI.html"><code>SERVIS_ISEMIRLERI</code></a></td><td>sis_kodu = smpl_isemri_kodu</td></tr>
+<tr><td><code>smpl_malzeme_kodu</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = smpl_malzeme_kodu</td></tr>
+<tr><td><code>smpl_depono</code></td><td><a href="DEPOLAR.html"><code>DEPOLAR</code></a></td><td>dep_no = smpl_depono</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/18-uretim-bakim-ve-servis-ek.md#servis_malzeme_planlari">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/SERVIS_MALZEME_PLANLARI.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

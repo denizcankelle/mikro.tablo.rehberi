@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>POS_ODEME_TANIMLARI table: Point of sale payment types | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table POS_ODEME_TANIMLARI: Point of sale payment types. Descriptions and types of its 17 fields: POT_Guid, POT_No, POT_Adi, POT_CariCinsi.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/POS_ODEME_TANIMLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/POS_ODEME_TANIMLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/POS_ODEME_TANIMLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "POS_ODEME_TANIMLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/POS_ODEME_TANIMLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m19">Additional Sales, Inventory and System Tables</a></nav>
+<h1><code>POS_ODEME_TANIMLARI</code> table</h1>
+<p>Point of sale payment types. Part of the Additional Sales, Inventory and System Tables module in the Mikro ERP database.</p>
+<p>Primary key: <code>POT_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>POT_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>POT_No</code></td><td>Number</td><td>tinyint</td></tr>
+<tr><td><code>POT_Adi</code></td><td>Name</td><td>nvarchar</td></tr>
+<tr><td><code>POT_CariCinsi</code></td><td>Account type</td><td>tinyint</td></tr>
+<tr><td><code>POT_CariKodu</code></td><td>Account code</td><td>nvarchar</td></tr>
+<tr><td><code>POT_DovizCinsi</code></td><td>Currency</td><td>tinyint</td></tr>
+<tr><td><code>POT_Tipi</code></td><td>Type</td><td>tinyint</td></tr>
+<tr><td><code>POT_KrediKartVadesi</code></td><td>Credit card payment days</td><td>tinyint</td></tr>
+<tr><td><code>POT_TaksitSayisi</code></td><td>Number of installments</td><td>tinyint</td></tr>
+<tr><td><code>POT_FiyatKodu</code></td><td>Price code</td><td>int</td></tr>
+<tr><td><code>POT_CariGrupKodu</code></td><td>Account group code</td><td>nvarchar</td></tr>
+<tr><td><code>POT_TCMB_Kodu</code></td><td>Central bank code of the bank</td><td>nvarchar</td></tr>
+<tr><td><code>POT_TCMB_Puan</code></td><td>1 if central bank points are used</td><td>bit</td></tr>
+<tr><td><code>POT_GuvenlikKontrolu</code></td><td>Whether a security check is made</td><td>tinyint</td></tr>
+<tr><td><code>POT_TaksitTanim1_Adi</code></td><td>Name of instalment option 1 (fields numbered 1 to 24)</td><td>nvarchar</td></tr>
+<tr><td><code>POT_TaksitTanim1_Odeme</code></td><td>Payment plan of instalment option 1 (fields numbered 1 to 24)</td><td>int</td></tr>
+<tr><td><code>POT_TaksitTanim1_FiyatKodu</code></td><td>Price code of instalment option 1 (fields numbered 1 to 24)</td><td>int</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>POT_CariKodu</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = POT_CariKodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/20-satis-stok-ve-sistem-ek.md#pos_odeme_tanimlari">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/POS_ODEME_TANIMLARI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

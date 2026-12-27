@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PERSONEL_SSK_TANIMLARI table: Social security definitions for employees | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table PERSONEL_SSK_TANIMLARI: Social security definitions for employees. Descriptions and types of its 49 fields: ssk_Guid, ssk_Sira_No, ssk_ismi.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/PERSONEL_SSK_TANIMLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/PERSONEL_SSK_TANIMLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/PERSONEL_SSK_TANIMLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PERSONEL_SSK_TANIMLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/PERSONEL_SSK_TANIMLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m15">Human Resources and Training</a></nav>
+<h1><code>PERSONEL_SSK_TANIMLARI</code> table</h1>
+<p>Social security definitions for employees. Part of the Human Resources and Training module in the Mikro ERP database.</p>
+<p>Primary key: <code>ssk_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ssk_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>ssk_Sira_No</code></td><td>Sequence number</td><td>int</td></tr>
+<tr><td><code>ssk_ismi</code></td><td>Name</td><td>nvarchar</td></tr>
+<tr><td><code>ssk_TehlikeDerecesi</code></td><td>Hazard class</td><td>tinyint</td></tr>
+<tr><td><code>ssk_KazaYuzdesi</code></td><td>Accident percentage</td><td>float</td></tr>
+<tr><td><code>ssk_subekodu</code></td><td>Branch code</td><td>nvarchar</td></tr>
+<tr><td><code>ssk_BolCalDosNo</code></td><td>Regional labour office file number</td><td>nvarchar</td></tr>
+<tr><td><code>ssk_cadde</code></td><td>Street (cadde)</td><td>nvarchar</td></tr>
+<tr><td><code>ssk_mahalle</code></td><td>Neighborhood</td><td>nvarchar</td></tr>
+<tr><td><code>ssk_sokak</code></td><td>Side street (sokak)</td><td>nvarchar</td></tr>
+<tr><td><code>ssk_Adr_Semt</code></td><td>Quarter</td><td>nvarchar</td></tr>
+<tr><td><code>ssk_Apt_No</code></td><td>Building number</td><td>nvarchar</td></tr>
+<tr><td><code>ssk_Daire_No</code></td><td>Door number</td><td>nvarchar</td></tr>
+<tr><td><code>ssk_posta_kodu</code></td><td>Postal code</td><td>nvarchar</td></tr>
+<tr><td><code>ssk_ilce</code></td><td>District</td><td>nvarchar</td></tr>
+<tr><td><code>ssk_il</code></td><td>Province</td><td>nvarchar</td></tr>
+<tr><td><code>ssk_ulke</code></td><td>Country</td><td>nvarchar</td></tr>
+<tr><td><code>ssk_adres_kodu</code></td><td>Address code</td><td>nvarchar</td></tr>
+<tr><td><code>ssk_maasbankakodu</code></td><td>Salary bank code</td><td>nvarchar</td></tr>
+<tr><td><code>ssk_sskno_Mahiyet</code></td><td>Nature code of the social security number</td><td>nvarchar</td></tr>
+<tr><td><code>ssk_sskno_Iskolu</code></td><td>Line of business code of the social security number</td><td>nvarchar</td></tr>
+<tr><td><code>ssk_sskno_SubeKodu</code></td><td>Branch code of the social security number</td><td>nvarchar</td></tr>
+<tr><td><code>ssk_sskno_SiraNo</code></td><td>Sequence number of the social security number</td><td>nvarchar</td></tr>
+<tr><td><code>ssk_sskno_IlKodu</code></td><td>Province code of the social security number</td><td>nvarchar</td></tr>
+<tr><td><code>ssk_sskno_Ilce</code></td><td>District code of the social security number</td><td>nvarchar</td></tr>
+<tr><td><code>ssk_sskno_Kontrol_No</code></td><td>Check number of the social security number</td><td>nvarchar</td></tr>
+<tr><td><code>ssk_AraciKodu</code></td><td>Intermediary code</td><td>nvarchar</td></tr>
+<tr><td><code>ssk_N_SSK_Yuzde</code></td><td>Social security percentage for normal employees</td><td>float</td></tr>
+<tr><td><code>ssk_E_SSK_Yuzde</code></td><td>Social security percentage for retired employees</td><td>float</td></tr>
+<tr><td><code>ssk_C_SSK_Yuzde</code></td><td>Social security percentage for apprentices</td><td>float</td></tr>
+<tr><td><code>ssk_Y_SSK_Yuzde</code></td><td>Social security percentage for foreign employees *</td><td>float</td></tr>
+<tr><td><code>ssk_Ana_Sig</code></td><td>Maternity insurance</td><td>float</td></tr>
+<tr><td><code>ssk_N_Hast_Sig</code></td><td>Sickness insurance for normal employees</td><td>float</td></tr>
+<tr><td><code>ssk_SGDP_Orani</code></td><td>Social security support premium rate</td><td>float</td></tr>
+<tr><td><code>ssk_Calisma_Kodu</code></td><td>Work code</td><td>nvarchar</td></tr>
+<tr><td><code>ssk_FirmaUnvani</code></td><td>Company title</td><td>nvarchar</td></tr>
+<tr><td><code>ssk_FirmaUnvani2</code></td><td>Continuation of the company title</td><td>nvarchar</td></tr>
+<tr><td><code>ssk_ebildirge_username</code></td><td>e-Bildirge user name</td><td>nvarchar</td></tr>
+<tr><td><code>ssk_ebildirge_isyerikod</code></td><td>e-Bildirge workplace code</td><td>nvarchar</td></tr>
+<tr><td><code>ssk_ebildirge_password</code></td><td>e-Bildirge password; must not be used in reports</td><td>nvarchar</td></tr>
+<tr><td><code>ssk_ebildirge_isyerisifre</code></td><td>e-Bildirge workplace password; must not be used in reports</td><td>nvarchar</td></tr>
+<tr><td><code>ssk_genel_saglik_sigortasi</code></td><td>General health insurance</td><td>float</td></tr>
+<tr><td><code>ssk_Pasif_fl</code></td><td>1 if inactive</td><td>bit</td></tr>
+<tr><td><code>ssk_AcilisTarihi</code></td><td>Opening date</td><td>datetime</td></tr>
+<tr><td><code>ssk_KapanisTarihi</code></td><td>Closing date</td><td>datetime</td></tr>
+<tr><td><code>ssk_Ticaret_Sicil_No</code></td><td>Trade registry number</td><td>nvarchar</td></tr>
+<tr><td><code>ssk_Nace_Kodu</code></td><td>NACE activity code</td><td>nvarchar</td></tr>
+<tr><td><code>ssk_FirmaNo</code></td><td>Company number</td><td>int</td></tr>
+<tr><td><code>ssk_SubeNo</code></td><td>Branch number</td><td>int</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ssk_maasbankakodu</code></td><td><a href="BANKALAR.html"><code>BANKALAR</code></a></td><td>ban_kod = ssk_maasbankakodu</td></tr>
+<tr><td><code>ssk_FirmaNo</code></td><td><a href="FIRMALAR.html"><code>FIRMALAR</code></a></td><td>fir_sirano = ssk_FirmaNo</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/16-insan-kaynaklari-ve-egitim.md#personel_ssk_tanimlari">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PERSONEL_SSK_TANIMLARI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

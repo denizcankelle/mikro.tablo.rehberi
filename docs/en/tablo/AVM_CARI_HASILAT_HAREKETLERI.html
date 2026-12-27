@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AVM_CARI_HASILAT_HAREKETLERI table: Revenue records of mall tenants | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table AVM_CARI_HASILAT_HAREKETLERI: Revenue records of mall tenants. Descriptions and types of its 34 fields: CH_Guid, CH_firmano, CH_subeno.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/AVM_CARI_HASILAT_HAREKETLERI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/AVM_CARI_HASILAT_HAREKETLERI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/AVM_CARI_HASILAT_HAREKETLERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AVM_CARI_HASILAT_HAREKETLERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/AVM_CARI_HASILAT_HAREKETLERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m16">Rentals, Shopping Malls and Fuel Stations</a></nav>
+<h1><code>AVM_CARI_HASILAT_HAREKETLERI</code> table</h1>
+<p>Revenue records of mall tenants. Part of the Rentals, Shopping Malls and Fuel Stations module in the Mikro ERP database.</p>
+<p>Primary key: <code>CH_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>CH_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>CH_firmano</code></td><td>Company number</td><td>int</td></tr>
+<tr><td><code>CH_subeno</code></td><td>Branch number</td><td>int</td></tr>
+<tr><td><code>CH_evraktarihi</code></td><td>Document date</td><td>datetime</td></tr>
+<tr><td><code>CH_evrakseri</code></td><td>Document series</td><td>nvarchar</td></tr>
+<tr><td><code>CH_evraksira</code></td><td>Document sequence number</td><td>int</td></tr>
+<tr><td><code>CH_evraksatir</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>CH_carikodu</code></td><td>Account code</td><td>nvarchar</td></tr>
+<tr><td><code>CH_carisrmmrk</code></td><td>Account responsibility center</td><td>nvarchar</td></tr>
+<tr><td><code>CH_tarihi</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>CH_hizmetkodu</code></td><td>Service code</td><td>nvarchar</td></tr>
+<tr><td><code>CH_aciklama</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>CH_fiyati</code></td><td>Price</td><td>float</td></tr>
+<tr><td><code>CH_grupno</code></td><td>Group number</td><td>tinyint</td></tr>
+<tr><td><code>CH_opno</code></td><td>Payment plan number</td><td>int</td></tr>
+<tr><td><code>CH_srmmrkkodu</code></td><td>Responsibility center code</td><td>nvarchar</td></tr>
+<tr><td><code>CH_doviz_cins</code></td><td>Currency</td><td>tinyint</td></tr>
+<tr><td><code>CH_doviz_kur</code></td><td>Exchange rate</td><td>float</td></tr>
+<tr><td><code>CH_alt_doviz_kur</code></td><td>Alternative currency exchange rate</td><td>float</td></tr>
+<tr><td><code>CH_OnaylayanKulNo</code></td><td>Number of the approving user</td><td>smallint</td></tr>
+<tr><td><code>CH_cagrilabilir_fl</code></td><td>1 if it can be called from another document</td><td>bit</td></tr>
+<tr><td><code>CH_CiroKiraOrani</code></td><td>Turnover rent rate</td><td>float</td></tr>
+<tr><td><code>CH_CiroKirasi</code></td><td>Turnover rent</td><td>float</td></tr>
+<tr><td><code>CH_SozlesmeOlustu_fl</code></td><td>1 once the contract has been created</td><td>bit</td></tr>
+<tr><td><code>CH_KiraKodu</code></td><td>Rent code</td><td>nvarchar</td></tr>
+<tr><td><code>CH_FisSayisi</code></td><td>Slip count</td><td>int</td></tr>
+<tr><td><code>CH_AsgariKira</code></td><td>Minimum rent</td><td>float</td></tr>
+<tr><td><code>CH_KesGerekCiroKirasi</code></td><td>Turnover rent to be invoiced</td><td>float</td></tr>
+<tr><td><code>CH_KesGerekCiroKuru</code></td><td>Exchange rate of the turnover rent to be invoiced</td><td>float</td></tr>
+<tr><td><code>CH_vergi_pntr</code></td><td>Tax index</td><td>tinyint</td></tr>
+<tr><td><code>CH_vergi</code></td><td>VAT amount</td><td>float</td></tr>
+<tr><td><code>CH_OrtakGider</code></td><td>Common expense</td><td>float</td></tr>
+<tr><td><code>CH_ProjeKodu</code></td><td>Project code</td><td>nvarchar</td></tr>
+<tr><td><code>CH_Dvzfiyati</code></td><td>Price in foreign currency</td><td>float</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>CH_firmano</code></td><td><a href="FIRMALAR.html"><code>FIRMALAR</code></a></td><td>fir_sirano = CH_firmano</td></tr>
+<tr><td><code>CH_carikodu</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = CH_carikodu</td></tr>
+<tr><td><code>CH_carisrmmrk</code></td><td><a href="SORUMLULUK_MERKEZLERI.html"><code>SORUMLULUK_MERKEZLERI</code></a></td><td>som_kod = CH_carisrmmrk</td></tr>
+<tr><td><code>CH_hizmetkodu</code></td><td><a href="HIZMET_HESAPLARI.html"><code>HIZMET_HESAPLARI</code></a></td><td>hiz_kod = CH_hizmetkodu</td></tr>
+<tr><td><code>CH_opno</code></td><td><a href="ODEME_PLANLARI.html"><code>ODEME_PLANLARI</code></a></td><td>odp_no = CH_opno</td></tr>
+<tr><td><code>CH_srmmrkkodu</code></td><td><a href="SORUMLULUK_MERKEZLERI.html"><code>SORUMLULUK_MERKEZLERI</code></a></td><td>som_kod = CH_srmmrkkodu</td></tr>
+<tr><td><code>CH_OnaylayanKulNo</code></td><td><a href="KULLANICILAR.html"><code>KULLANICILAR</code></a></td><td>User_no = CH_OnaylayanKulNo</td></tr>
+<tr><td><code>CH_ProjeKodu</code></td><td><a href="PROJELER.html"><code>PROJELER</code></a></td><td>pro_kodu = CH_ProjeKodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/17-kira-avm-ve-istasyon.md#avm_cari_hasilat_hareketleri">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/AVM_CARI_HASILAT_HAREKETLERI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

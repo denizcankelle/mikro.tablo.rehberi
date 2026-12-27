@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PERSONEL_KADRO_EGITIMLERI table: Trainings required for a position | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table PERSONEL_KADRO_EGITIMLERI: Trainings required for a position. Descriptions and types of its 8 fields: ke_Guid, ke_kadrokod, ke_kadrosirano.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/PERSONEL_KADRO_EGITIMLERI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/PERSONEL_KADRO_EGITIMLERI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/PERSONEL_KADRO_EGITIMLERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PERSONEL_KADRO_EGITIMLERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/PERSONEL_KADRO_EGITIMLERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m15">Human Resources and Training</a></nav>
+<h1><code>PERSONEL_KADRO_EGITIMLERI</code> table</h1>
+<p>Trainings required for a position. Part of the Human Resources and Training module in the Mikro ERP database.</p>
+<p>Primary key: <code>ke_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ke_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>ke_kadrokod</code></td><td>Staff position code</td><td>nvarchar</td></tr>
+<tr><td><code>ke_kadrosirano</code></td><td>Staff position sequence number</td><td>int</td></tr>
+<tr><td><code>ke_satirno</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>ke_tipi</code></td><td>Type</td><td>tinyint</td></tr>
+<tr><td><code>ke_egitimkod</code></td><td>Training code</td><td>nvarchar</td></tr>
+<tr><td><code>ke_gecerliliktarihi</code></td><td>Expiry date of validity</td><td>datetime</td></tr>
+<tr><td><code>ke_tamamlama_suresi</code></td><td>Completion duration</td><td>int</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ke_kadrokod</code></td><td><a href="PERSONEL_KADRO_TANIMLARI.html"><code>PERSONEL_KADRO_TANIMLARI</code></a></td><td>kdr_kod = ke_kadrokod</td></tr>
+<tr><td><code>ke_egitimkod</code></td><td><a href="PERSONEL_EGITIM_TANIMLARI.html"><code>PERSONEL_EGITIM_TANIMLARI</code></a></td><td>egt_kodu = ke_egitimkod</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/16-insan-kaynaklari-ve-egitim.md#personel_kadro_egitimleri">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PERSONEL_KADRO_EGITIMLERI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>POZISYON_BAYRAKLARI table: Flags that control sales, orders and goods receipt of an item | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table POZISYON_BAYRAKLARI: Flags that control sales, orders and goods receipt of an item. Descriptions and types of its 26 fields: pb_Guid, pb_kod.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/POZISYON_BAYRAKLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/POZISYON_BAYRAKLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/POZISYON_BAYRAKLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "POZISYON_BAYRAKLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/POZISYON_BAYRAKLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m19">Additional Sales, Inventory and System Tables</a></nav>
+<h1><code>POZISYON_BAYRAKLARI</code> table</h1>
+<p>Flags that control sales, orders and goods receipt of an item. Part of the Additional Sales, Inventory and System Tables module in the Mikro ERP database.</p>
+<p>Primary key: <code>pb_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>pb_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>pb_kod</code></td><td>Code</td><td>nvarchar</td></tr>
+<tr><td><code>pb_ismi</code></td><td>Name</td><td>nvarchar</td></tr>
+<tr><td><code>pb_detay_takip</code></td><td>Whether details are tracked</td><td>tinyint</td></tr>
+<tr><td><code>pb_satis_dursun</code></td><td>Whether sales are stopped</td><td>tinyint</td></tr>
+<tr><td><code>pb_siparis_dursun</code></td><td>Whether orders are stopped</td><td>tinyint</td></tr>
+<tr><td><code>pb_malkabul_dursun</code></td><td>Whether goods receipt is stopped</td><td>tinyint</td></tr>
+<tr><td><code>pb_malkabul_gun1</code></td><td>1 if goods are received on weekday 1</td><td>bit</td></tr>
+<tr><td><code>pb_malkabul_gun2</code></td><td>1 if goods are received on weekday 2</td><td>bit</td></tr>
+<tr><td><code>pb_malkabul_gun3</code></td><td>1 if goods are received on weekday 3</td><td>bit</td></tr>
+<tr><td><code>pb_malkabul_gun4</code></td><td>1 if goods are received on weekday 4</td><td>bit</td></tr>
+<tr><td><code>pb_malkabul_gun5</code></td><td>1 if goods are received on weekday 5</td><td>bit</td></tr>
+<tr><td><code>pb_malkabul_gun6</code></td><td>1 if goods are received on weekday 6</td><td>bit</td></tr>
+<tr><td><code>pb_malkabul_gun7</code></td><td>1 if goods are received on weekday 7</td><td>bit</td></tr>
+<tr><td><code>pb_siparis_gun1</code></td><td>1 if orders are placed on weekday 1</td><td>bit</td></tr>
+<tr><td><code>pb_siparis_gun2</code></td><td>1 if orders are placed on weekday 2</td><td>bit</td></tr>
+<tr><td><code>pb_siparis_gun3</code></td><td>1 if orders are placed on weekday 3</td><td>bit</td></tr>
+<tr><td><code>pb_siparis_gun4</code></td><td>1 if orders are placed on weekday 4</td><td>bit</td></tr>
+<tr><td><code>pb_siparis_gun5</code></td><td>1 if orders are placed on weekday 5</td><td>bit</td></tr>
+<tr><td><code>pb_siparis_gun6</code></td><td>1 if orders are placed on weekday 6</td><td>bit</td></tr>
+<tr><td><code>pb_siparis_gun7</code></td><td>1 if orders are placed on weekday 7</td><td>bit</td></tr>
+<tr><td><code>pb_yer_kod</code></td><td>Location code</td><td>nvarchar</td></tr>
+<tr><td><code>pb_pasif_fl</code></td><td>1 if inactive</td><td>bit</td></tr>
+<tr><td><code>pb_etiket_bas</code></td><td>Whether a label is printed</td><td>tinyint</td></tr>
+<tr><td><code>pb_raf_etiketli</code></td><td>Whether there is a shelf label</td><td>tinyint</td></tr>
+<tr><td><code>pb_RafOmru</code></td><td>Shelf life</td><td>smallint</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/20-satis-stok-ve-sistem-ek.md#pozisyon_bayraklari">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/POZISYON_BAYRAKLARI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

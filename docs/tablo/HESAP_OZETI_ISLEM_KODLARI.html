@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HESAP_OZETI_ISLEM_KODLARI tablosu: Banka hesap özeti aktarımında kullanılan işlem kodları | Mikro ERP</title>
+<meta name="description" content="Mikro ERP HESAP_OZETI_ISLEM_KODLARI tablosu: Banka hesap özeti aktarımında kullanılan işlem kodları. 15 alanın Türkçe açıklaması ve tipi: ehoz_Guid.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/HESAP_OZETI_ISLEM_KODLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/HESAP_OZETI_ISLEM_KODLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/HESAP_OZETI_ISLEM_KODLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "HESAP_OZETI_ISLEM_KODLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/HESAP_OZETI_ISLEM_KODLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m14">Diğer Tablolar</a></nav>
+<h1><code>HESAP_OZETI_ISLEM_KODLARI</code> tablosu</h1>
+<p>Banka hesap özeti aktarımında kullanılan işlem kodları. Mikro ERP veritabanında, Diğer Tablolar modülünde yer alır.</p>
+<p>Birincil anahtar: <code>ehoz_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ehoz_Guid</code></td><td>Kaydın anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>ehoz_bankahesapcinsi</code></td><td>Banka hesap cinsi</td><td>tinyint</td></tr>
+<tr><td><code>ehoz_bankahesapkodu</code></td><td>Banka hesap kodu</td><td>nvarchar</td></tr>
+<tr><td><code>ehoz_satirno</code></td><td>Satır numarası</td><td>int</td></tr>
+<tr><td><code>ehoz_islemkodu</code></td><td>İşlem kodu</td><td>nvarchar</td></tr>
+<tr><td><code>ehoz_islemaciklamasi</code></td><td>İşlem açıklaması</td><td>nvarchar</td></tr>
+<tr><td><code>ehoz_karsihesapcinsi</code></td><td>Karşı hesap cinsi</td><td>tinyint</td></tr>
+<tr><td><code>ehoz_karsihesapkodu</code></td><td>Karşı hesap kodu</td><td>nvarchar</td></tr>
+<tr><td><code>ehoz_karsihesapgrupno</code></td><td>Karşı hesap grup numarası</td><td>tinyint</td></tr>
+<tr><td><code>ehoz_evraktipi</code></td><td>Evrak tipi</td><td>tinyint</td></tr>
+<tr><td><code>ehoz_evrakseri</code></td><td>Evrak serisi</td><td>nvarchar</td></tr>
+<tr><td><code>ehoz_faturacirocarikodu</code></td><td>Faturanın cirosunun yazılacağı cari</td><td>nvarchar</td></tr>
+<tr><td><code>ehoz_srmmrk</code></td><td>Sorumluluk merkezi kodu</td><td>nvarchar</td></tr>
+<tr><td><code>ehoz_proje</code></td><td>Proje</td><td>nvarchar</td></tr>
+<tr><td><code>ehoz_satici_kodu</code></td><td>Satıcı kodu</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>ehoz_faturacirocarikodu</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = ehoz_faturacirocarikodu</td></tr>
+<tr><td><code>ehoz_srmmrk</code></td><td><a href="SORUMLULUK_MERKEZLERI.html"><code>SORUMLULUK_MERKEZLERI</code></a></td><td>som_kod = ehoz_srmmrk</td></tr>
+<tr><td><code>ehoz_proje</code></td><td><a href="PROJELER.html"><code>PROJELER</code></a></td><td>pro_kodu = ehoz_proje</td></tr>
+<tr><td><code>ehoz_satici_kodu</code></td><td><a href="CARI_PERSONEL_TANIMLARI.html"><code>CARI_PERSONEL_TANIMLARI</code></a></td><td>cari_per_kod = ehoz_satici_kodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/15-diger-tablolar.md#hesap_ozeti_islem_kodlari">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/HESAP_OZETI_ISLEM_KODLARI.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

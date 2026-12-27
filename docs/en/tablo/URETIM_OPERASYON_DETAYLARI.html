@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>URETIM_OPERASYON_DETAYLARI table: Details of production operations | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table URETIM_OPERASYON_DETAYLARI: Details of production operations. Descriptions and types of its 15 fields: Opd_Guid, Opd_OpKodu, Opd_SatirNo.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/URETIM_OPERASYON_DETAYLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/URETIM_OPERASYON_DETAYLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/URETIM_OPERASYON_DETAYLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "URETIM_OPERASYON_DETAYLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/URETIM_OPERASYON_DETAYLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m17">Additional Production, Maintenance and Service Tables</a></nav>
+<h1><code>URETIM_OPERASYON_DETAYLARI</code> table</h1>
+<p>Details of production operations. Part of the Additional Production, Maintenance and Service Tables module in the Mikro ERP database.</p>
+<p>Primary key: <code>Opd_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Opd_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>Opd_OpKodu</code></td><td>Operation code</td><td>nvarchar</td></tr>
+<tr><td><code>Opd_SatirNo</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>Opd_Oncelik</code></td><td>Priority</td><td>tinyint</td></tr>
+<tr><td><code>Opd_Asgari_Miktar</code></td><td>Minimum quantity</td><td>float</td></tr>
+<tr><td><code>Opd_Azami_Miktar</code></td><td>Maximum quantity</td><td>float</td></tr>
+<tr><td><code>Opd_ismerkezi_tipi</code></td><td>Work center type</td><td>tinyint</td></tr>
+<tr><td><code>Opd_IsmerkeziorGrupKod</code></td><td>Code of the work center or work center group</td><td>nvarchar</td></tr>
+<tr><td><code>Opd_SabitHazirlikSuresi</code></td><td>Fixed setup time</td><td>int</td></tr>
+<tr><td><code>Opd_OperasyonSuresi</code></td><td>Operation duration</td><td>int</td></tr>
+<tr><td><code>Opd_UretimMiktari</code></td><td>Production quantity</td><td>float</td></tr>
+<tr><td><code>Opd_SabitOperasyonSuresi</code></td><td>Fixed operation duration</td><td>int</td></tr>
+<tr><td><code>Opd_KalipKodu</code></td><td>Mould code</td><td>nvarchar</td></tr>
+<tr><td><code>Opd_HazirlikElemanIhtiyaci</code></td><td>Workers needed for setup</td><td>float</td></tr>
+<tr><td><code>Opd_OperasyonElemanIhtiyaci</code></td><td>Workers needed for the operation</td><td>float</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Opd_OpKodu</code></td><td><a href="URETIM_OPERASYONLARI.html"><code>URETIM_OPERASYONLARI</code></a></td><td>Op_Kodu = Opd_OpKodu</td></tr>
+<tr><td><code>Opd_KalipKodu</code></td><td><a href="KALIP_APARAT_TANIMLARI.html"><code>KALIP_APARAT_TANIMLARI</code></a></td><td>klp_kodu = Opd_KalipKodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/18-uretim-bakim-ve-servis-ek.md#uretim_operasyon_detaylari">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/URETIM_OPERASYON_DETAYLARI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

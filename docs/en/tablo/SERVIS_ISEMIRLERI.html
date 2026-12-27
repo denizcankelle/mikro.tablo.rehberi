@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SERVIS_ISEMIRLERI table: Technical service work orders | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table SERVIS_ISEMIRLERI: Technical service work orders. Descriptions and types of its 43 fields: sis_Guid, sis_kodu, sis_adi, sis_tarih.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/SERVIS_ISEMIRLERI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/SERVIS_ISEMIRLERI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/SERVIS_ISEMIRLERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SERVIS_ISEMIRLERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/SERVIS_ISEMIRLERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m14">Other Tables</a></nav>
+<h1><code>SERVIS_ISEMIRLERI</code> table</h1>
+<p>Technical service work orders. Part of the Other Tables module in the Mikro ERP database.</p>
+<p>Primary key: <code>sis_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>sis_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>sis_kodu</code></td><td>Code</td><td>nvarchar</td></tr>
+<tr><td><code>sis_adi</code></td><td>Name</td><td>nvarchar</td></tr>
+<tr><td><code>sis_tarih</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>sis_tuketici_kodu</code></td><td>End customer code</td><td>nvarchar</td></tr>
+<tr><td><code>sis_cihaz_serino</code></td><td>Device serial number</td><td>nvarchar</td></tr>
+<tr><td><code>sis_stok_kodu</code></td><td>Stock code</td><td>nvarchar</td></tr>
+<tr><td><code>sis_servis_tarihi</code></td><td>Service date</td><td>datetime</td></tr>
+<tr><td><code>sis_servis_bitis_tarihi</code></td><td>Service end date</td><td>datetime</td></tr>
+<tr><td><code>sis_yetkili</code></td><td>Contact</td><td>nvarchar</td></tr>
+<tr><td><code>sis_servis_yeri</code></td><td>Service place</td><td>tinyint</td></tr>
+<tr><td><code>sis_servis_turu</code></td><td>Service type</td><td>tinyint</td></tr>
+<tr><td><code>sis_istek_gelis_sekli</code></td><td>Request arrival method</td><td>tinyint</td></tr>
+<tr><td><code>sis_isemri_kapanis_tarihi</code></td><td>Work order closing date</td><td>datetime</td></tr>
+<tr><td><code>sis_ariza_tespiti_yapan_ekip</code></td><td>Team that found the fault</td><td>nvarchar</td></tr>
+<tr><td><code>sis_ise_atanan_ekip</code></td><td>Team assigned to the job</td><td>nvarchar</td></tr>
+<tr><td><code>sis_isi_yapan_ekip</code></td><td>Team that did the job</td><td>nvarchar</td></tr>
+<tr><td><code>sis_isemri_durumu</code></td><td>Work order status</td><td>tinyint</td></tr>
+<tr><td><code>sis_bakim_kabul_evrak_seri</code></td><td>Maintenance acceptance document series</td><td>nvarchar</td></tr>
+<tr><td><code>sis_bakim_kabul_evrak_sira</code></td><td>Maintenance acceptance document number</td><td>int</td></tr>
+<tr><td><code>sis_incelemede_tarihi</code></td><td>Date the review started</td><td>datetime</td></tr>
+<tr><td><code>sis_onay_bekliyor_tarihi</code></td><td>Date sent for approval</td><td>datetime</td></tr>
+<tr><td><code>sis_onaylandi_tarihi</code></td><td>Approval date</td><td>datetime</td></tr>
+<tr><td><code>sis_servise_alindi_tarihi</code></td><td>Date taken into service</td><td>datetime</td></tr>
+<tr><td><code>sis_tamamlandi_tarihi</code></td><td>Completion date</td><td>datetime</td></tr>
+<tr><td><code>sis_kapatildi_tarihi</code></td><td>Closing date</td><td>datetime</td></tr>
+<tr><td><code>sis_iptal_edildi_tarihi</code></td><td>Cancellation date</td><td>datetime</td></tr>
+<tr><td><code>sis_isemri_iptal_nedeni</code></td><td>Cancellation reason of the work order</td><td>nvarchar</td></tr>
+<tr><td><code>sis_aciklama1</code></td><td>Description 1</td><td>nvarchar</td></tr>
+<tr><td><code>sis_aciklama2</code></td><td>Description 2</td><td>nvarchar</td></tr>
+<tr><td><code>sis_aciklama3</code></td><td>Description 3</td><td>nvarchar</td></tr>
+<tr><td><code>sis_ariza_kodu1</code></td><td>Fault code 1</td><td>nvarchar</td></tr>
+<tr><td><code>sis_ariza_kodu2</code></td><td>Fault code 2</td><td>nvarchar</td></tr>
+<tr><td><code>sis_ariza_kodu3</code></td><td>Fault code 3</td><td>nvarchar</td></tr>
+<tr><td><code>sis_ariza_kodu4</code></td><td>Fault code 4</td><td>nvarchar</td></tr>
+<tr><td><code>sis_ariza_kodu5</code></td><td>Fault code 5</td><td>nvarchar</td></tr>
+<tr><td><code>sis_ariza_kodu6</code></td><td>Fault code 6</td><td>nvarchar</td></tr>
+<tr><td><code>sis_ariza_kodu7</code></td><td>Fault code 7</td><td>nvarchar</td></tr>
+<tr><td><code>sis_ariza_kodu8</code></td><td>Fault code 8</td><td>nvarchar</td></tr>
+<tr><td><code>sis_ariza_kodu9</code></td><td>Fault code 9</td><td>nvarchar</td></tr>
+<tr><td><code>sis_ariza_kodu10</code></td><td>Fault code 10</td><td>nvarchar</td></tr>
+<tr><td><code>sis_ktlp_uid</code></td><td>Key of the rental request</td><td>uniqueidentifier</td></tr>
+<tr><td><code>sis_adres_no</code></td><td>Address number</td><td>int</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>sis_tuketici_kodu</code></td><td><a href="SON_KULLANICILAR.html"><code>SON_KULLANICILAR</code></a></td><td>tuk_kodu = sis_tuketici_kodu</td></tr>
+<tr><td><code>sis_stok_kodu</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = sis_stok_kodu</td></tr>
+<tr><td><code>sis_ktlp_uid</code></td><td><a href="KIRALAMA_TALEP_HAREKETLERI.html"><code>KIRALAMA_TALEP_HAREKETLERI</code></a></td><td>ktlp_Guid = sis_ktlp_uid</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="SERVIS_HAREKETLERI.html"><code>SERVIS_HAREKETLERI</code></a>, <a href="KIRALAMA_SEVK_HAREKETLERI.html"><code>KIRALAMA_SEVK_HAREKETLERI</code></a>, <a href="SERVIS_MALZEME_PLANLARI.html"><code>SERVIS_MALZEME_PLANLARI</code></a>, <a href="SERVIS_ROTA_PLANLARI.html"><code>SERVIS_ROTA_PLANLARI</code></a></p>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/15-diger-tablolar.md#servis_isemirleri">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/SERVIS_ISEMIRLERI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

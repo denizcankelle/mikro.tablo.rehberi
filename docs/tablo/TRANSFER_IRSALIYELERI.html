@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TRANSFER_IRSALIYELERI tablosu: Transfer irsaliyeleri | Mikro ERP</title>
+<meta name="description" content="Mikro ERP TRANSFER_IRSALIYELERI tablosu: Transfer irsaliyeleri. 59 alanın Türkçe açıklaması ve tipi: transirs_Guid, transirs_firmano, transirs_subeno.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/TRANSFER_IRSALIYELERI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/TRANSFER_IRSALIYELERI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/TRANSFER_IRSALIYELERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TRANSFER_IRSALIYELERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/TRANSFER_IRSALIYELERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m19">Satış, Stok ve Sistem Ek Tabloları</a></nav>
+<h1><code>TRANSFER_IRSALIYELERI</code> tablosu</h1>
+<p>Transfer irsaliyeleri. Mikro ERP veritabanında, Satış, Stok ve Sistem Ek Tabloları modülünde yer alır.</p>
+<p>Birincil anahtar: <code>transirs_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>transirs_Guid</code></td><td>Kaydın anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>transirs_firmano</code></td><td>Firma numarası</td><td>int</td></tr>
+<tr><td><code>transirs_subeno</code></td><td>Şube numarası</td><td>int</td></tr>
+<tr><td><code>transirs_tarih</code></td><td>Tarih</td><td>datetime</td></tr>
+<tr><td><code>transirs_evrakno_seri</code></td><td>Evrak serisi</td><td>nvarchar</td></tr>
+<tr><td><code>transirs_evrakno_sira</code></td><td>Evrak sıra numarası</td><td>int</td></tr>
+<tr><td><code>transirs_satirno</code></td><td>Satır numarası</td><td>int</td></tr>
+<tr><td><code>transirs_belge_no</code></td><td>Belge numarası</td><td>nvarchar</td></tr>
+<tr><td><code>transirs_belge_tarih</code></td><td>Belge tarihi</td><td>datetime</td></tr>
+<tr><td><code>transirs_talepcarikodu</code></td><td>Talep eden carinin kodu</td><td>nvarchar</td></tr>
+<tr><td><code>transirs_talepcarigrupno</code></td><td>Talep eden carinin döviz grubu</td><td>tinyint</td></tr>
+<tr><td><code>transirs_talepcariadresno</code></td><td>Talep eden carinin adres numarası</td><td>int</td></tr>
+<tr><td><code>transirs_temincarikodu</code></td><td>Temin eden carinin kodu</td><td>nvarchar</td></tr>
+<tr><td><code>transirs_temincarigrupno</code></td><td>Temin eden carinin döviz grubu</td><td>tinyint</td></tr>
+<tr><td><code>transirs_temincariadresno</code></td><td>Temin eden carinin adres numarası</td><td>int</td></tr>
+<tr><td><code>transirs_plasiyer_kodu</code></td><td>Satış temsilcisinin kodu</td><td>nvarchar</td></tr>
+<tr><td><code>transirs_stok_kod</code></td><td>Stok kodu</td><td>nvarchar</td></tr>
+<tr><td><code>transirs_paket_kodu</code></td><td>Paket kodu</td><td>nvarchar</td></tr>
+<tr><td><code>transirs_har_doviz_cinsi</code></td><td>Hareketin döviz cinsi</td><td>tinyint</td></tr>
+<tr><td><code>transirs_har_doviz_kuru</code></td><td>Hareket dövizinin kuru</td><td>float</td></tr>
+<tr><td><code>transirs_alt_doviz_kuru</code></td><td>Alternatif döviz kuru</td><td>float</td></tr>
+<tr><td><code>transirs_stok_doviz_cinsi</code></td><td>Stokun döviz cinsi</td><td>tinyint</td></tr>
+<tr><td><code>transirs_stok_doviz_kuru</code></td><td>Stok dövizinin kuru</td><td>float</td></tr>
+<tr><td><code>transirs_miktar</code></td><td>Miktar</td><td>float</td></tr>
+<tr><td><code>transirs_miktar2</code></td><td>İkinci miktar</td><td>float</td></tr>
+<tr><td><code>transirs_birim_pntr</code></td><td>Birim sırası</td><td>tinyint</td></tr>
+<tr><td><code>transirs_birimfiyati</code></td><td>Birim fiyat</td><td>float</td></tr>
+<tr><td><code>transirs_tutar</code></td><td>Tutar</td><td>float</td></tr>
+<tr><td><code>transirs_iskonto1</code></td><td>1. iskonto tutarı</td><td>float</td></tr>
+<tr><td><code>transirs_iskonto2</code></td><td>2. iskonto tutarı</td><td>float</td></tr>
+<tr><td><code>transirs_iskonto3</code></td><td>3. iskonto tutarı</td><td>float</td></tr>
+<tr><td><code>transirs_iskonto4</code></td><td>4. iskonto tutarı</td><td>float</td></tr>
+<tr><td><code>transirs_iskonto5</code></td><td>5. iskonto tutarı</td><td>float</td></tr>
+<tr><td><code>transirs_iskonto6</code></td><td>6. iskonto tutarı</td><td>float</td></tr>
+<tr><td><code>transirs_masraf1</code></td><td>1. masraf tutarı</td><td>float</td></tr>
+<tr><td><code>transirs_masraf2</code></td><td>2. masraf tutarı</td><td>float</td></tr>
+<tr><td><code>transirs_masraf3</code></td><td>3. masraf tutarı</td><td>float</td></tr>
+<tr><td><code>transirs_masraf4</code></td><td>4. masraf tutarı</td><td>float</td></tr>
+<tr><td><code>transirs_vergi_pntr</code></td><td>Verginin sıra numarası</td><td>tinyint</td></tr>
+<tr><td><code>transirs_vergi</code></td><td>KDV tutarı</td><td>float</td></tr>
+<tr><td><code>transirs_netagirlik</code></td><td>Net ağırlık</td><td>float</td></tr>
+<tr><td><code>transirs_odeme_op</code></td><td>Ödeme planı numarası</td><td>int</td></tr>
+<tr><td><code>transirs_aciklama</code></td><td>Açıklama</td><td>nvarchar</td></tr>
+<tr><td><code>transirs_sip_uid</code></td><td>Bağlı sipariş satırının anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>transirs_malkbl_sevk_tarihi</code></td><td>Mal kabul veya sevk tarihi</td><td>datetime</td></tr>
+<tr><td><code>transirs_cari_srm_merkezi</code></td><td>Cari sorumluluk merkezi</td><td>nvarchar</td></tr>
+<tr><td><code>transirs_stok_srm_merkezi</code></td><td>Stok sorumluluk merkezi</td><td>nvarchar</td></tr>
+<tr><td><code>transirs_vergisiz_fl</code></td><td>Vergi hesaplanmayan satırda 1</td><td>bit</td></tr>
+<tr><td><code>transirs_maliyet_ana</code></td><td>Ana döviz cinsinden maliyet</td><td>float</td></tr>
+<tr><td><code>transirs_maliyet_alternatif</code></td><td>Maliyet, alternatif döviz</td><td>float</td></tr>
+<tr><td><code>transirs_maliyet_orjinal</code></td><td>Maliyet, orijinal döviz</td><td>float</td></tr>
+<tr><td><code>transirs_parti_kodu</code></td><td>Parti kodu</td><td>nvarchar</td></tr>
+<tr><td><code>transirs_lot_no</code></td><td>Lot numarası</td><td>int</td></tr>
+<tr><td><code>transirs_proje_kodu</code></td><td>Proje kodu</td><td>nvarchar</td></tr>
+<tr><td><code>transirs_otvtutari</code></td><td>ÖTV tutarı</td><td>float</td></tr>
+<tr><td><code>transirs_brutagirlik</code></td><td>Brüt ağırlık</td><td>float</td></tr>
+<tr><td><code>transirs_fiyat_liste_no</code></td><td>Fiyatın alındığı listenin sıra numarası</td><td>int</td></tr>
+<tr><td><code>transirs_talepkomfat_uid</code></td><td>Talep edenin komisyon faturasının anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>transirs_teminkomfat_uid</code></td><td>Temin edenin komisyon faturasının anahtarı</td><td>uniqueidentifier</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>transirs_firmano</code></td><td><a href="FIRMALAR.html"><code>FIRMALAR</code></a></td><td>fir_sirano = transirs_firmano</td></tr>
+<tr><td><code>transirs_talepcarikodu</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = transirs_talepcarikodu</td></tr>
+<tr><td><code>transirs_temincarikodu</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = transirs_temincarikodu</td></tr>
+<tr><td><code>transirs_plasiyer_kodu</code></td><td><a href="CARI_PERSONEL_TANIMLARI.html"><code>CARI_PERSONEL_TANIMLARI</code></a></td><td>cari_per_kod = transirs_plasiyer_kodu</td></tr>
+<tr><td><code>transirs_stok_kod</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = transirs_stok_kod</td></tr>
+<tr><td><code>transirs_odeme_op</code></td><td><a href="ODEME_PLANLARI.html"><code>ODEME_PLANLARI</code></a></td><td>odp_no = transirs_odeme_op</td></tr>
+<tr><td><code>transirs_sip_uid</code></td><td><a href="SIPARISLER.html"><code>SIPARISLER</code></a></td><td>sip_Guid = transirs_sip_uid</td></tr>
+<tr><td><code>transirs_cari_srm_merkezi</code></td><td><a href="SORUMLULUK_MERKEZLERI.html"><code>SORUMLULUK_MERKEZLERI</code></a></td><td>som_kod = transirs_cari_srm_merkezi</td></tr>
+<tr><td><code>transirs_stok_srm_merkezi</code></td><td><a href="SORUMLULUK_MERKEZLERI.html"><code>SORUMLULUK_MERKEZLERI</code></a></td><td>som_kod = transirs_stok_srm_merkezi</td></tr>
+<tr><td><code>transirs_parti_kodu</code></td><td><a href="PARTILOT.html"><code>PARTILOT</code></a></td><td>pl_partikodu = transirs_parti_kodu</td></tr>
+<tr><td><code>transirs_proje_kodu</code></td><td><a href="PROJELER.html"><code>PROJELER</code></a></td><td>pro_kodu = transirs_proje_kodu</td></tr>
+<tr><td><code>transirs_fiyat_liste_no</code></td><td><a href="STOK_SATIS_FIYAT_LISTE_TANIMLARI.html"><code>STOK_SATIS_FIYAT_LISTE_TANIMLARI</code></a></td><td>sfl_sirano = transirs_fiyat_liste_no</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/20-satis-stok-ve-sistem-ek.md#transfer_irsaliyeleri">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/TRANSFER_IRSALIYELERI.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

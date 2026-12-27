@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AVM_SAYAC_HAREKETLERI tablosu: AVM sayaç okumaları | Mikro ERP</title>
+<meta name="description" content="Mikro ERP AVM_SAYAC_HAREKETLERI tablosu: AVM sayaç okumaları. 18 alanın Türkçe açıklaması ve tipi: Avmsh_Guid, Avmsh_turu, Avmsh_firma_no, Avmsh_sube_no.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/AVM_SAYAC_HAREKETLERI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/AVM_SAYAC_HAREKETLERI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/AVM_SAYAC_HAREKETLERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AVM_SAYAC_HAREKETLERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/AVM_SAYAC_HAREKETLERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m16">Kira, AVM ve Akaryakıt İstasyonu</a></nav>
+<h1><code>AVM_SAYAC_HAREKETLERI</code> tablosu</h1>
+<p>AVM sayaç okumaları. Mikro ERP veritabanında, Kira, AVM ve Akaryakıt İstasyonu modülünde yer alır.</p>
+<p>Birincil anahtar: <code>Avmsh_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Avmsh_Guid</code></td><td>Kaydın anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>Avmsh_turu</code></td><td>Tür</td><td>tinyint</td></tr>
+<tr><td><code>Avmsh_firma_no</code></td><td>Firma numarası</td><td>int</td></tr>
+<tr><td><code>Avmsh_sube_no</code></td><td>Şube numarası</td><td>int</td></tr>
+<tr><td><code>Avmsh_tarihi</code></td><td>Tarih</td><td>datetime</td></tr>
+<tr><td><code>Avmsh_evrakno_seri</code></td><td>Evrak serisi</td><td>nvarchar</td></tr>
+<tr><td><code>Avmsh_evrakno_sira</code></td><td>Evrak sıra numarası</td><td>int</td></tr>
+<tr><td><code>Avmsh_satirno</code></td><td>Satır numarası</td><td>int</td></tr>
+<tr><td><code>Avmsh_belge_no</code></td><td>Belge numarası</td><td>nvarchar</td></tr>
+<tr><td><code>Avmsh_belge_tarih</code></td><td>Belge tarihi</td><td>datetime</td></tr>
+<tr><td><code>Avmsh_sayackodu</code></td><td>Sayaç kodu</td><td>nvarchar</td></tr>
+<tr><td><code>Avmsh_sonokuma</code></td><td>Son okuma</td><td>float</td></tr>
+<tr><td><code>Avmsh_fat_uid</code></td><td>Fatura hareketinin anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>Avmsh_aciklama</code></td><td>Açıklama</td><td>nvarchar</td></tr>
+<tr><td><code>Avmsh_kaltut_fat_uid</code></td><td>Kalan tutar faturasının anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>Avmsh_merkez_sayac_uid</code></td><td>Merkez sayaç hareketinin anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>Avmsh_yansitma_dekont_uid</code></td><td>Yansıtma dekontunun anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>Avmsh_kayipyuzdesi</code></td><td>Kayıp yüzdesi</td><td>float</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Avmsh_firma_no</code></td><td><a href="FIRMALAR.html"><code>FIRMALAR</code></a></td><td>fir_sirano = Avmsh_firma_no</td></tr>
+<tr><td><code>Avmsh_sayackodu</code></td><td><a href="AVM_SAYACLARI.html"><code>AVM_SAYACLARI</code></a></td><td>Avmsyc_kod = Avmsh_sayackodu</td></tr>
+<tr><td><code>Avmsh_fat_uid</code></td><td><a href="CARI_HESAP_HAREKETLERI.html"><code>CARI_HESAP_HAREKETLERI</code></a></td><td>cha_Guid = Avmsh_fat_uid</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/17-kira-avm-ve-istasyon.md#avm_sayac_hareketleri">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/AVM_SAYAC_HAREKETLERI.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

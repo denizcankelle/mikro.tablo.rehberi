@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NAKIT_AKIS_TABLOSU tablosu: Nakit akış tablosu tanımı | Mikro ERP</title>
+<meta name="description" content="Mikro ERP NAKIT_AKIS_TABLOSU tablosu: Nakit akış tablosu tanımı. 16 alanın Türkçe açıklaması ve tipi: Nakak_Guid, Nakak_naveritabani, Nakak_nafirmano.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/NAKIT_AKIS_TABLOSU.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/NAKIT_AKIS_TABLOSU.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/NAKIT_AKIS_TABLOSU.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "NAKIT_AKIS_TABLOSU", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/NAKIT_AKIS_TABLOSU.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m14">Diğer Tablolar</a></nav>
+<h1><code>NAKIT_AKIS_TABLOSU</code> tablosu</h1>
+<p>Nakit akış tablosu tanımı. Mikro ERP veritabanında, Diğer Tablolar modülünde yer alır.</p>
+<p>Birincil anahtar: <code>Nakak_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Nakak_Guid</code></td><td>Kaydın anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>Nakak_naveritabani</code></td><td>Veritabanı</td><td>nvarchar</td></tr>
+<tr><td><code>Nakak_nafirmano</code></td><td>Firma numarası</td><td>int</td></tr>
+<tr><td><code>Nakak_navade</code></td><td>Vade</td><td>int</td></tr>
+<tr><td><code>Nakak_natip</code></td><td>Satırın tipi</td><td>tinyint</td></tr>
+<tr><td><code>Nakak_naref</code></td><td>Referans</td><td>nvarchar</td></tr>
+<tr><td><code>Nakak_naaciklama</code></td><td>Açıklama</td><td>nvarchar</td></tr>
+<tr><td><code>Nakak_natutar</code></td><td>Tutar, ana döviz</td><td>float</td></tr>
+<tr><td><code>Nakak_naAltDovTutar</code></td><td>Tutar, alternatif döviz</td><td>float</td></tr>
+<tr><td><code>Nakak_naOrjDovTutar</code></td><td>Tutar, orijinal döviz</td><td>float</td></tr>
+<tr><td><code>Nakak_nacaricins</code></td><td>Cari cinsi</td><td>tinyint</td></tr>
+<tr><td><code>Nakak_nakod</code></td><td>Hesap kodu</td><td>nvarchar</td></tr>
+<tr><td><code>Nakak_naisim</code></td><td>Hesap adı</td><td>nvarchar</td></tr>
+<tr><td><code>Nakak_naOrjDovCinsi</code></td><td>Orijinal döviz cinsi</td><td>tinyint</td></tr>
+<tr><td><code>Nakak_proje</code></td><td>Proje</td><td>nvarchar</td></tr>
+<tr><td><code>Nakak_srmmrk</code></td><td>Sorumluluk merkezi kodu</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Nakak_proje</code></td><td><a href="PROJELER.html"><code>PROJELER</code></a></td><td>pro_kodu = Nakak_proje</td></tr>
+<tr><td><code>Nakak_srmmrk</code></td><td><a href="SORUMLULUK_MERKEZLERI.html"><code>SORUMLULUK_MERKEZLERI</code></a></td><td>som_kod = Nakak_srmmrk</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/15-diger-tablolar.md#nakit_akis_tablosu">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/NAKIT_AKIS_TABLOSU.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

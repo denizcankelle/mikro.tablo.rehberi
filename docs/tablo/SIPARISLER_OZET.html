@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SIPARISLER_OZET tablosu: Siparişlerin döneme göre özet toplamları | Mikro ERP</title>
+<meta name="description" content="Mikro ERP SIPARISLER_OZET tablosu: Siparişlerin döneme göre özet toplamları. 16 alanın Türkçe açıklaması ve tipi: so_firmano, so_subeno, so_Tipi, so_Kodu.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/SIPARISLER_OZET.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/SIPARISLER_OZET.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/SIPARISLER_OZET.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SIPARISLER_OZET", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/SIPARISLER_OZET.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m14">Diğer Tablolar</a></nav>
+<h1><code>SIPARISLER_OZET</code> tablosu</h1>
+<p>Siparişlerin döneme göre özet toplamları. Mikro ERP veritabanında, Diğer Tablolar modülünde yer alır.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>so_firmano</code></td><td>Firma numarası</td><td>int</td></tr>
+<tr><td><code>so_subeno</code></td><td>Şube numarası</td><td>int</td></tr>
+<tr><td><code>so_Tipi</code></td><td>Tip</td><td>tinyint</td></tr>
+<tr><td><code>so_Kodu</code></td><td>Kod</td><td>nvarchar</td></tr>
+<tr><td><code>so_SrmMerkezi</code></td><td>Sorumluluk merkezi kodu</td><td>nvarchar</td></tr>
+<tr><td><code>so_ProjeKodu</code></td><td>Proje kodu</td><td>nvarchar</td></tr>
+<tr><td><code>so_Depo</code></td><td>Depo numarası</td><td>int</td></tr>
+<tr><td><code>so_MaliYil</code></td><td>Mali yıl</td><td>int</td></tr>
+<tr><td><code>so_Donem</code></td><td>Dönem</td><td>tinyint</td></tr>
+<tr><td><code>so_HareketCins</code></td><td>Hareketin cinsi</td><td>tinyint</td></tr>
+<tr><td><code>so_TalepMiktar</code></td><td>Talep edilen miktar</td><td>float</td></tr>
+<tr><td><code>so_TalepKarsilanan</code></td><td>Karşılanan talep miktarı</td><td>float</td></tr>
+<tr><td><code>so_TalepKapanan</code></td><td>Kapatılan talep miktarı</td><td>float</td></tr>
+<tr><td><code>so_TeminMiktar</code></td><td>Temin edilecek miktar</td><td>float</td></tr>
+<tr><td><code>so_TeminKarsilanan</code></td><td>Karşılanan temin miktarı</td><td>float</td></tr>
+<tr><td><code>so_TeminKapanan</code></td><td>Kapatılan temin miktarı</td><td>float</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>so_firmano</code></td><td><a href="FIRMALAR.html"><code>FIRMALAR</code></a></td><td>fir_sirano = so_firmano</td></tr>
+<tr><td><code>so_SrmMerkezi</code></td><td><a href="SORUMLULUK_MERKEZLERI.html"><code>SORUMLULUK_MERKEZLERI</code></a></td><td>som_kod = so_SrmMerkezi</td></tr>
+<tr><td><code>so_ProjeKodu</code></td><td><a href="PROJELER.html"><code>PROJELER</code></a></td><td>pro_kodu = so_ProjeKodu</td></tr>
+<tr><td><code>so_Depo</code></td><td><a href="DEPOLAR.html"><code>DEPOLAR</code></a></td><td>dep_no = so_Depo</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/15-diger-tablolar.md#siparisler_ozet">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/SIPARISLER_OZET.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

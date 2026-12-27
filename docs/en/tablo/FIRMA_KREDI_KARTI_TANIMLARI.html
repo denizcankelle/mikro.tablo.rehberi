@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FIRMA_KREDI_KARTI_TANIMLARI table: The company&#x27;s own credit cards | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table FIRMA_KREDI_KARTI_TANIMLARI: The company&#x27;s own credit cards. Descriptions and types of its 19 fields: fkk_Guid, fkk_firma_no, fkk_kod.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/FIRMA_KREDI_KARTI_TANIMLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/FIRMA_KREDI_KARTI_TANIMLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/FIRMA_KREDI_KARTI_TANIMLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FIRMA_KREDI_KARTI_TANIMLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/FIRMA_KREDI_KARTI_TANIMLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m14">Other Tables</a></nav>
+<h1><code>FIRMA_KREDI_KARTI_TANIMLARI</code> table</h1>
+<p>The company&#x27;s own credit cards. Part of the Other Tables module in the Mikro ERP database.</p>
+<p>Primary key: <code>fkk_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>fkk_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>fkk_firma_no</code></td><td>Company number</td><td>int</td></tr>
+<tr><td><code>fkk_kod</code></td><td>Code</td><td>nvarchar</td></tr>
+<tr><td><code>fkk_isim</code></td><td>Name</td><td>nvarchar</td></tr>
+<tr><td><code>fkk_kartno</code></td><td>Card number</td><td>nvarchar</td></tr>
+<tr><td><code>fkk_tip</code></td><td>Type</td><td>tinyint</td></tr>
+<tr><td><code>fkk_cins</code></td><td>Type</td><td>tinyint</td></tr>
+<tr><td><code>fkk_bagli_asil_kart_kodu</code></td><td>Linked main card code</td><td>nvarchar</td></tr>
+<tr><td><code>fkk_bagli_banka_kodu</code></td><td>Linked bank code</td><td>nvarchar</td></tr>
+<tr><td><code>fkk_bagli_cari_pers_kodu</code></td><td>Linked account employee code</td><td>nvarchar</td></tr>
+<tr><td><code>fkk_sonkullanim_tarihi</code></td><td>Last usage date</td><td>datetime</td></tr>
+<tr><td><code>fkk_hesap_kesim_gunu</code></td><td>Statement day</td><td>smallint</td></tr>
+<tr><td><code>fkk_doviz_cinsi</code></td><td>Currency</td><td>tinyint</td></tr>
+<tr><td><code>fkk_harcama_limiti</code></td><td>Spending limit</td><td>float</td></tr>
+<tr><td><code>fkk_nakit_limiti</code></td><td>Cash limit</td><td>float</td></tr>
+<tr><td><code>fkk_donem_ici_muh_kod</code></td><td>Ledger code of the spending in the period</td><td>nvarchar</td></tr>
+<tr><td><code>fkk_gerceklesmis_donem_muh_kod</code></td><td>Actual period ledger code</td><td>nvarchar</td></tr>
+<tr><td><code>fkk_bagli_kredi_kart_kod</code></td><td>Linked credit card code</td><td>nvarchar</td></tr>
+<tr><td><code>fkk_durumu</code></td><td>Status</td><td>tinyint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>fkk_firma_no</code></td><td><a href="FIRMALAR.html"><code>FIRMALAR</code></a></td><td>fir_sirano = fkk_firma_no</td></tr>
+<tr><td><code>fkk_bagli_banka_kodu</code></td><td><a href="BANKALAR.html"><code>BANKALAR</code></a></td><td>ban_kod = fkk_bagli_banka_kodu</td></tr>
+<tr><td><code>fkk_bagli_cari_pers_kodu</code></td><td><a href="CARI_PERSONEL_TANIMLARI.html"><code>CARI_PERSONEL_TANIMLARI</code></a></td><td>cari_per_kod = fkk_bagli_cari_pers_kodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/15-diger-tablolar.md#firma_kredi_karti_tanimlari">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/FIRMA_KREDI_KARTI_TANIMLARI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

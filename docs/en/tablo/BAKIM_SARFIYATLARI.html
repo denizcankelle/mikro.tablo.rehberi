@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BAKIM_SARFIYATLARI table: Materials and labor used in maintenance | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table BAKIM_SARFIYATLARI: Materials and labor used in maintenance. Descriptions and types of its 16 fields: bsrf_Guid, bsrf_firmano, bsrf_subeno.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/BAKIM_SARFIYATLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/BAKIM_SARFIYATLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/BAKIM_SARFIYATLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "BAKIM_SARFIYATLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/BAKIM_SARFIYATLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m14">Other Tables</a></nav>
+<h1><code>BAKIM_SARFIYATLARI</code> table</h1>
+<p>Materials and labor used in maintenance. Part of the Other Tables module in the Mikro ERP database.</p>
+<p>Primary key: <code>bsrf_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>bsrf_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>bsrf_firmano</code></td><td>Company number</td><td>int</td></tr>
+<tr><td><code>bsrf_subeno</code></td><td>Branch number</td><td>int</td></tr>
+<tr><td><code>bsrf_evraktarihi</code></td><td>Document date</td><td>datetime</td></tr>
+<tr><td><code>bsrf_evrakseri</code></td><td>Document series</td><td>nvarchar</td></tr>
+<tr><td><code>bsrf_evraksira</code></td><td>Document sequence number</td><td>int</td></tr>
+<tr><td><code>bsrf_evraksatir</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>bsrf_belgeno</code></td><td>Document number</td><td>nvarchar</td></tr>
+<tr><td><code>bsrf_belge_tarih</code></td><td>Document date</td><td>datetime</td></tr>
+<tr><td><code>bsrf_isemri</code></td><td>Work order code</td><td>nvarchar</td></tr>
+<tr><td><code>bsrf_StokKodu</code></td><td>Stock code</td><td>nvarchar</td></tr>
+<tr><td><code>bsrf_Miktar</code></td><td>Quantity</td><td>float</td></tr>
+<tr><td><code>bsrf_birim_pntr</code></td><td>Unit index</td><td>tinyint</td></tr>
+<tr><td><code>bsrf_aciklama</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>bsrf_proje</code></td><td>Project</td><td>nvarchar</td></tr>
+<tr><td><code>bsrf_srmmrkkodu</code></td><td>Responsibility center code</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>bsrf_firmano</code></td><td><a href="FIRMALAR.html"><code>FIRMALAR</code></a></td><td>fir_sirano = bsrf_firmano</td></tr>
+<tr><td><code>bsrf_isemri</code></td><td><a href="ISEMIRLERI.html"><code>ISEMIRLERI</code></a></td><td>is_Kod = bsrf_isemri</td></tr>
+<tr><td><code>bsrf_StokKodu</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = bsrf_StokKodu</td></tr>
+<tr><td><code>bsrf_proje</code></td><td><a href="PROJELER.html"><code>PROJELER</code></a></td><td>pro_kodu = bsrf_proje</td></tr>
+<tr><td><code>bsrf_srmmrkkodu</code></td><td><a href="SORUMLULUK_MERKEZLERI.html"><code>SORUMLULUK_MERKEZLERI</code></a></td><td>som_kod = bsrf_srmmrkkodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/15-diger-tablolar.md#bakim_sarfiyatlari">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/BAKIM_SARFIYATLARI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>YATIRIM_TESVIK_DETAYLARI tablosu: Yatırım teşvik belgesi ayrıntıları | Mikro ERP</title>
+<meta name="description" content="Mikro ERP YATIRIM_TESVIK_DETAYLARI tablosu: Yatırım teşvik belgesi ayrıntıları. 15 alanın Türkçe açıklaması ve tipi: YTD_Guid, YTD_YTKodu, YTD_SatirNo.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/YATIRIM_TESVIK_DETAYLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/YATIRIM_TESVIK_DETAYLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/YATIRIM_TESVIK_DETAYLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "YATIRIM_TESVIK_DETAYLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/YATIRIM_TESVIK_DETAYLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m18">Muhasebe, Vergi ve UFRS Ek Tabloları</a></nav>
+<h1><code>YATIRIM_TESVIK_DETAYLARI</code> tablosu</h1>
+<p>Yatırım teşvik belgesi ayrıntıları. Mikro ERP veritabanında, Muhasebe, Vergi ve UFRS Ek Tabloları modülünde yer alır.</p>
+<p>Birincil anahtar: <code>YTD_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>YTD_Guid</code></td><td>Kaydın anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>YTD_YTKodu</code></td><td>Yatırım teşvik belgesi kodu</td><td>nvarchar</td></tr>
+<tr><td><code>YTD_SatirNo</code></td><td>Satır numarası</td><td>int</td></tr>
+<tr><td><code>YTD_Cinsi</code></td><td>Cins</td><td>tinyint</td></tr>
+<tr><td><code>YTD_CinsKodu</code></td><td>Cins kodu</td><td>nvarchar</td></tr>
+<tr><td><code>YTD_TeminCinsi</code></td><td>Temin cinsi</td><td>tinyint</td></tr>
+<tr><td><code>YTD_Miktar</code></td><td>Miktar</td><td>float</td></tr>
+<tr><td><code>YTD_Tutari</code></td><td>Tutar</td><td>float</td></tr>
+<tr><td><code>YTD_KDVTutari</code></td><td>KDV tutarı</td><td>float</td></tr>
+<tr><td><code>YTD_KDVIstKap_fl</code></td><td>KDV istisnası kapsamındaysa 1</td><td>bit</td></tr>
+<tr><td><code>YTD_MenseDoviz</code></td><td>Menşe dövizi</td><td>tinyint</td></tr>
+<tr><td><code>YTD_MenseKuru</code></td><td>Menşe kuru</td><td>float</td></tr>
+<tr><td><code>YTD_FobKuru</code></td><td>FOB dövizinin kuru</td><td>float</td></tr>
+<tr><td><code>YTD_muhkodartikeli</code></td><td>Muhasebe kodu artikeli</td><td>nvarchar</td></tr>
+<tr><td><code>YTD_faturalasmismiktar</code></td><td>Faturalaşmış miktar</td><td>float</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>YTD_YTKodu</code></td><td><a href="YATIRIM_TESVIKLERI.html"><code>YATIRIM_TESVIKLERI</code></a></td><td>YTTS_kodu = YTD_YTKodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/19-muhasebe-vergi-ve-ufrs-ek.md#yatirim_tesvik_detaylari">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/YATIRIM_TESVIK_DETAYLARI.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

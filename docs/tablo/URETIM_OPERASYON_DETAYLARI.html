@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>URETIM_OPERASYON_DETAYLARI tablosu: Üretim operasyonlarının ayrıntıları | Mikro ERP</title>
+<meta name="description" content="Mikro ERP URETIM_OPERASYON_DETAYLARI tablosu: Üretim operasyonlarının ayrıntıları. 15 alanın Türkçe açıklaması ve tipi: Opd_Guid, Opd_OpKodu, Opd_SatirNo.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/URETIM_OPERASYON_DETAYLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/URETIM_OPERASYON_DETAYLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/URETIM_OPERASYON_DETAYLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "URETIM_OPERASYON_DETAYLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/URETIM_OPERASYON_DETAYLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m17">Üretim, Bakım ve Servis Ek Tabloları</a></nav>
+<h1><code>URETIM_OPERASYON_DETAYLARI</code> tablosu</h1>
+<p>Üretim operasyonlarının ayrıntıları. Mikro ERP veritabanında, Üretim, Bakım ve Servis Ek Tabloları modülünde yer alır.</p>
+<p>Birincil anahtar: <code>Opd_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>Opd_Guid</code></td><td>Kaydın anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>Opd_OpKodu</code></td><td>Operasyon kodu</td><td>nvarchar</td></tr>
+<tr><td><code>Opd_SatirNo</code></td><td>Satır numarası</td><td>int</td></tr>
+<tr><td><code>Opd_Oncelik</code></td><td>Öncelik</td><td>tinyint</td></tr>
+<tr><td><code>Opd_Asgari_Miktar</code></td><td>En az miktar</td><td>float</td></tr>
+<tr><td><code>Opd_Azami_Miktar</code></td><td>En çok miktar</td><td>float</td></tr>
+<tr><td><code>Opd_ismerkezi_tipi</code></td><td>İş merkezi tipi</td><td>tinyint</td></tr>
+<tr><td><code>Opd_IsmerkeziorGrupKod</code></td><td>İş merkezi veya iş merkezi grubu kodu</td><td>nvarchar</td></tr>
+<tr><td><code>Opd_SabitHazirlikSuresi</code></td><td>Sabit hazırlık süresi</td><td>int</td></tr>
+<tr><td><code>Opd_OperasyonSuresi</code></td><td>Operasyon süresi</td><td>int</td></tr>
+<tr><td><code>Opd_UretimMiktari</code></td><td>Üretim miktarı</td><td>float</td></tr>
+<tr><td><code>Opd_SabitOperasyonSuresi</code></td><td>Sabit operasyon süresi</td><td>int</td></tr>
+<tr><td><code>Opd_KalipKodu</code></td><td>Kalıp kodu</td><td>nvarchar</td></tr>
+<tr><td><code>Opd_HazirlikElemanIhtiyaci</code></td><td>Hazırlıkta gereken eleman sayısı</td><td>float</td></tr>
+<tr><td><code>Opd_OperasyonElemanIhtiyaci</code></td><td>Operasyonda gereken eleman sayısı</td><td>float</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>Opd_OpKodu</code></td><td><a href="URETIM_OPERASYONLARI.html"><code>URETIM_OPERASYONLARI</code></a></td><td>Op_Kodu = Opd_OpKodu</td></tr>
+<tr><td><code>Opd_KalipKodu</code></td><td><a href="KALIP_APARAT_TANIMLARI.html"><code>KALIP_APARAT_TANIMLARI</code></a></td><td>klp_kodu = Opd_KalipKodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/18-uretim-bakim-ve-servis-ek.md#uretim_operasyon_detaylari">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/URETIM_OPERASYON_DETAYLARI.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

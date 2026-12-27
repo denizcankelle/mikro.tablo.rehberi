@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>E_DEFTER_HAREKETLERI table: E-ledger submission records | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table E_DEFTER_HAREKETLERI: E-ledger submission records. Descriptions and types of its 37 fields: edefter_Guid, edefter_firmano, edefter_maliyil.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/E_DEFTER_HAREKETLERI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/E_DEFTER_HAREKETLERI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/E_DEFTER_HAREKETLERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "E_DEFTER_HAREKETLERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/E_DEFTER_HAREKETLERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m14">Other Tables</a></nav>
+<h1><code>E_DEFTER_HAREKETLERI</code> table</h1>
+<p>E-ledger submission records. Part of the Other Tables module in the Mikro ERP database.</p>
+<p>Primary key: <code>edefter_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>edefter_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>edefter_firmano</code></td><td>Company number</td><td>int</td></tr>
+<tr><td><code>edefter_maliyil</code></td><td>Fiscal year</td><td>int</td></tr>
+<tr><td><code>edefter_malidonem</code></td><td>Fiscal period</td><td>int</td></tr>
+<tr><td><code>edefter_donemsirano</code></td><td>Period sequence number</td><td>int</td></tr>
+<tr><td><code>edefter_maliyilsirano</code></td><td>Fiscal year sequence number</td><td>int</td></tr>
+<tr><td><code>edefter_dosyalamaperiyodu</code></td><td>Filing period</td><td>tinyint</td></tr>
+<tr><td><code>edefter_aktifgrup</code></td><td>Active group</td><td>tinyint</td></tr>
+<tr><td><code>edefter_aciklama</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>edefter_zamandamgasifl</code></td><td>1 if there is a time stamp</td><td>bit</td></tr>
+<tr><td><code>edefter_ilktarih</code></td><td>First date</td><td>datetime</td></tr>
+<tr><td><code>edefter_sontarih</code></td><td>Last date</td><td>datetime</td></tr>
+<tr><td><code>edefter_ilkyevmiye</code></td><td>First journal number</td><td>int</td></tr>
+<tr><td><code>edefter_sonyevmiye</code></td><td>Last journal number</td><td>int</td></tr>
+<tr><td><code>edefter_dosyaboyutu</code></td><td>File size</td><td>float</td></tr>
+<tr><td><code>edefter_olusturuldu</code></td><td>1 once the file has been created</td><td>bit</td></tr>
+<tr><td><code>edefter_onayliberatalindi</code></td><td>1 once the approved certificate has been received</td><td>bit</td></tr>
+<tr><td><code>edefter_olusturulsun</code></td><td>1 if it is to be created</td><td>tinyint</td></tr>
+<tr><td><code>edefter_ilkmuteselsilno</code></td><td>First consecutive number</td><td>int</td></tr>
+<tr><td><code>edefter_sonmuteselsilno</code></td><td>Last consecutive number</td><td>int</td></tr>
+<tr><td><code>edefter_sube_adi</code></td><td>Branch name</td><td>nvarchar</td></tr>
+<tr><td><code>edefter_sube_no</code></td><td>Branch number</td><td>int</td></tr>
+<tr><td><code>edefter_doviz_tipi</code></td><td>Currency</td><td>tinyint</td></tr>
+<tr><td><code>edefter_gib_yev_durum_kod</code></td><td>Tax office status code of the journal</td><td>nvarchar</td></tr>
+<tr><td><code>edefter_gib_yev_durum_aciklama</code></td><td>Tax office status description of the journal</td><td>nvarchar</td></tr>
+<tr><td><code>edefter_gib_keb_durum_kod</code></td><td>Tax office status code of the general ledger</td><td>nvarchar</td></tr>
+<tr><td><code>edefter_gib_keb_durum_aciklama</code></td><td>Tax office status description of the general ledger</td><td>nvarchar</td></tr>
+<tr><td><code>edefter_borc_toplam</code></td><td>Debit total</td><td>float</td></tr>
+<tr><td><code>edefter_alacak_toplam</code></td><td>Credit total</td><td>float</td></tr>
+<tr><td><code>edefter_yevmiye_hash</code></td><td>Journal hash</td><td>nvarchar</td></tr>
+<tr><td><code>edefter_yevmiye_zip_hash</code></td><td>Hash of the compressed journal</td><td>nvarchar</td></tr>
+<tr><td><code>edefter_yevmiye_berat_hash</code></td><td>Journal certificate hash</td><td>nvarchar</td></tr>
+<tr><td><code>edefter_kebir_hash</code></td><td>General ledger hash</td><td>nvarchar</td></tr>
+<tr><td><code>edefter_kebir_zip_hash</code></td><td>Hash of the compressed general ledger</td><td>nvarchar</td></tr>
+<tr><td><code>edefter_kebir_berat_hash</code></td><td>General ledger certificate hash</td><td>nvarchar</td></tr>
+<tr><td><code>edefter_yevmiye_berat_uid</code></td><td>Key of the journal certificate</td><td>uniqueidentifier</td></tr>
+<tr><td><code>edefter_kebir_berat_uid</code></td><td>Key of the general ledger certificate</td><td>uniqueidentifier</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>edefter_firmano</code></td><td><a href="FIRMALAR.html"><code>FIRMALAR</code></a></td><td>fir_sirano = edefter_firmano</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/15-diger-tablolar.md#e_defter_hareketleri">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/E_DEFTER_HAREKETLERI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

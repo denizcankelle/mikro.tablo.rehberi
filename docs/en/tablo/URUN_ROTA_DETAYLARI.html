@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>URUN_ROTA_DETAYLARI table: Detail lines of the product routing | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table URUN_ROTA_DETAYLARI: Detail lines of the product routing. Descriptions and types of its 24 fields: urd_Guid, urd_BagliRota_uid.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/URUN_ROTA_DETAYLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/URUN_ROTA_DETAYLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/URUN_ROTA_DETAYLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "URUN_ROTA_DETAYLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/URUN_ROTA_DETAYLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m14">Other Tables</a></nav>
+<h1><code>URUN_ROTA_DETAYLARI</code> table</h1>
+<p>Detail lines of the product routing. Part of the Other Tables module in the Mikro ERP database.</p>
+<p>Primary key: <code>urd_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>urd_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>urd_BagliRota_uid</code></td><td>Key of the linked routing</td><td>uniqueidentifier</td></tr>
+<tr><td><code>urd_DetaySatirNo</code></td><td>Detail line number</td><td>int</td></tr>
+<tr><td><code>urd_KriterDegeri1</code></td><td>Criterion value 1</td><td>tinyint</td></tr>
+<tr><td><code>urd_KriterDegeri2</code></td><td>Criterion value 2</td><td>tinyint</td></tr>
+<tr><td><code>urd_KriterDegeri3</code></td><td>Criterion value 3</td><td>tinyint</td></tr>
+<tr><td><code>urd_MaxDeger1</code></td><td>Maximum value 1</td><td>float</td></tr>
+<tr><td><code>urd_MaxDeger2</code></td><td>Maximum value 2</td><td>float</td></tr>
+<tr><td><code>urd_MaxDeger3</code></td><td>Maximum value 3</td><td>float</td></tr>
+<tr><td><code>urd_MinDeger1</code></td><td>Minimum value 1</td><td>float</td></tr>
+<tr><td><code>urd_MinDeger2</code></td><td>Minimum value 2</td><td>float</td></tr>
+<tr><td><code>urd_MinDeger3</code></td><td>Minimum value 3</td><td>float</td></tr>
+<tr><td><code>urd_ismerkezi_tipi</code></td><td>Work center type</td><td>tinyint</td></tr>
+<tr><td><code>urd_IsmerkeziveyaGrupKod</code></td><td>Code of the work center or work center group</td><td>nvarchar</td></tr>
+<tr><td><code>urd_SabitHazirlikSuresi</code></td><td>Fixed setup time</td><td>int</td></tr>
+<tr><td><code>urd_DegiskenOperasyonSuresi</code></td><td>Variable time per unit</td><td>int</td></tr>
+<tr><td><code>urd_UretimMiktari</code></td><td>Production quantity</td><td>float</td></tr>
+<tr><td><code>urd_SabitOperasyonSuresi</code></td><td>Fixed operation duration</td><td>int</td></tr>
+<tr><td><code>urd_CikisPartiMiktari</code></td><td>Exit lot quantity</td><td>float</td></tr>
+<tr><td><code>urd_HazirlikElemanIhtiyaci</code></td><td>Workers needed for setup</td><td>float</td></tr>
+<tr><td><code>urd_OperasyonElemanIhtiyaci</code></td><td>Workers needed for the operation</td><td>float</td></tr>
+<tr><td><code>urd_Aciklama</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>urd_CalisanSayisi</code></td><td>Worker count</td><td>smallint</td></tr>
+<tr><td><code>urd_KalipKodu</code></td><td>Mould code</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>urd_BagliRota_uid</code></td><td><a href="URUN_ROTALARI.html"><code>URUN_ROTALARI</code></a></td><td>URt_Guid = urd_BagliRota_uid</td></tr>
+<tr><td><code>urd_KalipKodu</code></td><td><a href="KALIP_APARAT_TANIMLARI.html"><code>KALIP_APARAT_TANIMLARI</code></a></td><td>klp_kodu = urd_KalipKodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/15-diger-tablolar.md#urun_rota_detaylari">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/URUN_ROTA_DETAYLARI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

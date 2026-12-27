@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PROGRAM_LOGLARI table: Program log records | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table PROGRAM_LOGLARI: Program log records. Descriptions and types of its 9 fields: log_Guid, log_type, log_firmano, log_subeno, log_tarihi.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/PROGRAM_LOGLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/PROGRAM_LOGLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/PROGRAM_LOGLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PROGRAM_LOGLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/PROGRAM_LOGLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m19">Additional Sales, Inventory and System Tables</a></nav>
+<h1><code>PROGRAM_LOGLARI</code> table</h1>
+<p>Program log records. Part of the Additional Sales, Inventory and System Tables module in the Mikro ERP database.</p>
+<p>Primary key: <code>log_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>log_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>log_type</code></td><td>Type</td><td>tinyint</td></tr>
+<tr><td><code>log_firmano</code></td><td>Company number</td><td>int</td></tr>
+<tr><td><code>log_subeno</code></td><td>Branch number</td><td>int</td></tr>
+<tr><td><code>log_tarihi</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>log_user</code></td><td>User number</td><td>int</td></tr>
+<tr><td><code>log_prgno</code></td><td>Program number</td><td>smallint</td></tr>
+<tr><td><code>log_menuno</code></td><td>Menu number</td><td>int</td></tr>
+<tr><td><code>log_aciklama</code></td><td>Description</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>log_firmano</code></td><td><a href="FIRMALAR.html"><code>FIRMALAR</code></a></td><td>fir_sirano = log_firmano</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/20-satis-stok-ve-sistem-ek.md#program_loglari">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PROGRAM_LOGLARI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

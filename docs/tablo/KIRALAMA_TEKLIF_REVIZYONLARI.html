@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KIRALAMA_TEKLIF_REVIZYONLARI tablosu: Kiralama tekliflerinin revizyonları | Mikro ERP</title>
+<meta name="description" content="Mikro ERP KIRALAMA_TEKLIF_REVIZYONLARI tablosu: Kiralama tekliflerinin revizyonları. 20 alanın Türkçe açıklaması ve tipi: ktrv_Guid, ktrv_firmano.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/KIRALAMA_TEKLIF_REVIZYONLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/KIRALAMA_TEKLIF_REVIZYONLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/KIRALAMA_TEKLIF_REVIZYONLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "KIRALAMA_TEKLIF_REVIZYONLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/KIRALAMA_TEKLIF_REVIZYONLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m16">Kira, AVM ve Akaryakıt İstasyonu</a></nav>
+<h1><code>KIRALAMA_TEKLIF_REVIZYONLARI</code> tablosu</h1>
+<p>Kiralama tekliflerinin revizyonları. Mikro ERP veritabanında, Kira, AVM ve Akaryakıt İstasyonu modülünde yer alır.</p>
+<p>Birincil anahtar: <code>ktrv_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ktrv_Guid</code></td><td>Kaydın anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>ktrv_firmano</code></td><td>Firma numarası</td><td>int</td></tr>
+<tr><td><code>ktrv_subeno</code></td><td>Şube numarası</td><td>int</td></tr>
+<tr><td><code>ktrv_tarihi</code></td><td>Tarih</td><td>datetime</td></tr>
+<tr><td><code>ktrv_evrakno_seri</code></td><td>Evrak serisi</td><td>nvarchar</td></tr>
+<tr><td><code>ktrv_evrakno_sira</code></td><td>Evrak sıra numarası</td><td>int</td></tr>
+<tr><td><code>ktrv_revizyonno</code></td><td>Revizyon numarası</td><td>int</td></tr>
+<tr><td><code>ktrv_satirno</code></td><td>Satır numarası</td><td>int</td></tr>
+<tr><td><code>ktrv_hareket_tipi</code></td><td>Hareket tipi</td><td>tinyint</td></tr>
+<tr><td><code>ktrv_hareket_kodu</code></td><td>Hareket kodu</td><td>nvarchar</td></tr>
+<tr><td><code>ktrv_seri_no</code></td><td>Seri numarası</td><td>nvarchar</td></tr>
+<tr><td><code>ktrv_kiralama_suresi</code></td><td>Kiralama süresi</td><td>int</td></tr>
+<tr><td><code>ktrv_miktari</code></td><td>Miktar</td><td>int</td></tr>
+<tr><td><code>ktrv_gunluk_liste_fiyati</code></td><td>Günlük liste fiyatı</td><td>float</td></tr>
+<tr><td><code>ktrv_haftalik_liste_fiyati</code></td><td>Haftalık liste fiyatı</td><td>float</td></tr>
+<tr><td><code>ktrv_aylik_liste_fiyati</code></td><td>Aylık liste fiyatı</td><td>float</td></tr>
+<tr><td><code>ktrv_isktutari</code></td><td>İskonto tutarı</td><td>float</td></tr>
+<tr><td><code>ktrv_tutar</code></td><td>Tutar</td><td>float</td></tr>
+<tr><td><code>ktrv_satir_aciklama</code></td><td>Satır açıklaması</td><td>nvarchar</td></tr>
+<tr><td><code>ktrv_ktlp_uid</code></td><td>Kiralama talebinin anahtarı</td><td>uniqueidentifier</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>ktrv_firmano</code></td><td><a href="FIRMALAR.html"><code>FIRMALAR</code></a></td><td>fir_sirano = ktrv_firmano</td></tr>
+<tr><td><code>ktrv_ktlp_uid</code></td><td><a href="KIRALAMA_TALEP_HAREKETLERI.html"><code>KIRALAMA_TALEP_HAREKETLERI</code></a></td><td>ktlp_Guid = ktrv_ktlp_uid</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/17-kira-avm-ve-istasyon.md#kiralama_teklif_revizyonlari">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/KIRALAMA_TEKLIF_REVIZYONLARI.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

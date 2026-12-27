@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ISEMRI_STOK_TUKETIMLERI table: Items consumed by work orders | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table ISEMRI_STOK_TUKETIMLERI: Items consumed by work orders. Descriptions and types of its 14 fields: tkt_Guid, tkt_isemri, tkt_satirno.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/ISEMRI_STOK_TUKETIMLERI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/ISEMRI_STOK_TUKETIMLERI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/ISEMRI_STOK_TUKETIMLERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ISEMRI_STOK_TUKETIMLERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/ISEMRI_STOK_TUKETIMLERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m14">Other Tables</a></nav>
+<h1><code>ISEMRI_STOK_TUKETIMLERI</code> table</h1>
+<p>Items consumed by work orders. Part of the Other Tables module in the Mikro ERP database.</p>
+<p>Primary key: <code>tkt_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>tkt_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>tkt_isemri</code></td><td>Work order code</td><td>nvarchar</td></tr>
+<tr><td><code>tkt_satirno</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>tkt_stokkodu</code></td><td>Stock code</td><td>nvarchar</td></tr>
+<tr><td><code>tkt_fasoncukodu</code></td><td>Subcontractor code</td><td>nvarchar</td></tr>
+<tr><td><code>tkt_IsmerkeziKodu</code></td><td>Work center code</td><td>nvarchar</td></tr>
+<tr><td><code>tkt_miktari</code></td><td>Quantity</td><td>float</td></tr>
+<tr><td><code>tkt_DegerAna</code></td><td>Value, main currency</td><td>float</td></tr>
+<tr><td><code>tkt_DegerAlt</code></td><td>Value, alternative currency</td><td>float</td></tr>
+<tr><td><code>tkt_DegerOrj</code></td><td>Value, original currency</td><td>float</td></tr>
+<tr><td><code>tkt_UretimStokKodu</code></td><td>Production item code</td><td>nvarchar</td></tr>
+<tr><td><code>tkt_UretimMiktari</code></td><td>Production quantity</td><td>float</td></tr>
+<tr><td><code>tkt_birimpntr</code></td><td>Unit index</td><td>tinyint</td></tr>
+<tr><td><code>tkt_Uretimbirimpntr</code></td><td>Index of the production unit</td><td>tinyint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>tkt_isemri</code></td><td><a href="ISEMIRLERI.html"><code>ISEMIRLERI</code></a></td><td>is_Kod = tkt_isemri</td></tr>
+<tr><td><code>tkt_stokkodu</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = tkt_stokkodu</td></tr>
+<tr><td><code>tkt_fasoncukodu</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = tkt_fasoncukodu</td></tr>
+<tr><td><code>tkt_IsmerkeziKodu</code></td><td><a href="IS_MERKEZLERI.html"><code>IS_MERKEZLERI</code></a></td><td>IsM_Kodu = tkt_IsmerkeziKodu</td></tr>
+<tr><td><code>tkt_UretimStokKodu</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = tkt_UretimStokKodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/15-diger-tablolar.md#isemri_stok_tuketimleri">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/ISEMRI_STOK_TUKETIMLERI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

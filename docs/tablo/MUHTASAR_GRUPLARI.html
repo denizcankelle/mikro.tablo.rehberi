@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MUHTASAR_GRUPLARI tablosu: Muhtasar beyanname grupları | Mikro ERP</title>
+<meta name="description" content="Mikro ERP MUHTASAR_GRUPLARI tablosu: Muhtasar beyanname grupları. 19 alanın Türkçe açıklaması ve tipi: mg_Guid, mg_kodu, mg_aciklama, mg_isletme_fl.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/MUHTASAR_GRUPLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/MUHTASAR_GRUPLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/MUHTASAR_GRUPLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "MUHTASAR_GRUPLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/MUHTASAR_GRUPLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m18">Muhasebe, Vergi ve UFRS Ek Tabloları</a></nav>
+<h1><code>MUHTASAR_GRUPLARI</code> tablosu</h1>
+<p>Muhtasar beyanname grupları. Mikro ERP veritabanında, Muhasebe, Vergi ve UFRS Ek Tabloları modülünde yer alır.</p>
+<p>Birincil anahtar: <code>mg_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>mg_Guid</code></td><td>Kaydın anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>mg_kodu</code></td><td>Kod</td><td>nvarchar</td></tr>
+<tr><td><code>mg_aciklama</code></td><td>Açıklama</td><td>nvarchar</td></tr>
+<tr><td><code>mg_isletme_fl</code></td><td>İşletme defterinde kullanılıyorsa 1</td><td>bit</td></tr>
+<tr><td><code>mg_uygulamasekli</code></td><td>Uygulama şekli</td><td>tinyint</td></tr>
+<tr><td><code>mg_vergidairesi</code></td><td>Vergi dairesi</td><td>nvarchar</td></tr>
+<tr><td><code>mg_Muh_gv_tesvik</code></td><td>Gelir vergisi teşviki</td><td>tinyint</td></tr>
+<tr><td><code>mg_MuhTurKodu1</code></td><td>1. vergi türünün kodu (1-40 arası numaralı alanlar)</td><td>int</td></tr>
+<tr><td><code>mg_MuhKodlari1</code></td><td>1. vergi türünün muhasebe kodu (1-40 arası numaralı alanlar)</td><td>nvarchar</td></tr>
+<tr><td><code>mg_MuhOranlari1</code></td><td>1. vergi türünün oranı (1-40 arası numaralı alanlar)</td><td>float</td></tr>
+<tr><td><code>mg_EvrakOku</code></td><td>Evraklar okunacaksa 1</td><td>bit</td></tr>
+<tr><td><code>mg_TahsilatMuhKodlari1</code></td><td>1. tahsilat muhasebe kodu</td><td>nvarchar</td></tr>
+<tr><td><code>mg_TahsilatMuhKodlari2</code></td><td>2. tahsilat muhasebe kodu</td><td>nvarchar</td></tr>
+<tr><td><code>mg_TahsilatMuhKodlari3</code></td><td>3. tahsilat muhasebe kodu</td><td>nvarchar</td></tr>
+<tr><td><code>mg_TahsilatMuhKodlari4</code></td><td>4. tahsilat muhasebe kodu</td><td>nvarchar</td></tr>
+<tr><td><code>mg_TahsilatMuhKodlari5</code></td><td>5. tahsilat muhasebe kodu</td><td>nvarchar</td></tr>
+<tr><td><code>mg_faaliyettipi</code></td><td>Faaliyet tipi</td><td>tinyint</td></tr>
+<tr><td><code>mg_yurticihasilat</code></td><td>Yurt içi hasılat</td><td>float</td></tr>
+<tr><td><code>mg_yurtdisihasilat</code></td><td>Yurt dışı hasılat</td><td>float</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="KIRA_TANIMLARI.html"><code>KIRA_TANIMLARI</code></a></p>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/19-muhasebe-vergi-ve-ufrs-ek.md#muhtasar_gruplari">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/MUHTASAR_GRUPLARI.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

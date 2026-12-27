@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ISTASYON_SAYAC_HAREKET_DETAYLARI table: Details of meter readings | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table ISTASYON_SAYAC_HAREKET_DETAYLARI: Details of meter readings. Descriptions and types of its 33 fields: shdt_Guid, shdt_firma_no, shdt_sube_no.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/ISTASYON_SAYAC_HAREKET_DETAYLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/ISTASYON_SAYAC_HAREKET_DETAYLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/ISTASYON_SAYAC_HAREKET_DETAYLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ISTASYON_SAYAC_HAREKET_DETAYLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/ISTASYON_SAYAC_HAREKET_DETAYLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m16">Rentals, Shopping Malls and Fuel Stations</a></nav>
+<h1><code>ISTASYON_SAYAC_HAREKET_DETAYLARI</code> table</h1>
+<p>Details of meter readings. Part of the Rentals, Shopping Malls and Fuel Stations module in the Mikro ERP database.</p>
+<p>Primary key: <code>shdt_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>shdt_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>shdt_firma_no</code></td><td>Company number</td><td>int</td></tr>
+<tr><td><code>shdt_sube_no</code></td><td>Branch number</td><td>int</td></tr>
+<tr><td><code>shdt_sayackodu</code></td><td>Meter code</td><td>nvarchar</td></tr>
+<tr><td><code>shdt_depo_no</code></td><td>Warehouse number</td><td>int</td></tr>
+<tr><td><code>shdt_stokkodu</code></td><td>Stock code</td><td>nvarchar</td></tr>
+<tr><td><code>shdt_vardiyatarihi</code></td><td>Shift date</td><td>datetime</td></tr>
+<tr><td><code>shdt_vardiyano</code></td><td>Shift number</td><td>tinyint</td></tr>
+<tr><td><code>shdt_filokodu</code></td><td>Fleet code</td><td>nvarchar</td></tr>
+<tr><td><code>shdt_carikodu</code></td><td>Account code</td><td>nvarchar</td></tr>
+<tr><td><code>shdt_tagnumarasi</code></td><td>Tag number</td><td>nvarchar</td></tr>
+<tr><td><code>shdt_plaka_veya_personel</code></td><td>Licence plate or employee</td><td>nvarchar</td></tr>
+<tr><td><code>shdt_motorsaati</code></td><td>Engine hours</td><td>float</td></tr>
+<tr><td><code>shdt_kilometre</code></td><td>Kilometres</td><td>float</td></tr>
+<tr><td><code>shdt_satistipi</code></td><td>Sales type</td><td>tinyint</td></tr>
+<tr><td><code>shdt_satistarihi</code></td><td>Sale date</td><td>datetime</td></tr>
+<tr><td><code>shdt_satissirano</code></td><td>Sales sequence number</td><td>int</td></tr>
+<tr><td><code>shdt_yakittipi</code></td><td>Fuel type</td><td>tinyint</td></tr>
+<tr><td><code>shdt_birimfiyat</code></td><td>Unit price</td><td>float</td></tr>
+<tr><td><code>shdt_miktar</code></td><td>Quantity</td><td>float</td></tr>
+<tr><td><code>shdt_tutar</code></td><td>Amount</td><td>float</td></tr>
+<tr><td><code>shdt_pompano</code></td><td>Pump number</td><td>tinyint</td></tr>
+<tr><td><code>shdt_tabancano</code></td><td>Nozzle number</td><td>tinyint</td></tr>
+<tr><td><code>shdt_odemeturu</code></td><td>Payment type</td><td>tinyint</td></tr>
+<tr><td><code>shdt_aracplaka</code></td><td>Vehicle license plate</td><td>nvarchar</td></tr>
+<tr><td><code>shdt_fisno</code></td><td>Slip number</td><td>int</td></tr>
+<tr><td><code>shdt_odeme</code></td><td>Payment amount</td><td>float</td></tr>
+<tr><td><code>shdt_indirim</code></td><td>Discount</td><td>float</td></tr>
+<tr><td><code>shdt_hediyepuan</code></td><td>Gift points</td><td>float</td></tr>
+<tr><td><code>shdt_hediyetutar</code></td><td>Gift amount</td><td>float</td></tr>
+<tr><td><code>shdt_hediyekartno</code></td><td>Gift card number</td><td>nvarchar</td></tr>
+<tr><td><code>shdt_netbirimfiyat</code></td><td>Net unit price</td><td>float</td></tr>
+<tr><td><code>shdt_sth_uid</code></td><td>Key of the stock movement</td><td>uniqueidentifier</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>shdt_firma_no</code></td><td><a href="FIRMALAR.html"><code>FIRMALAR</code></a></td><td>fir_sirano = shdt_firma_no</td></tr>
+<tr><td><code>shdt_sayackodu</code></td><td><a href="ISTASYON_SAYACLARI.html"><code>ISTASYON_SAYACLARI</code></a></td><td>s_kod = shdt_sayackodu</td></tr>
+<tr><td><code>shdt_depo_no</code></td><td><a href="DEPOLAR.html"><code>DEPOLAR</code></a></td><td>dep_no = shdt_depo_no</td></tr>
+<tr><td><code>shdt_stokkodu</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = shdt_stokkodu</td></tr>
+<tr><td><code>shdt_carikodu</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = shdt_carikodu</td></tr>
+<tr><td><code>shdt_sth_uid</code></td><td><a href="STOK_HAREKETLERI.html"><code>STOK_HAREKETLERI</code></a></td><td>sth_Guid = shdt_sth_uid</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/17-kira-avm-ve-istasyon.md#istasyon_sayac_hareket_detaylari">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/ISTASYON_SAYAC_HAREKET_DETAYLARI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

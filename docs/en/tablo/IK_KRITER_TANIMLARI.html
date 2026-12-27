@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IK_KRITER_TANIMLARI table: Human resources evaluation criteria | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table IK_KRITER_TANIMLARI: Human resources evaluation criteria. Descriptions and types of its 12 fields: ikk_Guid, ikk_firmano, ikk_subeno.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/IK_KRITER_TANIMLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/IK_KRITER_TANIMLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/IK_KRITER_TANIMLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "IK_KRITER_TANIMLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/IK_KRITER_TANIMLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m15">Human Resources and Training</a></nav>
+<h1><code>IK_KRITER_TANIMLARI</code> table</h1>
+<p>Human resources evaluation criteria. Part of the Human Resources and Training module in the Mikro ERP database.</p>
+<p>Primary key: <code>ikk_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ikk_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>ikk_firmano</code></td><td>Company number</td><td>int</td></tr>
+<tr><td><code>ikk_subeno</code></td><td>Branch number</td><td>int</td></tr>
+<tr><td><code>ikk_tipi</code></td><td>Type</td><td>tinyint</td></tr>
+<tr><td><code>ikk_kodu</code></td><td>Code</td><td>nvarchar</td></tr>
+<tr><td><code>ikk_adi</code></td><td>Name</td><td>nvarchar</td></tr>
+<tr><td><code>ikk_uzunadi</code></td><td>Long name</td><td>nvarchar</td></tr>
+<tr><td><code>ikk_aciklama1</code></td><td>Description 1</td><td>nvarchar</td></tr>
+<tr><td><code>ikk_aciklama2</code></td><td>Description 2</td><td>nvarchar</td></tr>
+<tr><td><code>ikk_aciklama3</code></td><td>Description 3</td><td>nvarchar</td></tr>
+<tr><td><code>ikk_maxpuan</code></td><td>Maximum points</td><td>float</td></tr>
+<tr><td><code>ikk_agirlikort</code></td><td>Weight in the average</td><td>float</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ikk_firmano</code></td><td><a href="FIRMALAR.html"><code>FIRMALAR</code></a></td><td>fir_sirano = ikk_firmano</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/16-insan-kaynaklari-ve-egitim.md#ik_kriter_tanimlari">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/IK_KRITER_TANIMLARI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

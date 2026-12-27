@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KIRALAMA_TEKLIF_HAREKETLERI table: Rental offers | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table KIRALAMA_TEKLIF_HAREKETLERI: Rental offers. Descriptions and types of its 32 fields: ktkf_Guid, ktkf_firmano, ktkf_subeno, ktkf_tarihi.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/KIRALAMA_TEKLIF_HAREKETLERI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/KIRALAMA_TEKLIF_HAREKETLERI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/KIRALAMA_TEKLIF_HAREKETLERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "KIRALAMA_TEKLIF_HAREKETLERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/KIRALAMA_TEKLIF_HAREKETLERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m16">Rentals, Shopping Malls and Fuel Stations</a></nav>
+<h1><code>KIRALAMA_TEKLIF_HAREKETLERI</code> table</h1>
+<p>Rental offers. Part of the Rentals, Shopping Malls and Fuel Stations module in the Mikro ERP database.</p>
+<p>Primary key: <code>ktkf_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ktkf_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>ktkf_firmano</code></td><td>Company number</td><td>int</td></tr>
+<tr><td><code>ktkf_subeno</code></td><td>Branch number</td><td>int</td></tr>
+<tr><td><code>ktkf_tarihi</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>ktkf_evrakno_seri</code></td><td>Document series</td><td>nvarchar</td></tr>
+<tr><td><code>ktkf_evrakno_sira</code></td><td>Document sequence number</td><td>int</td></tr>
+<tr><td><code>ktkf_satirno</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>ktkf_revizyonno</code></td><td>Revision number</td><td>int</td></tr>
+<tr><td><code>ktkf_belgeno</code></td><td>Document number</td><td>nvarchar</td></tr>
+<tr><td><code>ktkf_belge_tarihi</code></td><td>Document date</td><td>datetime</td></tr>
+<tr><td><code>ktkf_cari_kodu</code></td><td>Account code</td><td>nvarchar</td></tr>
+<tr><td><code>ktkf_doviz_cinsi</code></td><td>Currency</td><td>tinyint</td></tr>
+<tr><td><code>ktkf_aciklama</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>ktkf_adres_no</code></td><td>Address number</td><td>int</td></tr>
+<tr><td><code>ktkf_depono</code></td><td>Warehouse number</td><td>int</td></tr>
+<tr><td><code>ktkf_temsilci_kodu</code></td><td>Representative code</td><td>nvarchar</td></tr>
+<tr><td><code>ktkf_yetkili_uid</code></td><td>Key of the account contact</td><td>uniqueidentifier</td></tr>
+<tr><td><code>ktkf_opno</code></td><td>Payment plan number</td><td>int</td></tr>
+<tr><td><code>ktkf_hareket_tipi</code></td><td>Movement type</td><td>tinyint</td></tr>
+<tr><td><code>ktkf_hareket_kodu</code></td><td>Movement code</td><td>nvarchar</td></tr>
+<tr><td><code>ktkf_seri_no</code></td><td>Serial number</td><td>nvarchar</td></tr>
+<tr><td><code>ktkf_kiralama_suresi</code></td><td>Rental duration</td><td>int</td></tr>
+<tr><td><code>ktkf_miktari</code></td><td>Quantity</td><td>float</td></tr>
+<tr><td><code>ktkf_gunluk_liste_fiyati</code></td><td>Daily list price</td><td>float</td></tr>
+<tr><td><code>ktkf_haftalik_liste_fiyati</code></td><td>Weekly list price</td><td>float</td></tr>
+<tr><td><code>ktkf_aylik_liste_fiyati</code></td><td>Monthly list price</td><td>float</td></tr>
+<tr><td><code>ktkf_isktutari</code></td><td>Discount amount</td><td>float</td></tr>
+<tr><td><code>ktkf_tutar</code></td><td>Amount</td><td>float</td></tr>
+<tr><td><code>ktkf_satir_aciklama</code></td><td>Line description</td><td>nvarchar</td></tr>
+<tr><td><code>ktkf_ktlp_uid</code></td><td>Key of the rental request</td><td>uniqueidentifier</td></tr>
+<tr><td><code>ktkf_teklif_durumu</code></td><td>Quotation status</td><td>bit</td></tr>
+<tr><td><code>ktkf_kapama_nedeni_kodu</code></td><td>Closing reason code</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ktkf_firmano</code></td><td><a href="FIRMALAR.html"><code>FIRMALAR</code></a></td><td>fir_sirano = ktkf_firmano</td></tr>
+<tr><td><code>ktkf_cari_kodu</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = ktkf_cari_kodu</td></tr>
+<tr><td><code>ktkf_depono</code></td><td><a href="DEPOLAR.html"><code>DEPOLAR</code></a></td><td>dep_no = ktkf_depono</td></tr>
+<tr><td><code>ktkf_temsilci_kodu</code></td><td><a href="CARI_PERSONEL_TANIMLARI.html"><code>CARI_PERSONEL_TANIMLARI</code></a></td><td>cari_per_kod = ktkf_temsilci_kodu</td></tr>
+<tr><td><code>ktkf_yetkili_uid</code></td><td><a href="CARI_HESAP_YETKILILERI.html"><code>CARI_HESAP_YETKILILERI</code></a></td><td>mye_Guid = ktkf_yetkili_uid</td></tr>
+<tr><td><code>ktkf_opno</code></td><td><a href="ODEME_PLANLARI.html"><code>ODEME_PLANLARI</code></a></td><td>odp_no = ktkf_opno</td></tr>
+<tr><td><code>ktkf_ktlp_uid</code></td><td><a href="KIRALAMA_TALEP_HAREKETLERI.html"><code>KIRALAMA_TALEP_HAREKETLERI</code></a></td><td>ktlp_Guid = ktkf_ktlp_uid</td></tr>
+<tr><td><code>ktkf_kapama_nedeni_kodu</code></td><td><a href="KAPAMA_NEDENLERI_TANIMLARI.html"><code>KAPAMA_NEDENLERI_TANIMLARI</code></a></td><td>Kpm_kod = ktkf_kapama_nedeni_kodu</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="KIRALAMA_HAREKETLERI.html"><code>KIRALAMA_HAREKETLERI</code></a></p>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/17-kira-avm-ve-istasyon.md#kiralama_teklif_hareketleri">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/KIRALAMA_TEKLIF_HAREKETLERI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

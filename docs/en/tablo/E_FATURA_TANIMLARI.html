@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>E_FATURA_TANIMLARI table: Company settings for e-invoice use | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table E_FATURA_TANIMLARI: Company settings for e-invoice use. Descriptions and types of its 27 fields: efp_Guid, efp_firmano, efp_subeno.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/E_FATURA_TANIMLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/E_FATURA_TANIMLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/E_FATURA_TANIMLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "E_FATURA_TANIMLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/E_FATURA_TANIMLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m14">Other Tables</a></nav>
+<h1><code>E_FATURA_TANIMLARI</code> table</h1>
+<p>Company settings for e-invoice use. Part of the Other Tables module in the Mikro ERP database.</p>
+<p>Primary key: <code>efp_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>efp_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>efp_firmano</code></td><td>Company number</td><td>int</td></tr>
+<tr><td><code>efp_subeno</code></td><td>Branch number</td><td>int</td></tr>
+<tr><td><code>efp_kullanici</code></td><td>User</td><td>nvarchar</td></tr>
+<tr><td><code>efp_sifre</code></td><td>Password; must not be used in reports</td><td>nvarchar</td></tr>
+<tr><td><code>efp_entegrator_id</code></td><td>Integrator identifier</td><td>tinyint</td></tr>
+<tr><td><code>efp_fp_alias</code></td><td>Alias of the integrator account</td><td>nvarchar</td></tr>
+<tr><td><code>efp_fp_sifre</code></td><td>Password of the integrator account; must not be used in reports</td><td>nvarchar</td></tr>
+<tr><td><code>efp_portal_birim_kodu</code></td><td>Portal unit code</td><td>nvarchar</td></tr>
+<tr><td><code>efp_baslangic_degeri</code></td><td>Start value</td><td>int</td></tr>
+<tr><td><code>efp_aciklama_aktarilsin_fl</code></td><td>1 if the description is transferred</td><td>bit</td></tr>
+<tr><td><code>efp_kabul_irs_karsila_fl</code></td><td>1 if the delivery note is matched on acceptance</td><td>bit</td></tr>
+<tr><td><code>efp_kabul_sip_karsila_fl</code></td><td>1 if the order is matched on acceptance</td><td>bit</td></tr>
+<tr><td><code>efp_carievrak_kilitle_fl</code></td><td>1 if the account document is locked</td><td>bit</td></tr>
+<tr><td><code>efp_irsaliye_belgeno_gonder_fl</code></td><td>1 if the delivery note document number is sent</td><td>bit</td></tr>
+<tr><td><code>efp_siparis_belgeno_gonder_fl</code></td><td>1 if the order document number is sent</td><td>bit</td></tr>
+<tr><td><code>efp_satis_fat_stokbirlestir_fl</code></td><td>1 if equal items are merged on the sales invoice</td><td>bit</td></tr>
+<tr><td><code>efp_ana_dovizle_gonder_fl</code></td><td>1 if the invoice is sent in the main currency</td><td>bit</td></tr>
+<tr><td><code>efp_satis_fat_hizmetbirlestir_fl</code></td><td>1 if equal services are merged on the sales invoice</td><td>bit</td></tr>
+<tr><td><code>efp_sevk_adresi_kullan_fl</code></td><td>1 if the dispatch address is used</td><td>bit</td></tr>
+<tr><td><code>efp_yetkili_eposta_kullan_fl</code></td><td>1 if the contact e-mail is used</td><td>bit</td></tr>
+<tr><td><code>efp_VarsayilanIstisna_aciklama</code></td><td>Default exemption description</td><td>nvarchar</td></tr>
+<tr><td><code>efp_KDVFarkitutari</code></td><td>VAT difference amount</td><td>float</td></tr>
+<tr><td><code>efp_EkMasraflarinKodu</code></td><td>Account code of the additional expenses</td><td>nvarchar</td></tr>
+<tr><td><code>efp_varsayilan_araci_kodu</code></td><td>Default intermediary code</td><td>nvarchar</td></tr>
+<tr><td><code>efp_SGK_cari_kodu</code></td><td>Social security account code</td><td>nvarchar</td></tr>
+<tr><td><code>efp_subeye_gore_filtrele</code></td><td>1 if filtered by branch</td><td>bit</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>efp_firmano</code></td><td><a href="FIRMALAR.html"><code>FIRMALAR</code></a></td><td>fir_sirano = efp_firmano</td></tr>
+<tr><td><code>efp_SGK_cari_kodu</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = efp_SGK_cari_kodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/15-diger-tablolar.md#e_fatura_tanimlari">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/E_FATURA_TANIMLARI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

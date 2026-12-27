@@ -2,7 +2,7 @@
 
 # Mikro Table Guide
 
-A reference to the SQL Server database of Mikro ERP (Jump, Fly, v15, v16 and v17), a Turkish ERP system. 132 tables and 2,816 fields with their keys, types, descriptions and relationships. 262 more tables are listed by name and purpose.
+A reference to the SQL Server database of Mikro ERP (Jump, Fly, v15, v16 and v17), a Turkish ERP system. 425 tables and 7,631 fields with their keys, types, descriptions and relationships. 2 more tables are listed by name and purpose.
 
 > **Note:** The descriptions were prepared with the help of AI. This project is not official Mikro Yazılım documentation and may contain errors. Tables change by version and installation; check them on your own system before use.
 
@@ -23,15 +23,15 @@ A reference to the SQL Server database of Mikro ERP (Jump, Fly, v15, v16 and v17
 | [Production](modules/09-uretim.md) | 12 |
 | [Services, Expenses and Fixed Assets](modules/10-hizmet-masraf-demirbas.md) | 6 |
 | [E-Documents](modules/11-e-belge.md) | 2 |
-| [Foreign Trade, Service and Maintenance](modules/12-dis-ticaret-ve-servis.md) | 6 |
+| [Foreign Trade, Service and Maintenance](modules/12-dis-ticaret-ve-servis.md) | 7 |
 | [Personnel and Payroll](modules/13-personel.md) | 9 |
-| [Companies, Users and General Definitions](modules/14-genel-tanimlar.md) | 15 |
-| [Other Tables Without Field Lists](modules/15-diger-tablolar.md) | 81 |
+| [Companies, Users and General Definitions](modules/14-genel-tanimlar.md) | 26 |
+| [Other Tables](modules/15-diger-tablolar.md) | 81 |
 | [Human Resources and Training](modules/16-insan-kaynaklari-ve-egitim.md) | 58 |
 | [Rentals, Shopping Malls and Fuel Stations](modules/17-kira-avm-ve-istasyon.md) | 28 |
-| [Additional Production, Maintenance and Service Tables](modules/18-uretim-bakim-ve-servis-ek.md) | 27 |
-| [Additional Accounting, Tax and IFRS Tables](modules/19-muhasebe-vergi-ve-ufrs-ek.md) | 32 |
-| [Additional Sales, Inventory and System Tables](modules/20-satis-stok-ve-sistem-ek.md) | 37 |
+| [Additional Production, Maintenance and Service Tables](modules/18-uretim-bakim-ve-servis-ek.md) | 29 |
+| [Additional Accounting, Tax and IFRS Tables](modules/19-muhasebe-vergi-ve-ufrs-ek.md) | 37 |
+| [Additional Sales, Inventory and System Tables](modules/20-satis-stok-ve-sistem-ek.md) | 51 |
 
 Each table shows its main fields, not all of them. You can get the full list of your own database with the [schema query](../dogrulama/semayi-listele.sql).
 
@@ -83,6 +83,8 @@ Table and field names were compared with these openly licensed projects. The des
 - [gulmezeren2-byte/erp-report-engine](https://github.com/gulmezeren2-byte/erp-report-engine), MIT
 - [trendsenfoni/b4b-server](https://github.com/trendsenfoni/b4b-server), Apache 2.0: order fields
 - [thisisalitek/baharoglu](https://github.com/thisisalitek/baharoglu) and [mrteksoftwares/baharoglu2026](https://github.com/mrteksoftwares/baharoglu2026), MIT
+
+The field names and types of 293 tables come from the list of Mikro tables published on the [RaporZone](https://mikro.raporzone.com/tablolar/) website. No description text was taken from the site; the descriptions were written for this guide from the field names.
 
 Names not found in these projects were looked up in other public projects. The meaning of codes was compared with how those projects use them; the ones that could not be verified are marked `*`. Mikro's own documentation was not used as a source.
 

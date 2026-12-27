@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PERSONEL_KADRO_LIMITLERI tablosu: Kadro başına personel sınırları | Mikro ERP</title>
+<meta name="description" content="Mikro ERP PERSONEL_KADRO_LIMITLERI tablosu: Kadro başına personel sınırları. 8 alanın Türkçe açıklaması ve tipi: pkl_Guid, pkl_tipi, pkl_kadro_kodu.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/PERSONEL_KADRO_LIMITLERI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/PERSONEL_KADRO_LIMITLERI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/PERSONEL_KADRO_LIMITLERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PERSONEL_KADRO_LIMITLERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/PERSONEL_KADRO_LIMITLERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m15">İnsan Kaynakları ve Eğitim</a></nav>
+<h1><code>PERSONEL_KADRO_LIMITLERI</code> tablosu</h1>
+<p>Kadro başına personel sınırları. Mikro ERP veritabanında, İnsan Kaynakları ve Eğitim modülünde yer alır.</p>
+<p>Birincil anahtar: <code>pkl_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>pkl_Guid</code></td><td>Kaydın anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>pkl_tipi</code></td><td>Tip</td><td>tinyint</td></tr>
+<tr><td><code>pkl_kadro_kodu</code></td><td>Kadro kodu</td><td>nvarchar</td></tr>
+<tr><td><code>pkl_kadro_no</code></td><td>Kadro numarası</td><td>int</td></tr>
+<tr><td><code>pkl_cinsi</code></td><td>Cins</td><td>tinyint</td></tr>
+<tr><td><code>pkl_kodu</code></td><td>Kod</td><td>nvarchar</td></tr>
+<tr><td><code>pkl_periyod</code></td><td>Periyot</td><td>tinyint</td></tr>
+<tr><td><code>pkl_limit</code></td><td>Limit</td><td>float</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>pkl_kadro_kodu</code></td><td><a href="PERSONEL_KADRO_TANIMLARI.html"><code>PERSONEL_KADRO_TANIMLARI</code></a></td><td>kdr_kod = pkl_kadro_kodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/16-insan-kaynaklari-ve-egitim.md#personel_kadro_limitleri">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/PERSONEL_KADRO_LIMITLERI.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ISEMRI_STOK_TUKETIMLERI tablosu: İş emrinde tüketilen stoklar | Mikro ERP</title>
+<meta name="description" content="Mikro ERP ISEMRI_STOK_TUKETIMLERI tablosu: İş emrinde tüketilen stoklar. 14 alanın Türkçe açıklaması ve tipi: tkt_Guid, tkt_isemri, tkt_satirno, tkt_stokkodu.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/ISEMRI_STOK_TUKETIMLERI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/ISEMRI_STOK_TUKETIMLERI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/ISEMRI_STOK_TUKETIMLERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ISEMRI_STOK_TUKETIMLERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/ISEMRI_STOK_TUKETIMLERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m14">Diğer Tablolar</a></nav>
+<h1><code>ISEMRI_STOK_TUKETIMLERI</code> tablosu</h1>
+<p>İş emrinde tüketilen stoklar. Mikro ERP veritabanında, Diğer Tablolar modülünde yer alır.</p>
+<p>Birincil anahtar: <code>tkt_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>tkt_Guid</code></td><td>Kaydın anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>tkt_isemri</code></td><td>İş emri kodu</td><td>nvarchar</td></tr>
+<tr><td><code>tkt_satirno</code></td><td>Satır numarası</td><td>int</td></tr>
+<tr><td><code>tkt_stokkodu</code></td><td>Stok kodu</td><td>nvarchar</td></tr>
+<tr><td><code>tkt_fasoncukodu</code></td><td>Fasoncu kodu</td><td>nvarchar</td></tr>
+<tr><td><code>tkt_IsmerkeziKodu</code></td><td>İş merkezi kodu</td><td>nvarchar</td></tr>
+<tr><td><code>tkt_miktari</code></td><td>Miktar</td><td>float</td></tr>
+<tr><td><code>tkt_DegerAna</code></td><td>Değer, ana döviz</td><td>float</td></tr>
+<tr><td><code>tkt_DegerAlt</code></td><td>Değer, alternatif döviz</td><td>float</td></tr>
+<tr><td><code>tkt_DegerOrj</code></td><td>Değer, orijinal döviz</td><td>float</td></tr>
+<tr><td><code>tkt_UretimStokKodu</code></td><td>Üretim stok kodu</td><td>nvarchar</td></tr>
+<tr><td><code>tkt_UretimMiktari</code></td><td>Üretim miktarı</td><td>float</td></tr>
+<tr><td><code>tkt_birimpntr</code></td><td>Birim sırası</td><td>tinyint</td></tr>
+<tr><td><code>tkt_Uretimbirimpntr</code></td><td>Üretim biriminin sırası</td><td>tinyint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>tkt_isemri</code></td><td><a href="ISEMIRLERI.html"><code>ISEMIRLERI</code></a></td><td>is_Kod = tkt_isemri</td></tr>
+<tr><td><code>tkt_stokkodu</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = tkt_stokkodu</td></tr>
+<tr><td><code>tkt_fasoncukodu</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = tkt_fasoncukodu</td></tr>
+<tr><td><code>tkt_IsmerkeziKodu</code></td><td><a href="IS_MERKEZLERI.html"><code>IS_MERKEZLERI</code></a></td><td>IsM_Kodu = tkt_IsmerkeziKodu</td></tr>
+<tr><td><code>tkt_UretimStokKodu</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = tkt_UretimStokKodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/15-diger-tablolar.md#isemri_stok_tuketimleri">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/ISEMRI_STOK_TUKETIMLERI.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

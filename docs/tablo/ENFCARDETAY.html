@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ENFCARDETAY tablosu: Enflasyon düzeltmesi: cari dönem hareketlerinin ayrıntısı | Mikro ERP</title>
+<meta name="description" content="Mikro ERP ENFCARDETAY tablosu: Enflasyon düzeltmesi: cari dönem hareketlerinin ayrıntısı. 14 alanın Türkçe açıklaması ve tipi: ecari_Guid, ecari_hesapkodu.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/ENFCARDETAY.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/ENFCARDETAY.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/ENFCARDETAY.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ENFCARDETAY", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/ENFCARDETAY.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m18">Muhasebe, Vergi ve UFRS Ek Tabloları</a></nav>
+<h1><code>ENFCARDETAY</code> tablosu</h1>
+<p>Enflasyon düzeltmesi: cari dönem hareketlerinin ayrıntısı. Mikro ERP veritabanında, Muhasebe, Vergi ve UFRS Ek Tabloları modülünde yer alır.</p>
+<p>Birincil anahtar: <code>ecari_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ecari_Guid</code></td><td>Kaydın anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>ecari_hesapkodu</code></td><td>Hesap kodu</td><td>nvarchar</td></tr>
+<tr><td><code>ecari_endeks</code></td><td>Endeks</td><td>float</td></tr>
+<tr><td><code>ecari_devreden</code></td><td>Devreden tutar</td><td>float</td></tr>
+<tr><td><code>ecari_duzeltilmis_devreden</code></td><td>Devreden tutar, düzeltilmiş</td><td>float</td></tr>
+<tr><td><code>ecari_cikan</code></td><td>Çıkan tutar</td><td>float</td></tr>
+<tr><td><code>ecari_duzeltilmis_cikan</code></td><td>Çıkan tutar, düzeltilmiş</td><td>float</td></tr>
+<tr><td><code>ecari_kalan</code></td><td>Kalan tutar</td><td>float</td></tr>
+<tr><td><code>ecari_duzeltilmis_kalan</code></td><td>Kalan tutar, düzeltilmiş</td><td>float</td></tr>
+<tr><td><code>ecari_satis_endeksi</code></td><td>Satış endeksi</td><td>float</td></tr>
+<tr><td><code>ecari_satis_tutari</code></td><td>Satış tutarı</td><td>float</td></tr>
+<tr><td><code>ecari_duzeltilmis_satis_tutari</code></td><td>Düzeltilmiş satış tutarı</td><td>float</td></tr>
+<tr><td><code>ecari_parasal_pozisyona_etkisi</code></td><td>Parasal pozisyona etkisi</td><td>tinyint</td></tr>
+<tr><td><code>ecari_cikan_tutar_duzelt_tabii</code></td><td>Çıkan tutar düzeltmeye tabi mi</td><td>tinyint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>ecari_hesapkodu</code></td><td><a href="MUHASEBE_HESAP_PLANI.html"><code>MUHASEBE_HESAP_PLANI</code></a></td><td>muh_hesap_kod = ecari_hesapkodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/19-muhasebe-vergi-ve-ufrs-ek.md#enfcardetay">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/ENFCARDETAY.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

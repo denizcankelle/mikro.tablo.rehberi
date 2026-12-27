@@ -1,6 +1,6 @@
 # Firma, Kullanıcı ve Genel Tanımlar Modülü
 
-[← Ana sayfa](../README.md) · 15 tablo
+[← Ana sayfa](../README.md) · 26 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
@@ -19,6 +19,17 @@
 | [`FIRMA_MALIYIL_BILGILERI`](#firma_maliyil_bilgileri) | Firmanın mali yıl bilgileri | 31 |
 | [`FIRMA_MALIYIL_URETIM_PARAMETRELERI`](#firma_maliyil_uretim_parametreleri) | Mali yılın üretim parametreleri | 25 |
 | [`FIRMA_MALIYIL_BEYANNAME_PARAMETRELERI`](#firma_maliyil_beyanname_parametreleri) | Mali yılın beyanname parametreleri | 18 |
+| [`YASAKLI_KAYITLAR`](#yasakli_kayitlar) | Kullanıcının göremeyeceği kayıtlar | 4 |
+| [`YASAKLI_VERITABANLARI`](#yasakli_veritabanlari) | Kullanıcının giremeyeceği veritabanları | 4 |
+| [`mye_AttachedFiles`](#mye_attachedfiles) | Kayıtlara eklenen dosyaların adları | 4 |
+| [`mye_DeletedRecords`](#mye_deletedrecords) | Silinen kayıtların yedeği | 6 |
+| [`mye_ImageData`](#mye_imagedata) | Kayıtlara eklenen resimler | 4 |
+| [`mye_TextData`](#mye_textdata) | Kayıtlara eklenen uzun metinler | 3 |
+| [`mye_UpdatedFields`](#mye_updatedfields) | Alan bazında değişiklik geçmişi: eski ve yeni değer | 9 |
+| [`mye_UserDataScheme`](#mye_userdatascheme) | Kullanıcının tablolara eklediği alanların tanımları | 14 |
+| [`mye_TableFilters`](#mye_tablefilters) | Kullanıcıların kaydettiği liste filtreleri | 4 |
+| [`mye_PlanImages`](#mye_planimages) | Kayıtlara eklenen plan ve kroki resimleri | 6 |
+| [`mye_PlanPins`](#mye_planpins) | Plan resmi üzerindeki işaretler | 7 |
 
 ## FIRMALAR
 
@@ -422,3 +433,183 @@ Mali yılın beyanname parametreleri
 | `fmyb_sirano` | [`FIRMALAR`](#firmalar) | fir_sirano = fmyb_sirano |
 
 > Tabloda 239 alan vardır. İstisna satırları 1'den 10'a kadar aynı yapıda sürer.
+
+## YASAKLI_KAYITLAR
+
+Kullanıcının göremeyeceği kayıtlar
+
+**Birincil anahtar:** `yk_Guid`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `yk_Guid` | uniqueidentifier |  | Kaydın anahtarı |
+| `yk_kullanicino` | int |  | Kullanıcı numarası |
+| `yk_tablono` | smallint |  | Tablo numarası |
+| `yk_kayitid` | uniqueidentifier |  | Yasaklı kaydın anahtarı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `yk_kullanicino` | [`KULLANICILAR`](#kullanicilar) | `User_no = yk_kullanicino` |
+
+## YASAKLI_VERITABANLARI
+
+Kullanıcının giremeyeceği veritabanları
+
+**Birincil anahtar:** `yv_Guid`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `yv_Guid` | uniqueidentifier |  | Kaydın anahtarı |
+| `yv_kullanici_no` | int |  | Kullanıcı numarası |
+| `yv_tablono` | smallint |  | Tablo numarası |
+| `yv_kayitid` | uniqueidentifier |  | Yasaklı kaydın anahtarı |
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `yv_kullanici_no` | [`KULLANICILAR`](#kullanicilar) | `User_no = yv_kullanici_no` |
+
+## mye_AttachedFiles
+
+Kayıtlara eklenen dosyaların adları
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `TableID` | int |  | Kaydın ait olduğu tablonun numarası |
+| `Record_uid` | uniqueidentifier |  | İlgili kaydın anahtarı |
+| `AttachmentNo` | int |  | Ek dosyanın numarası |
+| `FileName` | nvarchar |  | Dosya adı |
+
+## mye_DeletedRecords
+
+Silinen kayıtların yedeği
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `KeyField` | int |  | Satır numarası |
+| `TableID` | int |  | Kaydın ait olduğu tablonun numarası |
+| `Record_uid` | uniqueidentifier |  | İlgili kaydın anahtarı |
+| `del_user` | int |  | Silen kullanıcının numarası |
+| `del_date` | datetime |  | Silinme tarihi |
+| `del_buffer` | image |  | Silinen kaydın ikili verisi |
+
+## mye_ImageData
+
+Kayıtlara eklenen resimler
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `TableID` | int |  | Kaydın ait olduğu tablonun numarası |
+| `Record_uid` | uniqueidentifier |  | İlgili kaydın anahtarı |
+| `ImageID` | int |  | Resim numarası |
+| `Data` | image |  | Saklanan veri |
+
+## mye_TextData
+
+Kayıtlara eklenen uzun metinler
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `TableID` | int |  | Kaydın ait olduğu tablonun numarası |
+| `Record_uid` | uniqueidentifier |  | İlgili kaydın anahtarı |
+| `Data` | nvarchar |  | Saklanan veri |
+
+## mye_UpdatedFields
+
+Alan bazında değişiklik geçmişi: eski ve yeni değer
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `KeyField` | int |  | Satır numarası |
+| `TableID` | int |  | Kaydın ait olduğu tablonun numarası |
+| `Record_uid` | uniqueidentifier |  | İlgili kaydın anahtarı |
+| `FieldType` | int |  | Alan tipi |
+| `FieldName` | nvarchar |  | Alan adı |
+| `upd_user` | int |  | Değiştiren kullanıcının numarası |
+| `upd_date` | datetime |  | Değişiklik tarihi |
+| `upd_olddata` | nvarchar |  | Eski değer |
+| `upd_newdata` | nvarchar |  | Yeni değer |
+
+## mye_UserDataScheme
+
+Kullanıcının tablolara eklediği alanların tanımları
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `TableID` | int |  | Kaydın ait olduğu tablonun numarası |
+| `FieldOrder` | int |  | Alanın sırası |
+| `FieldName` | nvarchar |  | Alan adı |
+| `DisplayName` | nvarchar |  | Ekranda görünen ad |
+| `FieldType` | tinyint |  | Alan tipi |
+| `FieldLength` | int |  | Alan uzunluğu |
+| `DecimalLength` | int |  | Ondalık basamak sayısı |
+| `LookUpKind` | tinyint |  | Seçim listesinin türü |
+| `LookUpTable` | int |  | Seçim listesinin tablosu |
+| `LookUpField` | nvarchar |  | Seçim listesinin alanı |
+| `LookUpChoose` | nvarchar |  | Sabit seçenekler |
+| `LookUpMultiSelect` | bit |  | Çoklu seçim yapılabiliyorsa 1 |
+| `LookUpString` | nvarchar |  | Seçim listesinin sorgu metni |
+| `GroupName` | nvarchar |  | Alan grubunun adı |
+
+## mye_TableFilters
+
+Kullanıcıların kaydettiği liste filtreleri
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `UserID` | int |  | Kullanıcı numarası |
+| `TableID` | int |  | Kaydın ait olduğu tablonun numarası |
+| `FilterStr` | nvarchar |  | Filtre metni |
+| `FilterStream` | image |  | Filtrenin ikili verisi |
+
+## mye_PlanImages
+
+Kayıtlara eklenen plan ve kroki resimleri
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `pi_TableID` | int |  | Kaydın ait olduğu tablonun numarası |
+| `pi_Record_uid` | uniqueidentifier |  | İlgili kaydın anahtarı |
+| `pi_image` | image |  | Resim verisi |
+| `pi_leftmargin` | int |  | Sol kenar boşluğu |
+| `pi_topmargin` | int |  | Üst kenar boşluğu |
+| `pi_zoom` | int |  | Yakınlaştırma oranı |
+
+## mye_PlanPins
+
+Plan resmi üzerindeki işaretler
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `pp_TableID` | int |  | Kaydın ait olduğu tablonun numarası |
+| `pp_Record_uid` | uniqueidentifier |  | İlgili kaydın anahtarı |
+| `pp_order` | int |  | Sıra |
+| `pp_pointx` | int |  | Yatay konum |
+| `pp_pointy` | int |  | Dikey konum |
+| `pp_color` | int |  | Renk |
+| `pp_con_Record_uid` | uniqueidentifier |  | İşaretin gösterdiği kaydın anahtarı |

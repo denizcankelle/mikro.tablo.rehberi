@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SHOP_PROMOSYON_UYGULAMA_TANIMLARI table: Rules for applying shop promotions | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table SHOP_PROMOSYON_UYGULAMA_TANIMLARI: Rules for applying shop promotions. Descriptions and types of its 17 fields: pru_Guid, pru_Promosyon.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/SHOP_PROMOSYON_UYGULAMA_TANIMLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/SHOP_PROMOSYON_UYGULAMA_TANIMLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/SHOP_PROMOSYON_UYGULAMA_TANIMLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SHOP_PROMOSYON_UYGULAMA_TANIMLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/SHOP_PROMOSYON_UYGULAMA_TANIMLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m19">Additional Sales, Inventory and System Tables</a></nav>
+<h1><code>SHOP_PROMOSYON_UYGULAMA_TANIMLARI</code> table</h1>
+<p>Rules for applying shop promotions. Part of the Additional Sales, Inventory and System Tables module in the Mikro ERP database.</p>
+<p>Primary key: <code>pru_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>pru_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>pru_Promosyon</code></td><td>Promotion code</td><td>nvarchar</td></tr>
+<tr><td><code>pru_Kod</code></td><td>Code</td><td>nvarchar</td></tr>
+<tr><td><code>pru_Aciklama</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>pru_UygulamaKodu</code></td><td>Code of the applied benefit</td><td>int</td></tr>
+<tr><td><code>pru_Urunler</code></td><td>Products it applies to</td><td>nvarchar</td></tr>
+<tr><td><code>pru_Miktar</code></td><td>Quantity</td><td>nvarchar</td></tr>
+<tr><td><code>pru_Deger</code></td><td>Value</td><td>nvarchar</td></tr>
+<tr><td><code>pru_MiktarDbl</code></td><td>Quantity value</td><td>float</td></tr>
+<tr><td><code>pru_DegerDbl</code></td><td>Value to apply</td><td>float</td></tr>
+<tr><td><code>pru_Ozellikler</code></td><td>Properties</td><td>tinyint</td></tr>
+<tr><td><code>pru_iskonto_dagitim_sekli</code></td><td>Discount allocation method</td><td>tinyint</td></tr>
+<tr><td><code>pru_yuvarlama_tipi</code></td><td>Rounding type</td><td>tinyint</td></tr>
+<tr><td><code>pru_yuvarlama_miktar</code></td><td>Rounding quantity</td><td>float</td></tr>
+<tr><td><code>pru_eksikse_mesaj</code></td><td>Message shown when the condition is not met</td><td>nvarchar</td></tr>
+<tr><td><code>pru_kasa_mesaji</code></td><td>Message shown at the cash register</td><td>nvarchar</td></tr>
+<tr><td><code>pru_ekbilgi</code></td><td>Additional information</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>pru_Promosyon</code></td><td><a href="SHOP_PROMOSYON_TANIMLARI.html"><code>SHOP_PROMOSYON_TANIMLARI</code></a></td><td>sp_kodu = pru_Promosyon</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/20-satis-stok-ve-sistem-ek.md#shop_promosyon_uygulama_tanimlari">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/SHOP_PROMOSYON_UYGULAMA_TANIMLARI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

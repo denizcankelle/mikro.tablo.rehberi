@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UFRS_STOK_DEGER_DUSUKLUGU tablosu: UFRS stok değer düşüklüğü kayıtları | Mikro ERP</title>
+<meta name="description" content="Mikro ERP UFRS_STOK_DEGER_DUSUKLUGU tablosu: UFRS stok değer düşüklüğü kayıtları. 14 alanın Türkçe açıklaması ve tipi: usdd_Guid, usdd_tarih, usdd_satirno.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/UFRS_STOK_DEGER_DUSUKLUGU.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/UFRS_STOK_DEGER_DUSUKLUGU.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/UFRS_STOK_DEGER_DUSUKLUGU.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "UFRS_STOK_DEGER_DUSUKLUGU", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/UFRS_STOK_DEGER_DUSUKLUGU.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m18">Muhasebe, Vergi ve UFRS Ek Tabloları</a></nav>
+<h1><code>UFRS_STOK_DEGER_DUSUKLUGU</code> tablosu</h1>
+<p>UFRS stok değer düşüklüğü kayıtları. Mikro ERP veritabanında, Muhasebe, Vergi ve UFRS Ek Tabloları modülünde yer alır.</p>
+<p>Birincil anahtar: <code>usdd_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>usdd_Guid</code></td><td>Kaydın anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>usdd_tarih</code></td><td>Tarih</td><td>datetime</td></tr>
+<tr><td><code>usdd_satirno</code></td><td>Satır numarası</td><td>int</td></tr>
+<tr><td><code>usdd_stokkodu</code></td><td>Stok kodu</td><td>nvarchar</td></tr>
+<tr><td><code>usdd_depono</code></td><td>Depo numarası</td><td>int</td></tr>
+<tr><td><code>usdd_envantermiktar</code></td><td>Envanter miktarı</td><td>float</td></tr>
+<tr><td><code>usdd_envanterdeger</code></td><td>Envanter değeri</td><td>float</td></tr>
+<tr><td><code>usdd_piyasadegeri</code></td><td>Piyasa değeri</td><td>float</td></tr>
+<tr><td><code>usdd_degerfarki</code></td><td>Değer farkı</td><td>float</td></tr>
+<tr><td><code>usdd_stokdcinsi</code></td><td>Stokun döviz cinsi</td><td>tinyint</td></tr>
+<tr><td><code>usdd_stokdkur</code></td><td>Stokun döviz kuru</td><td>float</td></tr>
+<tr><td><code>usdd_hardcinsi</code></td><td>Hareketin döviz cinsi</td><td>tinyint</td></tr>
+<tr><td><code>usdd_hardkur</code></td><td>Hareketin döviz kuru</td><td>float</td></tr>
+<tr><td><code>usdd_altdkur</code></td><td>Alternatif döviz kuru</td><td>float</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>usdd_stokkodu</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = usdd_stokkodu</td></tr>
+<tr><td><code>usdd_depono</code></td><td><a href="DEPOLAR.html"><code>DEPOLAR</code></a></td><td>dep_no = usdd_depono</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/19-muhasebe-vergi-ve-ufrs-ek.md#ufrs_stok_deger_dusuklugu">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/UFRS_STOK_DEGER_DUSUKLUGU.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

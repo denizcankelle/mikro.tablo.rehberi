@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PERSONEL_KADRO_TANIMLARI tablosu: Kadro tanımları | Mikro ERP</title>
+<meta name="description" content="Mikro ERP PERSONEL_KADRO_TANIMLARI tablosu: Kadro tanımları. 21 alanın Türkçe açıklaması ve tipi: kdr_Guid, kdr_kod, kdr_aciklama, kdr_rutbe, kdr_kadrosayisi.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/PERSONEL_KADRO_TANIMLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/PERSONEL_KADRO_TANIMLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/PERSONEL_KADRO_TANIMLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PERSONEL_KADRO_TANIMLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/PERSONEL_KADRO_TANIMLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m15">İnsan Kaynakları ve Eğitim</a></nav>
+<h1><code>PERSONEL_KADRO_TANIMLARI</code> tablosu</h1>
+<p>Kadro tanımları. Mikro ERP veritabanında, İnsan Kaynakları ve Eğitim modülünde yer alır.</p>
+<p>Birincil anahtar: <code>kdr_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>kdr_Guid</code></td><td>Kaydın anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>kdr_kod</code></td><td>Kod</td><td>nvarchar</td></tr>
+<tr><td><code>kdr_aciklama</code></td><td>Açıklama</td><td>nvarchar</td></tr>
+<tr><td><code>kdr_rutbe</code></td><td>Rütbe</td><td>nvarchar</td></tr>
+<tr><td><code>kdr_kadrosayisi</code></td><td>Kadro sayısı</td><td>int</td></tr>
+<tr><td><code>kdr_bagli_idari_amir</code></td><td>Bağlı idari amir</td><td>nvarchar</td></tr>
+<tr><td><code>kdr_bagli_teknik_amir</code></td><td>Bağlı teknik amir</td><td>nvarchar</td></tr>
+<tr><td><code>kdr_minimum_egitim</code></td><td>En düşük eğitim düzeyi</td><td>tinyint</td></tr>
+<tr><td><code>kdr_hedef_kadro1</code></td><td>1. hedef kadro</td><td>nvarchar</td></tr>
+<tr><td><code>kdr_hedef_kadro2</code></td><td>2. hedef kadro</td><td>nvarchar</td></tr>
+<tr><td><code>kdr_hedef_kadro3</code></td><td>3. hedef kadro</td><td>nvarchar</td></tr>
+<tr><td><code>kdr_gorev_tanimi</code></td><td>Görev tanımı</td><td>nvarchar</td></tr>
+<tr><td><code>kdr_sorumluluk_tanimi</code></td><td>Sorumluluk tanımı</td><td>nvarchar</td></tr>
+<tr><td><code>kdr_semada_gosterme</code></td><td>Şemada gösterilmeyecekse 1</td><td>bit</td></tr>
+<tr><td><code>kdr_min_ucret</code></td><td>Asgari ücret</td><td>float</td></tr>
+<tr><td><code>kdr_max_ucret</code></td><td>Azami ücret</td><td>float</td></tr>
+<tr><td><code>kdr_ucret_dcinsi</code></td><td>Ücretin döviz cinsi</td><td>tinyint</td></tr>
+<tr><td><code>kdr_unvan_kodu</code></td><td>Ünvan kodu</td><td>nvarchar</td></tr>
+<tr><td><code>kdr_gorev_kodu</code></td><td>Görev kodu</td><td>nvarchar</td></tr>
+<tr><td><code>kdr_raporlama_yap_kadro_kodu</code></td><td>Raporlama yapılan kadronun kodu</td><td>nvarchar</td></tr>
+<tr><td><code>kdr_vekalet_kadro_kodu</code></td><td>Vekalet eden kadronun kodu</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>kdr_unvan_kodu</code></td><td><a href="PERSONEL_UNVAN_TANIMLARI.html"><code>PERSONEL_UNVAN_TANIMLARI</code></a></td><td>un_kod = kdr_unvan_kodu</td></tr>
+<tr><td><code>kdr_gorev_kodu</code></td><td><a href="PERSONEL_GOREV_TANIMLARI.html"><code>PERSONEL_GOREV_TANIMLARI</code></a></td><td>pgk_gorev_kodu = kdr_gorev_kodu</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="PERSONEL_KADRO_LIMITLERI.html"><code>PERSONEL_KADRO_LIMITLERI</code></a>, <a href="PERSONEL_KADRO_TARIHCESI.html"><code>PERSONEL_KADRO_TARIHCESI</code></a>, <a href="PERSONEL_KADRO_EGITIMLERI.html"><code>PERSONEL_KADRO_EGITIMLERI</code></a>, <a href="PERSONEL_KADRO_NITELIKLERI.html"><code>PERSONEL_KADRO_NITELIKLERI</code></a>, <a href="PERSONEL_KADRO_PERFORMANSLARI.html"><code>PERSONEL_KADRO_PERFORMANSLARI</code></a>, <a href="PERSONEL_KADRO_SORUMLULUKLARI.html"><code>PERSONEL_KADRO_SORUMLULUKLARI</code></a>, <a href="PERSONEL_KADRO_YETKILERI.html"><code>PERSONEL_KADRO_YETKILERI</code></a>, <a href="PERSONEL_TALEPLERI.html"><code>PERSONEL_TALEPLERI</code></a>, <a href="IK_ISGORUSME.html"><code>IK_ISGORUSME</code></a></p>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/16-insan-kaynaklari-ve-egitim.md#personel_kadro_tanimlari">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/PERSONEL_KADRO_TANIMLARI.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

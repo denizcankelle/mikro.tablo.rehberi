@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SIPARIS_ESLEME table: Matching of orders with each other and with other records | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table SIPARIS_ESLEME: Matching of orders with each other and with other records. Descriptions and types of its 9 fields: se_Guid, se_Talep_TabloId.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/SIPARIS_ESLEME.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/SIPARIS_ESLEME.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/SIPARIS_ESLEME.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SIPARIS_ESLEME", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/SIPARIS_ESLEME.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m14">Other Tables</a></nav>
+<h1><code>SIPARIS_ESLEME</code> table</h1>
+<p>Matching of orders with each other and with other records. Part of the Other Tables module in the Mikro ERP database.</p>
+<p>Primary key: <code>se_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>se_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>se_Talep_TabloId</code></td><td>Table number of the requesting document</td><td>tinyint</td></tr>
+<tr><td><code>se_Talep_uid</code></td><td>Key of the requesting line</td><td>uniqueidentifier</td></tr>
+<tr><td><code>se_Temin_TabloId</code></td><td>Table number of the supplying document</td><td>tinyint</td></tr>
+<tr><td><code>se_Temin_uid</code></td><td>Key of the supplying line</td><td>uniqueidentifier</td></tr>
+<tr><td><code>se_eslesen_miktar</code></td><td>Matched quantity</td><td>float</td></tr>
+<tr><td><code>se_aciklama</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>se_teslim_miktar</code></td><td>Quantity delivered</td><td>float</td></tr>
+<tr><td><code>se_kayit_tipi</code></td><td>Record type</td><td>tinyint</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/15-diger-tablolar.md#siparis_esleme">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/SIPARIS_ESLEME.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>E_FATURA_TANIMLARI tablosu: e-fatura kullanımına ilişkin firma tanımları | Mikro ERP</title>
+<meta name="description" content="Mikro ERP E_FATURA_TANIMLARI tablosu: e-fatura kullanımına ilişkin firma tanımları. 27 alanın Türkçe açıklaması ve tipi: efp_Guid, efp_firmano, efp_subeno.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/E_FATURA_TANIMLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/E_FATURA_TANIMLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/E_FATURA_TANIMLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "E_FATURA_TANIMLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/E_FATURA_TANIMLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m14">Diğer Tablolar</a></nav>
+<h1><code>E_FATURA_TANIMLARI</code> tablosu</h1>
+<p>e-fatura kullanımına ilişkin firma tanımları. Mikro ERP veritabanında, Diğer Tablolar modülünde yer alır.</p>
+<p>Birincil anahtar: <code>efp_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>efp_Guid</code></td><td>Kaydın anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>efp_firmano</code></td><td>Firma numarası</td><td>int</td></tr>
+<tr><td><code>efp_subeno</code></td><td>Şube numarası</td><td>int</td></tr>
+<tr><td><code>efp_kullanici</code></td><td>Kullanıcı</td><td>nvarchar</td></tr>
+<tr><td><code>efp_sifre</code></td><td>Şifre; raporlara alınmamalıdır</td><td>nvarchar</td></tr>
+<tr><td><code>efp_entegrator_id</code></td><td>Entegratör kimlik numarası</td><td>tinyint</td></tr>
+<tr><td><code>efp_fp_alias</code></td><td>Entegratör hesabının etiketi</td><td>nvarchar</td></tr>
+<tr><td><code>efp_fp_sifre</code></td><td>Entegratör hesabının şifresi; raporlara alınmamalıdır</td><td>nvarchar</td></tr>
+<tr><td><code>efp_portal_birim_kodu</code></td><td>Portal birim kodu</td><td>nvarchar</td></tr>
+<tr><td><code>efp_baslangic_degeri</code></td><td>Başlangıç değeri</td><td>int</td></tr>
+<tr><td><code>efp_aciklama_aktarilsin_fl</code></td><td>Açıklama aktarılacaksa 1</td><td>bit</td></tr>
+<tr><td><code>efp_kabul_irs_karsila_fl</code></td><td>Kabulde irsaliye karşılanacaksa 1</td><td>bit</td></tr>
+<tr><td><code>efp_kabul_sip_karsila_fl</code></td><td>Kabulde sipariş karşılanacaksa 1</td><td>bit</td></tr>
+<tr><td><code>efp_carievrak_kilitle_fl</code></td><td>Cari evrakı kilitlenecekse 1</td><td>bit</td></tr>
+<tr><td><code>efp_irsaliye_belgeno_gonder_fl</code></td><td>İrsaliye belge numarası gönderilecekse 1</td><td>bit</td></tr>
+<tr><td><code>efp_siparis_belgeno_gonder_fl</code></td><td>Sipariş belge numarası gönderilecekse 1</td><td>bit</td></tr>
+<tr><td><code>efp_satis_fat_stokbirlestir_fl</code></td><td>Satış faturasında aynı stoklar birleştirilecekse 1</td><td>bit</td></tr>
+<tr><td><code>efp_ana_dovizle_gonder_fl</code></td><td>Fatura ana dövizle gönderilecekse 1</td><td>bit</td></tr>
+<tr><td><code>efp_satis_fat_hizmetbirlestir_fl</code></td><td>Satış faturasında aynı hizmetler birleştirilecekse 1</td><td>bit</td></tr>
+<tr><td><code>efp_sevk_adresi_kullan_fl</code></td><td>Sevk adresi kullanılacaksa 1</td><td>bit</td></tr>
+<tr><td><code>efp_yetkili_eposta_kullan_fl</code></td><td>Yetkilinin e-postası kullanılacaksa 1</td><td>bit</td></tr>
+<tr><td><code>efp_VarsayilanIstisna_aciklama</code></td><td>Varsayılan istisna açıklaması</td><td>nvarchar</td></tr>
+<tr><td><code>efp_KDVFarkitutari</code></td><td>KDV farkı tutarı</td><td>float</td></tr>
+<tr><td><code>efp_EkMasraflarinKodu</code></td><td>Ek masrafların hesap kodu</td><td>nvarchar</td></tr>
+<tr><td><code>efp_varsayilan_araci_kodu</code></td><td>Varsayılan aracı kodu</td><td>nvarchar</td></tr>
+<tr><td><code>efp_SGK_cari_kodu</code></td><td>SGK cari kodu</td><td>nvarchar</td></tr>
+<tr><td><code>efp_subeye_gore_filtrele</code></td><td>Şubeye göre süzülecekse 1</td><td>bit</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>efp_firmano</code></td><td><a href="FIRMALAR.html"><code>FIRMALAR</code></a></td><td>fir_sirano = efp_firmano</td></tr>
+<tr><td><code>efp_SGK_cari_kodu</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = efp_SGK_cari_kodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/15-diger-tablolar.md#e_fatura_tanimlari">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/E_FATURA_TANIMLARI.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

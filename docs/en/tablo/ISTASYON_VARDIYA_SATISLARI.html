@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ISTASYON_VARDIYA_SATISLARI table: Shift sales | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table ISTASYON_VARDIYA_SATISLARI: Shift sales. Descriptions and types of its 9 fields: vp_Guid, vp_firmano, vp_subeno, vp_tarihi, vp_Numarasi.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/ISTASYON_VARDIYA_SATISLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/ISTASYON_VARDIYA_SATISLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/ISTASYON_VARDIYA_SATISLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ISTASYON_VARDIYA_SATISLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/ISTASYON_VARDIYA_SATISLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m16">Rentals, Shopping Malls and Fuel Stations</a></nav>
+<h1><code>ISTASYON_VARDIYA_SATISLARI</code> table</h1>
+<p>Shift sales. Part of the Rentals, Shopping Malls and Fuel Stations module in the Mikro ERP database.</p>
+<p>Primary key: <code>vp_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>vp_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>vp_firmano</code></td><td>Company number</td><td>int</td></tr>
+<tr><td><code>vp_subeno</code></td><td>Branch number</td><td>int</td></tr>
+<tr><td><code>vp_tarihi</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>vp_Numarasi</code></td><td>Number</td><td>tinyint</td></tr>
+<tr><td><code>vp_pers_kodu</code></td><td>Employee code</td><td>nvarchar</td></tr>
+<tr><td><code>vp_stok_kodu</code></td><td>Stock code</td><td>nvarchar</td></tr>
+<tr><td><code>vp_satis_miktari</code></td><td>Sales quantity</td><td>float</td></tr>
+<tr><td><code>vp_satis_tutari</code></td><td>Sales amount</td><td>float</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>vp_firmano</code></td><td><a href="FIRMALAR.html"><code>FIRMALAR</code></a></td><td>fir_sirano = vp_firmano</td></tr>
+<tr><td><code>vp_pers_kodu</code></td><td><a href="PERSONELLER.html"><code>PERSONELLER</code></a></td><td>per_kod = vp_pers_kodu</td></tr>
+<tr><td><code>vp_stok_kodu</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = vp_stok_kodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/17-kira-avm-ve-istasyon.md#istasyon_vardiya_satislari">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/ISTASYON_VARDIYA_SATISLARI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

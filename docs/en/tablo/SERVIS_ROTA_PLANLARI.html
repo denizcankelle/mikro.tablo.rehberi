@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SERVIS_ROTA_PLANLARI table: Service route plans | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table SERVIS_ROTA_PLANLARI: Service route plans. Descriptions and types of its 15 fields: srpl_Guid, srpl_isemri_kodu, srpl_satirno.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/SERVIS_ROTA_PLANLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/SERVIS_ROTA_PLANLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/SERVIS_ROTA_PLANLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SERVIS_ROTA_PLANLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/SERVIS_ROTA_PLANLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m17">Additional Production, Maintenance and Service Tables</a></nav>
+<h1><code>SERVIS_ROTA_PLANLARI</code> table</h1>
+<p>Service route plans. Part of the Additional Production, Maintenance and Service Tables module in the Mikro ERP database.</p>
+<p>Primary key: <code>srpl_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>srpl_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>srpl_isemri_kodu</code></td><td>Work order code</td><td>nvarchar</td></tr>
+<tr><td><code>srpl_satirno</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>srpl_operasyon_kodu</code></td><td>Operation code</td><td>nvarchar</td></tr>
+<tr><td><code>srpl_atanan_ekip</code></td><td>Assigned team</td><td>nvarchar</td></tr>
+<tr><td><code>srpl_planlanan_sure</code></td><td>Planned duration</td><td>int</td></tr>
+<tr><td><code>srpl_tamamlanan_sure</code></td><td>Completed time</td><td>int</td></tr>
+<tr><td><code>srpl_planlanan_miktar</code></td><td>Planned quantity</td><td>float</td></tr>
+<tr><td><code>srpl_tutar</code></td><td>Amount</td><td>float</td></tr>
+<tr><td><code>srpl_planlanan_baslama_tarihi</code></td><td>Planned start date</td><td>datetime</td></tr>
+<tr><td><code>srpl_aciklama</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>srpl_garanti_dahili_fl</code></td><td>1 if under warranty</td><td>bit</td></tr>
+<tr><td><code>srpl_onaylandi_fl</code></td><td>1 once approved</td><td>bit</td></tr>
+<tr><td><code>srpl_kapandi_fl</code></td><td>1 once closed</td><td>bit</td></tr>
+<tr><td><code>srpl_iskonto</code></td><td>Discount</td><td>float</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>srpl_isemri_kodu</code></td><td><a href="SERVIS_ISEMIRLERI.html"><code>SERVIS_ISEMIRLERI</code></a></td><td>sis_kodu = srpl_isemri_kodu</td></tr>
+<tr><td><code>srpl_operasyon_kodu</code></td><td><a href="URETIM_OPERASYONLARI.html"><code>URETIM_OPERASYONLARI</code></a></td><td>Op_Kodu = srpl_operasyon_kodu</td></tr>
+<tr><td><code>srpl_atanan_ekip</code></td><td><a href="EKIP_TANIMLARI.html"><code>EKIP_TANIMLARI</code></a></td><td>ekp_kodu = srpl_atanan_ekip</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/18-uretim-bakim-ve-servis-ek.md#servis_rota_planlari">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/SERVIS_ROTA_PLANLARI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

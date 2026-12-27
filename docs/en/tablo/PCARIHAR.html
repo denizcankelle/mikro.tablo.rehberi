@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PCARIHAR table: Sales slips transferred from the cash register (POS) | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table PCARIHAR: Sales slips transferred from the cash register (POS). Descriptions and types of its 67 fields: po_Guid, po_firmano, po_subeno.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/PCARIHAR.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/PCARIHAR.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/PCARIHAR.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PCARIHAR", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/PCARIHAR.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m19">Additional Sales, Inventory and System Tables</a></nav>
+<h1><code>PCARIHAR</code> table</h1>
+<p>Sales slips transferred from the cash register (POS). Part of the Additional Sales, Inventory and System Tables module in the Mikro ERP database.</p>
+<p>Primary key: <code>po_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>po_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>po_firmano</code></td><td>Company number</td><td>int</td></tr>
+<tr><td><code>po_subeno</code></td><td>Branch number</td><td>int</td></tr>
+<tr><td><code>po_KasaKodu</code></td><td>Cash account code</td><td>nvarchar</td></tr>
+<tr><td><code>po_BelgeNo</code></td><td>Document number</td><td>int</td></tr>
+<tr><td><code>po_KasiyerKodu</code></td><td>Cashier code</td><td>nvarchar</td></tr>
+<tr><td><code>po_BelgeTarihi</code></td><td>Document date</td><td>datetime</td></tr>
+<tr><td><code>po_BelgeToplam</code></td><td>Document total</td><td>float</td></tr>
+<tr><td><code>po_VerMtrh0</code></td><td>Tax base of tax rate 0</td><td>float</td></tr>
+<tr><td><code>po_VerMtrh1</code></td><td>Tax base of tax rate 1</td><td>float</td></tr>
+<tr><td><code>po_VerMtrh2</code></td><td>Tax base of tax rate 2</td><td>float</td></tr>
+<tr><td><code>po_VerMtrh3</code></td><td>Tax base of tax rate 3</td><td>float</td></tr>
+<tr><td><code>po_VerMtrh4</code></td><td>Tax base of tax rate 4</td><td>float</td></tr>
+<tr><td><code>po_VerMtrh5</code></td><td>Tax base of tax rate 5</td><td>float</td></tr>
+<tr><td><code>po_VerMtrh6</code></td><td>Tax base of tax rate 6</td><td>float</td></tr>
+<tr><td><code>po_VerMtrh7</code></td><td>Tax base of tax rate 7</td><td>float</td></tr>
+<tr><td><code>po_VerMtrh8</code></td><td>Tax base of tax rate 8</td><td>float</td></tr>
+<tr><td><code>po_VerMtrh9</code></td><td>Tax base of tax rate 9</td><td>float</td></tr>
+<tr><td><code>po_VerMtrh10</code></td><td>Tax base of tax rate 10</td><td>float</td></tr>
+<tr><td><code>po_Vergi1</code></td><td>Tax 1</td><td>float</td></tr>
+<tr><td><code>po_Vergi2</code></td><td>Tax 2</td><td>float</td></tr>
+<tr><td><code>po_Vergi3</code></td><td>Tax 3</td><td>float</td></tr>
+<tr><td><code>po_Vergi4</code></td><td>Tax 4</td><td>float</td></tr>
+<tr><td><code>po_Vergi5</code></td><td>Tax 5</td><td>float</td></tr>
+<tr><td><code>po_Vergi6</code></td><td>Tax 6</td><td>float</td></tr>
+<tr><td><code>po_Vergi7</code></td><td>Tax 7</td><td>float</td></tr>
+<tr><td><code>po_Vergi8</code></td><td>Tax 8</td><td>float</td></tr>
+<tr><td><code>po_Vergi9</code></td><td>Tax 9</td><td>float</td></tr>
+<tr><td><code>po_Vergi10</code></td><td>Tax 10</td><td>float</td></tr>
+<tr><td><code>po_Fisfatura</code></td><td>Whether it is a slip or an invoice</td><td>tinyint</td></tr>
+<tr><td><code>po_Pozisyon</code></td><td>Position</td><td>tinyint</td></tr>
+<tr><td><code>po_CariKodu</code></td><td>Account code</td><td>nvarchar</td></tr>
+<tr><td><code>po_Yuvarlama</code></td><td>Rounding amount</td><td>float</td></tr>
+<tr><td><code>po_Odm_AnaDtut1</code></td><td>Main currency amount of payment 1 (fields numbered 1 to 50)</td><td>float</td></tr>
+<tr><td><code>po_Odm_OrjDtut1</code></td><td>Original currency amount of payment 1 (fields numbered 1 to 50)</td><td>float</td></tr>
+<tr><td><code>po_OdemeNo1</code></td><td>Payment number 1</td><td>tinyint</td></tr>
+<tr><td><code>po_OdemeNo2</code></td><td>Payment number 2</td><td>tinyint</td></tr>
+<tr><td><code>po_OdemeNo3</code></td><td>Payment number 3</td><td>tinyint</td></tr>
+<tr><td><code>po_OdemeNo4</code></td><td>Payment number 4</td><td>tinyint</td></tr>
+<tr><td><code>po_OdemeNo5</code></td><td>Payment number 5</td><td>tinyint</td></tr>
+<tr><td><code>po_OdemeNo6</code></td><td>Payment number 6</td><td>tinyint</td></tr>
+<tr><td><code>po_ProvizyonKodu1</code></td><td>Authorization code 1</td><td>nvarchar</td></tr>
+<tr><td><code>po_ProvizyonKodu2</code></td><td>Authorization code 2</td><td>nvarchar</td></tr>
+<tr><td><code>po_ProvizyonKodu3</code></td><td>Authorization code 3</td><td>nvarchar</td></tr>
+<tr><td><code>po_ProvizyonKodu4</code></td><td>Authorization code 4</td><td>nvarchar</td></tr>
+<tr><td><code>po_ProvizyonKodu5</code></td><td>Authorization code 5</td><td>nvarchar</td></tr>
+<tr><td><code>po_ProvizyonKodu6</code></td><td>Authorization code 6</td><td>nvarchar</td></tr>
+<tr><td><code>po_ProvizyonTutari1</code></td><td>Authorization amount 1</td><td>float</td></tr>
+<tr><td><code>po_ProvizyonTutari2</code></td><td>Authorization amount 2</td><td>float</td></tr>
+<tr><td><code>po_ProvizyonTutari3</code></td><td>Authorization amount 3</td><td>float</td></tr>
+<tr><td><code>po_ProvizyonTutari4</code></td><td>Authorization amount 4</td><td>float</td></tr>
+<tr><td><code>po_ProvizyonTutari5</code></td><td>Authorization amount 5</td><td>float</td></tr>
+<tr><td><code>po_ProvizyonTutari6</code></td><td>Authorization amount 6</td><td>float</td></tr>
+<tr><td><code>po_Tahsilat_evrakno_seri</code></td><td>Collection document series</td><td>nvarchar</td></tr>
+<tr><td><code>po_Tahsilat_evrakno_sira</code></td><td>Collection document number</td><td>int</td></tr>
+<tr><td><code>po_Tahsilat_Tutari</code></td><td>Collection amount</td><td>float</td></tr>
+<tr><td><code>po_ParaUstuOdemeTipi</code></td><td>Payment type of the change</td><td>tinyint</td></tr>
+<tr><td><code>po_ParaUstuAnaDtut</code></td><td>Change given, main currency</td><td>float</td></tr>
+<tr><td><code>po_ParaUstuOrjDtut</code></td><td>Change given, original currency</td><td>float</td></tr>
+<tr><td><code>po_EvrakID</code></td><td>Document identifier</td><td>nvarchar</td></tr>
+<tr><td><code>po_AdresNo</code></td><td>Sequence number of the shipping address</td><td>int</td></tr>
+<tr><td><code>po_EArsivSeri</code></td><td>e-Archive series</td><td>nvarchar</td></tr>
+<tr><td><code>po_EArsivSira</code></td><td>e-Archive sequence</td><td>int</td></tr>
+<tr><td><code>po_ZNo</code></td><td>Z report number</td><td>int</td></tr>
+<tr><td><code>po_FNo</code></td><td>Slip number</td><td>int</td></tr>
+<tr><td><code>po_EJNo</code></td><td>Electronic journal number</td><td>int</td></tr>
+<tr><td><code>po_OKCEvrakID</code></td><td>Cash register document identifier</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>po_firmano</code></td><td><a href="FIRMALAR.html"><code>FIRMALAR</code></a></td><td>fir_sirano = po_firmano</td></tr>
+<tr><td><code>po_CariKodu</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = po_CariKodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/20-satis-stok-ve-sistem-ek.md#pcarihar">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PCARIHAR.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

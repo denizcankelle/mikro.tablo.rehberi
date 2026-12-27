@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DOKUMA_DESEN_TANIMLARI tablosu: Dokuma desenleri | Mikro ERP</title>
+<meta name="description" content="Mikro ERP DOKUMA_DESEN_TANIMLARI tablosu: Dokuma desenleri. 23 alanın Türkçe açıklaması ve tipi: dd_Guid, dd_stok_kodu, dd_aciklama, dd_tanim_tarihi.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/DOKUMA_DESEN_TANIMLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/DOKUMA_DESEN_TANIMLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/DOKUMA_DESEN_TANIMLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "DOKUMA_DESEN_TANIMLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/DOKUMA_DESEN_TANIMLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m17">Üretim, Bakım ve Servis Ek Tabloları</a></nav>
+<h1><code>DOKUMA_DESEN_TANIMLARI</code> tablosu</h1>
+<p>Dokuma desenleri. Mikro ERP veritabanında, Üretim, Bakım ve Servis Ek Tabloları modülünde yer alır.</p>
+<p>Birincil anahtar: <code>dd_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>dd_Guid</code></td><td>Kaydın anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>dd_stok_kodu</code></td><td>Stok kodu</td><td>nvarchar</td></tr>
+<tr><td><code>dd_aciklama</code></td><td>Açıklama</td><td>nvarchar</td></tr>
+<tr><td><code>dd_tanim_tarihi</code></td><td>Tanım tarihi</td><td>datetime</td></tr>
+<tr><td><code>dd_tanimlayan_kisi</code></td><td>Tanımlayan kişi</td><td>nvarchar</td></tr>
+<tr><td><code>dd_enden_cekme_yuzdesi</code></td><td>Enden çekme yüzdesi</td><td>float</td></tr>
+<tr><td><code>dd_boydan_cekme_yuzdesi</code></td><td>Boydan çekme yüzdesi</td><td>float</td></tr>
+<tr><td><code>dd_musteri_1</code></td><td>1. müşteri</td><td>nvarchar</td></tr>
+<tr><td><code>dd_musteri_2</code></td><td>2. müşteri</td><td>nvarchar</td></tr>
+<tr><td><code>dd_musteri_3</code></td><td>3. müşteri</td><td>nvarchar</td></tr>
+<tr><td><code>dd_zemin_cozgu_stok_kodu</code></td><td>Zemin çözgüsünün stok kodu</td><td>nvarchar</td></tr>
+<tr><td><code>dd_zemin_cozgu_sikligi</code></td><td>Zemin çözgüsünün sıklığı</td><td>float</td></tr>
+<tr><td><code>dd_hav_cozgu_stok_kodu</code></td><td>Hav çözgüsünün stok kodu</td><td>nvarchar</td></tr>
+<tr><td><code>dd_hav_cozgu_sikligi</code></td><td>Hav çözgüsünün sıklığı</td><td>float</td></tr>
+<tr><td><code>dd_uretim_gramaji</code></td><td>Üretim gramajı</td><td>float</td></tr>
+<tr><td><code>dd_mamul_gramaji</code></td><td>Mamul gramajı</td><td>float</td></tr>
+<tr><td><code>dd_mamul_eni_cm</code></td><td>Mamul eni (cm)</td><td>float</td></tr>
+<tr><td><code>dd_uretim_eni_cm</code></td><td>Üretim eni (cm)</td><td>float</td></tr>
+<tr><td><code>dd_dokuma_en_sayisi</code></td><td>Dokuma en sayısı</td><td>smallint</td></tr>
+<tr><td><code>dd_uretim_boyu</code></td><td>Üretim boyu</td><td>float</td></tr>
+<tr><td><code>dd_mamul_boyu</code></td><td>Mamul boyu</td><td>float</td></tr>
+<tr><td><code>dd_faydali_tarak_eni</code></td><td>Faydalı tarak eni</td><td>float</td></tr>
+<tr><td><code>dd_ilmek_atki_sayisi</code></td><td>İlmek başına atkı sayısı</td><td>smallint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>dd_stok_kodu</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = dd_stok_kodu</td></tr>
+<tr><td><code>dd_zemin_cozgu_stok_kodu</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = dd_zemin_cozgu_stok_kodu</td></tr>
+<tr><td><code>dd_hav_cozgu_stok_kodu</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = dd_hav_cozgu_stok_kodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/18-uretim-bakim-ve-servis-ek.md#dokuma_desen_tanimlari">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/DOKUMA_DESEN_TANIMLARI.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

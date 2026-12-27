@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KARGO_GONDERILERI table: Courier shipment records | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table KARGO_GONDERILERI: Courier shipment records. Descriptions and types of its 20 fields: kargo_Guid, kargo_sirkettipi, kargo_gonderitarihi.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/KARGO_GONDERILERI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/KARGO_GONDERILERI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/KARGO_GONDERILERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "KARGO_GONDERILERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/KARGO_GONDERILERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m14">Other Tables</a></nav>
+<h1><code>KARGO_GONDERILERI</code> table</h1>
+<p>Courier shipment records. Part of the Other Tables module in the Mikro ERP database.</p>
+<p>Primary key: <code>kargo_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>kargo_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>kargo_sirkettipi</code></td><td>Company type</td><td>tinyint</td></tr>
+<tr><td><code>kargo_gonderitarihi</code></td><td>Shipment date</td><td>datetime</td></tr>
+<tr><td><code>kargo_alicikodu</code></td><td>Recipient code</td><td>nvarchar</td></tr>
+<tr><td><code>kargo_aliciadresno</code></td><td>Recipient address number</td><td>int</td></tr>
+<tr><td><code>kargo_varisdepono</code></td><td>Number of the arrival warehouse</td><td>int</td></tr>
+<tr><td><code>kargo_evraktabloid</code></td><td>Table number of the document</td><td>int</td></tr>
+<tr><td><code>kargo_evraktipi</code></td><td>Document type</td><td>tinyint</td></tr>
+<tr><td><code>kargo_evrakcinsi</code></td><td>Document type</td><td>tinyint</td></tr>
+<tr><td><code>kargo_evraknoseri</code></td><td>Document series</td><td>nvarchar</td></tr>
+<tr><td><code>kargo_evraknosira</code></td><td>Document sequence number</td><td>int</td></tr>
+<tr><td><code>kargo_evrakbelgeno</code></td><td>Document number</td><td>nvarchar</td></tr>
+<tr><td><code>kargo_evrakuid</code></td><td>Key of the document</td><td>uniqueidentifier</td></tr>
+<tr><td><code>kargo_kargoadedi</code></td><td>Cargo count</td><td>float</td></tr>
+<tr><td><code>kargo_evrakbedeli</code></td><td>Document amount</td><td>float</td></tr>
+<tr><td><code>kargo_evrtahsilattipi</code></td><td>Document collection type</td><td>tinyint</td></tr>
+<tr><td><code>kargo_ozelalan</code></td><td>Custom field</td><td>nvarchar</td></tr>
+<tr><td><code>kargo_gonderiakibeti</code></td><td>Outcome of the shipment</td><td>tinyint</td></tr>
+<tr><td><code>kargo_gonderitipi</code></td><td>Shipment type</td><td>tinyint</td></tr>
+<tr><td><code>kargo_mastergonderino</code></td><td>Master shipment number</td><td>uniqueidentifier</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>kargo_varisdepono</code></td><td><a href="DEPOLAR.html"><code>DEPOLAR</code></a></td><td>dep_no = kargo_varisdepono</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/15-diger-tablolar.md#kargo_gonderileri">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/KARGO_GONDERILERI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

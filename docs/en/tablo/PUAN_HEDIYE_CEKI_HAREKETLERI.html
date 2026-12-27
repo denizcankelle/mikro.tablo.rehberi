@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PUAN_HEDIYE_CEKI_HAREKETLERI table: Loyalty point and gift voucher transactions | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table PUAN_HEDIYE_CEKI_HAREKETLERI: Loyalty point and gift voucher transactions. Descriptions and types of its 27 fields: phc_Guid, phc_firmano.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/PUAN_HEDIYE_CEKI_HAREKETLERI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/PUAN_HEDIYE_CEKI_HAREKETLERI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/PUAN_HEDIYE_CEKI_HAREKETLERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PUAN_HEDIYE_CEKI_HAREKETLERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/PUAN_HEDIYE_CEKI_HAREKETLERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m19">Additional Sales, Inventory and System Tables</a></nav>
+<h1><code>PUAN_HEDIYE_CEKI_HAREKETLERI</code> table</h1>
+<p>Loyalty point and gift voucher transactions. Part of the Additional Sales, Inventory and System Tables module in the Mikro ERP database.</p>
+<p>Primary key: <code>phc_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>phc_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>phc_firmano</code></td><td>Company number</td><td>int</td></tr>
+<tr><td><code>phc_subeno</code></td><td>Branch number</td><td>int</td></tr>
+<tr><td><code>phc_EvrTip</code></td><td>Document type</td><td>tinyint</td></tr>
+<tr><td><code>phc_evrakno_seri</code></td><td>Document series</td><td>nvarchar</td></tr>
+<tr><td><code>phc_evrakno_sira</code></td><td>Document sequence number</td><td>int</td></tr>
+<tr><td><code>phc_satir_no</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>phc_puanhcek_tipi</code></td><td>Points or gift voucher type</td><td>tinyint</td></tr>
+<tr><td><code>phc_puanhcek_kodu</code></td><td>Code of the points or gift voucher</td><td>nvarchar</td></tr>
+<tr><td><code>phc_hcek_seri_no</code></td><td>Gift voucher serial number</td><td>nvarchar</td></tr>
+<tr><td><code>phc_cari_kodu</code></td><td>Account code</td><td>nvarchar</td></tr>
+<tr><td><code>phc_tarih</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>phc_DepoNo</code></td><td>Warehouse number</td><td>int</td></tr>
+<tr><td><code>phc_hareket_tipi</code></td><td>Movement type</td><td>tinyint</td></tr>
+<tr><td><code>phc_ilk_kullanim_tarih</code></td><td>First usage date</td><td>datetime</td></tr>
+<tr><td><code>phc_son_kullanim_tarih</code></td><td>Last usage date</td><td>datetime</td></tr>
+<tr><td><code>phc_miktari</code></td><td>Quantity</td><td>float</td></tr>
+<tr><td><code>phc_tutari</code></td><td>Amount</td><td>float</td></tr>
+<tr><td><code>phc_Kaynak_evraktip</code></td><td>Source document type</td><td>tinyint</td></tr>
+<tr><td><code>phc_Kaynak_evrakno_seri</code></td><td>Source document series</td><td>nvarchar</td></tr>
+<tr><td><code>phc_Kaynak_evrakno_sira</code></td><td>Source document number</td><td>int</td></tr>
+<tr><td><code>phc_Kaynak_promosyon</code></td><td>Code of the source promotion</td><td>nvarchar</td></tr>
+<tr><td><code>phc_belge_no</code></td><td>Document number</td><td>nvarchar</td></tr>
+<tr><td><code>phc_belge_tarih</code></td><td>Document date</td><td>datetime</td></tr>
+<tr><td><code>phc_Plasiyer</code></td><td>Salesperson</td><td>nvarchar</td></tr>
+<tr><td><code>phc_Aciklama</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>phc_ProvizyonID</code></td><td>Authorization identifier</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>phc_firmano</code></td><td><a href="FIRMALAR.html"><code>FIRMALAR</code></a></td><td>fir_sirano = phc_firmano</td></tr>
+<tr><td><code>phc_cari_kodu</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = phc_cari_kodu</td></tr>
+<tr><td><code>phc_DepoNo</code></td><td><a href="DEPOLAR.html"><code>DEPOLAR</code></a></td><td>dep_no = phc_DepoNo</td></tr>
+<tr><td><code>phc_Plasiyer</code></td><td><a href="CARI_PERSONEL_TANIMLARI.html"><code>CARI_PERSONEL_TANIMLARI</code></a></td><td>cari_per_kod = phc_Plasiyer</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/20-satis-stok-ve-sistem-ek.md#puan_hediye_ceki_hareketleri">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PUAN_HEDIYE_CEKI_HAREKETLERI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

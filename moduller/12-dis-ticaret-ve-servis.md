@@ -1,6 +1,6 @@
 # Dış Ticaret, Servis ve Bakım Modülü
 
-[← Ana sayfa](../README.md) · 6 tablo
+[← Ana sayfa](../README.md) · 7 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
@@ -10,6 +10,7 @@
 | [`ITHALAT_MUHASEBE_GRUPLARI`](#ithalat_muhasebe_gruplari) | İthalat muhasebe grupları | 14 |
 | [`SON_KULLANICILAR`](#son_kullanicilar) | Ürünün son kullanıcıları | 27 |
 | [`CIHAZ_SORUNLARI`](#cihaz_sorunlari) | Servisteki cihaz sorunları | 13 |
+| [`TCGB_EKKOD_TANIMLARI`](#tcgb_ekkod_tanimlari) | Gümrük beyannamesi ek kodları | 3 |
 
 ## ITHALAT_DOSYALARI
 
@@ -227,3 +228,17 @@ Servisteki cihaz sorunları
 | Alan | Tablo | Koşul |
 |---|---|---|
 | `chs_stok_ana_grup_kodu` | [`STOK_ANA_GRUPLARI`](03-stok-kartlari.md#stok_ana_gruplari) | san_kod = chs_stok_ana_grup_kodu |
+
+## TCGB_EKKOD_TANIMLARI
+
+Gümrük beyannamesi ek kodları
+
+**Birincil anahtar:** `ediek_Guid`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `ediek_Guid` | uniqueidentifier |  | Kaydın anahtarı |
+| `ediek_ekkodu` | nvarchar |  | Ek kod |
+| `ediek_ekaciklama` | nvarchar |  | Ek açıklama |

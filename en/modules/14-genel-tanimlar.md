@@ -1,6 +1,6 @@
 # Companies, Users and General Definitions
 
-[← Home](../README.md) · [Türkçe](../../moduller/14-genel-tanimlar.md) · 15 tables
+[← Home](../README.md) · [Türkçe](../../moduller/14-genel-tanimlar.md) · 26 tables
 
 | Table | Description |
 |---|---|
@@ -19,6 +19,17 @@
 | [`FIRMA_MALIYIL_BILGILERI`](#firma_maliyil_bilgileri) | Fiscal year information of the company |
 | [`FIRMA_MALIYIL_URETIM_PARAMETRELERI`](#firma_maliyil_uretim_parametreleri) | Production parameters of the fiscal year |
 | [`FIRMA_MALIYIL_BEYANNAME_PARAMETRELERI`](#firma_maliyil_beyanname_parametreleri) | Tax return parameters of the fiscal year |
+| [`YASAKLI_KAYITLAR`](#yasakli_kayitlar) | Records hidden from a user |
+| [`YASAKLI_VERITABANLARI`](#yasakli_veritabanlari) | Databases a user cannot open |
+| [`mye_AttachedFiles`](#mye_attachedfiles) | Names of the files attached to records |
+| [`mye_DeletedRecords`](#mye_deletedrecords) | Backup of the deleted records |
+| [`mye_ImageData`](#mye_imagedata) | Images attached to records |
+| [`mye_TextData`](#mye_textdata) | Long texts attached to records |
+| [`mye_UpdatedFields`](#mye_updatedfields) | Change history by field: old and new value |
+| [`mye_UserDataScheme`](#mye_userdatascheme) | Definitions of the fields users add to tables |
+| [`mye_TableFilters`](#mye_tablefilters) | List filters saved by users |
+| [`mye_PlanImages`](#mye_planimages) | Plan and sketch images attached to records |
+| [`mye_PlanPins`](#mye_planpins) | Pins on the plan image |
 
 ## FIRMALAR
 
@@ -422,3 +433,183 @@ Tax return parameters of the fiscal year
 | Field | Table | Condition |
 |---|---|---|
 | `fmyb_sirano` | [`FIRMALAR`](#firmalar) | fir_sirano = fmyb_sirano |
+
+## YASAKLI_KAYITLAR
+
+Records hidden from a user
+
+**Primary key:** `yk_Guid`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `yk_Guid` | uniqueidentifier |  | Key of the record |
+| `yk_kullanicino` | int |  | User number |
+| `yk_tablono` | smallint |  | Table number |
+| `yk_kayitid` | uniqueidentifier |  | Key of the blocked record |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `yk_kullanicino` | [`KULLANICILAR`](#kullanicilar) | User_no = yk_kullanicino |
+
+## YASAKLI_VERITABANLARI
+
+Databases a user cannot open
+
+**Primary key:** `yv_Guid`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `yv_Guid` | uniqueidentifier |  | Key of the record |
+| `yv_kullanici_no` | int |  | User number |
+| `yv_tablono` | smallint |  | Table number |
+| `yv_kayitid` | uniqueidentifier |  | Key of the blocked record |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `yv_kullanici_no` | [`KULLANICILAR`](#kullanicilar) | User_no = yv_kullanici_no |
+
+## mye_AttachedFiles
+
+Names of the files attached to records
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `TableID` | int |  | Number of the table the record belongs to |
+| `Record_uid` | uniqueidentifier |  | Key of the related record |
+| `AttachmentNo` | int |  | Attachment number |
+| `FileName` | nvarchar |  | File name |
+
+## mye_DeletedRecords
+
+Backup of the deleted records
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `KeyField` | int |  | Line number |
+| `TableID` | int |  | Number of the table the record belongs to |
+| `Record_uid` | uniqueidentifier |  | Key of the related record |
+| `del_user` | int |  | Number of the user who deleted |
+| `del_date` | datetime |  | Deletion date |
+| `del_buffer` | image |  | Binary data of the deleted record |
+
+## mye_ImageData
+
+Images attached to records
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `TableID` | int |  | Number of the table the record belongs to |
+| `Record_uid` | uniqueidentifier |  | Key of the related record |
+| `ImageID` | int |  | Image number |
+| `Data` | image |  | Stored data |
+
+## mye_TextData
+
+Long texts attached to records
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `TableID` | int |  | Number of the table the record belongs to |
+| `Record_uid` | uniqueidentifier |  | Key of the related record |
+| `Data` | nvarchar |  | Stored data |
+
+## mye_UpdatedFields
+
+Change history by field: old and new value
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `KeyField` | int |  | Line number |
+| `TableID` | int |  | Number of the table the record belongs to |
+| `Record_uid` | uniqueidentifier |  | Key of the related record |
+| `FieldType` | int |  | Field type |
+| `FieldName` | nvarchar |  | Field name |
+| `upd_user` | int |  | Number of the user who changed it |
+| `upd_date` | datetime |  | Date of the change |
+| `upd_olddata` | nvarchar |  | Old value |
+| `upd_newdata` | nvarchar |  | New value |
+
+## mye_UserDataScheme
+
+Definitions of the fields users add to tables
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `TableID` | int |  | Number of the table the record belongs to |
+| `FieldOrder` | int |  | Order of the field |
+| `FieldName` | nvarchar |  | Field name |
+| `DisplayName` | nvarchar |  | Displayed name |
+| `FieldType` | tinyint |  | Field type |
+| `FieldLength` | int |  | Field length |
+| `DecimalLength` | int |  | Number of decimals |
+| `LookUpKind` | tinyint |  | Kind of the lookup |
+| `LookUpTable` | int |  | Table of the lookup |
+| `LookUpField` | nvarchar |  | Field of the lookup |
+| `LookUpChoose` | nvarchar |  | Fixed choices |
+| `LookUpMultiSelect` | bit |  | 1 if multiple choice is allowed |
+| `LookUpString` | nvarchar |  | Query text of the lookup |
+| `GroupName` | nvarchar |  | Name of the field group |
+
+## mye_TableFilters
+
+List filters saved by users
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `UserID` | int |  | User number |
+| `TableID` | int |  | Number of the table the record belongs to |
+| `FilterStr` | nvarchar |  | Filter text |
+| `FilterStream` | image |  | Binary data of the filter |
+
+## mye_PlanImages
+
+Plan and sketch images attached to records
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `pi_TableID` | int |  | Number of the table the record belongs to |
+| `pi_Record_uid` | uniqueidentifier |  | Key of the related record |
+| `pi_image` | image |  | Image data |
+| `pi_leftmargin` | int |  | Left margin |
+| `pi_topmargin` | int |  | Top margin |
+| `pi_zoom` | int |  | Zoom level |
+
+## mye_PlanPins
+
+Pins on the plan image
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `pp_TableID` | int |  | Number of the table the record belongs to |
+| `pp_Record_uid` | uniqueidentifier |  | Key of the related record |
+| `pp_order` | int |  | Order |
+| `pp_pointx` | int |  | Horizontal position |
+| `pp_pointy` | int |  | Vertical position |
+| `pp_color` | int |  | Colour |
+| `pp_con_Record_uid` | uniqueidentifier |  | Key of the record the pin points to |

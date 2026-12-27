@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IS_ILAN_DETAYLARI tablosu: İş ilanı ayrıntıları | Mikro ERP</title>
+<meta name="description" content="Mikro ERP IS_ILAN_DETAYLARI tablosu: İş ilanı ayrıntıları. 8 alanın Türkçe açıklaması ve tipi: ild_Guid, ild_ilan_kodu, ild_tipi, ild_kodu, ild_ilcekodu.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/IS_ILAN_DETAYLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/IS_ILAN_DETAYLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/IS_ILAN_DETAYLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "IS_ILAN_DETAYLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/IS_ILAN_DETAYLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m15">İnsan Kaynakları ve Eğitim</a></nav>
+<h1><code>IS_ILAN_DETAYLARI</code> tablosu</h1>
+<p>İş ilanı ayrıntıları. Mikro ERP veritabanında, İnsan Kaynakları ve Eğitim modülünde yer alır.</p>
+<p>Birincil anahtar: <code>ild_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ild_Guid</code></td><td>Kaydın anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>ild_ilan_kodu</code></td><td>İlan kodu</td><td>nvarchar</td></tr>
+<tr><td><code>ild_tipi</code></td><td>Tip</td><td>tinyint</td></tr>
+<tr><td><code>ild_kodu</code></td><td>Kod</td><td>nvarchar</td></tr>
+<tr><td><code>ild_ilcekodu</code></td><td>İlçe kodu</td><td>nvarchar</td></tr>
+<tr><td><code>ild_aciklama1</code></td><td>1. açıklama</td><td>nvarchar</td></tr>
+<tr><td><code>ild_aciklama2</code></td><td>2. açıklama</td><td>nvarchar</td></tr>
+<tr><td><code>ild_aciklama3</code></td><td>3. açıklama</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>ild_ilan_kodu</code></td><td><a href="IS_ILANLARI.html"><code>IS_ILANLARI</code></a></td><td>iln_kodu = ild_ilan_kodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/16-insan-kaynaklari-ve-egitim.md#is_ilan_detaylari">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/IS_ILAN_DETAYLARI.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

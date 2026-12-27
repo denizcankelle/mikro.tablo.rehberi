@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PERSONEL_DEVAM_KONTROL table: Employee entry and exit records | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table PERSONEL_DEVAM_KONTROL: Employee entry and exit records. Descriptions and types of its 11 fields: pdk_Guid, pdk_kod, pdk_zaman, pdk_tip.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/PERSONEL_DEVAM_KONTROL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/PERSONEL_DEVAM_KONTROL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/PERSONEL_DEVAM_KONTROL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PERSONEL_DEVAM_KONTROL", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/PERSONEL_DEVAM_KONTROL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m14">Other Tables</a></nav>
+<h1><code>PERSONEL_DEVAM_KONTROL</code> table</h1>
+<p>Employee entry and exit records. Part of the Other Tables module in the Mikro ERP database.</p>
+<p>Primary key: <code>pdk_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>pdk_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>pdk_kod</code></td><td>Code</td><td>nvarchar</td></tr>
+<tr><td><code>pdk_zaman</code></td><td>Time</td><td>datetime</td></tr>
+<tr><td><code>pdk_tip</code></td><td>Type</td><td>tinyint</td></tr>
+<tr><td><code>pdk_takvimkodu</code></td><td>Calendar code</td><td>nvarchar</td></tr>
+<tr><td><code>pdk_vardiyakodu</code></td><td>Shift code</td><td>nvarchar</td></tr>
+<tr><td><code>pdk_vardiyano</code></td><td>Shift number</td><td>tinyint</td></tr>
+<tr><td><code>pdk_projekodu</code></td><td>Project code</td><td>nvarchar</td></tr>
+<tr><td><code>pdk_sormerkodu</code></td><td>Responsibility center code</td><td>nvarchar</td></tr>
+<tr><td><code>pdk_nedenkodu</code></td><td>Reason code</td><td>nvarchar</td></tr>
+<tr><td><code>pdk_ismerkezikodu</code></td><td>Work center code</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>pdk_takvimkodu</code></td><td><a href="TAKVIMLER.html"><code>TAKVIMLER</code></a></td><td>takvim_kodu = pdk_takvimkodu</td></tr>
+<tr><td><code>pdk_vardiyakodu</code></td><td><a href="VARDIYALAR.html"><code>VARDIYALAR</code></a></td><td>vardiya_kodu = pdk_vardiyakodu</td></tr>
+<tr><td><code>pdk_projekodu</code></td><td><a href="PROJELER.html"><code>PROJELER</code></a></td><td>pro_kodu = pdk_projekodu</td></tr>
+<tr><td><code>pdk_sormerkodu</code></td><td><a href="SORUMLULUK_MERKEZLERI.html"><code>SORUMLULUK_MERKEZLERI</code></a></td><td>som_kod = pdk_sormerkodu</td></tr>
+<tr><td><code>pdk_nedenkodu</code></td><td><a href="PERSONEL_DEVAM_KONTROL_NEDENLERI.html"><code>PERSONEL_DEVAM_KONTROL_NEDENLERI</code></a></td><td>pdn_neden_kodu = pdk_nedenkodu</td></tr>
+<tr><td><code>pdk_ismerkezikodu</code></td><td><a href="IS_MERKEZLERI.html"><code>IS_MERKEZLERI</code></a></td><td>IsM_Kodu = pdk_ismerkezikodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/15-diger-tablolar.md#personel_devam_kontrol">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PERSONEL_DEVAM_KONTROL.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

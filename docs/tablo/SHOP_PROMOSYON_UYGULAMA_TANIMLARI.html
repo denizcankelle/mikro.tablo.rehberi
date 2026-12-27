@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SHOP_PROMOSYON_UYGULAMA_TANIMLARI tablosu: Mağaza promosyonlarının uygulanma kuralları | Mikro ERP</title>
+<meta name="description" content="Mikro ERP SHOP_PROMOSYON_UYGULAMA_TANIMLARI tablosu: Mağaza promosyonlarının uygulanma kuralları. 17 alanın Türkçe açıklaması ve tipi: pru_Guid.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/SHOP_PROMOSYON_UYGULAMA_TANIMLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/SHOP_PROMOSYON_UYGULAMA_TANIMLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/SHOP_PROMOSYON_UYGULAMA_TANIMLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SHOP_PROMOSYON_UYGULAMA_TANIMLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/SHOP_PROMOSYON_UYGULAMA_TANIMLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m19">Satış, Stok ve Sistem Ek Tabloları</a></nav>
+<h1><code>SHOP_PROMOSYON_UYGULAMA_TANIMLARI</code> tablosu</h1>
+<p>Mağaza promosyonlarının uygulanma kuralları. Mikro ERP veritabanında, Satış, Stok ve Sistem Ek Tabloları modülünde yer alır.</p>
+<p>Birincil anahtar: <code>pru_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>pru_Guid</code></td><td>Kaydın anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>pru_Promosyon</code></td><td>Promosyon kodu</td><td>nvarchar</td></tr>
+<tr><td><code>pru_Kod</code></td><td>Kod</td><td>nvarchar</td></tr>
+<tr><td><code>pru_Aciklama</code></td><td>Açıklama</td><td>nvarchar</td></tr>
+<tr><td><code>pru_UygulamaKodu</code></td><td>Uygulama kodu</td><td>int</td></tr>
+<tr><td><code>pru_Urunler</code></td><td>Uygulanacak ürünler</td><td>nvarchar</td></tr>
+<tr><td><code>pru_Miktar</code></td><td>Miktar</td><td>nvarchar</td></tr>
+<tr><td><code>pru_Deger</code></td><td>Değer</td><td>nvarchar</td></tr>
+<tr><td><code>pru_MiktarDbl</code></td><td>Miktar değeri</td><td>float</td></tr>
+<tr><td><code>pru_DegerDbl</code></td><td>Uygulanacak değer</td><td>float</td></tr>
+<tr><td><code>pru_Ozellikler</code></td><td>Özellikler</td><td>tinyint</td></tr>
+<tr><td><code>pru_iskonto_dagitim_sekli</code></td><td>İskonto dağıtım şekli</td><td>tinyint</td></tr>
+<tr><td><code>pru_yuvarlama_tipi</code></td><td>Yuvarlama tipi</td><td>tinyint</td></tr>
+<tr><td><code>pru_yuvarlama_miktar</code></td><td>Yuvarlama miktarı</td><td>float</td></tr>
+<tr><td><code>pru_eksikse_mesaj</code></td><td>Koşul eksikse gösterilecek mesaj</td><td>nvarchar</td></tr>
+<tr><td><code>pru_kasa_mesaji</code></td><td>Kasada gösterilecek mesaj</td><td>nvarchar</td></tr>
+<tr><td><code>pru_ekbilgi</code></td><td>Ek bilgi</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>pru_Promosyon</code></td><td><a href="SHOP_PROMOSYON_TANIMLARI.html"><code>SHOP_PROMOSYON_TANIMLARI</code></a></td><td>sp_kodu = pru_Promosyon</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/20-satis-stok-ve-sistem-ek.md#shop_promosyon_uygulama_tanimlari">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/SHOP_PROMOSYON_UYGULAMA_TANIMLARI.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

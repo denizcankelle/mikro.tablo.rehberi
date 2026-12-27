@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DAGITIM_KONTROL tablosu: Gider dağıtımının sonuç satırları | Mikro ERP</title>
+<meta name="description" content="Mikro ERP DAGITIM_KONTROL tablosu: Gider dağıtımının sonuç satırları. 13 alanın Türkçe açıklaması ve tipi: dkn_Guid, dkn_borclu_hesap_kodu.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/DAGITIM_KONTROL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/DAGITIM_KONTROL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/DAGITIM_KONTROL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "DAGITIM_KONTROL", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/DAGITIM_KONTROL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m18">Muhasebe, Vergi ve UFRS Ek Tabloları</a></nav>
+<h1><code>DAGITIM_KONTROL</code> tablosu</h1>
+<p>Gider dağıtımının sonuç satırları. Mikro ERP veritabanında, Muhasebe, Vergi ve UFRS Ek Tabloları modülünde yer alır.</p>
+<p>Birincil anahtar: <code>dkn_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>dkn_Guid</code></td><td>Kaydın anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>dkn_borclu_hesap_kodu</code></td><td>Borçlu hesap kodu</td><td>nvarchar</td></tr>
+<tr><td><code>dkn_borclu_srm_merkezi</code></td><td>Borçlu sorumluluk merkezi</td><td>nvarchar</td></tr>
+<tr><td><code>dkn_borclu_proje</code></td><td>Borçlu projesi</td><td>nvarchar</td></tr>
+<tr><td><code>dkn_alacakli_hesap_kodu</code></td><td>Alacaklı hesap kodu</td><td>nvarchar</td></tr>
+<tr><td><code>dkn_alacakli_srm_merkezi</code></td><td>Alacaklı sorumluluk merkezi</td><td>nvarchar</td></tr>
+<tr><td><code>dkn_alacakli_proje</code></td><td>Alacaklı projesi</td><td>nvarchar</td></tr>
+<tr><td><code>dkn_dagitim_anahtar_kodu</code></td><td>Dağıtım anahtar kodu</td><td>nvarchar</td></tr>
+<tr><td><code>dkn_toplam_anahtar</code></td><td>Toplam anahtar</td><td>float</td></tr>
+<tr><td><code>dkn_anahtar</code></td><td>Anahtar</td><td>float</td></tr>
+<tr><td><code>dkn_dagitilan_tutar_ana</code></td><td>Dağıtılan tutar, ana döviz</td><td>float</td></tr>
+<tr><td><code>dkn_dagitilan_tutar_alt</code></td><td>Dağıtılan tutar, alternatif döviz</td><td>float</td></tr>
+<tr><td><code>dkn_dagitilan_tutar_orj</code></td><td>Dağıtılan tutar, orijinal döviz</td><td>float</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>dkn_borclu_hesap_kodu</code></td><td><a href="MUHASEBE_HESAP_PLANI.html"><code>MUHASEBE_HESAP_PLANI</code></a></td><td>muh_hesap_kod = dkn_borclu_hesap_kodu</td></tr>
+<tr><td><code>dkn_borclu_srm_merkezi</code></td><td><a href="SORUMLULUK_MERKEZLERI.html"><code>SORUMLULUK_MERKEZLERI</code></a></td><td>som_kod = dkn_borclu_srm_merkezi</td></tr>
+<tr><td><code>dkn_borclu_proje</code></td><td><a href="PROJELER.html"><code>PROJELER</code></a></td><td>pro_kodu = dkn_borclu_proje</td></tr>
+<tr><td><code>dkn_alacakli_hesap_kodu</code></td><td><a href="MUHASEBE_HESAP_PLANI.html"><code>MUHASEBE_HESAP_PLANI</code></a></td><td>muh_hesap_kod = dkn_alacakli_hesap_kodu</td></tr>
+<tr><td><code>dkn_alacakli_srm_merkezi</code></td><td><a href="SORUMLULUK_MERKEZLERI.html"><code>SORUMLULUK_MERKEZLERI</code></a></td><td>som_kod = dkn_alacakli_srm_merkezi</td></tr>
+<tr><td><code>dkn_alacakli_proje</code></td><td><a href="PROJELER.html"><code>PROJELER</code></a></td><td>pro_kodu = dkn_alacakli_proje</td></tr>
+<tr><td><code>dkn_dagitim_anahtar_kodu</code></td><td><a href="DAGITIM_ANAHTARI_TANIMLARI.html"><code>DAGITIM_ANAHTARI_TANIMLARI</code></a></td><td>dan_kod = dkn_dagitim_anahtar_kodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/19-muhasebe-vergi-ve-ufrs-ek.md#dagitim_kontrol">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/DAGITIM_KONTROL.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

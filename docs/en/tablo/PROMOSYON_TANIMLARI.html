@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PROMOSYON_TANIMLARI table: Promotion definitions | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table PROMOSYON_TANIMLARI: Promotion definitions. Descriptions and types of its 27 fields: Promo_Guid, Promo_kodu, Promo_ismi, Promo_SiraNo.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/PROMOSYON_TANIMLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/PROMOSYON_TANIMLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/PROMOSYON_TANIMLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PROMOSYON_TANIMLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/PROMOSYON_TANIMLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m14">Other Tables</a></nav>
+<h1><code>PROMOSYON_TANIMLARI</code> table</h1>
+<p>Promotion definitions. Part of the Other Tables module in the Mikro ERP database.</p>
+<p>Primary key: <code>Promo_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Promo_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>Promo_kodu</code></td><td>Code</td><td>nvarchar</td></tr>
+<tr><td><code>Promo_ismi</code></td><td>Name</td><td>nvarchar</td></tr>
+<tr><td><code>Promo_SiraNo</code></td><td>Sequence number</td><td>int</td></tr>
+<tr><td><code>Promo_stok_kriter_tipi</code></td><td>Item criterion type</td><td>tinyint</td></tr>
+<tr><td><code>Promo_stok_kriter_yapisi</code></td><td>Item criterion pattern</td><td>nvarchar</td></tr>
+<tr><td><code>Promo_musteri_kod_yapisi</code></td><td>Customer code pattern</td><td>nvarchar</td></tr>
+<tr><td><code>Promo_stok_promosyon_tipi</code></td><td>Type of the item promotion</td><td>tinyint</td></tr>
+<tr><td><code>Promo_belge_promosyon_tipi</code></td><td>Type of the document promotion</td><td>tinyint</td></tr>
+<tr><td><code>Promo_zaman_promosyon_tipi</code></td><td>Type of the time promotion</td><td>tinyint</td></tr>
+<tr><td><code>Promo_capraz_promosyon_tipi</code></td><td>Type of the cross promotion</td><td>tinyint</td></tr>
+<tr><td><code>Promo_D1</code></td><td>Promotion value 1</td><td>float</td></tr>
+<tr><td><code>Promo_D2</code></td><td>Promotion value 2</td><td>float</td></tr>
+<tr><td><code>Promo_D3</code></td><td>Promotion value 3</td><td>float</td></tr>
+<tr><td><code>Promo_D4</code></td><td>Promotion value 4</td><td>float</td></tr>
+<tr><td><code>Promo_hediye_kodu</code></td><td>Gift code</td><td>nvarchar</td></tr>
+<tr><td><code>Promo_baslangic_gunu</code></td><td>Start day</td><td>datetime</td></tr>
+<tr><td><code>Promo_bitis_gunu</code></td><td>End day</td><td>datetime</td></tr>
+<tr><td><code>Promo_uygulama_gunleri1</code></td><td>1 if applied on weekday 1</td><td>bit</td></tr>
+<tr><td><code>Promo_uygulama_gunleri2</code></td><td>1 if applied on weekday 2</td><td>bit</td></tr>
+<tr><td><code>Promo_uygulama_gunleri3</code></td><td>1 if applied on weekday 3</td><td>bit</td></tr>
+<tr><td><code>Promo_uygulama_gunleri4</code></td><td>1 if applied on weekday 4</td><td>bit</td></tr>
+<tr><td><code>Promo_uygulama_gunleri5</code></td><td>1 if applied on weekday 5</td><td>bit</td></tr>
+<tr><td><code>Promo_uygulama_gunleri6</code></td><td>1 if applied on weekday 6</td><td>bit</td></tr>
+<tr><td><code>Promo_uygulama_gunleri7</code></td><td>1 if applied on weekday 7</td><td>bit</td></tr>
+<tr><td><code>Promo_gun_ici_baslangic_saati</code></td><td>Start time within the day</td><td>datetime</td></tr>
+<tr><td><code>Promo_kasaya_gidecek_mesaj</code></td><td>Message shown at the cash register</td><td>nvarchar</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/15-diger-tablolar.md#promosyon_tanimlari">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PROMOSYON_TANIMLARI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

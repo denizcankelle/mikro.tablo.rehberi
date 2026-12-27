@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ETIKETBAS table: Label printing documents | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table ETIKETBAS: Label printing documents. Descriptions and types of its 17 fields: Etkb_Guid, Etkb_evrakno_seri, Etkb_evrakno_sira.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/ETIKETBAS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/ETIKETBAS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/ETIKETBAS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ETIKETBAS", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/ETIKETBAS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m19">Additional Sales, Inventory and System Tables</a></nav>
+<h1><code>ETIKETBAS</code> table</h1>
+<p>Label printing documents. Part of the Additional Sales, Inventory and System Tables module in the Mikro ERP database.</p>
+<p>Primary key: <code>Etkb_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Etkb_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>Etkb_evrakno_seri</code></td><td>Document series</td><td>nvarchar</td></tr>
+<tr><td><code>Etkb_evrakno_sira</code></td><td>Document sequence number</td><td>int</td></tr>
+<tr><td><code>Etkb_evrak_tarihi</code></td><td>Document date</td><td>datetime</td></tr>
+<tr><td><code>Etkb_aciklama</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>Etkb_satirno</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>Etkb_belge_no</code></td><td>Document number</td><td>nvarchar</td></tr>
+<tr><td><code>Etkb_belge_tarih</code></td><td>Document date</td><td>datetime</td></tr>
+<tr><td><code>Etkb_EtiketTip</code></td><td>Label type</td><td>tinyint</td></tr>
+<tr><td><code>Etkb_BasimTipi</code></td><td>Printing type</td><td>tinyint</td></tr>
+<tr><td><code>Etkb_BasimAdet</code></td><td>Number of prints</td><td>smallint</td></tr>
+<tr><td><code>Etkb_DepoNo</code></td><td>Warehouse number</td><td>int</td></tr>
+<tr><td><code>Etkb_StokKodu</code></td><td>Stock code</td><td>nvarchar</td></tr>
+<tr><td><code>Etkb_RenkNo</code></td><td>Color index</td><td>int</td></tr>
+<tr><td><code>Etkb_BedenNo</code></td><td>Size number</td><td>int</td></tr>
+<tr><td><code>Etkb_Barkodu</code></td><td>Barcode</td><td>nvarchar</td></tr>
+<tr><td><code>Etkb_BasilacakMiktar</code></td><td>Number of labels to print</td><td>smallint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Etkb_DepoNo</code></td><td><a href="DEPOLAR.html"><code>DEPOLAR</code></a></td><td>dep_no = Etkb_DepoNo</td></tr>
+<tr><td><code>Etkb_StokKodu</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = Etkb_StokKodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/20-satis-stok-ve-sistem-ek.md#etiketbas">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/ETIKETBAS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

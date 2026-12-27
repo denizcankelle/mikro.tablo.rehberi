@@ -2,6 +2,13 @@
 
 [← Home](README.md) · [Türkçe](../DEGISIKLIKLER.md)
 
+## 1.6.0 (2026-12-27)
+
+- Tables with a field list grew from 132 to 425 and fields from 2,816 to 7,631
+- 33 new tables: inflation adjustment, analysis cubes, label printing, change history, blocked records and others. 427 tables in total
+- Relations of the new tables to accounts, items, warehouses, projects, responsibility centers and other cards
+- More than 180 descriptions based only on the table name were compared with a second source and lost their `*` mark
+
 ## 1.5.1 (2026-12-25)
 
 - Table pages now list the ready queries and how-to questions that use the table

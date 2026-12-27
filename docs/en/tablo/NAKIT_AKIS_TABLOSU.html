@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NAKIT_AKIS_TABLOSU table: Cash flow statement definition | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table NAKIT_AKIS_TABLOSU: Cash flow statement definition. Descriptions and types of its 16 fields: Nakak_Guid, Nakak_naveritabani, Nakak_nafirmano.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/NAKIT_AKIS_TABLOSU.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/NAKIT_AKIS_TABLOSU.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/NAKIT_AKIS_TABLOSU.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "NAKIT_AKIS_TABLOSU", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/NAKIT_AKIS_TABLOSU.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m14">Other Tables</a></nav>
+<h1><code>NAKIT_AKIS_TABLOSU</code> table</h1>
+<p>Cash flow statement definition. Part of the Other Tables module in the Mikro ERP database.</p>
+<p>Primary key: <code>Nakak_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Nakak_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>Nakak_naveritabani</code></td><td>Database</td><td>nvarchar</td></tr>
+<tr><td><code>Nakak_nafirmano</code></td><td>Company number</td><td>int</td></tr>
+<tr><td><code>Nakak_navade</code></td><td>Due date</td><td>int</td></tr>
+<tr><td><code>Nakak_natip</code></td><td>Line type</td><td>tinyint</td></tr>
+<tr><td><code>Nakak_naref</code></td><td>Reference</td><td>nvarchar</td></tr>
+<tr><td><code>Nakak_naaciklama</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>Nakak_natutar</code></td><td>Amount, main currency</td><td>float</td></tr>
+<tr><td><code>Nakak_naAltDovTutar</code></td><td>Amount, alternative currency</td><td>float</td></tr>
+<tr><td><code>Nakak_naOrjDovTutar</code></td><td>Amount, original currency</td><td>float</td></tr>
+<tr><td><code>Nakak_nacaricins</code></td><td>Account type</td><td>tinyint</td></tr>
+<tr><td><code>Nakak_nakod</code></td><td>Account code</td><td>nvarchar</td></tr>
+<tr><td><code>Nakak_naisim</code></td><td>Account name</td><td>nvarchar</td></tr>
+<tr><td><code>Nakak_naOrjDovCinsi</code></td><td>Original currency</td><td>tinyint</td></tr>
+<tr><td><code>Nakak_proje</code></td><td>Project</td><td>nvarchar</td></tr>
+<tr><td><code>Nakak_srmmrk</code></td><td>Responsibility center code</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Nakak_proje</code></td><td><a href="PROJELER.html"><code>PROJELER</code></a></td><td>pro_kodu = Nakak_proje</td></tr>
+<tr><td><code>Nakak_srmmrk</code></td><td><a href="SORUMLULUK_MERKEZLERI.html"><code>SORUMLULUK_MERKEZLERI</code></a></td><td>som_kod = Nakak_srmmrk</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/15-diger-tablolar.md#nakit_akis_tablosu">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/NAKIT_AKIS_TABLOSU.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

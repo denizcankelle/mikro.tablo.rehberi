@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PERSONEL_ICRA_TANIMLARI tablosu: Personelin icra dosyaları | Mikro ERP</title>
+<meta name="description" content="Mikro ERP PERSONEL_ICRA_TANIMLARI tablosu: Personelin icra dosyaları. 25 alanın Türkçe açıklaması ve tipi: pit_Guid, pit_perkodu, pit_sirano, pit_durumu.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/PERSONEL_ICRA_TANIMLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/PERSONEL_ICRA_TANIMLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/PERSONEL_ICRA_TANIMLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PERSONEL_ICRA_TANIMLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/PERSONEL_ICRA_TANIMLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m14">Diğer Tablolar</a></nav>
+<h1><code>PERSONEL_ICRA_TANIMLARI</code> tablosu</h1>
+<p>Personelin icra dosyaları. Mikro ERP veritabanında, Diğer Tablolar modülünde yer alır.</p>
+<p>Birincil anahtar: <code>pit_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>pit_Guid</code></td><td>Kaydın anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>pit_perkodu</code></td><td>Personel kodu</td><td>nvarchar</td></tr>
+<tr><td><code>pit_sirano</code></td><td>Sıra numarası</td><td>int</td></tr>
+<tr><td><code>pit_durumu</code></td><td>Durum</td><td>tinyint</td></tr>
+<tr><td><code>pit_tipi</code></td><td>Tip</td><td>tinyint</td></tr>
+<tr><td><code>pit_aciklama</code></td><td>Açıklama</td><td>nvarchar</td></tr>
+<tr><td><code>pit_tebligtarihi</code></td><td>Tebliğ tarihi</td><td>datetime</td></tr>
+<tr><td><code>pit_icradairesi</code></td><td>İcra dairesi kodu</td><td>nvarchar</td></tr>
+<tr><td><code>pit_carikodu</code></td><td>Cari kodu</td><td>nvarchar</td></tr>
+<tr><td><code>pit_dosyano</code></td><td>Dosya numarası</td><td>nvarchar</td></tr>
+<tr><td><code>pit_onceliksirasi</code></td><td>Öncelik sırası</td><td>int</td></tr>
+<tr><td><code>pit_kesintisekli</code></td><td>Kesinti şekli</td><td>tinyint</td></tr>
+<tr><td><code>pit_kesintiay</code></td><td>Kesinti ayı</td><td>smallint</td></tr>
+<tr><td><code>pit_kesintiyil</code></td><td>Kesinti yılı</td><td>int</td></tr>
+<tr><td><code>pit_toplamborctutari</code></td><td>Toplam borç tutarı</td><td>float</td></tr>
+<tr><td><code>pit_pesinodenentutar</code></td><td>Peşin ödenen tutar</td><td>float</td></tr>
+<tr><td><code>pit_ucrettenkesintiorani</code></td><td>Ücretten kesinti oranı</td><td>float</td></tr>
+<tr><td><code>pit_ekkazanctankesintiorani</code></td><td>Ek kazançtan kesinti oranı</td><td>float</td></tr>
+<tr><td><code>pit_tazminatkesintiorani</code></td><td>Tazminat kesinti oranı</td><td>float</td></tr>
+<tr><td><code>pit_aylikkesintitutari</code></td><td>Aylık kesinti tutarı</td><td>float</td></tr>
+<tr><td><code>pit_IBAN</code></td><td>IBAN</td><td>nvarchar</td></tr>
+<tr><td><code>pit_banka_tcmb_kod</code></td><td>Banka kodu</td><td>nvarchar</td></tr>
+<tr><td><code>pit_banka_tcmb_subekod</code></td><td>Banka şube kodu</td><td>nvarchar</td></tr>
+<tr><td><code>pit_banka_hesapno</code></td><td>Banka hesap numarası</td><td>nvarchar</td></tr>
+<tr><td><code>pit_taahhutlu_fl</code></td><td>Taahhütlüyse 1</td><td>bit</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>pit_perkodu</code></td><td><a href="PERSONELLER.html"><code>PERSONELLER</code></a></td><td>per_kod = pit_perkodu</td></tr>
+<tr><td><code>pit_icradairesi</code></td><td><a href="ICRA_DAIRELERI.html"><code>ICRA_DAIRELERI</code></a></td><td>id_kodu = pit_icradairesi</td></tr>
+<tr><td><code>pit_carikodu</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = pit_carikodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/15-diger-tablolar.md#personel_icra_tanimlari">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/PERSONEL_ICRA_TANIMLARI.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

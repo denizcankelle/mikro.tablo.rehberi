@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KONSINYE_HAREKETLERI tablosu: Konsinye verilen ve alınan malların hareketleri | Mikro ERP</title>
+<meta name="description" content="Mikro ERP KONSINYE_HAREKETLERI tablosu: Konsinye verilen ve alınan malların hareketleri. 62 alanın Türkçe açıklaması ve tipi: kon_Guid, kon_firmano.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/KONSINYE_HAREKETLERI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/KONSINYE_HAREKETLERI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/KONSINYE_HAREKETLERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "KONSINYE_HAREKETLERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/KONSINYE_HAREKETLERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m14">Diğer Tablolar</a></nav>
+<h1><code>KONSINYE_HAREKETLERI</code> tablosu</h1>
+<p>Konsinye verilen ve alınan malların hareketleri. Mikro ERP veritabanında, Diğer Tablolar modülünde yer alır.</p>
+<p>Birincil anahtar: <code>kon_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>kon_Guid</code></td><td>Kaydın anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>kon_firmano</code></td><td>Firma numarası</td><td>int</td></tr>
+<tr><td><code>kon_subeno</code></td><td>Şube numarası</td><td>int</td></tr>
+<tr><td><code>kon_tarih</code></td><td>Tarih</td><td>datetime</td></tr>
+<tr><td><code>kon_tip</code></td><td>Tip</td><td>tinyint</td></tr>
+<tr><td><code>kon_normal_iade</code></td><td>0 normal, 1 iade</td><td>tinyint</td></tr>
+<tr><td><code>kon_evrakno_seri</code></td><td>Evrak serisi</td><td>nvarchar</td></tr>
+<tr><td><code>kon_evrakno_sira</code></td><td>Evrak sıra numarası</td><td>int</td></tr>
+<tr><td><code>kon_satirno</code></td><td>Satır numarası</td><td>int</td></tr>
+<tr><td><code>kon_belge_no</code></td><td>Belge numarası</td><td>nvarchar</td></tr>
+<tr><td><code>kon_belge_tarih</code></td><td>Belge tarihi</td><td>datetime</td></tr>
+<tr><td><code>kon_stok_kod</code></td><td>Stok kodu</td><td>nvarchar</td></tr>
+<tr><td><code>kon_cari_kod</code></td><td>Cari kodu</td><td>nvarchar</td></tr>
+<tr><td><code>kon_satici_kod</code></td><td>Satıcı kodu</td><td>nvarchar</td></tr>
+<tr><td><code>kon_miktar</code></td><td>Miktar</td><td>float</td></tr>
+<tr><td><code>kon_faturalanan</code></td><td>Faturalanan miktar</td><td>float</td></tr>
+<tr><td><code>kon_aciklama</code></td><td>Açıklama</td><td>nvarchar</td></tr>
+<tr><td><code>kon_giris_depo_no</code></td><td>Malın girdiği depo</td><td>int</td></tr>
+<tr><td><code>kon_cikis_depo_no</code></td><td>Malın çıktığı depo</td><td>int</td></tr>
+<tr><td><code>kon_malkabul_tarih</code></td><td>Mal kabul tarihi</td><td>datetime</td></tr>
+<tr><td><code>kon_sip_uid</code></td><td>Bağlı sipariş satırının anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>kon_islemgoren</code></td><td>İşlem gören miktar</td><td>float</td></tr>
+<tr><td><code>kon_karkon_uid</code></td><td>Karşı konsinye hareketinin anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>kon_netagirlik</code></td><td>Net ağırlık</td><td>float</td></tr>
+<tr><td><code>kon_brutagirlik</code></td><td>Brüt ağırlık</td><td>float</td></tr>
+<tr><td><code>kon_rehinmiktari</code></td><td>Rehin miktarı</td><td>float</td></tr>
+<tr><td><code>kon_rehinfiyati</code></td><td>Rehin fiyatı</td><td>float</td></tr>
+<tr><td><code>kon_miktar2</code></td><td>İkinci miktar</td><td>float</td></tr>
+<tr><td><code>kon_islemgoren2</code></td><td>İşlem gören ikinci miktar</td><td>float</td></tr>
+<tr><td><code>kon_sevk_adresno</code></td><td>Sevk adresinin sıra numarası</td><td>smallint</td></tr>
+<tr><td><code>kon_cari_srm_merkez</code></td><td>Cari tarafının sorumluluk merkezi</td><td>nvarchar</td></tr>
+<tr><td><code>kon_stok_srm_merkez</code></td><td>Stok tarafının sorumluluk merkezi</td><td>nvarchar</td></tr>
+<tr><td><code>kon_cins</code></td><td>Cins</td><td>tinyint</td></tr>
+<tr><td><code>kon_evraktip</code></td><td>Evrak tipi</td><td>tinyint</td></tr>
+<tr><td><code>kon_gider_kodu</code></td><td>Gider kodu</td><td>nvarchar</td></tr>
+<tr><td><code>kon_irs_uid</code></td><td>İrsaliye satırının anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>kon_yetkili_uid</code></td><td>Cari yetkilisinin anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>kon_nakliyedeposu</code></td><td>Nakliye deposu</td><td>int</td></tr>
+<tr><td><code>kon_nakliyedurumu</code></td><td>Nakliye durumu</td><td>tinyint</td></tr>
+<tr><td><code>kons_parti_kodu</code></td><td>Parti kodu</td><td>nvarchar</td></tr>
+<tr><td><code>kons_lot_no</code></td><td>Lot numarası</td><td>int</td></tr>
+<tr><td><code>kons_projekodu</code></td><td>Proje kodu</td><td>nvarchar</td></tr>
+<tr><td><code>kons_har_doviz_cinsi</code></td><td>Hareketin döviz cinsi</td><td>tinyint</td></tr>
+<tr><td><code>kons_har_doviz_kuru</code></td><td>Hareketin döviz kuru</td><td>float</td></tr>
+<tr><td><code>kons_alt_doviz_kuru</code></td><td>Alternatif döviz kuru</td><td>float</td></tr>
+<tr><td><code>kons_odeme_op</code></td><td>Ödeme planı numarası</td><td>int</td></tr>
+<tr><td><code>kons_birim_pntr</code></td><td>Kullanılan birimin sırası</td><td>tinyint</td></tr>
+<tr><td><code>kons_tutar</code></td><td>Tutar</td><td>float</td></tr>
+<tr><td><code>kons_iskonto1</code></td><td>1. iskonto tutarı</td><td>float</td></tr>
+<tr><td><code>kons_iskonto2</code></td><td>2. iskonto tutarı</td><td>float</td></tr>
+<tr><td><code>kons_iskonto3</code></td><td>3. iskonto tutarı</td><td>float</td></tr>
+<tr><td><code>kons_iskonto4</code></td><td>4. iskonto tutarı</td><td>float</td></tr>
+<tr><td><code>kons_iskonto5</code></td><td>5. iskonto tutarı</td><td>float</td></tr>
+<tr><td><code>kons_iskonto6</code></td><td>6. iskonto tutarı</td><td>float</td></tr>
+<tr><td><code>kons_masraf1</code></td><td>1. masraf tutarı</td><td>float</td></tr>
+<tr><td><code>kons_masraf2</code></td><td>2. masraf tutarı</td><td>float</td></tr>
+<tr><td><code>kons_masraf3</code></td><td>3. masraf tutarı</td><td>float</td></tr>
+<tr><td><code>kons_masraf4</code></td><td>4. masraf tutarı</td><td>float</td></tr>
+<tr><td><code>kons_vergi_pntr</code></td><td>Vergi oranının sırası</td><td>tinyint</td></tr>
+<tr><td><code>kons_vergi</code></td><td>Vergi tutarı</td><td>float</td></tr>
+<tr><td><code>kons_otvtutari</code></td><td>ÖTV tutarı</td><td>float</td></tr>
+<tr><td><code>kons_fiyat_liste_no</code></td><td>Fiyat listesi numarası</td><td>int</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>kon_firmano</code></td><td><a href="FIRMALAR.html"><code>FIRMALAR</code></a></td><td>fir_sirano = kon_firmano</td></tr>
+<tr><td><code>kon_stok_kod</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = kon_stok_kod</td></tr>
+<tr><td><code>kon_cari_kod</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = kon_cari_kod</td></tr>
+<tr><td><code>kon_satici_kod</code></td><td><a href="CARI_PERSONEL_TANIMLARI.html"><code>CARI_PERSONEL_TANIMLARI</code></a></td><td>cari_per_kod = kon_satici_kod</td></tr>
+<tr><td><code>kon_giris_depo_no</code></td><td><a href="DEPOLAR.html"><code>DEPOLAR</code></a></td><td>dep_no = kon_giris_depo_no</td></tr>
+<tr><td><code>kon_cikis_depo_no</code></td><td><a href="DEPOLAR.html"><code>DEPOLAR</code></a></td><td>dep_no = kon_cikis_depo_no</td></tr>
+<tr><td><code>kon_sip_uid</code></td><td><a href="SIPARISLER.html"><code>SIPARISLER</code></a></td><td>sip_Guid = kon_sip_uid</td></tr>
+<tr><td><code>kon_cari_srm_merkez</code></td><td><a href="SORUMLULUK_MERKEZLERI.html"><code>SORUMLULUK_MERKEZLERI</code></a></td><td>som_kod = kon_cari_srm_merkez</td></tr>
+<tr><td><code>kon_stok_srm_merkez</code></td><td><a href="SORUMLULUK_MERKEZLERI.html"><code>SORUMLULUK_MERKEZLERI</code></a></td><td>som_kod = kon_stok_srm_merkez</td></tr>
+<tr><td><code>kon_yetkili_uid</code></td><td><a href="CARI_HESAP_YETKILILERI.html"><code>CARI_HESAP_YETKILILERI</code></a></td><td>mye_Guid = kon_yetkili_uid</td></tr>
+<tr><td><code>kon_nakliyedeposu</code></td><td><a href="DEPOLAR.html"><code>DEPOLAR</code></a></td><td>dep_no = kon_nakliyedeposu</td></tr>
+<tr><td><code>kons_parti_kodu</code></td><td><a href="PARTILOT.html"><code>PARTILOT</code></a></td><td>pl_partikodu = kons_parti_kodu</td></tr>
+<tr><td><code>kons_odeme_op</code></td><td><a href="ODEME_PLANLARI.html"><code>ODEME_PLANLARI</code></a></td><td>odp_no = kons_odeme_op</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/15-diger-tablolar.md#konsinye_hareketleri">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/KONSINYE_HAREKETLERI.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

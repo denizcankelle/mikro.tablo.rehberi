@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CEKI_LISTESI table: Packing list | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table CEKI_LISTESI: Packing list. Descriptions and types of its 9 fields: Ckl_Guid, Ckl_EvrakTip, Ckl_EvrakSeri, Ckl_EvrakSira, Ckl_StokKodu.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/CEKI_LISTESI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/CEKI_LISTESI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/CEKI_LISTESI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CEKI_LISTESI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/CEKI_LISTESI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m19">Additional Sales, Inventory and System Tables</a></nav>
+<h1><code>CEKI_LISTESI</code> table</h1>
+<p>Packing list. Part of the Additional Sales, Inventory and System Tables module in the Mikro ERP database.</p>
+<p>Primary key: <code>Ckl_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Ckl_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>Ckl_EvrakTip</code></td><td>Document type</td><td>tinyint</td></tr>
+<tr><td><code>Ckl_EvrakSeri</code></td><td>Document series</td><td>nvarchar</td></tr>
+<tr><td><code>Ckl_EvrakSira</code></td><td>Document sequence number</td><td>int</td></tr>
+<tr><td><code>Ckl_StokKodu</code></td><td>Stock code</td><td>nvarchar</td></tr>
+<tr><td><code>Ckl_BedenPntr</code></td><td>Size index</td><td>tinyint</td></tr>
+<tr><td><code>Ckl_Miktari</code></td><td>Quantity</td><td>float</td></tr>
+<tr><td><code>Ckl_AnaAmbalajNo</code></td><td>Main packaging number</td><td>smallint</td></tr>
+<tr><td><code>Ckl_AltAmbalajNo</code></td><td>Inner packaging number</td><td>smallint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Ckl_StokKodu</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = Ckl_StokKodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/20-satis-stok-ve-sistem-ek.md#ceki_listesi">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/CEKI_LISTESI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

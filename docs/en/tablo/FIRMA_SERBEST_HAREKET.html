@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FIRMA_SERBEST_HAREKET table: Self-employment receipt movements | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table FIRMA_SERBEST_HAREKET: Self-employment receipt movements. Descriptions and types of its 22 fields: sm_Guid, sm_tarih, sm_firmano.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/FIRMA_SERBEST_HAREKET.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/FIRMA_SERBEST_HAREKET.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/FIRMA_SERBEST_HAREKET.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FIRMA_SERBEST_HAREKET", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/FIRMA_SERBEST_HAREKET.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m18">Additional Accounting, Tax and IFRS Tables</a></nav>
+<h1><code>FIRMA_SERBEST_HAREKET</code> table</h1>
+<p>Self-employment receipt movements. Part of the Additional Accounting, Tax and IFRS Tables module in the Mikro ERP database.</p>
+<p>Primary key: <code>sm_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>sm_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>sm_tarih</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>sm_firmano</code></td><td>Company number</td><td>int</td></tr>
+<tr><td><code>sm_EvrNo_seri</code></td><td>Document series</td><td>nvarchar</td></tr>
+<tr><td><code>sm_EvrNo_sira</code></td><td>Document sequence number</td><td>int</td></tr>
+<tr><td><code>sm_pveren</code></td><td>Payer</td><td>nvarchar</td></tr>
+<tr><td><code>sm_adr1</code></td><td>Address 1</td><td>nvarchar</td></tr>
+<tr><td><code>sm_adr2</code></td><td>Address 2</td><td>nvarchar</td></tr>
+<tr><td><code>sm_adr3</code></td><td>Address 3</td><td>nvarchar</td></tr>
+<tr><td><code>sm_HesapNo</code></td><td>Account number</td><td>nvarchar</td></tr>
+<tr><td><code>sm_Brut</code></td><td>Gross amount</td><td>float</td></tr>
+<tr><td><code>sm_KDV</code></td><td>VAT amount</td><td>float</td></tr>
+<tr><td><code>sm_Stopaj</code></td><td>Income tax withholding (stopaj) amount</td><td>float</td></tr>
+<tr><td><code>sm_SSDF</code></td><td>Defence industry support fund</td><td>float</td></tr>
+<tr><td><code>sm_Net</code></td><td>Net amount</td><td>float</td></tr>
+<tr><td><code>sm_VD</code></td><td>Tax office</td><td>nvarchar</td></tr>
+<tr><td><code>sm_fistarih</code></td><td>Slip date</td><td>datetime</td></tr>
+<tr><td><code>sm_fissirano</code></td><td>Slip sequence</td><td>int</td></tr>
+<tr><td><code>sm_Acik</code></td><td>Open</td><td>bit</td></tr>
+<tr><td><code>sm_muhkodu</code></td><td>G/L account</td><td>nvarchar</td></tr>
+<tr><td><code>sm_tckimlikno</code></td><td>Turkish national ID number; personal data</td><td>nvarchar</td></tr>
+<tr><td><code>sm_Tevkifat</code></td><td>Tax withholding</td><td>float</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>sm_firmano</code></td><td><a href="FIRMALAR.html"><code>FIRMALAR</code></a></td><td>fir_sirano = sm_firmano</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/19-muhasebe-vergi-ve-ufrs-ek.md#firma_serbest_hareket">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/FIRMA_SERBEST_HAREKET.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

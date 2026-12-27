@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ENFCARDETAY table: Inflation adjustment: detail of the current period movements | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table ENFCARDETAY: Inflation adjustment: detail of the current period movements. Descriptions and types of its 14 fields: ecari_Guid.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/ENFCARDETAY.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/ENFCARDETAY.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/ENFCARDETAY.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ENFCARDETAY", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/ENFCARDETAY.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m18">Additional Accounting, Tax and IFRS Tables</a></nav>
+<h1><code>ENFCARDETAY</code> table</h1>
+<p>Inflation adjustment: detail of the current period movements. Part of the Additional Accounting, Tax and IFRS Tables module in the Mikro ERP database.</p>
+<p>Primary key: <code>ecari_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ecari_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>ecari_hesapkodu</code></td><td>Account code</td><td>nvarchar</td></tr>
+<tr><td><code>ecari_endeks</code></td><td>Index</td><td>float</td></tr>
+<tr><td><code>ecari_devreden</code></td><td>Amount carried forward</td><td>float</td></tr>
+<tr><td><code>ecari_duzeltilmis_devreden</code></td><td>Adjusted amount carried forward</td><td>float</td></tr>
+<tr><td><code>ecari_cikan</code></td><td>Outgoing amount</td><td>float</td></tr>
+<tr><td><code>ecari_duzeltilmis_cikan</code></td><td>Adjusted outgoing amount</td><td>float</td></tr>
+<tr><td><code>ecari_kalan</code></td><td>Remaining amount</td><td>float</td></tr>
+<tr><td><code>ecari_duzeltilmis_kalan</code></td><td>Adjusted remaining amount</td><td>float</td></tr>
+<tr><td><code>ecari_satis_endeksi</code></td><td>Sales index</td><td>float</td></tr>
+<tr><td><code>ecari_satis_tutari</code></td><td>Sales amount</td><td>float</td></tr>
+<tr><td><code>ecari_duzeltilmis_satis_tutari</code></td><td>Adjusted sales amount</td><td>float</td></tr>
+<tr><td><code>ecari_parasal_pozisyona_etkisi</code></td><td>Effect on the monetary position</td><td>tinyint</td></tr>
+<tr><td><code>ecari_cikan_tutar_duzelt_tabii</code></td><td>Whether the outgoing amount is adjusted</td><td>tinyint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ecari_hesapkodu</code></td><td><a href="MUHASEBE_HESAP_PLANI.html"><code>MUHASEBE_HESAP_PLANI</code></a></td><td>muh_hesap_kod = ecari_hesapkodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/19-muhasebe-vergi-ve-ufrs-ek.md#enfcardetay">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/ENFCARDETAY.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

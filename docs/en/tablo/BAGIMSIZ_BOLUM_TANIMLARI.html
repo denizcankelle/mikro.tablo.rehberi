@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BAGIMSIZ_BOLUM_TANIMLARI table: Independent unit (flat, shop) definitions | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table BAGIMSIZ_BOLUM_TANIMLARI: Independent unit (flat, shop) definitions. Descriptions and types of its 16 fields: blm_Guid, blm_sitekod.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/BAGIMSIZ_BOLUM_TANIMLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/BAGIMSIZ_BOLUM_TANIMLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/BAGIMSIZ_BOLUM_TANIMLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "BAGIMSIZ_BOLUM_TANIMLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/BAGIMSIZ_BOLUM_TANIMLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m16">Rentals, Shopping Malls and Fuel Stations</a></nav>
+<h1><code>BAGIMSIZ_BOLUM_TANIMLARI</code> table</h1>
+<p>Independent unit (flat, shop) definitions. Part of the Rentals, Shopping Malls and Fuel Stations module in the Mikro ERP database.</p>
+<p>Primary key: <code>blm_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>blm_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>blm_sitekod</code></td><td>Complex code</td><td>nvarchar</td></tr>
+<tr><td><code>blm_blokkod</code></td><td>Block code</td><td>nvarchar</td></tr>
+<tr><td><code>blm_katkod</code></td><td>Floor code</td><td>nvarchar</td></tr>
+<tr><td><code>blm_kod</code></td><td>Code</td><td>nvarchar</td></tr>
+<tr><td><code>blm_ismi</code></td><td>Name</td><td>nvarchar</td></tr>
+<tr><td><code>blm_acikkapali</code></td><td>Whether it is open or closed</td><td>tinyint</td></tr>
+<tr><td><code>blm_turu</code></td><td>Type</td><td>tinyint</td></tr>
+<tr><td><code>blm_iccephe</code></td><td>Inner facade</td><td>float</td></tr>
+<tr><td><code>blm_discephe</code></td><td>Outer facade</td><td>float</td></tr>
+<tr><td><code>blm_vitrinsinifi</code></td><td>Shop window class</td><td>float</td></tr>
+<tr><td><code>blm_brutalan</code></td><td>Gross area</td><td>float</td></tr>
+<tr><td><code>blm_netalan</code></td><td>Net area</td><td>float</td></tr>
+<tr><td><code>blm_Cinsi</code></td><td>Type</td><td>tinyint</td></tr>
+<tr><td><code>blm_KiraHizmetKodu</code></td><td>Rent service code</td><td>nvarchar</td></tr>
+<tr><td><code>blm_OrtakGiderHizmetKodu</code></td><td>Common expense service code</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>blm_sitekod</code></td><td><a href="SITE_TANIMLARI.html"><code>SITE_TANIMLARI</code></a></td><td>site_kod = blm_sitekod</td></tr>
+<tr><td><code>blm_blokkod</code></td><td><a href="BLOK_TANIMLARI.html"><code>BLOK_TANIMLARI</code></a></td><td>blok_kod = blm_blokkod</td></tr>
+<tr><td><code>blm_katkod</code></td><td><a href="KAT_TANIMLARI.html"><code>KAT_TANIMLARI</code></a></td><td>kat_kod = blm_katkod</td></tr>
+<tr><td><code>blm_KiraHizmetKodu</code></td><td><a href="HIZMET_HESAPLARI.html"><code>HIZMET_HESAPLARI</code></a></td><td>hiz_kod = blm_KiraHizmetKodu</td></tr>
+<tr><td><code>blm_OrtakGiderHizmetKodu</code></td><td><a href="HIZMET_HESAPLARI.html"><code>HIZMET_HESAPLARI</code></a></td><td>hiz_kod = blm_OrtakGiderHizmetKodu</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="AVM_SAYACLARI.html"><code>AVM_SAYACLARI</code></a></p>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/17-kira-avm-ve-istasyon.md#bagimsiz_bolum_tanimlari">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/BAGIMSIZ_BOLUM_TANIMLARI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

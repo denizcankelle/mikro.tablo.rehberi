@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SERVIS_ROTA_PLANLARI tablosu: Servis rota planları | Mikro ERP</title>
+<meta name="description" content="Mikro ERP SERVIS_ROTA_PLANLARI tablosu: Servis rota planları. 15 alanın Türkçe açıklaması ve tipi: srpl_Guid, srpl_isemri_kodu, srpl_satirno.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/SERVIS_ROTA_PLANLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/SERVIS_ROTA_PLANLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/SERVIS_ROTA_PLANLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SERVIS_ROTA_PLANLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/SERVIS_ROTA_PLANLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m17">Üretim, Bakım ve Servis Ek Tabloları</a></nav>
+<h1><code>SERVIS_ROTA_PLANLARI</code> tablosu</h1>
+<p>Servis rota planları. Mikro ERP veritabanında, Üretim, Bakım ve Servis Ek Tabloları modülünde yer alır.</p>
+<p>Birincil anahtar: <code>srpl_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>srpl_Guid</code></td><td>Kaydın anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>srpl_isemri_kodu</code></td><td>İş emri kodu</td><td>nvarchar</td></tr>
+<tr><td><code>srpl_satirno</code></td><td>Satır numarası</td><td>int</td></tr>
+<tr><td><code>srpl_operasyon_kodu</code></td><td>Operasyon kodu</td><td>nvarchar</td></tr>
+<tr><td><code>srpl_atanan_ekip</code></td><td>Atanan ekip</td><td>nvarchar</td></tr>
+<tr><td><code>srpl_planlanan_sure</code></td><td>Planlanan süre</td><td>int</td></tr>
+<tr><td><code>srpl_tamamlanan_sure</code></td><td>Tamamlanan süre</td><td>int</td></tr>
+<tr><td><code>srpl_planlanan_miktar</code></td><td>Planlanan miktar</td><td>float</td></tr>
+<tr><td><code>srpl_tutar</code></td><td>Tutar</td><td>float</td></tr>
+<tr><td><code>srpl_planlanan_baslama_tarihi</code></td><td>Planlanan başlama tarihi</td><td>datetime</td></tr>
+<tr><td><code>srpl_aciklama</code></td><td>Açıklama</td><td>nvarchar</td></tr>
+<tr><td><code>srpl_garanti_dahili_fl</code></td><td>Garanti kapsamındaysa 1</td><td>bit</td></tr>
+<tr><td><code>srpl_onaylandi_fl</code></td><td>Onaylandıysa 1</td><td>bit</td></tr>
+<tr><td><code>srpl_kapandi_fl</code></td><td>Kapandıysa 1</td><td>bit</td></tr>
+<tr><td><code>srpl_iskonto</code></td><td>İskonto</td><td>float</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>srpl_isemri_kodu</code></td><td><a href="SERVIS_ISEMIRLERI.html"><code>SERVIS_ISEMIRLERI</code></a></td><td>sis_kodu = srpl_isemri_kodu</td></tr>
+<tr><td><code>srpl_operasyon_kodu</code></td><td><a href="URETIM_OPERASYONLARI.html"><code>URETIM_OPERASYONLARI</code></a></td><td>Op_Kodu = srpl_operasyon_kodu</td></tr>
+<tr><td><code>srpl_atanan_ekip</code></td><td><a href="EKIP_TANIMLARI.html"><code>EKIP_TANIMLARI</code></a></td><td>ekp_kodu = srpl_atanan_ekip</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/18-uretim-bakim-ve-servis-ek.md#servis_rota_planlari">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/SERVIS_ROTA_PLANLARI.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

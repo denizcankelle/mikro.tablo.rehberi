@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PERSONEL_TALEPLERI tablosu: Personel (eleman) talepleri | Mikro ERP</title>
+<meta name="description" content="Mikro ERP PERSONEL_TALEPLERI tablosu: Personel (eleman) talepleri. 26 alanın Türkçe açıklaması ve tipi: tlp_Guid, tlp_kodu, tlp_adi, tlp_tarih.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/PERSONEL_TALEPLERI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/PERSONEL_TALEPLERI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/PERSONEL_TALEPLERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PERSONEL_TALEPLERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/PERSONEL_TALEPLERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m15">İnsan Kaynakları ve Eğitim</a></nav>
+<h1><code>PERSONEL_TALEPLERI</code> tablosu</h1>
+<p>Personel (eleman) talepleri. Mikro ERP veritabanında, İnsan Kaynakları ve Eğitim modülünde yer alır.</p>
+<p>Birincil anahtar: <code>tlp_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>tlp_Guid</code></td><td>Kaydın anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>tlp_kodu</code></td><td>Kod</td><td>nvarchar</td></tr>
+<tr><td><code>tlp_adi</code></td><td>Ad</td><td>nvarchar</td></tr>
+<tr><td><code>tlp_tarih</code></td><td>Tarih</td><td>datetime</td></tr>
+<tr><td><code>tlp_bitistarih</code></td><td>Bitiş tarihi</td><td>datetime</td></tr>
+<tr><td><code>tlp_grv_kodu</code></td><td>Görev kodu</td><td>nvarchar</td></tr>
+<tr><td><code>tlp_dpt_kodu</code></td><td>Departman kodu</td><td>nvarchar</td></tr>
+<tr><td><code>tlp_eden_per_kodu</code></td><td>Talep eden personelin kodu</td><td>nvarchar</td></tr>
+<tr><td><code>tlp_adet</code></td><td>Adet</td><td>smallint</td></tr>
+<tr><td><code>tlp_durum</code></td><td>Durum</td><td>tinyint</td></tr>
+<tr><td><code>tlp_aciklama1</code></td><td>1. açıklama</td><td>nvarchar</td></tr>
+<tr><td><code>tlp_aciklama2</code></td><td>2. açıklama</td><td>nvarchar</td></tr>
+<tr><td><code>tlp_aciklama3</code></td><td>3. açıklama</td><td>nvarchar</td></tr>
+<tr><td><code>tlp_aciklama4</code></td><td>4. açıklama</td><td>nvarchar</td></tr>
+<tr><td><code>tlp_aciklama5</code></td><td>5. açıklama</td><td>nvarchar</td></tr>
+<tr><td><code>tlp_kadro_kodu</code></td><td>Kadro kodu</td><td>nvarchar</td></tr>
+<tr><td><code>tlp_nedeni</code></td><td>Nedeni</td><td>tinyint</td></tr>
+<tr><td><code>tlp_cinsiyet</code></td><td>Cinsiyet</td><td>tinyint</td></tr>
+<tr><td><code>tlp_medeni_hal</code></td><td>Medeni hal</td><td>tinyint</td></tr>
+<tr><td><code>tlp_minyas</code></td><td>En küçük yaş</td><td>int</td></tr>
+<tr><td><code>tlp_maxyas</code></td><td>En büyük yaş</td><td>int</td></tr>
+<tr><td><code>tlp_askerlik</code></td><td>Askerlik</td><td>tinyint</td></tr>
+<tr><td><code>tlp_ehliyet</code></td><td>Ehliyet</td><td>tinyint</td></tr>
+<tr><td><code>tlp_tecrube</code></td><td>Tecrübe</td><td>int</td></tr>
+<tr><td><code>tlp_dil_tipi</code></td><td>Yabancı dil</td><td>tinyint</td></tr>
+<tr><td><code>tlp_dil_seviye</code></td><td>Dil seviyesi</td><td>tinyint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>tlp_grv_kodu</code></td><td><a href="PERSONEL_GOREV_TANIMLARI.html"><code>PERSONEL_GOREV_TANIMLARI</code></a></td><td>pgk_gorev_kodu = tlp_grv_kodu</td></tr>
+<tr><td><code>tlp_dpt_kodu</code></td><td><a href="DEPARTMANLAR.html"><code>DEPARTMANLAR</code></a></td><td>pdp_kodu = tlp_dpt_kodu</td></tr>
+<tr><td><code>tlp_eden_per_kodu</code></td><td><a href="PERSONELLER.html"><code>PERSONELLER</code></a></td><td>per_kod = tlp_eden_per_kodu</td></tr>
+<tr><td><code>tlp_kadro_kodu</code></td><td><a href="PERSONEL_KADRO_TANIMLARI.html"><code>PERSONEL_KADRO_TANIMLARI</code></a></td><td>kdr_kod = tlp_kadro_kodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/16-insan-kaynaklari-ve-egitim.md#personel_talepleri">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/PERSONEL_TALEPLERI.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

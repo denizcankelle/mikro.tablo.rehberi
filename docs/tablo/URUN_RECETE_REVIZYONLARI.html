@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>URUN_RECETE_REVIZYONLARI tablosu: Ürün reçetesinin revizyonları | Mikro ERP</title>
+<meta name="description" content="Mikro ERP URUN_RECETE_REVIZYONLARI tablosu: Ürün reçetesinin revizyonları. 26 alanın Türkçe açıklaması ve tipi: urr_Guid, urr_anatipi, urr_anakod.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/URUN_RECETE_REVIZYONLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/URUN_RECETE_REVIZYONLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/URUN_RECETE_REVIZYONLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "URUN_RECETE_REVIZYONLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/URUN_RECETE_REVIZYONLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m14">Diğer Tablolar</a></nav>
+<h1><code>URUN_RECETE_REVIZYONLARI</code> tablosu</h1>
+<p>Ürün reçetesinin revizyonları. Mikro ERP veritabanında, Diğer Tablolar modülünde yer alır.</p>
+<p>Birincil anahtar: <code>urr_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>urr_Guid</code></td><td>Kaydın anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>urr_anatipi</code></td><td>Ana tipi</td><td>tinyint</td></tr>
+<tr><td><code>urr_anakod</code></td><td>Ana ürün kodu</td><td>nvarchar</td></tr>
+<tr><td><code>urr_tanimkod</code></td><td>Tanım kodu</td><td>nvarchar</td></tr>
+<tr><td><code>urr_cinsi</code></td><td>Cins</td><td>tinyint</td></tr>
+<tr><td><code>urr_recete_degisti</code></td><td>Reçete değiştiyse 1</td><td>bit</td></tr>
+<tr><td><code>urr_rota_degisti</code></td><td>Rota değiştiyse 1</td><td>bit</td></tr>
+<tr><td><code>urr_recete_revizyon_no</code></td><td>Reçete revizyon numarası</td><td>int</td></tr>
+<tr><td><code>urr_rota_revizyon_no</code></td><td>Rota revizyon numarası</td><td>int</td></tr>
+<tr><td><code>urr_revizyon_tarihi</code></td><td>Revizyon tarihi</td><td>datetime</td></tr>
+<tr><td><code>urr_revizyon_aciklama</code></td><td>Revizyon açıklaması</td><td>nvarchar</td></tr>
+<tr><td><code>urr_rec_anakod</code></td><td>Reçetenin ana ürün kodu</td><td>nvarchar</td></tr>
+<tr><td><code>urr_rec_tanimkod</code></td><td>Reçete tanım kodu</td><td>nvarchar</td></tr>
+<tr><td><code>urr_rec_anabirim</code></td><td>Reçetenin ana birimi</td><td>tinyint</td></tr>
+<tr><td><code>urr_rec_tuketim_kod</code></td><td>Reçetede tüketilen stokun kodu</td><td>nvarchar</td></tr>
+<tr><td><code>urr_rec_tuketim_miktar</code></td><td>Reçetede tüketilen miktar</td><td>float</td></tr>
+<tr><td><code>urr_rec_tuketim_birim</code></td><td>Reçetede tüketim birimi</td><td>tinyint</td></tr>
+<tr><td><code>urr_rec_satirno</code></td><td>Reçete satır numarası</td><td>int</td></tr>
+<tr><td><code>urr_rec_depono</code></td><td>Reçetedeki depo numarası</td><td>int</td></tr>
+<tr><td><code>urr_rec_fireyuzde</code></td><td>Reçetedeki fire yüzdesi</td><td>float</td></tr>
+<tr><td><code>urr_URt_RotaUrunKodu</code></td><td>Rotanın ürün kodu</td><td>nvarchar</td></tr>
+<tr><td><code>urr_URt_SatirNo</code></td><td>Rota satır numarası</td><td>int</td></tr>
+<tr><td><code>urr_URt_OpKod</code></td><td>Rotadaki operasyon kodu</td><td>nvarchar</td></tr>
+<tr><td><code>urr_URt_ismerkeziveyaGrupKod</code></td><td>Rotadaki iş merkezi veya grup kodu</td><td>nvarchar</td></tr>
+<tr><td><code>urr_URt_UretimMiktari</code></td><td>Rotadaki üretim miktarı</td><td>float</td></tr>
+<tr><td><code>urr_URt_KalipKodu</code></td><td>Rotadaki kalıp kodu</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>urr_rec_anakod</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = urr_rec_anakod</td></tr>
+<tr><td><code>urr_rec_tuketim_kod</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = urr_rec_tuketim_kod</td></tr>
+<tr><td><code>urr_URt_OpKod</code></td><td><a href="URETIM_OPERASYONLARI.html"><code>URETIM_OPERASYONLARI</code></a></td><td>Op_Kodu = urr_URt_OpKod</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/15-diger-tablolar.md#urun_recete_revizyonlari">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/URUN_RECETE_REVIZYONLARI.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PERSONEL_BASVURU_PUAN_DEGERLENDIRMELERI table: Application scores | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table PERSONEL_BASVURU_PUAN_DEGERLENDIRMELERI: Application scores. Descriptions and types of its 7 fields: bsd_Guid, bsd_tarih, bsd_per_kodu.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/PERSONEL_BASVURU_PUAN_DEGERLENDIRMELERI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/PERSONEL_BASVURU_PUAN_DEGERLENDIRMELERI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/PERSONEL_BASVURU_PUAN_DEGERLENDIRMELERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PERSONEL_BASVURU_PUAN_DEGERLENDIRMELERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/PERSONEL_BASVURU_PUAN_DEGERLENDIRMELERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m15">Human Resources and Training</a></nav>
+<h1><code>PERSONEL_BASVURU_PUAN_DEGERLENDIRMELERI</code> table</h1>
+<p>Application scores. Part of the Human Resources and Training module in the Mikro ERP database.</p>
+<p>Primary key: <code>bsd_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>bsd_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>bsd_tarih</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>bsd_per_kodu</code></td><td>Employee code</td><td>nvarchar</td></tr>
+<tr><td><code>bsd_bas_uid</code></td><td>Key of the job application</td><td>uniqueidentifier</td></tr>
+<tr><td><code>bsd_puan_kodu</code></td><td>Points code</td><td>nvarchar</td></tr>
+<tr><td><code>bsd_puan</code></td><td>Points</td><td>float</td></tr>
+<tr><td><code>bsd_aciklama</code></td><td>Description</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>bsd_per_kodu</code></td><td><a href="PERSONELLER.html"><code>PERSONELLER</code></a></td><td>per_kod = bsd_per_kodu</td></tr>
+<tr><td><code>bsd_bas_uid</code></td><td><a href="PERSONEL_IS_BASVURULARI.html"><code>PERSONEL_IS_BASVURULARI</code></a></td><td>bas_Guid = bsd_bas_uid</td></tr>
+<tr><td><code>bsd_puan_kodu</code></td><td><a href="PERSONEL_BASVURU_PUAN_TANIMLARI.html"><code>PERSONEL_BASVURU_PUAN_TANIMLARI</code></a></td><td>bsp_kodu = bsd_puan_kodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/16-insan-kaynaklari-ve-egitim.md#personel_basvuru_puan_degerlendirmeleri">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PERSONEL_BASVURU_PUAN_DEGERLENDIRMELERI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

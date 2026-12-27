@@ -1,6 +1,6 @@
 # Foreign Trade, Service and Maintenance
 
-[← Home](../README.md) · [Türkçe](../../moduller/12-dis-ticaret-ve-servis.md) · 6 tables
+[← Home](../README.md) · [Türkçe](../../moduller/12-dis-ticaret-ve-servis.md) · 7 tables
 
 | Table | Description |
 |---|---|
@@ -10,6 +10,7 @@
 | [`ITHALAT_MUHASEBE_GRUPLARI`](#ithalat_muhasebe_gruplari) | Import accounting groups |
 | [`SON_KULLANICILAR`](#son_kullanicilar) | End users of the product |
 | [`CIHAZ_SORUNLARI`](#cihaz_sorunlari) | Device problems in service |
+| [`TCGB_EKKOD_TANIMLARI`](#tcgb_ekkod_tanimlari) | Additional codes of the customs declaration |
 
 ## ITHALAT_DOSYALARI
 
@@ -227,3 +228,17 @@ Device problems in service
 | Field | Table | Condition |
 |---|---|---|
 | `chs_stok_ana_grup_kodu` | [`STOK_ANA_GRUPLARI`](03-stok-kartlari.md#stok_ana_gruplari) | san_kod = chs_stok_ana_grup_kodu |
+
+## TCGB_EKKOD_TANIMLARI
+
+Additional codes of the customs declaration
+
+**Primary key:** `ediek_Guid`
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `ediek_Guid` | uniqueidentifier |  | Key of the record |
+| `ediek_ekkodu` | nvarchar |  | Additional code |
+| `ediek_ekaciklama` | nvarchar |  | Additional description |

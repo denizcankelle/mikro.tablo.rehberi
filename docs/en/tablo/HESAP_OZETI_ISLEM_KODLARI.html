@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HESAP_OZETI_ISLEM_KODLARI table: Transaction codes used when importing bank statements | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table HESAP_OZETI_ISLEM_KODLARI: Transaction codes used when importing bank statements. Descriptions and types of its 15 fields: ehoz_Guid.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/HESAP_OZETI_ISLEM_KODLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/HESAP_OZETI_ISLEM_KODLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/HESAP_OZETI_ISLEM_KODLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "HESAP_OZETI_ISLEM_KODLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/HESAP_OZETI_ISLEM_KODLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m14">Other Tables</a></nav>
+<h1><code>HESAP_OZETI_ISLEM_KODLARI</code> table</h1>
+<p>Transaction codes used when importing bank statements. Part of the Other Tables module in the Mikro ERP database.</p>
+<p>Primary key: <code>ehoz_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ehoz_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>ehoz_bankahesapcinsi</code></td><td>Bank ledger account type</td><td>tinyint</td></tr>
+<tr><td><code>ehoz_bankahesapkodu</code></td><td>Bank ledger account code</td><td>nvarchar</td></tr>
+<tr><td><code>ehoz_satirno</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>ehoz_islemkodu</code></td><td>Transaction code</td><td>nvarchar</td></tr>
+<tr><td><code>ehoz_islemaciklamasi</code></td><td>Transaction description</td><td>nvarchar</td></tr>
+<tr><td><code>ehoz_karsihesapcinsi</code></td><td>Contra ledger account type</td><td>tinyint</td></tr>
+<tr><td><code>ehoz_karsihesapkodu</code></td><td>Contra ledger account code</td><td>nvarchar</td></tr>
+<tr><td><code>ehoz_karsihesapgrupno</code></td><td>Contra ledger account group number</td><td>tinyint</td></tr>
+<tr><td><code>ehoz_evraktipi</code></td><td>Document type</td><td>tinyint</td></tr>
+<tr><td><code>ehoz_evrakseri</code></td><td>Document series</td><td>nvarchar</td></tr>
+<tr><td><code>ehoz_faturacirocarikodu</code></td><td>Account credited with the turnover of the invoice</td><td>nvarchar</td></tr>
+<tr><td><code>ehoz_srmmrk</code></td><td>Responsibility center code</td><td>nvarchar</td></tr>
+<tr><td><code>ehoz_proje</code></td><td>Project</td><td>nvarchar</td></tr>
+<tr><td><code>ehoz_satici_kodu</code></td><td>Salesperson code</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ehoz_faturacirocarikodu</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = ehoz_faturacirocarikodu</td></tr>
+<tr><td><code>ehoz_srmmrk</code></td><td><a href="SORUMLULUK_MERKEZLERI.html"><code>SORUMLULUK_MERKEZLERI</code></a></td><td>som_kod = ehoz_srmmrk</td></tr>
+<tr><td><code>ehoz_proje</code></td><td><a href="PROJELER.html"><code>PROJELER</code></a></td><td>pro_kodu = ehoz_proje</td></tr>
+<tr><td><code>ehoz_satici_kodu</code></td><td><a href="CARI_PERSONEL_TANIMLARI.html"><code>CARI_PERSONEL_TANIMLARI</code></a></td><td>cari_per_kod = ehoz_satici_kodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/15-diger-tablolar.md#hesap_ozeti_islem_kodlari">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/HESAP_OZETI_ISLEM_KODLARI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

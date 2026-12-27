@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>STOK_IHTIYAC_ANALIZ_KUPU tablosu: Stok ihtiyaç analiz küpü: girecek ve çıkacak miktarlar | Mikro ERP</title>
+<meta name="description" content="Mikro ERP STOK_IHTIYAC_ANALIZ_KUPU tablosu: Stok ihtiyaç analiz küpü: girecek ve çıkacak miktarlar. 25 alanın Türkçe açıklaması ve tipi: sia_server.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/STOK_IHTIYAC_ANALIZ_KUPU.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/STOK_IHTIYAC_ANALIZ_KUPU.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/STOK_IHTIYAC_ANALIZ_KUPU.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "STOK_IHTIYAC_ANALIZ_KUPU", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/STOK_IHTIYAC_ANALIZ_KUPU.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m19">Satış, Stok ve Sistem Ek Tabloları</a></nav>
+<h1><code>STOK_IHTIYAC_ANALIZ_KUPU</code> tablosu</h1>
+<p>Stok ihtiyaç analiz küpü: girecek ve çıkacak miktarlar. Mikro ERP veritabanında, Satış, Stok ve Sistem Ek Tabloları modülünde yer alır.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>sia_server</code></td><td>Sunucu adı</td><td>nvarchar</td></tr>
+<tr><td><code>sia_veritabani_kodu</code></td><td>Veritabanı kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sia_veritabani_adi</code></td><td>Veritabanı adı</td><td>nvarchar</td></tr>
+<tr><td><code>sia_firma_no</code></td><td>Firma numarası</td><td>int</td></tr>
+<tr><td><code>sia_firma_adi</code></td><td>Firma adı</td><td>nvarchar</td></tr>
+<tr><td><code>sia_sube_no</code></td><td>Şube numarası</td><td>int</td></tr>
+<tr><td><code>sia_sube_adi</code></td><td>Şube adı</td><td>nvarchar</td></tr>
+<tr><td><code>sia_tarihi</code></td><td>Tarih</td><td>datetime</td></tr>
+<tr><td><code>sia_yil</code></td><td>Yıl</td><td>nvarchar</td></tr>
+<tr><td><code>sia_ay</code></td><td>Ay</td><td>nvarchar</td></tr>
+<tr><td><code>sia_hafta</code></td><td>Hafta</td><td>nvarchar</td></tr>
+<tr><td><code>sia_gun</code></td><td>Gün</td><td>nvarchar</td></tr>
+<tr><td><code>sia_hareket_tip</code></td><td>Hareket tipi</td><td>tinyint</td></tr>
+<tr><td><code>sia_hareket_kodu</code></td><td>Hareket kodu</td><td>nvarchar</td></tr>
+<tr><td><code>sia_hareket_ismi</code></td><td>Hareket adı</td><td>nvarchar</td></tr>
+<tr><td><code>sia_ihtiyac_cins</code></td><td>İhtiyaç cinsi</td><td>nvarchar</td></tr>
+<tr><td><code>sia_hareket_cins</code></td><td>Hareket cinsi</td><td>nvarchar</td></tr>
+<tr><td><code>sia_aciklama</code></td><td>Açıklama</td><td>nvarchar</td></tr>
+<tr><td><code>sia_depo_no</code></td><td>Depo numarası</td><td>int</td></tr>
+<tr><td><code>sia_depo_ismi</code></td><td>Depo adı</td><td>nvarchar</td></tr>
+<tr><td><code>sia_evrakno_seri</code></td><td>Evrak serisi</td><td>nvarchar</td></tr>
+<tr><td><code>sia_evrakno_sira</code></td><td>Evrak sıra numarası</td><td>int</td></tr>
+<tr><td><code>sia_belge_no</code></td><td>Belge numarası</td><td>nvarchar</td></tr>
+<tr><td><code>sia_girecek_miktar</code></td><td>Girecek miktar</td><td>float</td></tr>
+<tr><td><code>sia_cikacak_miktar</code></td><td>Çıkacak miktar</td><td>float</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>sia_firma_no</code></td><td><a href="FIRMALAR.html"><code>FIRMALAR</code></a></td><td>fir_sirano = sia_firma_no</td></tr>
+<tr><td><code>sia_depo_no</code></td><td><a href="DEPOLAR.html"><code>DEPOLAR</code></a></td><td>dep_no = sia_depo_no</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/20-satis-stok-ve-sistem-ek.md#stok_ihtiyac_analiz_kupu">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/STOK_IHTIYAC_ANALIZ_KUPU.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

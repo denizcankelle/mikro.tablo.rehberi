@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SERVIS_HAREKETLERI table: Technical service records | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table SERVIS_HAREKETLERI: Technical service records. Descriptions and types of its 34 fields: srvh_Guid, srvh_firmano, srvh_subeno.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/SERVIS_HAREKETLERI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/SERVIS_HAREKETLERI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/SERVIS_HAREKETLERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "SERVIS_HAREKETLERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/SERVIS_HAREKETLERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m14">Other Tables</a></nav>
+<h1><code>SERVIS_HAREKETLERI</code> table</h1>
+<p>Technical service records. Part of the Other Tables module in the Mikro ERP database.</p>
+<p>Primary key: <code>srvh_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>srvh_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>srvh_firmano</code></td><td>Company number</td><td>int</td></tr>
+<tr><td><code>srvh_subeno</code></td><td>Branch number</td><td>int</td></tr>
+<tr><td><code>srvh_evrakno_seri</code></td><td>Document series</td><td>nvarchar</td></tr>
+<tr><td><code>srvh_evrakno_sira</code></td><td>Document sequence number</td><td>int</td></tr>
+<tr><td><code>srvh_belgeno</code></td><td>Document number</td><td>nvarchar</td></tr>
+<tr><td><code>srvh_belge_tarih</code></td><td>Document date</td><td>datetime</td></tr>
+<tr><td><code>srvh_isemri_uid</code></td><td>Key of the work order</td><td>uniqueidentifier</td></tr>
+<tr><td><code>srvh_referans_no</code></td><td>Reference number</td><td>nvarchar</td></tr>
+<tr><td><code>srvh_tarih</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>srvh_yetkili_uid</code></td><td>Key of the account contact</td><td>uniqueidentifier</td></tr>
+<tr><td><code>srvh_calisma_saati</code></td><td>Working time</td><td>int</td></tr>
+<tr><td><code>srvh_yapilan_islemler1</code></td><td>Operation performed 1</td><td>nvarchar</td></tr>
+<tr><td><code>srvh_yapilan_islemler2</code></td><td>Operation performed 2</td><td>nvarchar</td></tr>
+<tr><td><code>srvh_yapilan_islemler3</code></td><td>Operation performed 3</td><td>nvarchar</td></tr>
+<tr><td><code>srvh_baslama_saati</code></td><td>Start time of the leave</td><td>datetime</td></tr>
+<tr><td><code>srvh_bitis_saati</code></td><td>End time</td><td>datetime</td></tr>
+<tr><td><code>srvh_arac_plaka</code></td><td>Vehicle license plate</td><td>nvarchar</td></tr>
+<tr><td><code>srvh_toplam_yol</code></td><td>Total distance travelled</td><td>float</td></tr>
+<tr><td><code>srvh_satirno</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>srvh_hareket_tipi</code></td><td>Movement type</td><td>tinyint</td></tr>
+<tr><td><code>srvh_stok_hizmet_kodu</code></td><td>Item or service code</td><td>nvarchar</td></tr>
+<tr><td><code>srvh_aciklama</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>srvh_miktari</code></td><td>Quantity</td><td>float</td></tr>
+<tr><td><code>srvh_fatura_garanti_tipi</code></td><td>Invoice warranty type</td><td>tinyint</td></tr>
+<tr><td><code>srvh_durumu</code></td><td>Status</td><td>tinyint</td></tr>
+<tr><td><code>srvh_depo_no</code></td><td>Warehouse number</td><td>int</td></tr>
+<tr><td><code>srvh_sormerk</code></td><td>Responsibility center</td><td>nvarchar</td></tr>
+<tr><td><code>srvh_projekodu</code></td><td>Project code</td><td>nvarchar</td></tr>
+<tr><td><code>srvh_doviz_cinsi</code></td><td>Currency</td><td>tinyint</td></tr>
+<tr><td><code>srvh_sip_uid</code></td><td>Key of the linked order line</td><td>uniqueidentifier</td></tr>
+<tr><td><code>srvh_ariza_tespiti_yapan_ekip</code></td><td>Team that found the fault</td><td>nvarchar</td></tr>
+<tr><td><code>srvh_ise_atanan_ekip</code></td><td>Team assigned to the job</td><td>nvarchar</td></tr>
+<tr><td><code>srvh_isi_yapan_ekip</code></td><td>Team that did the job</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>srvh_firmano</code></td><td><a href="FIRMALAR.html"><code>FIRMALAR</code></a></td><td>fir_sirano = srvh_firmano</td></tr>
+<tr><td><code>srvh_isemri_uid</code></td><td><a href="SERVIS_ISEMIRLERI.html"><code>SERVIS_ISEMIRLERI</code></a></td><td>sis_Guid = srvh_isemri_uid</td></tr>
+<tr><td><code>srvh_yetkili_uid</code></td><td><a href="CARI_HESAP_YETKILILERI.html"><code>CARI_HESAP_YETKILILERI</code></a></td><td>mye_Guid = srvh_yetkili_uid</td></tr>
+<tr><td><code>srvh_depo_no</code></td><td><a href="DEPOLAR.html"><code>DEPOLAR</code></a></td><td>dep_no = srvh_depo_no</td></tr>
+<tr><td><code>srvh_sormerk</code></td><td><a href="SORUMLULUK_MERKEZLERI.html"><code>SORUMLULUK_MERKEZLERI</code></a></td><td>som_kod = srvh_sormerk</td></tr>
+<tr><td><code>srvh_projekodu</code></td><td><a href="PROJELER.html"><code>PROJELER</code></a></td><td>pro_kodu = srvh_projekodu</td></tr>
+<tr><td><code>srvh_sip_uid</code></td><td><a href="SIPARISLER.html"><code>SIPARISLER</code></a></td><td>sip_Guid = srvh_sip_uid</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/15-diger-tablolar.md#servis_hareketleri">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/SERVIS_HAREKETLERI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

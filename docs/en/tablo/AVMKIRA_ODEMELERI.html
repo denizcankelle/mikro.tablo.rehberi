@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AVMKIRA_ODEMELERI table: Mall rent payments | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table AVMKIRA_ODEMELERI: Mall rent payments. Descriptions and types of its 11 fields: Avmko_Guid, Avmko_firma_no, Avmko_sube_no, Avmko_tarihi.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/AVMKIRA_ODEMELERI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/AVMKIRA_ODEMELERI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/AVMKIRA_ODEMELERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AVMKIRA_ODEMELERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/AVMKIRA_ODEMELERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m16">Rentals, Shopping Malls and Fuel Stations</a></nav>
+<h1><code>AVMKIRA_ODEMELERI</code> table</h1>
+<p>Mall rent payments. Part of the Rentals, Shopping Malls and Fuel Stations module in the Mikro ERP database.</p>
+<p>Primary key: <code>Avmko_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Avmko_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>Avmko_firma_no</code></td><td>Company number</td><td>int</td></tr>
+<tr><td><code>Avmko_sube_no</code></td><td>Branch number</td><td>int</td></tr>
+<tr><td><code>Avmko_tarihi</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>Avmko_evrakno_seri</code></td><td>Document series</td><td>nvarchar</td></tr>
+<tr><td><code>Avmko_evrakno_sira</code></td><td>Document sequence number</td><td>int</td></tr>
+<tr><td><code>Avmko_satirno</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>Avmko_belge_no</code></td><td>Document number</td><td>nvarchar</td></tr>
+<tr><td><code>Avmko_belge_tarih</code></td><td>Document date</td><td>datetime</td></tr>
+<tr><td><code>Avmko_kirakodu</code></td><td>Rent code</td><td>nvarchar</td></tr>
+<tr><td><code>Avmko_tutar</code></td><td>Amount</td><td>float</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Avmko_firma_no</code></td><td><a href="FIRMALAR.html"><code>FIRMALAR</code></a></td><td>fir_sirano = Avmko_firma_no</td></tr>
+<tr><td><code>Avmko_kirakodu</code></td><td><a href="AVMKIRA_TANIMLARI.html"><code>AVMKIRA_TANIMLARI</code></a></td><td>Avmk_kira_kodu = Avmko_kirakodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/17-kira-avm-ve-istasyon.md#avmkira_odemeleri">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/AVMKIRA_ODEMELERI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>POZISYON_BAYRAKLARI tablosu: Stokun satış, sipariş ve mal kabul durumunu belirleyen bayraklar | Mikro ERP</title>
+<meta name="description" content="Mikro ERP POZISYON_BAYRAKLARI tablosu: Stokun satış, sipariş ve mal kabul durumunu belirleyen bayraklar. 26 alanın Türkçe açıklaması ve tipi: pb_Guid, pb_kod.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/POZISYON_BAYRAKLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/POZISYON_BAYRAKLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/POZISYON_BAYRAKLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "POZISYON_BAYRAKLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/POZISYON_BAYRAKLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m19">Satış, Stok ve Sistem Ek Tabloları</a></nav>
+<h1><code>POZISYON_BAYRAKLARI</code> tablosu</h1>
+<p>Stokun satış, sipariş ve mal kabul durumunu belirleyen bayraklar. Mikro ERP veritabanında, Satış, Stok ve Sistem Ek Tabloları modülünde yer alır.</p>
+<p>Birincil anahtar: <code>pb_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>pb_Guid</code></td><td>Kaydın anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>pb_kod</code></td><td>Kod</td><td>nvarchar</td></tr>
+<tr><td><code>pb_ismi</code></td><td>Ad</td><td>nvarchar</td></tr>
+<tr><td><code>pb_detay_takip</code></td><td>Detay takibi yapılacak mı</td><td>tinyint</td></tr>
+<tr><td><code>pb_satis_dursun</code></td><td>Satış durdurulacak mı</td><td>tinyint</td></tr>
+<tr><td><code>pb_siparis_dursun</code></td><td>Sipariş durdurulacak mı</td><td>tinyint</td></tr>
+<tr><td><code>pb_malkabul_dursun</code></td><td>Mal kabul durdurulacak mı</td><td>tinyint</td></tr>
+<tr><td><code>pb_malkabul_gun1</code></td><td>Haftanın 1. günü mal kabul yapılıyorsa 1</td><td>bit</td></tr>
+<tr><td><code>pb_malkabul_gun2</code></td><td>Haftanın 2. günü mal kabul yapılıyorsa 1</td><td>bit</td></tr>
+<tr><td><code>pb_malkabul_gun3</code></td><td>Haftanın 3. günü mal kabul yapılıyorsa 1</td><td>bit</td></tr>
+<tr><td><code>pb_malkabul_gun4</code></td><td>Haftanın 4. günü mal kabul yapılıyorsa 1</td><td>bit</td></tr>
+<tr><td><code>pb_malkabul_gun5</code></td><td>Haftanın 5. günü mal kabul yapılıyorsa 1</td><td>bit</td></tr>
+<tr><td><code>pb_malkabul_gun6</code></td><td>Haftanın 6. günü mal kabul yapılıyorsa 1</td><td>bit</td></tr>
+<tr><td><code>pb_malkabul_gun7</code></td><td>Haftanın 7. günü mal kabul yapılıyorsa 1</td><td>bit</td></tr>
+<tr><td><code>pb_siparis_gun1</code></td><td>Haftanın 1. günü sipariş veriliyorsa 1</td><td>bit</td></tr>
+<tr><td><code>pb_siparis_gun2</code></td><td>Haftanın 2. günü sipariş veriliyorsa 1</td><td>bit</td></tr>
+<tr><td><code>pb_siparis_gun3</code></td><td>Haftanın 3. günü sipariş veriliyorsa 1</td><td>bit</td></tr>
+<tr><td><code>pb_siparis_gun4</code></td><td>Haftanın 4. günü sipariş veriliyorsa 1</td><td>bit</td></tr>
+<tr><td><code>pb_siparis_gun5</code></td><td>Haftanın 5. günü sipariş veriliyorsa 1</td><td>bit</td></tr>
+<tr><td><code>pb_siparis_gun6</code></td><td>Haftanın 6. günü sipariş veriliyorsa 1</td><td>bit</td></tr>
+<tr><td><code>pb_siparis_gun7</code></td><td>Haftanın 7. günü sipariş veriliyorsa 1</td><td>bit</td></tr>
+<tr><td><code>pb_yer_kod</code></td><td>Yer kodu</td><td>nvarchar</td></tr>
+<tr><td><code>pb_pasif_fl</code></td><td>Pasifse 1</td><td>bit</td></tr>
+<tr><td><code>pb_etiket_bas</code></td><td>Etiket basılacak mı</td><td>tinyint</td></tr>
+<tr><td><code>pb_raf_etiketli</code></td><td>Raf etiketi var mı</td><td>tinyint</td></tr>
+<tr><td><code>pb_RafOmru</code></td><td>Raf ömrü</td><td>smallint</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/20-satis-stok-ve-sistem-ek.md#pozisyon_bayraklari">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/POZISYON_BAYRAKLARI.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

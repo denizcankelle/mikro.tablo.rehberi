@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TEMEL_ROTALAR table: Basic production routes | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table TEMEL_ROTALAR: Basic production routes. Descriptions and types of its 19 fields: Rt_Guid, Rt_RotaUrunKodu, Rt_UstAciklama, Rt_SatirNo, Rt_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/TEMEL_ROTALAR.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/TEMEL_ROTALAR.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/TEMEL_ROTALAR.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "TEMEL_ROTALAR", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/TEMEL_ROTALAR.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m17">Additional Production, Maintenance and Service Tables</a></nav>
+<h1><code>TEMEL_ROTALAR</code> table</h1>
+<p>Basic production routes. Part of the Additional Production, Maintenance and Service Tables module in the Mikro ERP database.</p>
+<p>Primary key: <code>Rt_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Rt_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>Rt_RotaUrunKodu</code></td><td>Product code</td><td>nvarchar</td></tr>
+<tr><td><code>Rt_UstAciklama</code></td><td>General description</td><td>nvarchar</td></tr>
+<tr><td><code>Rt_SatirNo</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>Rt_ID</code></td><td>Record number</td><td>smallint</td></tr>
+<tr><td><code>Rt_BagliRotaID</code></td><td>Number of the previous routing step</td><td>smallint</td></tr>
+<tr><td><code>Rt_OpKod</code></td><td>Operation code</td><td>nvarchar</td></tr>
+<tr><td><code>Rt_ismerkezi_tipi</code></td><td>Work center type</td><td>tinyint</td></tr>
+<tr><td><code>Rt_ismerkeziveyaGrupKod</code></td><td>Code of the work center or work center group</td><td>nvarchar</td></tr>
+<tr><td><code>Rt_SabitHazirlikSuresi</code></td><td>Fixed setup time</td><td>int</td></tr>
+<tr><td><code>Rt_DegiskenOperasyonSuresi</code></td><td>Variable time per unit</td><td>int</td></tr>
+<tr><td><code>Rt_UretimMiktari</code></td><td>Production quantity</td><td>float</td></tr>
+<tr><td><code>Rt_SabitOperasyonSuresi</code></td><td>Fixed operation duration</td><td>int</td></tr>
+<tr><td><code>Rt_CikisPartiMiktari</code></td><td>Exit lot quantity</td><td>float</td></tr>
+<tr><td><code>Rt_HazirlikElemanIhtiyaci</code></td><td>Workers needed for setup</td><td>float</td></tr>
+<tr><td><code>Rt_OperasyonElemanIhtiyaci</code></td><td>Workers needed for the operation</td><td>float</td></tr>
+<tr><td><code>Rt_Aciklama</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>Rt_CalisanSayisi</code></td><td>Worker count</td><td>smallint</td></tr>
+<tr><td><code>Rt_KalipKodu</code></td><td>Mould code</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Rt_RotaUrunKodu</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = Rt_RotaUrunKodu</td></tr>
+<tr><td><code>Rt_OpKod</code></td><td><a href="URETIM_OPERASYONLARI.html"><code>URETIM_OPERASYONLARI</code></a></td><td>Op_Kodu = Rt_OpKod</td></tr>
+<tr><td><code>Rt_KalipKodu</code></td><td><a href="KALIP_APARAT_TANIMLARI.html"><code>KALIP_APARAT_TANIMLARI</code></a></td><td>klp_kodu = Rt_KalipKodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/18-uretim-bakim-ve-servis-ek.md#temel_rotalar">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/TEMEL_ROTALAR.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

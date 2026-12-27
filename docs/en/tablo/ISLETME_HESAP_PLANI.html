@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ISLETME_HESAP_PLANI table: Chart of accounts of the simplified business ledger | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table ISLETME_HESAP_PLANI: Chart of accounts of the simplified business ledger. Descriptions and types of its 9 fields: dinm_Guid, dinm_hesap_kod.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/ISLETME_HESAP_PLANI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/ISLETME_HESAP_PLANI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/ISLETME_HESAP_PLANI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ISLETME_HESAP_PLANI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/ISLETME_HESAP_PLANI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m14">Other Tables</a></nav>
+<h1><code>ISLETME_HESAP_PLANI</code> table</h1>
+<p>Chart of accounts of the simplified business ledger. Part of the Other Tables module in the Mikro ERP database.</p>
+<p>Primary key: <code>dinm_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>dinm_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>dinm_hesap_kod</code></td><td>Account code</td><td>nvarchar</td></tr>
+<tr><td><code>dinm_hesap_isim1</code></td><td>Ledger account name 1</td><td>nvarchar</td></tr>
+<tr><td><code>dinm_hesap_isim2</code></td><td>Ledger account name 2</td><td>nvarchar</td></tr>
+<tr><td><code>dinm_doviz_cinsi</code></td><td>Currency</td><td>tinyint</td></tr>
+<tr><td><code>dinm_kurfarki_fl</code></td><td>1 if exchange differences are calculated</td><td>bit</td></tr>
+<tr><td><code>dinm_sorum_merk</code></td><td>Responsibility center</td><td>tinyint</td></tr>
+<tr><td><code>dinm_kilittarihi</code></td><td>Lock date</td><td>datetime</td></tr>
+<tr><td><code>dinm_hes_dav_bicimi</code></td><td>Behaviour of the ledger account</td><td>tinyint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>dinm_hesap_kod</code></td><td><a href="MUHASEBE_HESAP_PLANI.html"><code>MUHASEBE_HESAP_PLANI</code></a></td><td>muh_hesap_kod = dinm_hesap_kod</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/15-diger-tablolar.md#isletme_hesap_plani">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/ISLETME_HESAP_PLANI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

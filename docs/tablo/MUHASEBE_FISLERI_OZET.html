@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MUHASEBE_FISLERI_OZET tablosu: Muhasebe fişlerinin döneme göre özet toplamları | Mikro ERP</title>
+<meta name="description" content="Mikro ERP MUHASEBE_FISLERI_OZET tablosu: Muhasebe fişlerinin döneme göre özet toplamları. 22 alanın Türkçe açıklaması ve tipi: mfo_firmano, mfo_subeno.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/MUHASEBE_FISLERI_OZET.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/MUHASEBE_FISLERI_OZET.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/MUHASEBE_FISLERI_OZET.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "MUHASEBE_FISLERI_OZET", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/MUHASEBE_FISLERI_OZET.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m14">Diğer Tablolar</a></nav>
+<h1><code>MUHASEBE_FISLERI_OZET</code> tablosu</h1>
+<p>Muhasebe fişlerinin döneme göre özet toplamları. Mikro ERP veritabanında, Diğer Tablolar modülünde yer alır.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>mfo_firmano</code></td><td>Firma numarası</td><td>int</td></tr>
+<tr><td><code>mfo_subeno</code></td><td>Şube numarası</td><td>int</td></tr>
+<tr><td><code>mfo_HesapKodu</code></td><td>Hesap kodu</td><td>nvarchar</td></tr>
+<tr><td><code>mfo_FisTuru</code></td><td>Fiş türü</td><td>tinyint</td></tr>
+<tr><td><code>mfo_ProjeKodu</code></td><td>Proje kodu</td><td>nvarchar</td></tr>
+<tr><td><code>mfo_SrmMerkezi</code></td><td>Sorumluluk merkezi kodu</td><td>nvarchar</td></tr>
+<tr><td><code>mfo_MaliYil</code></td><td>Mali yıl</td><td>int</td></tr>
+<tr><td><code>mfo_Donem</code></td><td>Dönem</td><td>tinyint</td></tr>
+<tr><td><code>mfo_Grp0_B_Meblag</code></td><td>0. grubun borç tutarı</td><td>float</td></tr>
+<tr><td><code>mfo_Grp1_B_Meblag</code></td><td>1. grubun borç tutarı</td><td>float</td></tr>
+<tr><td><code>mfo_Grp2_B_Meblag</code></td><td>2. grubun borç tutarı</td><td>float</td></tr>
+<tr><td><code>mfo_Grp3_B_Meblag</code></td><td>3. grubun borç tutarı</td><td>float</td></tr>
+<tr><td><code>mfo_Grp4_B_Meblag</code></td><td>4. grubun borç tutarı</td><td>float</td></tr>
+<tr><td><code>mfo_Grp5_B_Meblag</code></td><td>5. grubun borç tutarı</td><td>float</td></tr>
+<tr><td><code>mfo_Grp6_B_Meblag</code></td><td>6. grubun borç tutarı</td><td>float</td></tr>
+<tr><td><code>mfo_Grp0_A_Meblag</code></td><td>0. grubun alacak tutarı</td><td>float</td></tr>
+<tr><td><code>mfo_Grp1_A_Meblag</code></td><td>1. grubun alacak tutarı</td><td>float</td></tr>
+<tr><td><code>mfo_Grp2_A_Meblag</code></td><td>2. grubun alacak tutarı</td><td>float</td></tr>
+<tr><td><code>mfo_Grp3_A_Meblag</code></td><td>3. grubun alacak tutarı</td><td>float</td></tr>
+<tr><td><code>mfo_Grp4_A_Meblag</code></td><td>4. grubun alacak tutarı</td><td>float</td></tr>
+<tr><td><code>mfo_Grp5_A_Meblag</code></td><td>5. grubun alacak tutarı</td><td>float</td></tr>
+<tr><td><code>mfo_Grp6_A_Meblag</code></td><td>6. grubun alacak tutarı</td><td>float</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>mfo_firmano</code></td><td><a href="FIRMALAR.html"><code>FIRMALAR</code></a></td><td>fir_sirano = mfo_firmano</td></tr>
+<tr><td><code>mfo_HesapKodu</code></td><td><a href="MUHASEBE_HESAP_PLANI.html"><code>MUHASEBE_HESAP_PLANI</code></a></td><td>muh_hesap_kod = mfo_HesapKodu</td></tr>
+<tr><td><code>mfo_ProjeKodu</code></td><td><a href="PROJELER.html"><code>PROJELER</code></a></td><td>pro_kodu = mfo_ProjeKodu</td></tr>
+<tr><td><code>mfo_SrmMerkezi</code></td><td><a href="SORUMLULUK_MERKEZLERI.html"><code>SORUMLULUK_MERKEZLERI</code></a></td><td>som_kod = mfo_SrmMerkezi</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/15-diger-tablolar.md#muhasebe_fisleri_ozet">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/MUHASEBE_FISLERI_OZET.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

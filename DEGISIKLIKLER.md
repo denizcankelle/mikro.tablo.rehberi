@@ -2,6 +2,13 @@
 
 Sürüm numarası: ilk sayı yapı değişince, ikinci sayı içerik eklenince, üçüncü sayı küçük düzeltmelerde artar.
 
+## 1.6.0 (2026-12-27)
+
+- Alan listesi olan tablo sayısı 132'den 425'e, alan sayısı 2.816'dan 7.631'e çıktı
+- 33 yeni tablo: enflasyon düzeltmesi, analiz küpleri, etiket basımı, değişiklik geçmişi, yasaklı kayıtlar gibi. Toplam 427 tablo
+- Yeni tabloların cari, stok, depo, proje, sorumluluk merkezi ve diğer kartlara bağlantıları yazıldı
+- Tablo adından yorumlanan 180'den fazla açıklama ikinci kaynakla karşılaştırıldı, `*` işaretleri kaldırıldı
+
 ## 1.5.1 (2026-12-25)
 
 - Tablo sayfalarında o tabloyu kullanan hazır sorgular ve "Nasıl yapılır?" soruları listeleniyor

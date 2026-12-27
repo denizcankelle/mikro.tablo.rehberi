@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KIRALAMA_MMO_TANIMLARI table: MMO definitions used in rentals | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table KIRALAMA_MMO_TANIMLARI: MMO definitions used in rentals. Descriptions and types of its 15 fields: kmmo_Guid, kmmo_rapor_tipi, kmmo_rapor_kodu.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/KIRALAMA_MMO_TANIMLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/KIRALAMA_MMO_TANIMLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/KIRALAMA_MMO_TANIMLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "KIRALAMA_MMO_TANIMLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/KIRALAMA_MMO_TANIMLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m16">Rentals, Shopping Malls and Fuel Stations</a></nav>
+<h1><code>KIRALAMA_MMO_TANIMLARI</code> table</h1>
+<p>MMO definitions used in rentals. Part of the Rentals, Shopping Malls and Fuel Stations module in the Mikro ERP database.</p>
+<p>Primary key: <code>kmmo_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>kmmo_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>kmmo_rapor_tipi</code></td><td>Report type</td><td>tinyint</td></tr>
+<tr><td><code>kmmo_rapor_kodu</code></td><td>Report code</td><td>nvarchar</td></tr>
+<tr><td><code>kmmo_kontrol_tarihi</code></td><td>Check date</td><td>datetime</td></tr>
+<tr><td><code>kmmo_rap_tarihi</code></td><td>Report date</td><td>datetime</td></tr>
+<tr><td><code>kmmo_rap_no</code></td><td>Report number</td><td>nvarchar</td></tr>
+<tr><td><code>kmmo_gecerlilik_tarihi</code></td><td>Expiry date of validity</td><td>datetime</td></tr>
+<tr><td><code>kmmo_stok_kodu</code></td><td>Stock code</td><td>nvarchar</td></tr>
+<tr><td><code>kmmo_cihaz_seri</code></td><td>Device serial number</td><td>nvarchar</td></tr>
+<tr><td><code>kmmo_carikodu</code></td><td>Account code</td><td>nvarchar</td></tr>
+<tr><td><code>kmmo_fatura_seri</code></td><td>Invoice series</td><td>nvarchar</td></tr>
+<tr><td><code>kmmo_fatura_sira</code></td><td>Invoice sequence number</td><td>int</td></tr>
+<tr><td><code>kmmo_fatura_tarihi</code></td><td>Invoice date</td><td>datetime</td></tr>
+<tr><td><code>kmmo_tutar</code></td><td>Amount</td><td>float</td></tr>
+<tr><td><code>kmmo_aciklama</code></td><td>Description</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>kmmo_stok_kodu</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = kmmo_stok_kodu</td></tr>
+<tr><td><code>kmmo_carikodu</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = kmmo_carikodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/17-kira-avm-ve-istasyon.md#kiralama_mmo_tanimlari">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/KIRALAMA_MMO_TANIMLARI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

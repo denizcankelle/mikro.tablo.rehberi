@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ENFMIZAN table: Inflation adjustment trial balance | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table ENFMIZAN: Inflation adjustment trial balance. Descriptions and types of its 24 fields: emizan_Guid, emizan_hesapkodu, emizan_hesapadi.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/ENFMIZAN.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/ENFMIZAN.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/ENFMIZAN.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ENFMIZAN", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/ENFMIZAN.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m18">Additional Accounting, Tax and IFRS Tables</a></nav>
+<h1><code>ENFMIZAN</code> table</h1>
+<p>Inflation adjustment trial balance. Part of the Additional Accounting, Tax and IFRS Tables module in the Mikro ERP database.</p>
+<p>Primary key: <code>emizan_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>emizan_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>emizan_hesapkodu</code></td><td>Account code</td><td>nvarchar</td></tr>
+<tr><td><code>emizan_hesapadi</code></td><td>Account name</td><td>nvarchar</td></tr>
+<tr><td><code>emizan_ilk_endeks</code></td><td>Opening index</td><td>float</td></tr>
+<tr><td><code>emizan_ham_ilk_borc</code></td><td>Opening debit before adjustment</td><td>float</td></tr>
+<tr><td><code>emizan_ham_ilk_alacak</code></td><td>Opening credit before adjustment</td><td>float</td></tr>
+<tr><td><code>emizan_ilk_borc_hareket</code></td><td>Opening debit movement</td><td>float</td></tr>
+<tr><td><code>emizan_ilk_alacak_hareket</code></td><td>Opening credit movement</td><td>float</td></tr>
+<tr><td><code>emizan_duzeltmeye_esas_ilk_borc</code></td><td>Opening debit to be adjusted</td><td>float</td></tr>
+<tr><td><code>emizan_duzeltmeye_esas_ilk_alacak</code></td><td>Opening credit to be adjusted</td><td>float</td></tr>
+<tr><td><code>emizan_duzeltilmis_ilk_borc</code></td><td>Adjusted opening debit</td><td>float</td></tr>
+<tr><td><code>emizan_duzeltilmis_ilk_alacak</code></td><td>Adjusted opening credit</td><td>float</td></tr>
+<tr><td><code>emizan_son_endeks</code></td><td>Closing index</td><td>float</td></tr>
+<tr><td><code>emizan_ham_son_borc</code></td><td>Closing debit before adjustment</td><td>float</td></tr>
+<tr><td><code>emizan_ham_son_alacak</code></td><td>Closing credit before adjustment</td><td>float</td></tr>
+<tr><td><code>emizan_son_borc_hareket</code></td><td>Closing debit movement</td><td>float</td></tr>
+<tr><td><code>emizan_son_alacak_hareket</code></td><td>Closing credit movement</td><td>float</td></tr>
+<tr><td><code>emizan_duzeltmeye_esas_son_borc</code></td><td>Closing debit to be adjusted</td><td>float</td></tr>
+<tr><td><code>emizan_duzeltmeye_esas_son_alacak</code></td><td>Closing credit to be adjusted</td><td>float</td></tr>
+<tr><td><code>emizan_duzeltilmis_son_borc</code></td><td>Adjusted closing debit</td><td>float</td></tr>
+<tr><td><code>emizan_duzeltilmis_son_alacak</code></td><td>Adjusted closing credit</td><td>float</td></tr>
+<tr><td><code>emizan_hesap_davranis</code></td><td>Behaviour of the ledger account</td><td>tinyint</td></tr>
+<tr><td><code>emizan_hesap_calisma_sekli</code></td><td>Ledger account working method</td><td>tinyint</td></tr>
+<tr><td><code>emizan_hesap_detayina_girildi</code></td><td>1 once the account detail has been opened</td><td>tinyint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>emizan_hesapkodu</code></td><td><a href="MUHASEBE_HESAP_PLANI.html"><code>MUHASEBE_HESAP_PLANI</code></a></td><td>muh_hesap_kod = emizan_hesapkodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/19-muhasebe-vergi-ve-ufrs-ek.md#enfmizan">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/ENFMIZAN.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

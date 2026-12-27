@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>POS_SOZLESME_TANIMLARI tablosu: POS sözleşmeleri | Mikro ERP</title>
+<meta name="description" content="Mikro ERP POS_SOZLESME_TANIMLARI tablosu: POS sözleşmeleri. 13 alanın Türkçe açıklaması ve tipi: psz_Guid, psz_uye_isyeri_no, psz_uye_isyeri_adi.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/POS_SOZLESME_TANIMLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/POS_SOZLESME_TANIMLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/POS_SOZLESME_TANIMLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "POS_SOZLESME_TANIMLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/POS_SOZLESME_TANIMLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m19">Satış, Stok ve Sistem Ek Tabloları</a></nav>
+<h1><code>POS_SOZLESME_TANIMLARI</code> tablosu</h1>
+<p>POS sözleşmeleri. Mikro ERP veritabanında, Satış, Stok ve Sistem Ek Tabloları modülünde yer alır.</p>
+<p>Birincil anahtar: <code>psz_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>psz_Guid</code></td><td>Kaydın anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>psz_uye_isyeri_no</code></td><td>Üye iş yeri numarası</td><td>nvarchar</td></tr>
+<tr><td><code>psz_uye_isyeri_adi</code></td><td>Üye iş yeri adı</td><td>nvarchar</td></tr>
+<tr><td><code>psz_banka_kodu</code></td><td>Banka kodu</td><td>nvarchar</td></tr>
+<tr><td><code>psz_sor_merk_kodu</code></td><td>Sorumluluk merkezi kodu</td><td>nvarchar</td></tr>
+<tr><td><code>psz_proje_kodu</code></td><td>Proje kodu</td><td>nvarchar</td></tr>
+<tr><td><code>psz_kart_sahip_tipi1</code></td><td>1. koşulun kart sahibi tipi (1-50 arası numaralı alanlar)</td><td>tinyint</td></tr>
+<tr><td><code>psz_taksit_sayisi1</code></td><td>1. koşulun taksit sayısı (1-50 arası numaralı alanlar)</td><td>smallint</td></tr>
+<tr><td><code>psz_valor_gunu1</code></td><td>1. koşulun valör günü (1-50 arası numaralı alanlar)</td><td>smallint</td></tr>
+<tr><td><code>psz_komisyon_orani1</code></td><td>1. koşulun komisyon oranı (1-50 arası numaralı alanlar)</td><td>float</td></tr>
+<tr><td><code>psz_odul_katkisi_orani1</code></td><td>1. koşulun ödül katkısı oranı (1-50 arası numaralı alanlar)</td><td>float</td></tr>
+<tr><td><code>psz_erken_odeme_faiz_orani1</code></td><td>1. koşulun erken ödeme faiz oranı (1-50 arası numaralı alanlar)</td><td>float</td></tr>
+<tr><td><code>psz_diger_komisyon_orani1</code></td><td>1. koşulun diğer komisyon oranı (1-50 arası numaralı alanlar)</td><td>float</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>psz_banka_kodu</code></td><td><a href="BANKALAR.html"><code>BANKALAR</code></a></td><td>ban_kod = psz_banka_kodu</td></tr>
+<tr><td><code>psz_sor_merk_kodu</code></td><td><a href="SORUMLULUK_MERKEZLERI.html"><code>SORUMLULUK_MERKEZLERI</code></a></td><td>som_kod = psz_sor_merk_kodu</td></tr>
+<tr><td><code>psz_proje_kodu</code></td><td><a href="PROJELER.html"><code>PROJELER</code></a></td><td>pro_kodu = psz_proje_kodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/20-satis-stok-ve-sistem-ek.md#pos_sozlesme_tanimlari">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/POS_SOZLESME_TANIMLARI.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>URUN_RECETE_REVIZYONLARI table: Revisions of the product recipe | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table URUN_RECETE_REVIZYONLARI: Revisions of the product recipe. Descriptions and types of its 26 fields: urr_Guid, urr_anatipi, urr_anakod.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/URUN_RECETE_REVIZYONLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/URUN_RECETE_REVIZYONLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/URUN_RECETE_REVIZYONLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "URUN_RECETE_REVIZYONLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/URUN_RECETE_REVIZYONLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m14">Other Tables</a></nav>
+<h1><code>URUN_RECETE_REVIZYONLARI</code> table</h1>
+<p>Revisions of the product recipe. Part of the Other Tables module in the Mikro ERP database.</p>
+<p>Primary key: <code>urr_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>urr_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>urr_anatipi</code></td><td>Main type</td><td>tinyint</td></tr>
+<tr><td><code>urr_anakod</code></td><td>Main product code</td><td>nvarchar</td></tr>
+<tr><td><code>urr_tanimkod</code></td><td>Definition code</td><td>nvarchar</td></tr>
+<tr><td><code>urr_cinsi</code></td><td>Type</td><td>tinyint</td></tr>
+<tr><td><code>urr_recete_degisti</code></td><td>1 if the recipe changed</td><td>bit</td></tr>
+<tr><td><code>urr_rota_degisti</code></td><td>1 if the routing changed</td><td>bit</td></tr>
+<tr><td><code>urr_recete_revizyon_no</code></td><td>Recipe revision number</td><td>int</td></tr>
+<tr><td><code>urr_rota_revizyon_no</code></td><td>Routing revision number</td><td>int</td></tr>
+<tr><td><code>urr_revizyon_tarihi</code></td><td>Revision date</td><td>datetime</td></tr>
+<tr><td><code>urr_revizyon_aciklama</code></td><td>Revision description</td><td>nvarchar</td></tr>
+<tr><td><code>urr_rec_anakod</code></td><td>Main product code of the recipe</td><td>nvarchar</td></tr>
+<tr><td><code>urr_rec_tanimkod</code></td><td>Recipe definition code</td><td>nvarchar</td></tr>
+<tr><td><code>urr_rec_anabirim</code></td><td>Main unit of the recipe</td><td>tinyint</td></tr>
+<tr><td><code>urr_rec_tuketim_kod</code></td><td>Code of the item consumed in the recipe</td><td>nvarchar</td></tr>
+<tr><td><code>urr_rec_tuketim_miktar</code></td><td>Quantity consumed in the recipe</td><td>float</td></tr>
+<tr><td><code>urr_rec_tuketim_birim</code></td><td>Consumption unit in the recipe</td><td>tinyint</td></tr>
+<tr><td><code>urr_rec_satirno</code></td><td>Recipe line number</td><td>int</td></tr>
+<tr><td><code>urr_rec_depono</code></td><td>Warehouse number in the recipe</td><td>int</td></tr>
+<tr><td><code>urr_rec_fireyuzde</code></td><td>Waste percentage in the recipe</td><td>float</td></tr>
+<tr><td><code>urr_URt_RotaUrunKodu</code></td><td>Product code of the routing</td><td>nvarchar</td></tr>
+<tr><td><code>urr_URt_SatirNo</code></td><td>Routing line number</td><td>int</td></tr>
+<tr><td><code>urr_URt_OpKod</code></td><td>Operation code in the routing</td><td>nvarchar</td></tr>
+<tr><td><code>urr_URt_ismerkeziveyaGrupKod</code></td><td>Work center or group code in the routing</td><td>nvarchar</td></tr>
+<tr><td><code>urr_URt_UretimMiktari</code></td><td>Production quantity in the routing</td><td>float</td></tr>
+<tr><td><code>urr_URt_KalipKodu</code></td><td>Mould code in the routing</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>urr_rec_anakod</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = urr_rec_anakod</td></tr>
+<tr><td><code>urr_rec_tuketim_kod</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = urr_rec_tuketim_kod</td></tr>
+<tr><td><code>urr_URt_OpKod</code></td><td><a href="URETIM_OPERASYONLARI.html"><code>URETIM_OPERASYONLARI</code></a></td><td>Op_Kodu = urr_URt_OpKod</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/15-diger-tablolar.md#urun_recete_revizyonlari">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/URUN_RECETE_REVIZYONLARI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AVM_SAYAC_HAREKETLERI table: Mall meter readings | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table AVM_SAYAC_HAREKETLERI: Mall meter readings. Descriptions and types of its 18 fields: Avmsh_Guid, Avmsh_turu, Avmsh_firma_no, Avmsh_sube_no.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/AVM_SAYAC_HAREKETLERI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/AVM_SAYAC_HAREKETLERI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/AVM_SAYAC_HAREKETLERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AVM_SAYAC_HAREKETLERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/AVM_SAYAC_HAREKETLERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m16">Rentals, Shopping Malls and Fuel Stations</a></nav>
+<h1><code>AVM_SAYAC_HAREKETLERI</code> table</h1>
+<p>Mall meter readings. Part of the Rentals, Shopping Malls and Fuel Stations module in the Mikro ERP database.</p>
+<p>Primary key: <code>Avmsh_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>Avmsh_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>Avmsh_turu</code></td><td>Type</td><td>tinyint</td></tr>
+<tr><td><code>Avmsh_firma_no</code></td><td>Company number</td><td>int</td></tr>
+<tr><td><code>Avmsh_sube_no</code></td><td>Branch number</td><td>int</td></tr>
+<tr><td><code>Avmsh_tarihi</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>Avmsh_evrakno_seri</code></td><td>Document series</td><td>nvarchar</td></tr>
+<tr><td><code>Avmsh_evrakno_sira</code></td><td>Document sequence number</td><td>int</td></tr>
+<tr><td><code>Avmsh_satirno</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>Avmsh_belge_no</code></td><td>Document number</td><td>nvarchar</td></tr>
+<tr><td><code>Avmsh_belge_tarih</code></td><td>Document date</td><td>datetime</td></tr>
+<tr><td><code>Avmsh_sayackodu</code></td><td>Meter code</td><td>nvarchar</td></tr>
+<tr><td><code>Avmsh_sonokuma</code></td><td>Last reading</td><td>float</td></tr>
+<tr><td><code>Avmsh_fat_uid</code></td><td>Key of the invoice movement</td><td>uniqueidentifier</td></tr>
+<tr><td><code>Avmsh_aciklama</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>Avmsh_kaltut_fat_uid</code></td><td>Key of the invoice for the remaining amount</td><td>uniqueidentifier</td></tr>
+<tr><td><code>Avmsh_merkez_sayac_uid</code></td><td>Key of the central meter movement</td><td>uniqueidentifier</td></tr>
+<tr><td><code>Avmsh_yansitma_dekont_uid</code></td><td>Key of the allocation voucher</td><td>uniqueidentifier</td></tr>
+<tr><td><code>Avmsh_kayipyuzdesi</code></td><td>Loss percentage</td><td>float</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>Avmsh_firma_no</code></td><td><a href="FIRMALAR.html"><code>FIRMALAR</code></a></td><td>fir_sirano = Avmsh_firma_no</td></tr>
+<tr><td><code>Avmsh_sayackodu</code></td><td><a href="AVM_SAYACLARI.html"><code>AVM_SAYACLARI</code></a></td><td>Avmsyc_kod = Avmsh_sayackodu</td></tr>
+<tr><td><code>Avmsh_fat_uid</code></td><td><a href="CARI_HESAP_HAREKETLERI.html"><code>CARI_HESAP_HAREKETLERI</code></a></td><td>cha_Guid = Avmsh_fat_uid</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/17-kira-avm-ve-istasyon.md#avm_sayac_hareketleri">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/AVM_SAYAC_HAREKETLERI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

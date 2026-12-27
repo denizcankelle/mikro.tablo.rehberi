@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FIRMA_KREDI_KARTI_TANIMLARI tablosu: Firmanın kendi kredi kartları | Mikro ERP</title>
+<meta name="description" content="Mikro ERP FIRMA_KREDI_KARTI_TANIMLARI tablosu: Firmanın kendi kredi kartları. 19 alanın Türkçe açıklaması ve tipi: fkk_Guid, fkk_firma_no, fkk_kod, fkk_isim.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/FIRMA_KREDI_KARTI_TANIMLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/FIRMA_KREDI_KARTI_TANIMLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/FIRMA_KREDI_KARTI_TANIMLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FIRMA_KREDI_KARTI_TANIMLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/FIRMA_KREDI_KARTI_TANIMLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m14">Diğer Tablolar</a></nav>
+<h1><code>FIRMA_KREDI_KARTI_TANIMLARI</code> tablosu</h1>
+<p>Firmanın kendi kredi kartları. Mikro ERP veritabanında, Diğer Tablolar modülünde yer alır.</p>
+<p>Birincil anahtar: <code>fkk_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>fkk_Guid</code></td><td>Kaydın anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>fkk_firma_no</code></td><td>Firma numarası</td><td>int</td></tr>
+<tr><td><code>fkk_kod</code></td><td>Kod</td><td>nvarchar</td></tr>
+<tr><td><code>fkk_isim</code></td><td>Ad</td><td>nvarchar</td></tr>
+<tr><td><code>fkk_kartno</code></td><td>Kart numarası</td><td>nvarchar</td></tr>
+<tr><td><code>fkk_tip</code></td><td>Tip</td><td>tinyint</td></tr>
+<tr><td><code>fkk_cins</code></td><td>Cins</td><td>tinyint</td></tr>
+<tr><td><code>fkk_bagli_asil_kart_kodu</code></td><td>Bağlı asıl kart kodu</td><td>nvarchar</td></tr>
+<tr><td><code>fkk_bagli_banka_kodu</code></td><td>Bağlı banka kodu</td><td>nvarchar</td></tr>
+<tr><td><code>fkk_bagli_cari_pers_kodu</code></td><td>Bağlı cari personel kodu</td><td>nvarchar</td></tr>
+<tr><td><code>fkk_sonkullanim_tarihi</code></td><td>Son kullanım tarihi</td><td>datetime</td></tr>
+<tr><td><code>fkk_hesap_kesim_gunu</code></td><td>Hesap kesim günü</td><td>smallint</td></tr>
+<tr><td><code>fkk_doviz_cinsi</code></td><td>Döviz cinsi</td><td>tinyint</td></tr>
+<tr><td><code>fkk_harcama_limiti</code></td><td>Harcama limiti</td><td>float</td></tr>
+<tr><td><code>fkk_nakit_limiti</code></td><td>Nakit limiti</td><td>float</td></tr>
+<tr><td><code>fkk_donem_ici_muh_kod</code></td><td>Dönem içi harcamaların muhasebe kodu</td><td>nvarchar</td></tr>
+<tr><td><code>fkk_gerceklesmis_donem_muh_kod</code></td><td>Gerçekleşmiş dönem muhasebe kodu</td><td>nvarchar</td></tr>
+<tr><td><code>fkk_bagli_kredi_kart_kod</code></td><td>Bağlı kredi kart kodu</td><td>nvarchar</td></tr>
+<tr><td><code>fkk_durumu</code></td><td>Durum</td><td>tinyint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>fkk_firma_no</code></td><td><a href="FIRMALAR.html"><code>FIRMALAR</code></a></td><td>fir_sirano = fkk_firma_no</td></tr>
+<tr><td><code>fkk_bagli_banka_kodu</code></td><td><a href="BANKALAR.html"><code>BANKALAR</code></a></td><td>ban_kod = fkk_bagli_banka_kodu</td></tr>
+<tr><td><code>fkk_bagli_cari_pers_kodu</code></td><td><a href="CARI_PERSONEL_TANIMLARI.html"><code>CARI_PERSONEL_TANIMLARI</code></a></td><td>cari_per_kod = fkk_bagli_cari_pers_kodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/15-diger-tablolar.md#firma_kredi_karti_tanimlari">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/FIRMA_KREDI_KARTI_TANIMLARI.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

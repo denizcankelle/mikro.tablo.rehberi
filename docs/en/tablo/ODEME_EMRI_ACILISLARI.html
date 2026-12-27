@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ODEME_EMRI_ACILISLARI table: Opening checks and promissory notes entered at the start of use | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table ODEME_EMRI_ACILISLARI: Opening checks and promissory notes entered at the start of use. Descriptions and types of its 70 fields: sca_Guid.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/ODEME_EMRI_ACILISLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/ODEME_EMRI_ACILISLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/ODEME_EMRI_ACILISLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ODEME_EMRI_ACILISLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/ODEME_EMRI_ACILISLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m14">Other Tables</a></nav>
+<h1><code>ODEME_EMRI_ACILISLARI</code> table</h1>
+<p>Opening checks and promissory notes entered at the start of use. Part of the Other Tables module in the Mikro ERP database.</p>
+<p>Primary key: <code>sca_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>sca_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>sca_firmano</code></td><td>Company number</td><td>int</td></tr>
+<tr><td><code>sca_subeno</code></td><td>Branch number</td><td>int</td></tr>
+<tr><td><code>sca_evrak_tip</code></td><td>Document type</td><td>tinyint</td></tr>
+<tr><td><code>sca_evrakno_seri</code></td><td>Document series</td><td>nvarchar</td></tr>
+<tr><td><code>sca_evrakno_sira</code></td><td>Document sequence number</td><td>int</td></tr>
+<tr><td><code>sca_satir_no</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>sca_tarihi</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>sca_tip</code></td><td>Type</td><td>tinyint</td></tr>
+<tr><td><code>sca_cinsi</code></td><td>Type</td><td>tinyint</td></tr>
+<tr><td><code>sca_normal_Iade</code></td><td>0 normal, 1 return</td><td>tinyint</td></tr>
+<tr><td><code>sca_tpoz</code></td><td>Payment position</td><td>tinyint</td></tr>
+<tr><td><code>sca_ticaret_turu</code></td><td>Trade type</td><td>tinyint</td></tr>
+<tr><td><code>sca_belge_no</code></td><td>Document number</td><td>nvarchar</td></tr>
+<tr><td><code>sca_belge_tarih</code></td><td>Document date</td><td>datetime</td></tr>
+<tr><td><code>sca_aciklama</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>sca_satici_kodu</code></td><td>Salesperson code</td><td>nvarchar</td></tr>
+<tr><td><code>sca_EXIMkodu</code></td><td>Export or import file code</td><td>nvarchar</td></tr>
+<tr><td><code>sca_projekodu</code></td><td>Project code</td><td>nvarchar</td></tr>
+<tr><td><code>sca_cari_cins</code></td><td>Account type</td><td>tinyint</td></tr>
+<tr><td><code>sca_kod</code></td><td>Code</td><td>nvarchar</td></tr>
+<tr><td><code>sca_ciro_cari_kodu</code></td><td>Code of the account credited with the turnover</td><td>nvarchar</td></tr>
+<tr><td><code>sca_d_cins</code></td><td>Currency</td><td>tinyint</td></tr>
+<tr><td><code>sca_d_kur</code></td><td>Exchange rate</td><td>float</td></tr>
+<tr><td><code>sca_altd_kur</code></td><td>Alternative currency exchange rate</td><td>float</td></tr>
+<tr><td><code>sca_grupno</code></td><td>Group number</td><td>tinyint</td></tr>
+<tr><td><code>sca_srmrkkodu</code></td><td>Responsibility center code</td><td>nvarchar</td></tr>
+<tr><td><code>sca_kasa_hizmet</code></td><td>Type of the contra account (cash, service, bank)</td><td>tinyint</td></tr>
+<tr><td><code>sca_kasa_hizkod</code></td><td>Code of the contra account</td><td>nvarchar</td></tr>
+<tr><td><code>sca_karsidcinsi</code></td><td>Currency of the offset account</td><td>tinyint</td></tr>
+<tr><td><code>sca_karsid_kur</code></td><td>Exchange rate of the offset account</td><td>float</td></tr>
+<tr><td><code>sca_karsidgrupno</code></td><td>Contra currency group number</td><td>tinyint</td></tr>
+<tr><td><code>sca_karsisrmrkkodu</code></td><td>Contra responsibility center code</td><td>nvarchar</td></tr>
+<tr><td><code>sca_miktari</code></td><td>Quantity</td><td>float</td></tr>
+<tr><td><code>sca_meblag</code></td><td>Amount</td><td>float</td></tr>
+<tr><td><code>sca_aratoplam</code></td><td>Subtotal</td><td>float</td></tr>
+<tr><td><code>sca_vade</code></td><td>Due date</td><td>int</td></tr>
+<tr><td><code>sca_ft_iskonto1</code></td><td>Amount of discount 1</td><td>float</td></tr>
+<tr><td><code>sca_ft_iskonto2</code></td><td>Amount of discount 2</td><td>float</td></tr>
+<tr><td><code>sca_ft_iskonto3</code></td><td>Amount of discount 3</td><td>float</td></tr>
+<tr><td><code>sca_ft_iskonto4</code></td><td>Amount of discount 4</td><td>float</td></tr>
+<tr><td><code>sca_ft_iskonto5</code></td><td>Amount of discount 5</td><td>float</td></tr>
+<tr><td><code>sca_ft_iskonto6</code></td><td>Amount of discount 6</td><td>float</td></tr>
+<tr><td><code>sca_ft_masraf1</code></td><td>Amount of expense 1</td><td>float</td></tr>
+<tr><td><code>sca_ft_masraf2</code></td><td>Amount of expense 2</td><td>float</td></tr>
+<tr><td><code>sca_ft_masraf3</code></td><td>Amount of expense 3</td><td>float</td></tr>
+<tr><td><code>sca_ft_masraf4</code></td><td>Amount of expense 4</td><td>float</td></tr>
+<tr><td><code>sca_stopaj</code></td><td>Income tax withholding (stopaj) amount</td><td>float</td></tr>
+<tr><td><code>sca_vergipntr</code></td><td>Tax index</td><td>tinyint</td></tr>
+<tr><td><code>sca_vergi1</code></td><td>Tax 1</td><td>float</td></tr>
+<tr><td><code>sca_vergi2</code></td><td>Tax 2</td><td>float</td></tr>
+<tr><td><code>sca_vergi3</code></td><td>Tax 3</td><td>float</td></tr>
+<tr><td><code>sca_vergi4</code></td><td>Tax 4</td><td>float</td></tr>
+<tr><td><code>sca_vergi5</code></td><td>Tax 5</td><td>float</td></tr>
+<tr><td><code>sca_vergi6</code></td><td>Tax 6</td><td>float</td></tr>
+<tr><td><code>sca_vergi7</code></td><td>Tax 7</td><td>float</td></tr>
+<tr><td><code>sca_vergi8</code></td><td>Tax 8</td><td>float</td></tr>
+<tr><td><code>sca_vergi9</code></td><td>Tax 9</td><td>float</td></tr>
+<tr><td><code>sca_vergi10</code></td><td>Tax 10</td><td>float</td></tr>
+<tr><td><code>sca_otvtutari</code></td><td>Special consumption tax (OTV) amount</td><td>float</td></tr>
+<tr><td><code>sca_oivtutari</code></td><td>Special communication tax (OIV) amount</td><td>float</td></tr>
+<tr><td><code>sca_fis_tarih</code></td><td>Slip date</td><td>datetime</td></tr>
+<tr><td><code>sca_fis_sirano</code></td><td>Slip sequence number</td><td>int</td></tr>
+<tr><td><code>sca_trefno</code></td><td>Payment order reference number</td><td>nvarchar</td></tr>
+<tr><td><code>sca_sntck_poz</code></td><td>Position of the cheque or note</td><td>tinyint</td></tr>
+<tr><td><code>sca_reftarihi</code></td><td>Reference date</td><td>datetime</td></tr>
+<tr><td><code>sca_sip_uid</code></td><td>Key of the linked order line</td><td>uniqueidentifier</td></tr>
+<tr><td><code>sca_ebelge_cinsi</code></td><td>Kind of e-document</td><td>tinyint</td></tr>
+<tr><td><code>sca_uuid</code></td><td>Universal document number (UUID)</td><td>nvarchar</td></tr>
+<tr><td><code>sca_adres_no</code></td><td>Address number</td><td>int</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>sca_firmano</code></td><td><a href="FIRMALAR.html"><code>FIRMALAR</code></a></td><td>fir_sirano = sca_firmano</td></tr>
+<tr><td><code>sca_satici_kodu</code></td><td><a href="CARI_PERSONEL_TANIMLARI.html"><code>CARI_PERSONEL_TANIMLARI</code></a></td><td>cari_per_kod = sca_satici_kodu</td></tr>
+<tr><td><code>sca_projekodu</code></td><td><a href="PROJELER.html"><code>PROJELER</code></a></td><td>pro_kodu = sca_projekodu</td></tr>
+<tr><td><code>sca_ciro_cari_kodu</code></td><td><a href="CARI_HESAPLAR.html"><code>CARI_HESAPLAR</code></a></td><td>cari_kod = sca_ciro_cari_kodu</td></tr>
+<tr><td><code>sca_srmrkkodu</code></td><td><a href="SORUMLULUK_MERKEZLERI.html"><code>SORUMLULUK_MERKEZLERI</code></a></td><td>som_kod = sca_srmrkkodu</td></tr>
+<tr><td><code>sca_sip_uid</code></td><td><a href="SIPARISLER.html"><code>SIPARISLER</code></a></td><td>sip_Guid = sca_sip_uid</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/15-diger-tablolar.md#odeme_emri_acilislari">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/ODEME_EMRI_ACILISLARI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

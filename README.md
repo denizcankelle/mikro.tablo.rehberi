@@ -2,7 +2,7 @@
 
 # Mikro Tablo Rehberi
 
-Mikro ERP'nin (Jump, Fly, v15, v16 ve v17) SQL Server veritabanı için modüllere ayrılmış Türkçe başvuru kaynağı. 132 tablo ve 2.816 alan; anahtarları, tipleri, açıklamaları ve ilişkileriyle burada. Ayrıca 262 tablonun adı ve ne işe yaradığı da listelenir.
+Mikro ERP'nin (Jump, Fly, v15, v16 ve v17) SQL Server veritabanı için modüllere ayrılmış Türkçe başvuru kaynağı. 425 tablo ve 7.631 alan; anahtarları, tipleri, açıklamaları ve ilişkileriyle burada. Ayrıca 2 tablonun adı ve ne işe yaradığı da listelenir.
 
 > **Not:** Açıklamalar yapay zekâ yardımıyla hazırlanmıştır. Bu proje Mikro Yazılım'ın resmî dokümanı değildir ve hata içerebilir. Tablolar sürüme ve kuruluma göre değişir; kullanmadan önce kendi sisteminizde kontrol edin.
 
@@ -23,15 +23,15 @@ Mikro ERP'nin (Jump, Fly, v15, v16 ve v17) SQL Server veritabanı için modülle
 | [Üretim](moduller/09-uretim.md) | 12 |
 | [Hizmet, Masraf ve Demirbaş](moduller/10-hizmet-masraf-demirbas.md) | 6 |
 | [E-Belge](moduller/11-e-belge.md) | 2 |
-| [Dış Ticaret, Servis ve Bakım](moduller/12-dis-ticaret-ve-servis.md) | 6 |
+| [Dış Ticaret, Servis ve Bakım](moduller/12-dis-ticaret-ve-servis.md) | 7 |
 | [Personel ve Bordro](moduller/13-personel.md) | 9 |
-| [Firma, Kullanıcı ve Genel Tanımlar](moduller/14-genel-tanimlar.md) | 15 |
-| [Alan Listesi Olmayan Diğer Tablolar](moduller/15-diger-tablolar.md) | 81 |
+| [Firma, Kullanıcı ve Genel Tanımlar](moduller/14-genel-tanimlar.md) | 26 |
+| [Diğer Tablolar](moduller/15-diger-tablolar.md) | 81 |
 | [İnsan Kaynakları ve Eğitim](moduller/16-insan-kaynaklari-ve-egitim.md) | 58 |
 | [Kira, AVM ve Akaryakıt İstasyonu](moduller/17-kira-avm-ve-istasyon.md) | 28 |
-| [Üretim, Bakım ve Servis Ek Tabloları](moduller/18-uretim-bakim-ve-servis-ek.md) | 27 |
-| [Muhasebe, Vergi ve UFRS Ek Tabloları](moduller/19-muhasebe-vergi-ve-ufrs-ek.md) | 32 |
-| [Satış, Stok ve Sistem Ek Tabloları](moduller/20-satis-stok-ve-sistem-ek.md) | 37 |
+| [Üretim, Bakım ve Servis Ek Tabloları](moduller/18-uretim-bakim-ve-servis-ek.md) | 29 |
+| [Muhasebe, Vergi ve UFRS Ek Tabloları](moduller/19-muhasebe-vergi-ve-ufrs-ek.md) | 37 |
+| [Satış, Stok ve Sistem Ek Tabloları](moduller/20-satis-stok-ve-sistem-ek.md) | 51 |
 
 Her tabloda öne çıkan alanlar bulunur, alanların tamamı değil. Kendi veritabanınızın tam listesini [şema sorgusuyla](dogrulama/README.md) alabilirsiniz.
 
@@ -69,6 +69,8 @@ Tablo ve alan adları şu açık lisanslı projelerle karşılaştırıldı. Aç
 - [gulmezeren2-byte/erp-report-engine](https://github.com/gulmezeren2-byte/erp-report-engine), MIT
 - [trendsenfoni/b4b-server](https://github.com/trendsenfoni/b4b-server), Apache 2.0: sipariş alanları
 - [thisisalitek/baharoglu](https://github.com/thisisalitek/baharoglu) ve [mrteksoftwares/baharoglu2026](https://github.com/mrteksoftwares/baharoglu2026), MIT
+
+293 tablonun alan adları ve tipleri [RaporZone](https://mikro.raporzone.com/tablolar/) sitesinde herkese açık yayımlanan Mikro tablo listesinden alındı. Siteden açıklama metni alınmadı; açıklamalar alan adlarından yola çıkılarak bu rehber için yazıldı.
 
 Bu projelerde geçmeyen adların varlığı, herkese açık başka projelerde arandı. Kod anlamları bu projelerdeki kullanımla karşılaştırıldı; doğrulanamayanlar `*` ile işaretlendi. Mikro'nun kendi dokümanı kaynak olarak kullanılmadı.
 

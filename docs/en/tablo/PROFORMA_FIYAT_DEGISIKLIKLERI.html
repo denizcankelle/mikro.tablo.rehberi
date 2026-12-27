@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PROFORMA_FIYAT_DEGISIKLIKLERI table: Price changes in proforma documents | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table PROFORMA_FIYAT_DEGISIKLIKLERI: Price changes in proforma documents. Descriptions and types of its 26 fields: prfd_Guid, prfd_evrak_satir_no.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/PROFORMA_FIYAT_DEGISIKLIKLERI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/PROFORMA_FIYAT_DEGISIKLIKLERI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/PROFORMA_FIYAT_DEGISIKLIKLERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PROFORMA_FIYAT_DEGISIKLIKLERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/PROFORMA_FIYAT_DEGISIKLIKLERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m19">Additional Sales, Inventory and System Tables</a></nav>
+<h1><code>PROFORMA_FIYAT_DEGISIKLIKLERI</code> table</h1>
+<p>Price changes in proforma documents. Part of the Additional Sales, Inventory and System Tables module in the Mikro ERP database.</p>
+<p>Primary key: <code>prfd_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>prfd_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>prfd_evrak_satir_no</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>prfd_evrak_seri_no</code></td><td>Document series</td><td>nvarchar</td></tr>
+<tr><td><code>prfd_evrak_sira_no</code></td><td>Document sequence number</td><td>int</td></tr>
+<tr><td><code>prfd_evrak_tarih</code></td><td>Document date</td><td>datetime</td></tr>
+<tr><td><code>prfd_belge_no</code></td><td>Document number</td><td>nvarchar</td></tr>
+<tr><td><code>prfd_belge_tarih</code></td><td>Document date</td><td>datetime</td></tr>
+<tr><td><code>prfd_stok_kod</code></td><td>Stock code</td><td>nvarchar</td></tr>
+<tr><td><code>prfd_tarih</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>prfd_saat</code></td><td>Time</td><td>tinyint</td></tr>
+<tr><td><code>prfd_fiyat_deg_neden</code></td><td>Reason of the price change</td><td>tinyint</td></tr>
+<tr><td><code>prfd_fiyat_no</code></td><td>Number of the price list</td><td>int</td></tr>
+<tr><td><code>prfd_eskifiy_tutar</code></td><td>Previous price</td><td>float</td></tr>
+<tr><td><code>prfd_eskifiy_doviz</code></td><td>Currency of the previous price</td><td>tinyint</td></tr>
+<tr><td><code>prfd_eskifiy_iskonto</code></td><td>Old price discount</td><td>nvarchar</td></tr>
+<tr><td><code>prfd_eskifiy_opno</code></td><td>Payment plan of the previous price</td><td>int</td></tr>
+<tr><td><code>prfd_yenifiy_tutar</code></td><td>New price</td><td>float</td></tr>
+<tr><td><code>prfd_yenifiy_doviz</code></td><td>Currency of the new price</td><td>tinyint</td></tr>
+<tr><td><code>prfd_yenifiy_iskonto</code></td><td>New price discount</td><td>nvarchar</td></tr>
+<tr><td><code>prfd_eski_karorani</code></td><td>Previous profit margin</td><td>float</td></tr>
+<tr><td><code>prfd_yeni_karorani</code></td><td>New profit margin</td><td>float</td></tr>
+<tr><td><code>prfd_depo_no</code></td><td>Warehouse number</td><td>int</td></tr>
+<tr><td><code>prfd_kapat_fl</code></td><td>1 if closed</td><td>bit</td></tr>
+<tr><td><code>prfd_oncekifiy_tutar</code></td><td>Previous price</td><td>float</td></tr>
+<tr><td><code>prfd_oncekifiy_doviz</code></td><td>Currency of the previous price</td><td>tinyint</td></tr>
+<tr><td><code>prfd_kapatmanedenkod</code></td><td>Code of the closing reason</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>prfd_stok_kod</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = prfd_stok_kod</td></tr>
+<tr><td><code>prfd_depo_no</code></td><td><a href="DEPOLAR.html"><code>DEPOLAR</code></a></td><td>dep_no = prfd_depo_no</td></tr>
+<tr><td><code>prfd_kapatmanedenkod</code></td><td><a href="KAPAMA_NEDENLERI_TANIMLARI.html"><code>KAPAMA_NEDENLERI_TANIMLARI</code></a></td><td>Kpm_kod = prfd_kapatmanedenkod</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/20-satis-stok-ve-sistem-ek.md#proforma_fiyat_degisiklikleri">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PROFORMA_FIYAT_DEGISIKLIKLERI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

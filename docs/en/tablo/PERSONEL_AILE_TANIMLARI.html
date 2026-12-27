@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PERSONEL_AILE_TANIMLARI table: Family members of employees | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table PERSONEL_AILE_TANIMLARI: Family members of employees. Descriptions and types of its 32 fields: PA_Guid, PA_PerKodu, PA_Yakinlik.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/PERSONEL_AILE_TANIMLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/PERSONEL_AILE_TANIMLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/PERSONEL_AILE_TANIMLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PERSONEL_AILE_TANIMLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/PERSONEL_AILE_TANIMLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m14">Other Tables</a></nav>
+<h1><code>PERSONEL_AILE_TANIMLARI</code> table</h1>
+<p>Family members of employees. Part of the Other Tables module in the Mikro ERP database.</p>
+<p>Primary key: <code>PA_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>PA_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>PA_PerKodu</code></td><td>Employee code</td><td>nvarchar</td></tr>
+<tr><td><code>PA_Yakinlik</code></td><td>Relationship</td><td>tinyint</td></tr>
+<tr><td><code>PA_CocukSiraNo</code></td><td>Child sequence number</td><td>smallint</td></tr>
+<tr><td><code>PA_Ad</code></td><td>Name</td><td>nvarchar</td></tr>
+<tr><td><code>PA_Soyad</code></td><td>Surname</td><td>nvarchar</td></tr>
+<tr><td><code>PA_IlkSoyad</code></td><td>Former surname</td><td>nvarchar</td></tr>
+<tr><td><code>PA_TcKimlik</code></td><td>Turkish national ID number; personal data</td><td>nvarchar</td></tr>
+<tr><td><code>PA_Cinsiyet</code></td><td>Gender</td><td>tinyint</td></tr>
+<tr><td><code>PA_DogumTar</code></td><td>Date of birth</td><td>datetime</td></tr>
+<tr><td><code>PA_DogumYer</code></td><td>Place of birth</td><td>nvarchar</td></tr>
+<tr><td><code>PA_Ucretli</code></td><td>1 if in paid work</td><td>tinyint</td></tr>
+<tr><td><code>PA_Tahsili</code></td><td>Education level</td><td>tinyint</td></tr>
+<tr><td><code>PA_Sakatlik</code></td><td>Disability status</td><td>tinyint</td></tr>
+<tr><td><code>PA_Cadde</code></td><td>Street (cadde)</td><td>nvarchar</td></tr>
+<tr><td><code>PA_Mahalle</code></td><td>Neighborhood</td><td>nvarchar</td></tr>
+<tr><td><code>PA_Sokak</code></td><td>Side street (sokak)</td><td>nvarchar</td></tr>
+<tr><td><code>PA_Semt</code></td><td>Quarter</td><td>nvarchar</td></tr>
+<tr><td><code>PA_Apt_No</code></td><td>Building number</td><td>nvarchar</td></tr>
+<tr><td><code>PA_Daire_No</code></td><td>Door number</td><td>nvarchar</td></tr>
+<tr><td><code>PA_Posta_Kodu</code></td><td>Postal code</td><td>nvarchar</td></tr>
+<tr><td><code>PA_Ilce</code></td><td>District</td><td>nvarchar</td></tr>
+<tr><td><code>PA_Il</code></td><td>Province</td><td>nvarchar</td></tr>
+<tr><td><code>PA_Ulke</code></td><td>Country</td><td>nvarchar</td></tr>
+<tr><td><code>PA_Adres_kodu</code></td><td>Address code</td><td>nvarchar</td></tr>
+<tr><td><code>PA_TelUlkeKodu</code></td><td>Telephone country code</td><td>nvarchar</td></tr>
+<tr><td><code>PA_TelBolgeKodu</code></td><td>Phone region code</td><td>nvarchar</td></tr>
+<tr><td><code>PA_TelNo1</code></td><td>First telephone number</td><td>nvarchar</td></tr>
+<tr><td><code>PA_EvlilikTarihi</code></td><td>Wedding date</td><td>datetime</td></tr>
+<tr><td><code>PA_agine_tabii</code></td><td>Whether subject to the minimum living allowance</td><td>tinyint</td></tr>
+<tr><td><code>PA_OgrenimeDevamEdiyor</code></td><td>1 if still in education</td><td>bit</td></tr>
+<tr><td><code>PA_banka_hesapno</code></td><td>Bank account number</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PA_PerKodu</code></td><td><a href="PERSONELLER.html"><code>PERSONELLER</code></a></td><td>per_kod = PA_PerKodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/15-diger-tablolar.md#personel_aile_tanimlari">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PERSONEL_AILE_TANIMLARI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

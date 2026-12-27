@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ISTASYON_VARDIYA_TAHSILATLARI table: Shift collections | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table ISTASYON_VARDIYA_TAHSILATLARI: Shift collections. Descriptions and types of its 13 fields: vn_Guid, vn_firmano, vn_subeno, vn_vardiyahesaptip.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/ISTASYON_VARDIYA_TAHSILATLARI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/ISTASYON_VARDIYA_TAHSILATLARI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/ISTASYON_VARDIYA_TAHSILATLARI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ISTASYON_VARDIYA_TAHSILATLARI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/ISTASYON_VARDIYA_TAHSILATLARI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m16">Rentals, Shopping Malls and Fuel Stations</a></nav>
+<h1><code>ISTASYON_VARDIYA_TAHSILATLARI</code> table</h1>
+<p>Shift collections. Part of the Rentals, Shopping Malls and Fuel Stations module in the Mikro ERP database.</p>
+<p>Primary key: <code>vn_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>vn_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>vn_firmano</code></td><td>Company number</td><td>int</td></tr>
+<tr><td><code>vn_subeno</code></td><td>Branch number</td><td>int</td></tr>
+<tr><td><code>vn_vardiyahesaptip</code></td><td>Type of the shift account</td><td>tinyint</td></tr>
+<tr><td><code>vn_Tarihi</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>vn_Numarasi</code></td><td>Number</td><td>tinyint</td></tr>
+<tr><td><code>vn_pers_kodu</code></td><td>Employee code</td><td>nvarchar</td></tr>
+<tr><td><code>vn_sira_no</code></td><td>Sequence number</td><td>int</td></tr>
+<tr><td><code>vn_kasa_banka_kodu</code></td><td>Cash or bank code</td><td>nvarchar</td></tr>
+<tr><td><code>vn_Tahsilat_sekli</code></td><td>Collection method</td><td>tinyint</td></tr>
+<tr><td><code>vn_Tutar</code></td><td>Amount</td><td>float</td></tr>
+<tr><td><code>vn_Musteri_Komisyon</code></td><td>Customer commission</td><td>float</td></tr>
+<tr><td><code>vn_VadeTarihi</code></td><td>Due date</td><td>datetime</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>vn_firmano</code></td><td><a href="FIRMALAR.html"><code>FIRMALAR</code></a></td><td>fir_sirano = vn_firmano</td></tr>
+<tr><td><code>vn_pers_kodu</code></td><td><a href="PERSONELLER.html"><code>PERSONELLER</code></a></td><td>per_kod = vn_pers_kodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/17-kira-avm-ve-istasyon.md#istasyon_vardiya_tahsilatlari">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/ISTASYON_VARDIYA_TAHSILATLARI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

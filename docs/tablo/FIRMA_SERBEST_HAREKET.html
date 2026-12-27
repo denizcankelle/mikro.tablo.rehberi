@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FIRMA_SERBEST_HAREKET tablosu: Serbest meslek makbuzu hareketleri | Mikro ERP</title>
+<meta name="description" content="Mikro ERP FIRMA_SERBEST_HAREKET tablosu: Serbest meslek makbuzu hareketleri. 22 alanın Türkçe açıklaması ve tipi: sm_Guid, sm_tarih, sm_firmano.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/FIRMA_SERBEST_HAREKET.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/FIRMA_SERBEST_HAREKET.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/FIRMA_SERBEST_HAREKET.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FIRMA_SERBEST_HAREKET", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/FIRMA_SERBEST_HAREKET.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m18">Muhasebe, Vergi ve UFRS Ek Tabloları</a></nav>
+<h1><code>FIRMA_SERBEST_HAREKET</code> tablosu</h1>
+<p>Serbest meslek makbuzu hareketleri. Mikro ERP veritabanında, Muhasebe, Vergi ve UFRS Ek Tabloları modülünde yer alır.</p>
+<p>Birincil anahtar: <code>sm_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>sm_Guid</code></td><td>Kaydın anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>sm_tarih</code></td><td>Tarih</td><td>datetime</td></tr>
+<tr><td><code>sm_firmano</code></td><td>Firma numarası</td><td>int</td></tr>
+<tr><td><code>sm_EvrNo_seri</code></td><td>Evrak serisi</td><td>nvarchar</td></tr>
+<tr><td><code>sm_EvrNo_sira</code></td><td>Evrak sıra numarası</td><td>int</td></tr>
+<tr><td><code>sm_pveren</code></td><td>Parayı veren</td><td>nvarchar</td></tr>
+<tr><td><code>sm_adr1</code></td><td>1. adres</td><td>nvarchar</td></tr>
+<tr><td><code>sm_adr2</code></td><td>2. adres</td><td>nvarchar</td></tr>
+<tr><td><code>sm_adr3</code></td><td>3. adres</td><td>nvarchar</td></tr>
+<tr><td><code>sm_HesapNo</code></td><td>Hesap numarası</td><td>nvarchar</td></tr>
+<tr><td><code>sm_Brut</code></td><td>Brüt tutar</td><td>float</td></tr>
+<tr><td><code>sm_KDV</code></td><td>KDV tutarı</td><td>float</td></tr>
+<tr><td><code>sm_Stopaj</code></td><td>Stopaj tutarı</td><td>float</td></tr>
+<tr><td><code>sm_SSDF</code></td><td>Savunma sanayii destekleme fonu</td><td>float</td></tr>
+<tr><td><code>sm_Net</code></td><td>Net tutar</td><td>float</td></tr>
+<tr><td><code>sm_VD</code></td><td>Vergi dairesi</td><td>nvarchar</td></tr>
+<tr><td><code>sm_fistarih</code></td><td>Fiş tarihi</td><td>datetime</td></tr>
+<tr><td><code>sm_fissirano</code></td><td>Fiş sırası</td><td>int</td></tr>
+<tr><td><code>sm_Acik</code></td><td>Açık</td><td>bit</td></tr>
+<tr><td><code>sm_muhkodu</code></td><td>Muhasebe hesabı</td><td>nvarchar</td></tr>
+<tr><td><code>sm_tckimlikno</code></td><td>T.C. kimlik numarası; kişisel veridir</td><td>nvarchar</td></tr>
+<tr><td><code>sm_Tevkifat</code></td><td>Tevkifat</td><td>float</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>sm_firmano</code></td><td><a href="FIRMALAR.html"><code>FIRMALAR</code></a></td><td>fir_sirano = sm_firmano</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/19-muhasebe-vergi-ve-ufrs-ek.md#firma_serbest_hareket">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/FIRMA_SERBEST_HAREKET.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UFRS_FISLERI table: IFRS vouchers | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table UFRS_FISLERI: IFRS vouchers. Descriptions and types of its 37 fields: fis_Guid, fis_firmano, fis_subeno, fis_maliyil, fis_tarih, fis_sira_no.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/UFRS_FISLERI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/UFRS_FISLERI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/UFRS_FISLERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "UFRS_FISLERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/UFRS_FISLERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m18">Additional Accounting, Tax and IFRS Tables</a></nav>
+<h1><code>UFRS_FISLERI</code> table</h1>
+<p>IFRS vouchers. Part of the Additional Accounting, Tax and IFRS Tables module in the Mikro ERP database.</p>
+<p>Primary key: <code>fis_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>fis_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>fis_firmano</code></td><td>Company number</td><td>int</td></tr>
+<tr><td><code>fis_subeno</code></td><td>Branch number</td><td>int</td></tr>
+<tr><td><code>fis_maliyil</code></td><td>Fiscal year</td><td>int</td></tr>
+<tr><td><code>fis_tarih</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>fis_sira_no</code></td><td>Sequence number</td><td>int</td></tr>
+<tr><td><code>fis_tur</code></td><td>Type</td><td>tinyint</td></tr>
+<tr><td><code>fis_hesap_kod</code></td><td>Account code</td><td>nvarchar</td></tr>
+<tr><td><code>fis_satir_no</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>fis_aciklama1</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>fis_meblag0</code></td><td>Amount in currency group 0</td><td>float</td></tr>
+<tr><td><code>fis_meblag1</code></td><td>Amount in currency group 1</td><td>float</td></tr>
+<tr><td><code>fis_meblag2</code></td><td>Amount in currency group 2</td><td>float</td></tr>
+<tr><td><code>fis_meblag3</code></td><td>Amount in currency group 3</td><td>float</td></tr>
+<tr><td><code>fis_meblag4</code></td><td>Amount in currency group 4</td><td>float</td></tr>
+<tr><td><code>fis_meblag5</code></td><td>Amount in currency group 5</td><td>float</td></tr>
+<tr><td><code>fis_meblag6</code></td><td>Amount in currency group 6</td><td>float</td></tr>
+<tr><td><code>fis_sorumluluk_kodu</code></td><td>Responsibility center code</td><td>nvarchar</td></tr>
+<tr><td><code>fis_ticari_tip</code></td><td>Trade type</td><td>tinyint</td></tr>
+<tr><td><code>fis_ticari_uid</code></td><td>Key of the commercial movement</td><td>uniqueidentifier</td></tr>
+<tr><td><code>fis_ticari_evraktip</code></td><td>Type of the document that generated the slip</td><td>tinyint</td></tr>
+<tr><td><code>fis_tic_evrak_seri</code></td><td>Series of the document that generated the slip</td><td>nvarchar</td></tr>
+<tr><td><code>fis_tic_evrak_sira</code></td><td>Trade document number</td><td>int</td></tr>
+<tr><td><code>fis_tic_belgeno</code></td><td>Trade document number</td><td>nvarchar</td></tr>
+<tr><td><code>fis_tic_belgetarihi</code></td><td>Trade document date</td><td>datetime</td></tr>
+<tr><td><code>fis_yevmiye_no</code></td><td>Journal entry number</td><td>int</td></tr>
+<tr><td><code>fis_grupkodu</code></td><td>Account group code</td><td>nvarchar</td></tr>
+<tr><td><code>fis_aktif_pasif</code></td><td>Asset or liability</td><td>tinyint</td></tr>
+<tr><td><code>fis_proje_kodu</code></td><td>Project code</td><td>nvarchar</td></tr>
+<tr><td><code>fis_ufrs_kayittipi</code></td><td>IFRS record type</td><td>tinyint</td></tr>
+<tr><td><code>fis_vuk_meblag0</code></td><td>Tax law amount in currency group 0</td><td>float</td></tr>
+<tr><td><code>fis_vuk_meblag1</code></td><td>Tax law amount in currency group 1</td><td>float</td></tr>
+<tr><td><code>fis_vuk_meblag2</code></td><td>Tax law amount in currency group 2</td><td>float</td></tr>
+<tr><td><code>fis_vuk_meblag3</code></td><td>Tax law amount in currency group 3</td><td>float</td></tr>
+<tr><td><code>fis_vuk_meblag4</code></td><td>Tax law amount in currency group 4</td><td>float</td></tr>
+<tr><td><code>fis_vuk_meblag5</code></td><td>Tax law amount in currency group 5</td><td>float</td></tr>
+<tr><td><code>fis_vuk_meblag6</code></td><td>Tax law amount in currency group 6</td><td>float</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>fis_firmano</code></td><td><a href="FIRMALAR.html"><code>FIRMALAR</code></a></td><td>fir_sirano = fis_firmano</td></tr>
+<tr><td><code>fis_hesap_kod</code></td><td><a href="MUHASEBE_HESAP_PLANI.html"><code>MUHASEBE_HESAP_PLANI</code></a></td><td>muh_hesap_kod = fis_hesap_kod</td></tr>
+<tr><td><code>fis_sorumluluk_kodu</code></td><td><a href="SORUMLULUK_MERKEZLERI.html"><code>SORUMLULUK_MERKEZLERI</code></a></td><td>som_kod = fis_sorumluluk_kodu</td></tr>
+<tr><td><code>fis_proje_kodu</code></td><td><a href="PROJELER.html"><code>PROJELER</code></a></td><td>pro_kodu = fis_proje_kodu</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/19-muhasebe-vergi-ve-ufrs-ek.md#ufrs_fisleri">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/UFRS_FISLERI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

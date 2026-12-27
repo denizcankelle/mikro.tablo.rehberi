@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>URETIM_TALEPLERI table: Production requests | Mikro ERP</title>
+<meta name="description" content="Mikro ERP table URETIM_TALEPLERI: Production requests. Descriptions and types of its 23 fields: utl_Guid, utl_firmano, utl_subeno, utl_tarihi.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/URETIM_TALEPLERI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/URETIM_TALEPLERI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/URETIM_TALEPLERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Table Guide", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "URETIM_TALEPLERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/URETIM_TALEPLERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Table Guide</a> / <a href="../tablolar.html#m14">Other Tables</a></nav>
+<h1><code>URETIM_TALEPLERI</code> table</h1>
+<p>Production requests. Part of the Other Tables module in the Mikro ERP database.</p>
+<p>Primary key: <code>utl_Guid</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>utl_Guid</code></td><td>Key of the record</td><td>uniqueidentifier</td></tr>
+<tr><td><code>utl_firmano</code></td><td>Company number</td><td>int</td></tr>
+<tr><td><code>utl_subeno</code></td><td>Branch number</td><td>int</td></tr>
+<tr><td><code>utl_tarihi</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>utl_teslim_tarihi</code></td><td>Requested delivery date</td><td>datetime</td></tr>
+<tr><td><code>utl_evrak_seri</code></td><td>Document series</td><td>nvarchar</td></tr>
+<tr><td><code>utl_evrak_sira</code></td><td>Document sequence number</td><td>int</td></tr>
+<tr><td><code>utl_satir_no</code></td><td>Line number</td><td>int</td></tr>
+<tr><td><code>utl_belge_no</code></td><td>Document number</td><td>nvarchar</td></tr>
+<tr><td><code>utl_belge_tarihi</code></td><td>Document date</td><td>datetime</td></tr>
+<tr><td><code>utl_Sor_Merk</code></td><td>Responsibility center code</td><td>nvarchar</td></tr>
+<tr><td><code>utl_Stok_kodu</code></td><td>Stock code</td><td>nvarchar</td></tr>
+<tr><td><code>utl_Satici_Kodu</code></td><td>Salesperson code</td><td>nvarchar</td></tr>
+<tr><td><code>utl_miktari</code></td><td>Quantity</td><td>float</td></tr>
+<tr><td><code>utl_planlanan_miktar</code></td><td>Planned quantity</td><td>float</td></tr>
+<tr><td><code>utl_aciklama</code></td><td>Description</td><td>nvarchar</td></tr>
+<tr><td><code>utl_depo_no</code></td><td>Warehouse number</td><td>int</td></tr>
+<tr><td><code>utl_kapat_fl</code></td><td>1 if closed</td><td>bit</td></tr>
+<tr><td><code>utl_projekodu</code></td><td>Project code</td><td>nvarchar</td></tr>
+<tr><td><code>utl_parti_kodu</code></td><td>Batch code</td><td>nvarchar</td></tr>
+<tr><td><code>utl_lot_no</code></td><td>Lot number</td><td>int</td></tr>
+<tr><td><code>utl_sip_uid</code></td><td>Key of the linked order line</td><td>uniqueidentifier</td></tr>
+<tr><td><code>utl_kapatmanedenkod</code></td><td>Code of the closing reason</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>utl_firmano</code></td><td><a href="FIRMALAR.html"><code>FIRMALAR</code></a></td><td>fir_sirano = utl_firmano</td></tr>
+<tr><td><code>utl_Sor_Merk</code></td><td><a href="SORUMLULUK_MERKEZLERI.html"><code>SORUMLULUK_MERKEZLERI</code></a></td><td>som_kod = utl_Sor_Merk</td></tr>
+<tr><td><code>utl_Stok_kodu</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = utl_Stok_kodu</td></tr>
+<tr><td><code>utl_Satici_Kodu</code></td><td><a href="CARI_PERSONEL_TANIMLARI.html"><code>CARI_PERSONEL_TANIMLARI</code></a></td><td>cari_per_kod = utl_Satici_Kodu</td></tr>
+<tr><td><code>utl_depo_no</code></td><td><a href="DEPOLAR.html"><code>DEPOLAR</code></a></td><td>dep_no = utl_depo_no</td></tr>
+<tr><td><code>utl_projekodu</code></td><td><a href="PROJELER.html"><code>PROJELER</code></a></td><td>pro_kodu = utl_projekodu</td></tr>
+<tr><td><code>utl_parti_kodu</code></td><td><a href="PARTILOT.html"><code>PARTILOT</code></a></td><td>pl_partikodu = utl_parti_kodu</td></tr>
+<tr><td><code>utl_sip_uid</code></td><td><a href="SIPARISLER.html"><code>SIPARISLER</code></a></td><td>sip_Guid = utl_sip_uid</td></tr>
+<tr><td><code>utl_kapatmanedenkod</code></td><td><a href="KAPAMA_NEDENLERI_TANIMLARI.html"><code>KAPAMA_NEDENLERI_TANIMLARI</code></a></td><td>Kpm_kod = utl_kapatmanedenkod</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/en/modules/15-diger-tablolar.md#uretim_talepleri">Open on GitHub</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* meaning not verified in open sources, - type not certain; check in your own database. Main fields are listed, not all of them. Not official Mikro Yazılım documentation. Mikro is a trademark of Mikro Yazılım.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/URETIM_TALEPLERI.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

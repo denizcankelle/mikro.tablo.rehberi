@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>URETIM_TALEPLERI tablosu: Üretim talepleri | Mikro ERP</title>
+<meta name="description" content="Mikro ERP URETIM_TALEPLERI tablosu: Üretim talepleri. 23 alanın Türkçe açıklaması ve tipi: utl_Guid, utl_firmano, utl_subeno, utl_tarihi, utl_teslim_tarihi.">
+<link rel="canonical" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/URETIM_TALEPLERI.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/URETIM_TALEPLERI.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/mikro.tablo.rehberi/en/tablo/URETIM_TALEPLERI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Mikro Tablo Rehberi", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "URETIM_TALEPLERI", "item": "https://denizcankelle.github.io/mikro.tablo.rehberi/tablo/URETIM_TALEPLERI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Mikro Tablo Rehberi</a> / <a href="../tablolar.html#m14">Diğer Tablolar</a></nav>
+<h1><code>URETIM_TALEPLERI</code> tablosu</h1>
+<p>Üretim talepleri. Mikro ERP veritabanında, Diğer Tablolar modülünde yer alır.</p>
+<p>Birincil anahtar: <code>utl_Guid</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>utl_Guid</code></td><td>Kaydın anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>utl_firmano</code></td><td>Firma numarası</td><td>int</td></tr>
+<tr><td><code>utl_subeno</code></td><td>Şube numarası</td><td>int</td></tr>
+<tr><td><code>utl_tarihi</code></td><td>Tarih</td><td>datetime</td></tr>
+<tr><td><code>utl_teslim_tarihi</code></td><td>İstenen teslim tarihi</td><td>datetime</td></tr>
+<tr><td><code>utl_evrak_seri</code></td><td>Evrak serisi</td><td>nvarchar</td></tr>
+<tr><td><code>utl_evrak_sira</code></td><td>Evrak sıra numarası</td><td>int</td></tr>
+<tr><td><code>utl_satir_no</code></td><td>Satır numarası</td><td>int</td></tr>
+<tr><td><code>utl_belge_no</code></td><td>Belge numarası</td><td>nvarchar</td></tr>
+<tr><td><code>utl_belge_tarihi</code></td><td>Belge tarihi</td><td>datetime</td></tr>
+<tr><td><code>utl_Sor_Merk</code></td><td>Sorumluluk merkezi kodu</td><td>nvarchar</td></tr>
+<tr><td><code>utl_Stok_kodu</code></td><td>Stok kodu</td><td>nvarchar</td></tr>
+<tr><td><code>utl_Satici_Kodu</code></td><td>Satıcı kodu</td><td>nvarchar</td></tr>
+<tr><td><code>utl_miktari</code></td><td>Miktar</td><td>float</td></tr>
+<tr><td><code>utl_planlanan_miktar</code></td><td>Planlanan miktar</td><td>float</td></tr>
+<tr><td><code>utl_aciklama</code></td><td>Açıklama</td><td>nvarchar</td></tr>
+<tr><td><code>utl_depo_no</code></td><td>Depo numarası</td><td>int</td></tr>
+<tr><td><code>utl_kapat_fl</code></td><td>Kapatıldıysa 1</td><td>bit</td></tr>
+<tr><td><code>utl_projekodu</code></td><td>Proje kodu</td><td>nvarchar</td></tr>
+<tr><td><code>utl_parti_kodu</code></td><td>Parti kodu</td><td>nvarchar</td></tr>
+<tr><td><code>utl_lot_no</code></td><td>Lot numarası</td><td>int</td></tr>
+<tr><td><code>utl_sip_uid</code></td><td>Bağlı sipariş satırının anahtarı</td><td>uniqueidentifier</td></tr>
+<tr><td><code>utl_kapatmanedenkod</code></td><td>Kapatma nedeninin kodu</td><td>nvarchar</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>utl_firmano</code></td><td><a href="FIRMALAR.html"><code>FIRMALAR</code></a></td><td>fir_sirano = utl_firmano</td></tr>
+<tr><td><code>utl_Sor_Merk</code></td><td><a href="SORUMLULUK_MERKEZLERI.html"><code>SORUMLULUK_MERKEZLERI</code></a></td><td>som_kod = utl_Sor_Merk</td></tr>
+<tr><td><code>utl_Stok_kodu</code></td><td><a href="STOKLAR.html"><code>STOKLAR</code></a></td><td>sto_kod = utl_Stok_kodu</td></tr>
+<tr><td><code>utl_Satici_Kodu</code></td><td><a href="CARI_PERSONEL_TANIMLARI.html"><code>CARI_PERSONEL_TANIMLARI</code></a></td><td>cari_per_kod = utl_Satici_Kodu</td></tr>
+<tr><td><code>utl_depo_no</code></td><td><a href="DEPOLAR.html"><code>DEPOLAR</code></a></td><td>dep_no = utl_depo_no</td></tr>
+<tr><td><code>utl_projekodu</code></td><td><a href="PROJELER.html"><code>PROJELER</code></a></td><td>pro_kodu = utl_projekodu</td></tr>
+<tr><td><code>utl_parti_kodu</code></td><td><a href="PARTILOT.html"><code>PARTILOT</code></a></td><td>pl_partikodu = utl_parti_kodu</td></tr>
+<tr><td><code>utl_sip_uid</code></td><td><a href="SIPARISLER.html"><code>SIPARISLER</code></a></td><td>sip_Guid = utl_sip_uid</td></tr>
+<tr><td><code>utl_kapatmanedenkod</code></td><td><a href="KAPAMA_NEDENLERI_TANIMLARI.html"><code>KAPAMA_NEDENLERI_TANIMLARI</code></a></td><td>Kpm_kod = utl_kapatmanedenkod</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/mikro.tablo.rehberi/blob/main/moduller/15-diger-tablolar.md#uretim_talepleri">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* anlamı açık kaynaklarda doğrulanamadı, - tipi kesin değil; kendi veritabanınızda kontrol edin. Alanların tamamı değil, öne çıkanlar listelenir. Mikro Yazılım'ın resmî dokümanı değildir. Mikro, Mikro Yazılım'ın markasıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/mikro.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/URETIM_TALEPLERI.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>
